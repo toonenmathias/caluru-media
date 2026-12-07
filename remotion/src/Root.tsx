@@ -3,6 +3,7 @@ import {AbsoluteFill, Audio, Composition, Img, Sequence, interpolate, spring, st
 import {Calu} from './Calu';
 import {Escenario} from './Escenas';
 import {Acciones, accionDe, objetosDe, planoDeAccion} from './Acciones';
+import {Chispas} from './Chispas';
 import {LUGARES, Lugar, R} from './Lugar';
 import {C, FPS, fontFamily, H, TEMAS, W} from './tema';
 import type {Escena, Guion, Palabra} from './tipos';
@@ -36,7 +37,7 @@ const Subtitulos: React.FC<{palabras: Palabra[]; fondo: string}> = ({palabras, f
       {g.map((p, i) => {
         const activa = t >= p.inicio - 0.03 && t < (g[i + 1]?.inicio ?? p.fin + 0.3);
         return (
-          <span key={i} style={{fontFamily, fontWeight: 800, fontSize: 70, lineHeight: 1, padding: '12px 14px 8px', borderRadius: 24, background: activa ? C.ambar : 'transparent', color: activa ? C.tinta : tema.texto, textShadow: activa ? 'none' : `0 0 14px ${tema.fondo}, 0 0 6px ${tema.fondo}, 0 3px 0 ${tema.fondo}`, whiteSpace: 'nowrap'}}>
+          <span key={i} style={{display: 'inline-block', transform: `scale(${activa ? 1 + 0.16 * Math.max(0, 1 - (t - p.inicio) / 0.16) : 1})`, fontFamily, fontWeight: 800, fontSize: 70, lineHeight: 1, padding: '12px 14px 8px', borderRadius: 24, background: activa ? C.ambar : 'transparent', color: activa ? C.tinta : tema.texto, textShadow: activa ? 'none' : `0 0 14px ${tema.fondo}, 0 0 6px ${tema.fondo}, 0 3px 0 ${tema.fondo}`, whiteSpace: 'nowrap'}}>
             {p.palabra.replace(/[.,;:]+$/, '')}
           </span>
         );
@@ -124,10 +125,21 @@ export const Reel: React.FC<Guion> = (g) => {
   const ini = Math.round(esc.inicio * fps), local = frame - ini;
   const durF = Math.max(1, Math.round((esc.fin - esc.inicio) * fps));
   const lugar = lugarDe(g, idx);
-  const hablando = g.palabras.some((p) => t >= p.inicio - 0.02 && t <= p.fin + 0.04);
+  // boca sincronizada con las sílabas de cada palabra y suavizada (sin tirones entre palabras)
+  const bocaEn = (tt: number) => {
+    const p = g.palabras.find((w) => tt >= w.inicio && tt <= w.fin);
+    if (!p) return g.palabras.some((w) => w.inicio > tt && w.inicio - tt < 0.14) && g.palabras.some((w) => w.fin < tt && tt - w.fin < 0.14) ? 0.22 : 0;
+    const sil = Math.max(1, Math.round(p.palabra.replace(/[^a-záéíóúñü]/gi, '').length / 3));
+    return 0.3 + 0.7 * Math.abs(Math.sin((Math.PI * sil * (tt - p.inicio)) / Math.max(0.06, p.fin - p.inicio)));
+  };
+  const boca = (bocaEn(t - 1 / fps) + 2 * bocaEn(t) + bocaEn(t + 1 / fps)) / 4;
+  let energia = 0;
+  for (let q = -9; q <= 9; q += 3) energia += g.palabras.some((w) => t + q / fps >= w.inicio - 0.05 && t + q / fps <= w.fin + 0.05) ? 1 / 7 : 0;
   // cámara: golpe de zoom al entrar + acercamiento lento + paneo alterno
   const golpe = spring({frame: local, fps, config: {damping: 15, stiffness: 120}});
-  const zoom = interpolate(golpe, [0, 1], [1.12, 1]) * (1 + 0.045 * (local / durF));
+  const pulso = local >= 38 ? Math.exp(-(local % 38) / 5) * 0.04 : 0;
+  const zoom = interpolate(golpe, [0, 1], [idx === 0 ? 1.35 : 1.12, 1]) * (1 + 0.045 * (local / durF)) + pulso;
+  const temblor = idx === 0 && frame < 9 ? (R(frame, 9) - 0.5) * 26 * (1 - frame / 9) : 0;
   const pan = (idx % 2 ? 1 : -1) * interpolate(local, [0, durF], [-14, 14]);
   // Calu cambia de sitio y de tamaño en cada plano, con un saltito
   const a = PLANOS[idx > 0 ? planoDe(g.escenas[idx - 1]) : planoDe(esc)], b = PLANOS[planoDe(esc)];
@@ -138,7 +150,7 @@ export const Reel: React.FC<Guion> = (g) => {
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
       <Lugar lugar={lugar} pan={pan * 2.2} />
-      <div style={{position: 'absolute', inset: 0, transformOrigin: '50% 42%', transform: `scale(${zoom}) translateX(${pan}px)`}}>
+      <div style={{position: 'absolute', inset: 0, transformOrigin: '50% 42%', transform: `scale(${zoom}) translate(${pan + temblor}px, ${temblor * 0.6}px) rotate(${pulso * 9 * (idx % 2 ? 1 : -1)}deg)`}}>
         <Acciones escena={esc} local={local} durF={durF} calu={caja} capa="detras" />
         {g.escenas.map((e, i) => (
           <Sequence key={i} from={Math.round(e.inicio * fps)} durationInFrames={Math.max(1, Math.round((e.fin - e.inicio) * fps))} layout="none">
@@ -147,12 +159,14 @@ export const Reel: React.FC<Guion> = (g) => {
         ))}
         <Encimera g={g} idx={idx} local={local} />
         <div style={{position: 'absolute', left: caja.l, top: caja.t + salto, width: cw, height: (cw * 1100) / 620}}>
-          <Calu expresion={esc.calu ?? 'neutral'} hablando={hablando} cambio={ini} />
+          <Calu expresion={esc.calu ?? 'neutral'} boca={boca} energia={energia} cambio={ini} />
         </div>
         <Acciones escena={esc} local={local} durF={durF} calu={caja} capa="delante" />
         {esc.tipo === 'cta' ? <Confeti local={local} /> : null}
       </div>
       <Barrido g={g} />
+      <Chispas palabras={g.palabras} />
+      {frame < 7 ? <AbsoluteFill style={{background: '#fff', opacity: 0.85 * (1 - frame / 7)}} /> : null}
       <Subtitulos palabras={g.palabras} fondo={lugar} />
       <div style={{position: 'absolute', left: 0, top: 0, height: 12, width: (W * frame) / durationInFrames, background: C.ambar}} />
       {g.audio ? <Audio src={staticFile(g.audio)} /> : null}

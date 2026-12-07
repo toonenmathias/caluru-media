@@ -5,7 +5,8 @@ import type {Expresion} from './tipos';
 
 // Calu: personaje propio de Caluru. Busto 2D plano, camiseta verde bosque con «Caluru».
 // Lienzo local 620 × 1100 (el cuerpo sale por debajo del encuadre). Nunca se voltea en espejo (el texto de la camiseta debe leerse).
-export const Calu: React.FC<{expresion: Expresion; hablando: boolean; cambio: number}> = ({expresion, hablando, cambio}) => {
+// boca: 0-1, apertura sincronizada con cada sílaba (suavizada). energia: 0-1, cuánto está hablando (suavizada): mueve las manos.
+export const Calu: React.FC<{expresion: Expresion; boca: number; energia: number; cambio: number}> = ({expresion, boca, energia, cambio}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const t = frame / fps;
@@ -23,8 +24,7 @@ export const Calu: React.FC<{expresion: Expresion; hablando: boolean; cambio: nu
   const ojoRy = 30 + sorpresa * 9;
   const cejaY = -sorpresa * 22 - feliz * 6;
   // boca: al hablar alterna abertura; en reposo sonríe
-  const habla = hablando ? 0.35 + 0.65 * Math.abs(Math.sin(frame * 0.95)) : 0;
-  const bocaAbierta = Math.max(habla * 20, sorpresa * 26);
+  const bocaAbierta = Math.max(boca * 20, sorpresa * 26);
   const sonrisa = 16 + feliz * 14 - duda * 14 - sorpresa * 10;
 
   return (
@@ -46,16 +46,16 @@ export const Calu: React.FC<{expresion: Expresion; hablando: boolean; cambio: nu
           Caluru
         </text>
         {/* manos que gesticulan (siempre en movimiento; más al hablar) */}
-        <g transform={`rotate(${-10 + Math.sin(frame / 6) * (hablando ? 18 : 7)} 96 850)`}>
+        <g transform={`rotate(${-10 + Math.sin(frame / 9) * (5 + 9 * energia)} 96 850)`}>
           <rect x="62" y="650" width="68" height="200" rx="34" fill={C.bosqueOsc} />
           <circle cx="96" cy="648" r="46" fill={C.piel} />
         </g>
-        <g transform={`rotate(${10 + Math.cos(frame / 7) * (hablando ? 18 : 7)} 524 850)`} opacity={1 - senala}>
+        <g transform={`rotate(${10 + Math.cos(frame / 10.5) * (5 + 9 * energia)} 524 850)`} opacity={1 - senala}>
           <rect x="490" y="650" width="68" height="200" rx="34" fill={C.bosqueOsc} />
           <circle cx="524" cy="648" r="46" fill={C.piel} />
         </g>
         {/* cabeza */}
-        <g transform={`rotate(${tilt} 310 430)`}>
+        <g transform={`translate(0 ${-boca * 4}) rotate(${tilt} 310 430)`}>
           <ellipse cx="152" cy="282" rx="26" ry="36" fill={C.pielSombra} />
           <ellipse cx="468" cy="282" rx="26" ry="36" fill={C.pielSombra} />
           <ellipse cx="310" cy="265" rx="160" ry="176" fill={C.piel} />
@@ -78,8 +78,8 @@ export const Calu: React.FC<{expresion: Expresion; hablando: boolean; cambio: nu
             <g transform={`translate(0 ${276 * (1 - parpadeo)}) scale(1 ${parpadeo})`}>
               <ellipse cx="244" cy="276" rx="27" ry={ojoRy} fill="#fff" />
               <ellipse cx="376" cy="276" rx="27" ry={ojoRy} fill="#fff" />
-              <circle cx={246 + senala * 5} cy={280 - senala * 12 - sorpresa * 2} r="15" fill={C.tinta} />
-              <circle cx={378 + senala * 5} cy={280 - senala * 12 - sorpresa * 2} r="15" fill={C.tinta} />
+              <circle cx={246 + senala * 5 + Math.sin(frame / 27) * 4} cy={280 - senala * 12 - sorpresa * 2} r="15" fill={C.tinta} />
+              <circle cx={378 + senala * 5 + Math.sin(frame / 27) * 4} cy={280 - senala * 12 - sorpresa * 2} r="15" fill={C.tinta} />
               <circle cx={251 + senala * 5} cy={274 - senala * 12} r="5" fill="#fff" />
               <circle cx={383 + senala * 5} cy={274 - senala * 12} r="5" fill="#fff" />
             </g>
@@ -89,7 +89,7 @@ export const Calu: React.FC<{expresion: Expresion; hablando: boolean; cambio: nu
           <circle cx="420" cy="336" r="24" fill="#E98F73" opacity="0.35" />
           <path d="M300 300 Q292 334 312 338" stroke={C.pielSombra} strokeWidth="9" fill="none" strokeLinecap="round" />
           {/* boca */}
-          {bocaAbierta > 3 ? (
+          {bocaAbierta > 2.2 ? (
             <g>
               {sorpresa > 0.5 ? (
                 <ellipse cx="310" cy="384" rx="26" ry={8 + bocaAbierta} fill="#5B2A22" />
