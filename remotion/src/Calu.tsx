@@ -38,7 +38,7 @@ export const Calu: React.FC<{expresion: Expresion; hablando: boolean; cambio: nu
           <rect x="524" y="222" width="32" height="100" rx="16" fill={C.piel} />
         </g>
         {/* hombros y camiseta */}
-        <path d="M30 1100 L30 700 C30 560 110 500 220 482 L400 482 C510 500 590 560 590 700 L590 1100 Z" fill={C.bosque} />
+        <path d="M30 2700 L30 700 C30 560 110 500 220 482 L400 482 C510 500 590 560 590 700 L590 2700 Z" fill={C.bosque} />
         <path d="M228 482 Q310 530 392 482 L392 470 L228 470 Z" fill={C.bosqueOsc} />
         {/* cuello */}
         <path d="M250 400 L370 400 L370 486 Q310 536 250 486 Z" fill={C.pielSombra} />

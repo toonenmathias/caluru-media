@@ -18,6 +18,8 @@ export type Escena = {
   pantalla?: string; // imagen en public/app/
   modo?: 'app' | 'envia';
   nota?: string;
+  lugar?: 'cocina' | 'super' | 'mesa' | 'parque' | 'cuerpo' | 'noche'; // escenario de fondo
+  plano?: 'centro' | 'izq' | 'mini' | 'fuera'; // dónde está Calu
 };
 export type Guion = {
   id: string;

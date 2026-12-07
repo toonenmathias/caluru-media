@@ -41,9 +41,10 @@ const Chip: React.FC<{valor: string; unidad?: string; etiqueta?: string; fuente?
   const mostrado = num === null ? valor : String(Math.round(num * prog));
   return (
     <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 14, transform: `scale(${k})`}}>
-      <div style={{background: fondo, color, borderRadius: 44, padding: '14px 44px 10px', fontFamily, fontWeight: 800, fontSize: 132, lineHeight: 1, display: 'flex', alignItems: 'baseline', gap: 14, boxShadow: '0 14px 0 rgba(0,0,0,0.12)'}}>
+      <div style={{position: 'relative', textShadow: 'none', background: fondo, color, borderRadius: 44, padding: '14px 44px 10px', fontFamily, fontWeight: 800, fontSize: 132, lineHeight: 1, display: 'flex', alignItems: 'baseline', gap: 14, boxShadow: '0 14px 0 rgba(0,0,0,0.12)'}}>
         <span style={{fontVariantNumeric: 'tabular-nums'}}>{mostrado}</span>
         {unidad ? <span style={{fontSize: 56, fontWeight: 700}}>{unidad}</span> : null}
+        <div style={{position: 'absolute', inset: -14, borderRadius: 58, border: `10px solid ${fondo}`, opacity: interpolate(frame - retraso, [16, 34], [0.9, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}), transform: `scale(${interpolate(frame - retraso, [16, 34], [1, 1.45], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})})`}} />
       </div>
       {etiqueta ? <div style={{fontFamily, fontWeight: 700, fontSize: 46, color: 'inherit', textAlign: 'center', lineHeight: 1.15}}>{etiqueta}</div> : null}
       {fuente ? <div style={{fontFamily, fontWeight: 600, fontSize: 32, opacity: 0.75, textAlign: 'center'}}>Fuente: {fuente}</div> : null}
@@ -54,7 +55,7 @@ const Chip: React.FC<{valor: string; unidad?: string; etiqueta?: string; fuente?
 const Tarjeta: React.FC<{lado: Lado; retraso: number; tema: (typeof TEMAS)[string]}> = ({lado, retraso, tema}) => {
   const k = useEntrada(retraso, {damping: 12, stiffness: 150});
   return (
-    <div style={{width: 440, background: tema.tarjeta, color: tema.textoTarjeta, borderRadius: 48, padding: '34px 22px 30px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 12, transform: `translateY(${interpolate(k, [0, 1], [80, 0])}px) scale(${interpolate(k, [0, 1], [0.8, 1])})`, opacity: k, boxShadow: '0 16px 0 rgba(0,0,0,0.10)', border: lado.gana ? `10px solid ${C.ambar}` : '10px solid transparent'}}>
+    <div style={{textShadow: 'none', width: 440, background: tema.tarjeta, color: tema.textoTarjeta, borderRadius: 48, padding: '34px 22px 30px', display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 12, transform: `translateY(${interpolate(k, [0, 1], [80, 0])}px) scale(${interpolate(k, [0, 1], [0.8, 1])})`, opacity: k, boxShadow: '0 16px 0 rgba(0,0,0,0.10)', border: lado.gana ? `10px solid ${C.ambar}` : '10px solid transparent'}}>
       {lado.objeto ? <Objeto nombre={lado.objeto} tam={210} retraso={retraso + 3} /> : null}
       <div style={{fontFamily, fontWeight: 700, fontSize: 44, textAlign: 'center', lineHeight: 1.1}}>{lado.titulo}</div>
       {lado.valor ? <div style={{fontFamily, fontWeight: 800, fontSize: 76, lineHeight: 1, color: C.bosque}}>{lado.valor}</div> : null}
@@ -85,7 +86,7 @@ export const Escenario: React.FC<{escena: Escena; fondo: string}> = ({escena, fo
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const dur = Math.max(1, Math.round((escena.fin - escena.inicio) * fps));
-  const caja: React.CSSProperties = {position: 'absolute', left: 50, width: W - 100, top: 290, height: 600, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 26, color: tema.texto};
+  const caja: React.CSSProperties = {position: 'absolute', left: 50, width: W - 100, top: 290, height: 600, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: 26, color: tema.texto, textShadow: `0 0 18px ${tema.fondo}, 0 0 8px ${tema.fondo}, 0 0 3px ${tema.fondo}`};
   const objs = escena.objetos ?? [];
 
   if (escena.tipo === 'hook') {
@@ -129,7 +130,7 @@ export const Escenario: React.FC<{escena: Escena; fondo: string}> = ({escena, fo
         {escena.items.slice(0, 5).map((it, i) => {
           const k = spring({frame: frame - 6 - i * paso, fps, config: {damping: 13, stiffness: 170}});
           return (
-            <div key={i} style={{width: 900, minHeight: n > 4 ? 92 : 108, background: tema.tarjeta, color: tema.textoTarjeta, borderRadius: 36, display: 'flex', alignItems: 'center', gap: 22, padding: '8px 26px', transform: `translateX(${interpolate(k, [0, 1], [-120, 0])}px)`, opacity: k, boxShadow: '0 10px 0 rgba(0,0,0,0.08)'}}>
+            <div key={i} style={{textShadow: 'none', width: 900, minHeight: n > 4 ? 92 : 108, background: tema.tarjeta, color: tema.textoTarjeta, borderRadius: 36, display: 'flex', alignItems: 'center', gap: 22, padding: '8px 26px', transform: `translateX(${interpolate(k, [0, 1], [-120, 0])}px)`, opacity: k, boxShadow: '0 10px 0 rgba(0,0,0,0.08)'}}>
               {escena.numerada !== false ? <div style={{minWidth: 70, height: 70, borderRadius: 35, background: C.ambar, color: C.tinta, fontFamily, fontWeight: 800, fontSize: 42, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{i + 1}</div> : null}
               {it.objeto ? <Img src={emoji(it.objeto)} style={{width: 76, height: 76}} /> : null}
               <div style={{fontFamily, fontWeight: 700, fontSize: n > 4 ? 38 : 42, lineHeight: 1.1, flex: 1}}>{it.texto}</div>
@@ -162,11 +163,11 @@ export const Escenario: React.FC<{escena: Escena; fondo: string}> = ({escena, fo
     return (
       <div style={caja}>
         <div style={{fontFamily, fontWeight: 700, fontSize: 54, opacity: k}}>Comenta</div>
-        <div style={{transform: `scale(${k * late})`, background: C.ambar, color: C.tinta, fontFamily, fontWeight: 800, fontSize: 190, lineHeight: 1, padding: '26px 70px 18px', borderRadius: 70, boxShadow: '0 18px 0 rgba(0,0,0,0.14)', position: 'relative'}}>
+        <div style={{textShadow: 'none', transform: `scale(${k * late})`, background: C.ambar, color: C.tinta, fontFamily, fontWeight: 800, fontSize: 190, lineHeight: 1, padding: '26px 70px 18px', borderRadius: 70, boxShadow: '0 18px 0 rgba(0,0,0,0.14)', position: 'relative'}}>
           APP
           <div style={{position: 'absolute', left: 90, bottom: -46, width: 0, height: 0, borderLeft: '34px solid transparent', borderRight: '34px solid transparent', borderTop: `52px solid ${C.ambar}`}} />
         </div>
-        <div style={{marginTop: 44, background: tema.tarjeta, color: tema.textoTarjeta, fontFamily, fontWeight: 700, fontSize: 44, padding: '14px 34px', borderRadius: 40, opacity: interpolate(frame, [14, 24], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}}>{escena.nota ?? 'iPhone · 7 días gratis'}</div>
+        <div style={{textShadow: 'none', marginTop: 44, background: tema.tarjeta, color: tema.textoTarjeta, fontFamily, fontWeight: 700, fontSize: 44, padding: '14px 34px', borderRadius: 40, opacity: interpolate(frame, [14, 24], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}}>{escena.nota ?? 'iPhone · 7 días gratis'}</div>
       </div>
     );
   }
