@@ -1,0 +1,694 @@
+{
+ "id": "chorro-aceite-a-ojo",
+ "fondo": "crema",
+ "audio": "audio/chorro-aceite-a-ojo.mp3",
+ "duracion": 38.54,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Ese chorro de aceite a ojo puede tener las calorías de cinco huevos.",
+   "muestra": "Cocina de noche: Calu, junto a los fogones, inclina una botella de aceite de oliva y desde el fotograma 0 cae un chorro dorado y grueso a la sartén, que chisporrotea. Al decir «cinco huevos» aparecen cinco huevos que botan uno a uno en fila sobre la encimera, al lado del chorro.",
+   "inicio": 0.0,
+   "fin": 3.88
+  },
+  {
+   "tipo": "paso",
+   "voz": "Sigue al aceite, desde la botella hasta tu plato.",
+   "muestra": "Plano dentro de la botella, en contraluz: el aceite dorado se inclina, una burbuja de aire sube haciendo «glug» y la cámara baja siguiendo el líquido hasta el cuello, por donde sale el chorro hacia abajo.",
+   "inicio": 3.88,
+   "fin": 6.737
+  },
+  {
+   "tipo": "paso",
+   "voz": "Cae en la sartén caliente y se extiende brillando.",
+   "muestra": "Sartén vista desde arriba sobre el fuego azul: el chorro golpea el centro, salpica, y el charco de aceite se abre en ondas hasta cubrir el fondo; brillos y ondas de calor que tiemblan.",
+   "inicio": 6.737,
+   "fin": 9.523
+  },
+  {
+   "tipo": "dato",
+   "voz": "A ojo, pueden caer una, dos, tres cucharadas sin notarlo.",
+   "muestra": "Al lado del chorro, tres cucharas medidoras aparecen al decir «una», «dos», «tres»: cada una se llena de aceite dorado y se vuelca en la sartén; un contador grande 1, 2, 3 «cucharadas».",
+   "inicio": 9.523,
+   "fin": 13.309
+  },
+  {
+   "tipo": "dato",
+   "voz": "Cada cucharada tiene unas ciento veinte calorías.",
+   "muestra": "Plano macro de una cuchara llena de aceite, temblando; encima un número que cuenta de 0 a 120 «kcal» mientras la cuchara brilla como un pequeño sol; fuente USDA.",
+   "inicio": 13.309,
+   "fin": 15.951
+  },
+  {
+   "tipo": "dato",
+   "voz": "Tres juntas son casi lo mismo que cinco huevos.",
+   "muestra": "Una balanza de cocina antigua: en un platillo caen las tres cucharadas de aceite y lo hunden; en el otro caen cinco huevos, uno a uno, con un contador 1…5, hasta que la balanza queda nivelada: «≈ 360 kcal» y la fuente USDA.",
+   "inicio": 15.951,
+   "fin": 18.951
+  },
+  {
+   "tipo": "paso",
+   "voz": "Echas la berenjena y, en segundos, la sartén se queda seca.",
+   "muestra": "Vuelve la sartén desde arriba: caen dados de berenjena morada con rebote, el charco de aceite se encoge hasta desaparecer y los dados se ponen brillantes y dorados; vapor subiendo.",
+   "inicio": 18.951,
+   "fin": 22.487
+  },
+  {
+   "tipo": "paso",
+   "voz": "Por dentro tiene huecos de aire, y el aceite los va llenando.",
+   "muestra": "Vista de lupa (círculo de microscopio) dentro de un dado de berenjena: una red de celdas con burbujas de aire blancas; gotas doradas entran por los bordes y van reemplazando el aire una a una.",
+   "inicio": 22.487,
+   "fin": 25.63
+  },
+  {
+   "tipo": "giro",
+   "voz": "En el plato ya no lo ves, pero sigue ahí.",
+   "muestra": "Plato servido sobre la mesa, la berenjena se ve normal; pasa una lupa por encima y debajo de la lente brillan las gotas de aceite escondidas, con el rótulo «3 cdas».",
+   "inicio": 25.63,
+   "fin": 28.023
+  },
+  {
+   "tipo": "problema",
+   "voz": "Y cuando cocinas a ojo, nunca sabes cuánto estás comiendo.",
+   "muestra": "Calu sentado a la mesa con el tenedor, mira su plato dudando; sobre el plato una ficha «ACEITE: ¿?» con los interrogantes girando y un medidor de calorías cuya aguja baila sin decidirse.",
+   "inicio": 28.023,
+   "fin": 31.309
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Caluru te da cada receta con cantidades exactas, también el aceite.",
+   "muestra": "El móvil de Calu apoyado en la encimera, en grande: la receta «Berenjena salteada» se arma con sus ingredientes y cantidades; la línea «Aceite de oliva · 1 cda» se ilumina y al lado una cuchara medidora vierte justo una cucharada en la sartén con un ✓ «exacto».",
+   "inicio": 31.309,
+   "fin": 35.13
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te lo envío.",
+   "muestra": "Pantalla de comentarios del móvil en primer plano: las teclas A, P, P se iluminan al pulsarse, «APP» aparece en el comentario y se envía; enseguida baja una notificación de Caluru con el brote verde, «tu receta · enviada ✓», y Calu celebra con la sartén.",
+   "inicio": 35.13,
+   "fin": 38.54
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Ese",
+   "inicio": 0.0,
+   "fin": 0.214
+  },
+  {
+   "palabra": "chorro",
+   "inicio": 0.286,
+   "fin": 0.5
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.536,
+   "fin": 0.571
+  },
+  {
+   "palabra": "aceite",
+   "inicio": 0.679,
+   "fin": 0.929
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.0,
+   "fin": 1.071
+  },
+  {
+   "palabra": "ojo",
+   "inicio": 1.143,
+   "fin": 1.357
+  },
+  {
+   "palabra": "puede",
+   "inicio": 1.429,
+   "fin": 1.571
+  },
+  {
+   "palabra": "tener",
+   "inicio": 1.643,
+   "fin": 1.857
+  },
+  {
+   "palabra": "las",
+   "inicio": 1.929,
+   "fin": 2.0
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 2.071,
+   "fin": 2.429
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.5,
+   "fin": 2.643
+  },
+  {
+   "palabra": "cinco",
+   "inicio": 2.714,
+   "fin": 3.0
+  },
+  {
+   "palabra": "huevos.",
+   "inicio": 3.143,
+   "fin": 3.786
+  },
+  {
+   "palabra": "Sigue",
+   "inicio": 4.0,
+   "fin": 4.214
+  },
+  {
+   "palabra": "al",
+   "inicio": 4.286,
+   "fin": 4.357
+  },
+  {
+   "palabra": "aceite,",
+   "inicio": 4.464,
+   "fin": 5.0
+  },
+  {
+   "palabra": "desde",
+   "inicio": 5.071,
+   "fin": 5.214
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.25,
+   "fin": 5.286
+  },
+  {
+   "palabra": "botella",
+   "inicio": 5.357,
+   "fin": 5.857
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 5.893,
+   "fin": 6.071
+  },
+  {
+   "palabra": "tu",
+   "inicio": 6.143,
+   "fin": 6.214
+  },
+  {
+   "palabra": "plato.",
+   "inicio": 6.286,
+   "fin": 6.714
+  },
+  {
+   "palabra": "Cae",
+   "inicio": 6.857,
+   "fin": 7.0
+  },
+  {
+   "palabra": "en",
+   "inicio": 7.036,
+   "fin": 7.071
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.107,
+   "fin": 7.143
+  },
+  {
+   "palabra": "sartén",
+   "inicio": 7.214,
+   "fin": 7.5
+  },
+  {
+   "palabra": "caliente",
+   "inicio": 7.571,
+   "fin": 8.071
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.107,
+   "fin": 8.143
+  },
+  {
+   "palabra": "se",
+   "inicio": 8.214,
+   "fin": 8.286
+  },
+  {
+   "palabra": "extiende",
+   "inicio": 8.357,
+   "fin": 8.786
+  },
+  {
+   "palabra": "brillando.",
+   "inicio": 8.821,
+   "fin": 9.357
+  },
+  {
+   "palabra": "A",
+   "inicio": 9.643,
+   "fin": 9.714
+  },
+  {
+   "palabra": "ojo,",
+   "inicio": 9.786,
+   "fin": 10.143
+  },
+  {
+   "palabra": "pueden",
+   "inicio": 10.179,
+   "fin": 10.429
+  },
+  {
+   "palabra": "caer",
+   "inicio": 10.5,
+   "fin": 10.786
+  },
+  {
+   "palabra": "una,",
+   "inicio": 10.857,
+   "fin": 11.357
+  },
+  {
+   "palabra": "dos,",
+   "inicio": 11.536,
+   "fin": 11.929
+  },
+  {
+   "palabra": "tres",
+   "inicio": 12.0,
+   "fin": 12.071
+  },
+  {
+   "palabra": "cucharadas",
+   "inicio": 12.143,
+   "fin": 12.643
+  },
+  {
+   "palabra": "sin",
+   "inicio": 12.714,
+   "fin": 12.786
+  },
+  {
+   "palabra": "notarlo.",
+   "inicio": 12.857,
+   "fin": 13.321
+  },
+  {
+   "palabra": "Cada",
+   "inicio": 13.429,
+   "fin": 13.643
+  },
+  {
+   "palabra": "cucharada",
+   "inicio": 13.714,
+   "fin": 14.143
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 14.179,
+   "fin": 14.357
+  },
+  {
+   "palabra": "unas",
+   "inicio": 14.5,
+   "fin": 14.643
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 14.679,
+   "fin": 14.929
+  },
+  {
+   "palabra": "veinte",
+   "inicio": 15.0,
+   "fin": 15.214
+  },
+  {
+   "palabra": "calorías.",
+   "inicio": 15.357,
+   "fin": 15.857
+  },
+  {
+   "palabra": "Tres",
+   "inicio": 16.071,
+   "fin": 16.286
+  },
+  {
+   "palabra": "juntas",
+   "inicio": 16.357,
+   "fin": 16.714
+  },
+  {
+   "palabra": "son",
+   "inicio": 16.857,
+   "fin": 17.0
+  },
+  {
+   "palabra": "casi",
+   "inicio": 17.071,
+   "fin": 17.286
+  },
+  {
+   "palabra": "lo",
+   "inicio": 17.321,
+   "fin": 17.357
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 17.429,
+   "fin": 17.714
+  },
+  {
+   "palabra": "que",
+   "inicio": 17.786,
+   "fin": 17.857
+  },
+  {
+   "palabra": "cinco",
+   "inicio": 18.0,
+   "fin": 18.286
+  },
+  {
+   "palabra": "huevos.",
+   "inicio": 18.357,
+   "fin": 18.786
+  },
+  {
+   "palabra": "Echas",
+   "inicio": 19.071,
+   "fin": 19.286
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.321,
+   "fin": 19.357
+  },
+  {
+   "palabra": "berenjena",
+   "inicio": 19.429,
+   "fin": 19.929
+  },
+  {
+   "palabra": "y,",
+   "inicio": 20.071,
+   "fin": 20.286
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.357,
+   "fin": 20.429
+  },
+  {
+   "palabra": "segundos,",
+   "inicio": 20.5,
+   "fin": 21.071
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.107,
+   "fin": 21.143
+  },
+  {
+   "palabra": "sartén",
+   "inicio": 21.214,
+   "fin": 21.571
+  },
+  {
+   "palabra": "se",
+   "inicio": 21.643,
+   "fin": 21.714
+  },
+  {
+   "palabra": "queda",
+   "inicio": 21.821,
+   "fin": 21.929
+  },
+  {
+   "palabra": "seca.",
+   "inicio": 22.0,
+   "fin": 22.571
+  },
+  {
+   "palabra": "Por",
+   "inicio": 22.607,
+   "fin": 22.643
+  },
+  {
+   "palabra": "dentro",
+   "inicio": 22.714,
+   "fin": 23.0
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 23.036,
+   "fin": 23.214
+  },
+  {
+   "palabra": "huecos",
+   "inicio": 23.286,
+   "fin": 23.571
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.607,
+   "fin": 23.643
+  },
+  {
+   "palabra": "aire,",
+   "inicio": 23.714,
+   "fin": 24.071
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.107,
+   "fin": 24.143
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.179,
+   "fin": 24.214
+  },
+  {
+   "palabra": "aceite",
+   "inicio": 24.286,
+   "fin": 24.643
+  },
+  {
+   "palabra": "los",
+   "inicio": 24.714,
+   "fin": 24.857
+  },
+  {
+   "palabra": "va",
+   "inicio": 24.929,
+   "fin": 25.0
+  },
+  {
+   "palabra": "llenando.",
+   "inicio": 25.071,
+   "fin": 25.714
+  },
+  {
+   "palabra": "En",
+   "inicio": 25.75,
+   "fin": 25.786
+  },
+  {
+   "palabra": "el",
+   "inicio": 25.857,
+   "fin": 25.893
+  },
+  {
+   "palabra": "plato",
+   "inicio": 25.929,
+   "fin": 26.286
+  },
+  {
+   "palabra": "ya",
+   "inicio": 26.357,
+   "fin": 26.429
+  },
+  {
+   "palabra": "no",
+   "inicio": 26.5,
+   "fin": 26.571
+  },
+  {
+   "palabra": "lo",
+   "inicio": 26.607,
+   "fin": 26.643
+  },
+  {
+   "palabra": "ves,",
+   "inicio": 26.714,
+   "fin": 27.071
+  },
+  {
+   "palabra": "pero",
+   "inicio": 27.143,
+   "fin": 27.286
+  },
+  {
+   "palabra": "sigue",
+   "inicio": 27.357,
+   "fin": 27.643
+  },
+  {
+   "palabra": "ahí.",
+   "inicio": 27.714,
+   "fin": 28.071
+  },
+  {
+   "palabra": "Y",
+   "inicio": 28.143,
+   "fin": 28.214
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 28.25,
+   "fin": 28.429
+  },
+  {
+   "palabra": "cocinas",
+   "inicio": 28.5,
+   "fin": 28.857
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.893,
+   "fin": 28.929
+  },
+  {
+   "palabra": "ojo,",
+   "inicio": 29.0,
+   "fin": 29.357
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 29.393,
+   "fin": 29.643
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 29.714,
+   "fin": 30.071
+  },
+  {
+   "palabra": "cuánto",
+   "inicio": 30.107,
+   "fin": 30.357
+  },
+  {
+   "palabra": "estás",
+   "inicio": 30.429,
+   "fin": 30.643
+  },
+  {
+   "palabra": "comiendo.",
+   "inicio": 30.714,
+   "fin": 31.357
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 31.429,
+   "fin": 31.714
+  },
+  {
+   "palabra": "te",
+   "inicio": 31.786,
+   "fin": 31.857
+  },
+  {
+   "palabra": "da",
+   "inicio": 31.929,
+   "fin": 32.0
+  },
+  {
+   "palabra": "cada",
+   "inicio": 32.071,
+   "fin": 32.214
+  },
+  {
+   "palabra": "receta",
+   "inicio": 32.286,
+   "fin": 32.643
+  },
+  {
+   "palabra": "con",
+   "inicio": 32.714,
+   "fin": 32.786
+  },
+  {
+   "palabra": "cantidades",
+   "inicio": 32.857,
+   "fin": 33.357
+  },
+  {
+   "palabra": "exactas,",
+   "inicio": 33.536,
+   "fin": 34.071
+  },
+  {
+   "palabra": "también",
+   "inicio": 34.143,
+   "fin": 34.429
+  },
+  {
+   "palabra": "el",
+   "inicio": 34.464,
+   "fin": 34.5
+  },
+  {
+   "palabra": "aceite.",
+   "inicio": 34.571,
+   "fin": 35.214
+  },
+  {
+   "palabra": "Si",
+   "inicio": 35.25,
+   "fin": 35.286
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 35.357,
+   "fin": 35.571
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 35.643,
+   "fin": 36.071
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 36.143,
+   "fin": 36.429
+  },
+  {
+   "palabra": "APP",
+   "inicio": 36.5,
+   "fin": 36.786
+  },
+  {
+   "palabra": "y",
+   "inicio": 36.857,
+   "fin": 36.893
+  },
+  {
+   "palabra": "te",
+   "inicio": 36.929,
+   "fin": 37.0
+  },
+  {
+   "palabra": "lo",
+   "inicio": 37.036,
+   "fin": 37.071
+  },
+  {
+   "palabra": "envío.",
+   "inicio": 37.143,
+   "fin": 37.643
+  }
+ ]
+}
