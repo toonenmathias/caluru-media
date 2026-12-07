@@ -48,12 +48,12 @@ export const Chispas: React.FC<{palabras: Palabra[]}> = ({palabras}) => {
         const d = t - c.t;
         if (d < 0 || d > 0.95) return null;
         const k = spring({frame: d * fps, fps, config: {damping: 7, stiffness: 190}});
-        const izq = c.i % 2 === 0, x = izq ? 150 : 930, y = 330 + ((c.i * 97) % 3) * 40 - d * 70;
+        const izq = c.i % 2 === 0, x = izq ? 150 : 930, y = 215 + ((c.i * 97) % 3) * 25 - d * 60;
         const op = interpolate(d, [0.65, 0.95], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
         return (
-          <div key={c.i} style={{position: 'absolute', left: x - 95, top: y - 95, width: 190, height: 190, opacity: op, transform: `scale(${k}) rotate(${(izq ? -1 : 1) * (14 - d * 20)}deg)`}}>
-            <div style={{position: 'absolute', inset: 6, borderRadius: 95, background: 'rgba(255,255,255,0.92)', boxShadow: '0 10px 0 rgba(0,0,0,0.12)'}} />
-            <Img src={staticFile(`emoji/${c.o}.svg`)} style={{position: 'absolute', left: 30, top: 30, width: 130, height: 130}} />
+          <div key={c.i} style={{position: 'absolute', left: x - 80, top: y - 80, width: 160, height: 160, opacity: op, transform: `scale(${k}) rotate(${(izq ? -1 : 1) * (14 - d * 20)}deg)`}}>
+            <div style={{position: 'absolute', inset: 5, borderRadius: 80, background: 'rgba(255,255,255,0.92)', boxShadow: '0 10px 0 rgba(0,0,0,0.12)'}} />
+            <Img src={staticFile(`emoji/${c.o}.svg`)} style={{position: 'absolute', left: 26, top: 26, width: 108, height: 108}} />
           </div>
         );
       })}

@@ -98,7 +98,7 @@ const Barrido: React.FC<{g: Guion}> = ({g}) => {
         const p = (frame - Math.round(e.inicio * fps) + 6) / 12;
         if (p <= 0 || p >= 1.25) return null;
         const d = i % 2 ? 1 : -1;
-        const banda = (q: number, c: string, key: string) => (q <= 0 || q >= 1 ? null : <div key={key} style={{position: 'absolute', left: -500, top: -100, width: 2080, height: 2120, background: c, transform: `translateX(${interpolate(q, [0, 1], [-1950 * d, 1950 * d])}px) skewX(-10deg)`}} />);
+        const banda = (q: number, c: string, key: string) => (q <= 0 || q >= 1 ? null : <div key={key} style={{position: 'absolute', left: -210, top: -100, width: 1500, height: 2120, background: c, transform: `translateX(${interpolate(q, [0, 1], [-1950 * d, 1950 * d])}px) skewX(-10deg)`}} />);
         return <React.Fragment key={i}>{banda(p, col[i % 3], 'a')}{banda(p - 0.22, col[(i + 1) % 3], 'b')}</React.Fragment>;
       })}
     </>

@@ -41,9 +41,9 @@ const Chip: React.FC<{valor: string; unidad?: string; etiqueta?: string; fuente?
   const mostrado = num === null ? valor : String(Math.round(num * prog));
   return (
     <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 14, transform: `scale(${k})`}}>
-      <div style={{position: 'relative', textShadow: 'none', background: fondo, color, borderRadius: 44, padding: '14px 44px 10px', fontFamily, fontWeight: 800, fontSize: 132, lineHeight: 1, display: 'flex', alignItems: 'baseline', gap: 14, boxShadow: '0 14px 0 rgba(0,0,0,0.12)'}}>
-        <span style={{fontVariantNumeric: 'tabular-nums'}}>{mostrado}</span>
-        {unidad ? <span style={{fontSize: 56, fontWeight: 700}}>{unidad}</span> : null}
+      <div style={{position: 'relative', textShadow: 'none', background: fondo, color, borderRadius: 44, padding: '14px 44px 10px', fontFamily, fontWeight: 800, fontSize: mostrado.length > 4 ? 100 : 132, lineHeight: 1, display: 'flex', alignItems: 'baseline', gap: 14, boxShadow: '0 14px 0 rgba(0,0,0,0.12)'}}>
+        <span style={{fontVariantNumeric: 'tabular-nums', whiteSpace: 'nowrap'}}>{mostrado}</span>
+        {unidad ? <span style={{fontSize: unidad.length > 9 ? 44 : 56, fontWeight: 700, lineHeight: 1.05}}>{unidad}</span> : null}
         <div style={{position: 'absolute', inset: -14, borderRadius: 58, border: `10px solid ${fondo}`, opacity: interpolate(frame - retraso, [16, 34], [0.9, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}), transform: `scale(${interpolate(frame - retraso, [16, 34], [1, 1.45], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})})`}} />
       </div>
       {etiqueta ? <div style={{fontFamily, fontWeight: 700, fontSize: 46, color: 'inherit', textAlign: 'center', lineHeight: 1.15}}>{etiqueta}</div> : null}
