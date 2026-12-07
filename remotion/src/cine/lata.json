@@ -1,0 +1,596 @@
+{
+ "id": "viaje-lata-refresco",
+ "fondo": "bosque",
+ "audio": "audio/viaje-lata-refresco.mp3",
+ "duracion": 31.11,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Qué pasa en tu cuerpo cuando te tomas una lata de refresco?",
+   "inicio": 0.0,
+   "fin": 2.951
+  },
+  {
+   "tipo": "dato",
+   "voz": "Síguela, porque va más rápido de lo que crees.",
+   "inicio": 2.951,
+   "fin": 5.523
+  },
+  {
+   "tipo": "dato",
+   "voz": "Trae casi diez cucharaditas de azúcar, ya disueltas.",
+   "inicio": 5.523,
+   "fin": 8.666
+  },
+  {
+   "tipo": "dato",
+   "voz": "Como es líquido, cruza el estómago casi sin frenar.",
+   "inicio": 8.666,
+   "fin": 11.523
+  },
+  {
+   "tipo": "dato",
+   "voz": "En el intestino pasa a la sangre en minutos.",
+   "inicio": 11.523,
+   "fin": 14.059
+  },
+  {
+   "tipo": "dato",
+   "voz": "Tu azúcar en sangre sube de golpe,",
+   "inicio": 14.059,
+   "fin": 15.916
+  },
+  {
+   "tipo": "dato",
+   "voz": "y tu páncreas manda insulina para meterla en tus células.",
+   "inicio": 15.916,
+   "fin": 18.701
+  },
+  {
+   "tipo": "dato",
+   "voz": "Lo que no gastas, se guarda.",
+   "inicio": 18.701,
+   "fin": 20.416
+  },
+  {
+   "tipo": "dato",
+   "voz": "Y como no masticaste nada, casi no te llena.",
+   "inicio": 20.416,
+   "fin": 22.951
+  },
+  {
+   "tipo": "dato",
+   "voz": "Con una sola lata ya pasaste el azúcar ideal de todo el día, según la OMS.",
+   "inicio": 22.951,
+   "fin": 27.416
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "inicio": 27.416,
+   "fin": 31.11
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Qué",
+   "inicio": 0.0,
+   "fin": 0.143
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 0.214,
+   "fin": 0.357
+  },
+  {
+   "palabra": "en",
+   "inicio": 0.393,
+   "fin": 0.429
+  },
+  {
+   "palabra": "tu",
+   "inicio": 0.5,
+   "fin": 0.571
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 0.607,
+   "fin": 0.857
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 0.929,
+   "fin": 1.071
+  },
+  {
+   "palabra": "te",
+   "inicio": 1.143,
+   "fin": 1.214
+  },
+  {
+   "palabra": "tomas",
+   "inicio": 1.286,
+   "fin": 1.571
+  },
+  {
+   "palabra": "una",
+   "inicio": 1.643,
+   "fin": 1.714
+  },
+  {
+   "palabra": "lata",
+   "inicio": 1.786,
+   "fin": 2.0
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.036,
+   "fin": 2.071
+  },
+  {
+   "palabra": "refresco?",
+   "inicio": 2.179,
+   "fin": 2.821
+  },
+  {
+   "palabra": "Síguela,",
+   "inicio": 3.071,
+   "fin": 3.571
+  },
+  {
+   "palabra": "porque",
+   "inicio": 3.643,
+   "fin": 3.786
+  },
+  {
+   "palabra": "va",
+   "inicio": 3.857,
+   "fin": 3.929
+  },
+  {
+   "palabra": "más",
+   "inicio": 4.071,
+   "fin": 4.214
+  },
+  {
+   "palabra": "rápido",
+   "inicio": 4.286,
+   "fin": 4.643
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.679,
+   "fin": 4.714
+  },
+  {
+   "palabra": "lo",
+   "inicio": 4.786,
+   "fin": 4.821
+  },
+  {
+   "palabra": "que",
+   "inicio": 4.857,
+   "fin": 4.929
+  },
+  {
+   "palabra": "crees.",
+   "inicio": 5.0,
+   "fin": 5.464
+  },
+  {
+   "palabra": "Trae",
+   "inicio": 5.643,
+   "fin": 5.857
+  },
+  {
+   "palabra": "casi",
+   "inicio": 5.929,
+   "fin": 6.143
+  },
+  {
+   "palabra": "diez",
+   "inicio": 6.214,
+   "fin": 6.429
+  },
+  {
+   "palabra": "cucharaditas",
+   "inicio": 6.5,
+   "fin": 7.071
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.107,
+   "fin": 7.143
+  },
+  {
+   "palabra": "azúcar,",
+   "inicio": 7.214,
+   "fin": 7.714
+  },
+  {
+   "palabra": "ya",
+   "inicio": 7.786,
+   "fin": 7.929
+  },
+  {
+   "palabra": "disueltas.",
+   "inicio": 8.0,
+   "fin": 8.607
+  },
+  {
+   "palabra": "Como",
+   "inicio": 8.786,
+   "fin": 9.0
+  },
+  {
+   "palabra": "es",
+   "inicio": 9.071,
+   "fin": 9.143
+  },
+  {
+   "palabra": "líquido,",
+   "inicio": 9.214,
+   "fin": 9.714
+  },
+  {
+   "palabra": "cruza",
+   "inicio": 9.738,
+   "fin": 9.929
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.964,
+   "fin": 10.0
+  },
+  {
+   "palabra": "estómago",
+   "inicio": 10.071,
+   "fin": 10.5
+  },
+  {
+   "palabra": "casi",
+   "inicio": 10.571,
+   "fin": 10.786
+  },
+  {
+   "palabra": "sin",
+   "inicio": 10.857,
+   "fin": 11.0
+  },
+  {
+   "palabra": "frenar.",
+   "inicio": 11.036,
+   "fin": 11.5
+  },
+  {
+   "palabra": "En",
+   "inicio": 11.643,
+   "fin": 11.786
+  },
+  {
+   "palabra": "el",
+   "inicio": 11.821,
+   "fin": 11.857
+  },
+  {
+   "palabra": "intestino",
+   "inicio": 11.929,
+   "fin": 12.357
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 12.393,
+   "fin": 12.571
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.607,
+   "fin": 12.643
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.714,
+   "fin": 12.75
+  },
+  {
+   "palabra": "sangre",
+   "inicio": 12.786,
+   "fin": 13.143
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.214,
+   "fin": 13.286
+  },
+  {
+   "palabra": "minutos.",
+   "inicio": 13.357,
+   "fin": 14.143
+  },
+  {
+   "palabra": "Tu",
+   "inicio": 14.179,
+   "fin": 14.214
+  },
+  {
+   "palabra": "azúcar",
+   "inicio": 14.286,
+   "fin": 14.571
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.643,
+   "fin": 14.714
+  },
+  {
+   "palabra": "sangre",
+   "inicio": 14.75,
+   "fin": 15.071
+  },
+  {
+   "palabra": "sube",
+   "inicio": 15.179,
+   "fin": 15.357
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.393,
+   "fin": 15.429
+  },
+  {
+   "palabra": "golpe,",
+   "inicio": 15.5,
+   "fin": 16.0
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.036,
+   "fin": 16.071
+  },
+  {
+   "palabra": "tu",
+   "inicio": 16.143,
+   "fin": 16.214
+  },
+  {
+   "palabra": "páncreas",
+   "inicio": 16.25,
+   "fin": 16.643
+  },
+  {
+   "palabra": "manda",
+   "inicio": 16.714,
+   "fin": 16.929
+  },
+  {
+   "palabra": "insulina",
+   "inicio": 17.0,
+   "fin": 17.357
+  },
+  {
+   "palabra": "para",
+   "inicio": 17.429,
+   "fin": 17.5
+  },
+  {
+   "palabra": "meterla",
+   "inicio": 17.643,
+   "fin": 17.857
+  },
+  {
+   "palabra": "en",
+   "inicio": 17.893,
+   "fin": 17.929
+  },
+  {
+   "palabra": "tus",
+   "inicio": 18.0,
+   "fin": 18.071
+  },
+  {
+   "palabra": "células.",
+   "inicio": 18.143,
+   "fin": 18.786
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 18.821,
+   "fin": 18.857
+  },
+  {
+   "palabra": "que",
+   "inicio": 18.929,
+   "fin": 19.0
+  },
+  {
+   "palabra": "no",
+   "inicio": 19.071,
+   "fin": 19.143
+  },
+  {
+   "palabra": "gastas,",
+   "inicio": 19.214,
+   "fin": 19.714
+  },
+  {
+   "palabra": "se",
+   "inicio": 19.786,
+   "fin": 19.857
+  },
+  {
+   "palabra": "guarda.",
+   "inicio": 19.929,
+   "fin": 20.5
+  },
+  {
+   "palabra": "Y",
+   "inicio": 20.536,
+   "fin": 20.571
+  },
+  {
+   "palabra": "como",
+   "inicio": 20.643,
+   "fin": 20.786
+  },
+  {
+   "palabra": "no",
+   "inicio": 20.857,
+   "fin": 20.929
+  },
+  {
+   "palabra": "masticaste",
+   "inicio": 21.024,
+   "fin": 21.429
+  },
+  {
+   "palabra": "nada,",
+   "inicio": 21.464,
+   "fin": 21.857
+  },
+  {
+   "palabra": "casi",
+   "inicio": 21.893,
+   "fin": 22.143
+  },
+  {
+   "palabra": "no",
+   "inicio": 22.214,
+   "fin": 22.25
+  },
+  {
+   "palabra": "te",
+   "inicio": 22.286,
+   "fin": 22.357
+  },
+  {
+   "palabra": "llena.",
+   "inicio": 22.429,
+   "fin": 23.0
+  },
+  {
+   "palabra": "Con",
+   "inicio": 23.071,
+   "fin": 23.143
+  },
+  {
+   "palabra": "una",
+   "inicio": 23.214,
+   "fin": 23.286
+  },
+  {
+   "palabra": "sola",
+   "inicio": 23.357,
+   "fin": 23.571
+  },
+  {
+   "palabra": "lata",
+   "inicio": 23.607,
+   "fin": 23.929
+  },
+  {
+   "palabra": "ya",
+   "inicio": 24.0,
+   "fin": 24.071
+  },
+  {
+   "palabra": "pasaste",
+   "inicio": 24.143,
+   "fin": 24.429
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.5,
+   "fin": 24.571
+  },
+  {
+   "palabra": "azúcar",
+   "inicio": 24.607,
+   "fin": 24.857
+  },
+  {
+   "palabra": "ideal",
+   "inicio": 24.929,
+   "fin": 25.214
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.321,
+   "fin": 25.429
+  },
+  {
+   "palabra": "todo",
+   "inicio": 25.536,
+   "fin": 25.643
+  },
+  {
+   "palabra": "el",
+   "inicio": 25.714,
+   "fin": 25.786
+  },
+  {
+   "palabra": "día,",
+   "inicio": 25.893,
+   "fin": 26.143
+  },
+  {
+   "palabra": "según",
+   "inicio": 26.214,
+   "fin": 26.357
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.429,
+   "fin": 26.5
+  },
+  {
+   "palabra": "OMS.",
+   "inicio": 26.571,
+   "fin": 27.5
+  },
+  {
+   "palabra": "Si",
+   "inicio": 27.536,
+   "fin": 27.571
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 27.643,
+   "fin": 27.857
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 27.929,
+   "fin": 28.357
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 28.393,
+   "fin": 28.714
+  },
+  {
+   "palabra": "APP",
+   "inicio": 28.786,
+   "fin": 29.071
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.143,
+   "fin": 29.179
+  },
+  {
+   "palabra": "te",
+   "inicio": 29.214,
+   "fin": 29.286
+  },
+  {
+   "palabra": "envío",
+   "inicio": 29.357,
+   "fin": 29.571
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 29.643,
+   "fin": 30.214
+  }
+ ]
+}
