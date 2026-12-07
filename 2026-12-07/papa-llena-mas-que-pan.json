@@ -1,0 +1,652 @@
+{
+ "id": "papa-llena-mas-que-pan",
+ "fondo": "bosque",
+ "audio": "audio/papa-llena-mas-que-pan.mp3",
+ "duracion": 34.11,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "lugar": "cocina",
+   "accion": "lluvia",
+   "calu": "sorpresa",
+   "voz": "La papa hervida llena más de tres veces que el pan blanco.",
+   "titular": "PAPA HERVIDA: 323",
+   "objetos": [
+    "potato",
+    "bread"
+   ],
+   "inicio": 0.0,
+   "fin": 3.237
+  },
+  {
+   "tipo": "dato",
+   "lugar": "cuerpo",
+   "accion": "viaje",
+   "calu": "senala",
+   "voz": "Lo midió un estudio pequeño con treinta y ocho alimentos.",
+   "objetos": [
+    "magnifying-glass-tilted-left"
+   ],
+   "chip": {
+    "valor": "38",
+    "unidad": "alimentos",
+    "etiqueta": "estudio pequeño, adultos sanos"
+   },
+   "fuente": "Holt 1995",
+   "inicio": 3.237,
+   "fin": 6.023
+  },
+  {
+   "tipo": "lista",
+   "lugar": "mesa",
+   "accion": "sube",
+   "calu": "feliz",
+   "voz": "Misma porción, doscientas cuarenta calorías. El pan blanco vale cien; esto, mucho más.",
+   "titular": "SACIEDAD (PAN BLANCO = 100)",
+   "numerada": true,
+   "items": [
+    {
+     "texto": "Papa hervida",
+     "objeto": "potato",
+     "valor": "323"
+    },
+    {
+     "texto": "Avena cocida",
+     "objeto": "bowl-with-spoon",
+     "valor": "209"
+    },
+    {
+     "texto": "Naranja",
+     "objeto": "tangerine",
+     "valor": "202"
+    },
+    {
+     "texto": "Manzana",
+     "objeto": "red-apple",
+     "valor": "197"
+    },
+    {
+     "texto": "Huevos",
+     "objeto": "egg",
+     "valor": "150"
+    }
+   ],
+   "inicio": 6.023,
+   "fin": 11.523
+  },
+  {
+   "tipo": "versus",
+   "lugar": "super",
+   "accion": {
+    "tipo": "balanza",
+    "pesa": "der"
+   },
+   "calu": "neutral",
+   "voz": "Con las mismas calorías, la naranja llena a doscientos dos; las galletas, a ciento veinte.",
+   "izq": {
+    "objeto": "cookie",
+    "titulo": "Galletas",
+    "valor": "120"
+   },
+   "der": {
+    "objeto": "tangerine",
+    "titulo": "Naranja",
+    "valor": "202",
+    "gana": true
+   },
+   "fuente": "Holt 1995",
+   "inicio": 11.523,
+   "fin": 16.701
+  },
+  {
+   "tipo": "frase",
+   "lugar": "noche",
+   "accion": "baja",
+   "calu": "duda",
+   "voz": "Y lo menos saciante: el croissant, con cuarenta y siete.",
+   "titular": "CROISSANT: 47",
+   "objetos": [
+    "croissant"
+   ],
+   "inicio": 16.701,
+   "fin": 20.023
+  },
+  {
+   "tipo": "frase",
+   "lugar": "parque",
+   "accion": "orbita",
+   "calu": "neutral",
+   "voz": "Ojo: es un estudio pequeño. Sirve para elegir, no para prometer.",
+   "titular": "ESTUDIO PEQUEÑO",
+   "objetos": [
+    "warning"
+   ],
+   "inicio": 20.023,
+   "fin": 23.916
+  },
+  {
+   "tipo": "frase",
+   "lugar": "cocina",
+   "accion": "carrito",
+   "calu": "senala",
+   "voz": "Pero una papa un lunes no es una semana. Falta decidir cuál va cada día y comprarla.",
+   "titular": "¿Y EL RESTO DE LA SEMANA?",
+   "objetos": [
+    "calendar"
+   ],
+   "inicio": 23.916,
+   "fin": 29.166
+  },
+  {
+   "tipo": "cta",
+   "lugar": "mesa",
+   "calu": "senala",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru. Siete días gratis.",
+   "modo": "app",
+   "inicio": 29.166,
+   "fin": 34.11
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "La",
+   "inicio": 0.0,
+   "fin": 0.143
+  },
+  {
+   "palabra": "papa",
+   "inicio": 0.214,
+   "fin": 0.357
+  },
+  {
+   "palabra": "hervida",
+   "inicio": 0.429,
+   "fin": 0.786
+  },
+  {
+   "palabra": "llena",
+   "inicio": 0.929,
+   "fin": 1.143
+  },
+  {
+   "palabra": "más",
+   "inicio": 1.214,
+   "fin": 1.357
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.464,
+   "fin": 1.571
+  },
+  {
+   "palabra": "tres",
+   "inicio": 1.679,
+   "fin": 1.786
+  },
+  {
+   "palabra": "veces",
+   "inicio": 1.857,
+   "fin": 2.143
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.214,
+   "fin": 2.286
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.321,
+   "fin": 2.357
+  },
+  {
+   "palabra": "pan",
+   "inicio": 2.429,
+   "fin": 2.571
+  },
+  {
+   "palabra": "blanco.",
+   "inicio": 2.643,
+   "fin": 3.179
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 3.357,
+   "fin": 3.429
+  },
+  {
+   "palabra": "midió",
+   "inicio": 3.5,
+   "fin": 3.714
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.75,
+   "fin": 3.786
+  },
+  {
+   "palabra": "estudio",
+   "inicio": 3.857,
+   "fin": 4.143
+  },
+  {
+   "palabra": "pequeño",
+   "inicio": 4.214,
+   "fin": 4.5
+  },
+  {
+   "palabra": "con",
+   "inicio": 4.571,
+   "fin": 4.714
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 4.786,
+   "fin": 5.0
+  },
+  {
+   "palabra": "y",
+   "inicio": 5.036,
+   "fin": 5.071
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 5.143,
+   "fin": 5.25
+  },
+  {
+   "palabra": "alimentos.",
+   "inicio": 5.286,
+   "fin": 5.964
+  },
+  {
+   "palabra": "Misma",
+   "inicio": 6.143,
+   "fin": 6.429
+  },
+  {
+   "palabra": "porción,",
+   "inicio": 6.5,
+   "fin": 7.0
+  },
+  {
+   "palabra": "doscientas",
+   "inicio": 7.071,
+   "fin": 7.5
+  },
+  {
+   "palabra": "cuarenta",
+   "inicio": 7.571,
+   "fin": 7.929
+  },
+  {
+   "palabra": "calorías.",
+   "inicio": 8.0,
+   "fin": 8.571
+  },
+  {
+   "palabra": "El",
+   "inicio": 8.714,
+   "fin": 8.786
+  },
+  {
+   "palabra": "pan",
+   "inicio": 8.857,
+   "fin": 8.929
+  },
+  {
+   "palabra": "blanco",
+   "inicio": 9.0,
+   "fin": 9.286
+  },
+  {
+   "palabra": "vale",
+   "inicio": 9.357,
+   "fin": 9.571
+  },
+  {
+   "palabra": "cien;",
+   "inicio": 9.643,
+   "fin": 10.214
+  },
+  {
+   "palabra": "esto,",
+   "inicio": 10.393,
+   "fin": 10.786
+  },
+  {
+   "palabra": "mucho",
+   "inicio": 10.857,
+   "fin": 11.071
+  },
+  {
+   "palabra": "más.",
+   "inicio": 11.143,
+   "fin": 11.5
+  },
+  {
+   "palabra": "Con",
+   "inicio": 11.643,
+   "fin": 11.786
+  },
+  {
+   "palabra": "las",
+   "inicio": 11.857,
+   "fin": 11.929
+  },
+  {
+   "palabra": "mismas",
+   "inicio": 11.964,
+   "fin": 12.214
+  },
+  {
+   "palabra": "calorías,",
+   "inicio": 12.286,
+   "fin": 12.857
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.893,
+   "fin": 12.929
+  },
+  {
+   "palabra": "naranja",
+   "inicio": 13.0,
+   "fin": 13.357
+  },
+  {
+   "palabra": "llena",
+   "inicio": 13.393,
+   "fin": 13.643
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.714,
+   "fin": 13.786
+  },
+  {
+   "palabra": "doscientos",
+   "inicio": 13.857,
+   "fin": 14.286
+  },
+  {
+   "palabra": "dos;",
+   "inicio": 14.429,
+   "fin": 14.929
+  },
+  {
+   "palabra": "las",
+   "inicio": 15.0,
+   "fin": 15.071
+  },
+  {
+   "palabra": "galletas,",
+   "inicio": 15.107,
+   "fin": 15.643
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.679,
+   "fin": 15.714
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 15.857,
+   "fin": 16.071
+  },
+  {
+   "palabra": "veinte.",
+   "inicio": 16.143,
+   "fin": 16.786
+  },
+  {
+   "palabra": "Y",
+   "inicio": 16.821,
+   "fin": 16.857
+  },
+  {
+   "palabra": "lo",
+   "inicio": 16.929,
+   "fin": 17.0
+  },
+  {
+   "palabra": "menos",
+   "inicio": 17.071,
+   "fin": 17.286
+  },
+  {
+   "palabra": "saciante:",
+   "inicio": 17.321,
+   "fin": 18.0
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.071,
+   "fin": 18.143
+  },
+  {
+   "palabra": "croissant,",
+   "inicio": 18.214,
+   "fin": 18.786
+  },
+  {
+   "palabra": "con",
+   "inicio": 18.821,
+   "fin": 18.857
+  },
+  {
+   "palabra": "cuarenta",
+   "inicio": 19.0,
+   "fin": 19.286
+  },
+  {
+   "palabra": "y",
+   "inicio": 19.333,
+   "fin": 19.381
+  },
+  {
+   "palabra": "siete.",
+   "inicio": 19.429,
+   "fin": 20.071
+  },
+  {
+   "palabra": "Ojo:",
+   "inicio": 20.143,
+   "fin": 20.571
+  },
+  {
+   "palabra": "es",
+   "inicio": 20.643,
+   "fin": 20.714
+  },
+  {
+   "palabra": "un",
+   "inicio": 20.75,
+   "fin": 20.786
+  },
+  {
+   "palabra": "estudio",
+   "inicio": 20.857,
+   "fin": 21.143
+  },
+  {
+   "palabra": "pequeño.",
+   "inicio": 21.214,
+   "fin": 21.786
+  },
+  {
+   "palabra": "Sirve",
+   "inicio": 21.893,
+   "fin": 22.143
+  },
+  {
+   "palabra": "para",
+   "inicio": 22.214,
+   "fin": 22.286
+  },
+  {
+   "palabra": "elegir,",
+   "inicio": 22.321,
+   "fin": 22.857
+  },
+  {
+   "palabra": "no",
+   "inicio": 22.929,
+   "fin": 23.0
+  },
+  {
+   "palabra": "para",
+   "inicio": 23.071,
+   "fin": 23.214
+  },
+  {
+   "palabra": "prometer.",
+   "inicio": 23.286,
+   "fin": 24.0
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 24.036,
+   "fin": 24.214
+  },
+  {
+   "palabra": "una",
+   "inicio": 24.357,
+   "fin": 24.5
+  },
+  {
+   "palabra": "papa",
+   "inicio": 24.571,
+   "fin": 24.786
+  },
+  {
+   "palabra": "un",
+   "inicio": 24.857,
+   "fin": 24.929
+  },
+  {
+   "palabra": "lunes",
+   "inicio": 25.071,
+   "fin": 25.357
+  },
+  {
+   "palabra": "no",
+   "inicio": 25.5,
+   "fin": 25.571
+  },
+  {
+   "palabra": "es",
+   "inicio": 25.643,
+   "fin": 25.714
+  },
+  {
+   "palabra": "una",
+   "inicio": 25.786,
+   "fin": 25.857
+  },
+  {
+   "palabra": "semana.",
+   "inicio": 25.929,
+   "fin": 26.5
+  },
+  {
+   "palabra": "Falta",
+   "inicio": 26.571,
+   "fin": 26.714
+  },
+  {
+   "palabra": "decidir",
+   "inicio": 26.821,
+   "fin": 27.143
+  },
+  {
+   "palabra": "cuál",
+   "inicio": 27.214,
+   "fin": 27.429
+  },
+  {
+   "palabra": "va",
+   "inicio": 27.5,
+   "fin": 27.643
+  },
+  {
+   "palabra": "cada",
+   "inicio": 27.679,
+   "fin": 27.857
+  },
+  {
+   "palabra": "día",
+   "inicio": 27.929,
+   "fin": 28.286
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.357,
+   "fin": 28.429
+  },
+  {
+   "palabra": "comprarla.",
+   "inicio": 28.536,
+   "fin": 29.214
+  },
+  {
+   "palabra": "Si",
+   "inicio": 29.286,
+   "fin": 29.357
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 29.429,
+   "fin": 29.643
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 29.714,
+   "fin": 30.071
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 30.143,
+   "fin": 30.5
+  },
+  {
+   "palabra": "APP",
+   "inicio": 30.571,
+   "fin": 30.857
+  },
+  {
+   "palabra": "y",
+   "inicio": 30.893,
+   "fin": 30.929
+  },
+  {
+   "palabra": "te",
+   "inicio": 31.0,
+   "fin": 31.071
+  },
+  {
+   "palabra": "envío",
+   "inicio": 31.179,
+   "fin": 31.357
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 31.429,
+   "fin": 32.0
+  },
+  {
+   "palabra": "Siete",
+   "inicio": 32.036,
+   "fin": 32.286
+  },
+  {
+   "palabra": "días",
+   "inicio": 32.357,
+   "fin": 32.571
+  },
+  {
+   "palabra": "gratis.",
+   "inicio": 32.643,
+   "fin": 33.214
+  }
+ ]
+}

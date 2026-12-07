@@ -1,0 +1,597 @@
+{
+ "id": "fibra-veinticinco-gramos",
+ "fondo": "salvia",
+ "audio": "audio/fibra-veinticinco-gramos.mp3",
+ "duracion": 29.19,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "lugar": "cocina",
+   "accion": "lluvia",
+   "calu": "sorpresa",
+   "voz": "Veinticinco gramos de fibra al día. ¿Cuánto es eso en tu plato?",
+   "titular": "25 g DE FIBRA",
+   "objetos": [
+    "beans",
+    "red-apple"
+   ],
+   "inicio": 0.0,
+   "fin": 3.451
+  },
+  {
+   "tipo": "lista",
+   "lugar": "mesa",
+   "accion": "sube",
+   "calu": "senala",
+   "voz": "Una taza de lentejas se lleva casi dieciséis.",
+   "titular": "FIBRA POR PORCIÓN",
+   "numerada": true,
+   "items": [
+    {
+     "texto": "Lentejas, 1 taza",
+     "objeto": "beans",
+     "valor": "16 g"
+    },
+    {
+     "texto": "Avena, 40 g",
+     "objeto": "bowl-with-spoon",
+     "valor": "4 g"
+    },
+    {
+     "texto": "Naranja mediana",
+     "objeto": "tangerine",
+     "valor": "3 g"
+    }
+   ],
+   "inicio": 3.451,
+   "fin": 6.237
+  },
+  {
+   "tipo": "frase",
+   "lugar": "parque",
+   "accion": "orbita",
+   "calu": "duda",
+   "voz": "Está de moda comer fibra sin parar. Pero más no siempre es mejor.",
+   "titular": "MÁS NO SIEMPRE ES MEJOR",
+   "objetos": [
+    "warning"
+   ],
+   "inicio": 6.237,
+   "fin": 10.237
+  },
+  {
+   "tipo": "frase",
+   "lugar": "super",
+   "accion": "carrito",
+   "calu": "feliz",
+   "voz": "Esta semana, suma fibra con lo que ya compras: lentejas, avena, fruta.",
+   "titular": "LENTEJAS, AVENA, FRUTA",
+   "objetos": [
+    "beans",
+    "red-apple"
+   ],
+   "inicio": 10.237,
+   "fin": 14.809
+  },
+  {
+   "tipo": "dato",
+   "lugar": "cuerpo",
+   "accion": {
+    "tipo": "medidor",
+    "nivel": 62,
+    "etiqueta": "fibra del día"
+   },
+   "calu": "neutral",
+   "voz": "Con un plato de lentejas, ya llevas más de la mitad.",
+   "objetos": [
+    "beans"
+   ],
+   "chip": {
+    "valor": "16",
+    "unidad": "g de fibra",
+    "etiqueta": "1 taza de lentejas cocidas"
+   },
+   "fuente": "USDA",
+   "inicio": 14.809,
+   "fin": 17.499
+  },
+  {
+   "tipo": "frase",
+   "lugar": "noche",
+   "accion": "sube",
+   "calu": "senala",
+   "voz": "Pero eso solo funciona si lo repartes bien en la semana.",
+   "titular": "¿Y TODA LA SEMANA?",
+   "objetos": [
+    "calendar"
+   ],
+   "inicio": 17.499,
+   "fin": 20.416
+  },
+  {
+   "tipo": "frase",
+   "lugar": "cocina",
+   "accion": "lluvia",
+   "calu": "feliz",
+   "voz": "Caluru te arma la semana con comida real, recetas y lista de compra.",
+   "titular": "TU SEMANA, ARMADA",
+   "objetos": [
+    "mobile-phone",
+    "shopping-cart"
+   ],
+   "inicio": 20.416,
+   "fin": 24.201
+  },
+  {
+   "tipo": "cta",
+   "lugar": "mesa",
+   "calu": "senala",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru. Siete días gratis.",
+   "modo": "app",
+   "inicio": 24.201,
+   "fin": 29.19
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Veinticinco",
+   "inicio": 0.0,
+   "fin": 0.5
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 0.643,
+   "fin": 0.929
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.964,
+   "fin": 1.0
+  },
+  {
+   "palabra": "fibra",
+   "inicio": 1.143,
+   "fin": 1.357
+  },
+  {
+   "palabra": "al",
+   "inicio": 1.429,
+   "fin": 1.5
+  },
+  {
+   "palabra": "día.",
+   "inicio": 1.571,
+   "fin": 1.964
+  },
+  {
+   "palabra": "¿Cuánto",
+   "inicio": 2.143,
+   "fin": 2.393
+  },
+  {
+   "palabra": "es",
+   "inicio": 2.429,
+   "fin": 2.5
+  },
+  {
+   "palabra": "eso",
+   "inicio": 2.571,
+   "fin": 2.714
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.75,
+   "fin": 2.786
+  },
+  {
+   "palabra": "tu",
+   "inicio": 2.821,
+   "fin": 2.857
+  },
+  {
+   "palabra": "plato?",
+   "inicio": 2.929,
+   "fin": 3.393
+  },
+  {
+   "palabra": "Una",
+   "inicio": 3.571,
+   "fin": 3.714
+  },
+  {
+   "palabra": "taza",
+   "inicio": 3.786,
+   "fin": 3.929
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.0,
+   "fin": 4.036
+  },
+  {
+   "palabra": "lentejas",
+   "inicio": 4.071,
+   "fin": 4.571
+  },
+  {
+   "palabra": "se",
+   "inicio": 4.643,
+   "fin": 4.714
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 4.762,
+   "fin": 4.929
+  },
+  {
+   "palabra": "casi",
+   "inicio": 5.0,
+   "fin": 5.286
+  },
+  {
+   "palabra": "dieciséis.",
+   "inicio": 5.357,
+   "fin": 6.0
+  },
+  {
+   "palabra": "Está",
+   "inicio": 6.357,
+   "fin": 6.536
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.571,
+   "fin": 6.643
+  },
+  {
+   "palabra": "moda",
+   "inicio": 6.714,
+   "fin": 6.857
+  },
+  {
+   "palabra": "comer",
+   "inicio": 6.929,
+   "fin": 7.143
+  },
+  {
+   "palabra": "fibra",
+   "inicio": 7.286,
+   "fin": 7.5
+  },
+  {
+   "palabra": "sin",
+   "inicio": 7.571,
+   "fin": 7.714
+  },
+  {
+   "palabra": "parar.",
+   "inicio": 7.786,
+   "fin": 8.214
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 8.357,
+   "fin": 8.571
+  },
+  {
+   "palabra": "más",
+   "inicio": 8.643,
+   "fin": 8.929
+  },
+  {
+   "palabra": "no",
+   "inicio": 9.071,
+   "fin": 9.143
+  },
+  {
+   "palabra": "siempre",
+   "inicio": 9.214,
+   "fin": 9.571
+  },
+  {
+   "palabra": "es",
+   "inicio": 9.607,
+   "fin": 9.643
+  },
+  {
+   "palabra": "mejor.",
+   "inicio": 9.714,
+   "fin": 10.071
+  },
+  {
+   "palabra": "Esta",
+   "inicio": 10.357,
+   "fin": 10.571
+  },
+  {
+   "palabra": "semana,",
+   "inicio": 10.643,
+   "fin": 11.143
+  },
+  {
+   "palabra": "suma",
+   "inicio": 11.25,
+   "fin": 11.357
+  },
+  {
+   "palabra": "fibra",
+   "inicio": 11.429,
+   "fin": 11.643
+  },
+  {
+   "palabra": "con",
+   "inicio": 11.714,
+   "fin": 11.857
+  },
+  {
+   "palabra": "lo",
+   "inicio": 11.893,
+   "fin": 11.929
+  },
+  {
+   "palabra": "que",
+   "inicio": 12.0,
+   "fin": 12.071
+  },
+  {
+   "palabra": "ya",
+   "inicio": 12.143,
+   "fin": 12.286
+  },
+  {
+   "palabra": "compras:",
+   "inicio": 12.357,
+   "fin": 12.929
+  },
+  {
+   "palabra": "lentejas,",
+   "inicio": 13.0,
+   "fin": 13.714
+  },
+  {
+   "palabra": "avena,",
+   "inicio": 13.857,
+   "fin": 14.286
+  },
+  {
+   "palabra": "fruta.",
+   "inicio": 14.357,
+   "fin": 14.714
+  },
+  {
+   "palabra": "Con",
+   "inicio": 14.929,
+   "fin": 15.071
+  },
+  {
+   "palabra": "un",
+   "inicio": 15.107,
+   "fin": 15.143
+  },
+  {
+   "palabra": "plato",
+   "inicio": 15.214,
+   "fin": 15.429
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.464,
+   "fin": 15.5
+  },
+  {
+   "palabra": "lentejas,",
+   "inicio": 15.536,
+   "fin": 16.071
+  },
+  {
+   "palabra": "ya",
+   "inicio": 16.143,
+   "fin": 16.214
+  },
+  {
+   "palabra": "llevas",
+   "inicio": 16.25,
+   "fin": 16.571
+  },
+  {
+   "palabra": "más",
+   "inicio": 16.643,
+   "fin": 16.786
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.821,
+   "fin": 16.857
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.893,
+   "fin": 16.929
+  },
+  {
+   "palabra": "mitad.",
+   "inicio": 17.0,
+   "fin": 17.571
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 17.619,
+   "fin": 17.714
+  },
+  {
+   "palabra": "eso",
+   "inicio": 17.857,
+   "fin": 18.0
+  },
+  {
+   "palabra": "solo",
+   "inicio": 18.071,
+   "fin": 18.214
+  },
+  {
+   "palabra": "funciona",
+   "inicio": 18.286,
+   "fin": 18.643
+  },
+  {
+   "palabra": "si",
+   "inicio": 18.714,
+   "fin": 18.786
+  },
+  {
+   "palabra": "lo",
+   "inicio": 18.821,
+   "fin": 18.857
+  },
+  {
+   "palabra": "repartes",
+   "inicio": 18.929,
+   "fin": 19.357
+  },
+  {
+   "palabra": "bien",
+   "inicio": 19.429,
+   "fin": 19.571
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.643,
+   "fin": 19.714
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.75,
+   "fin": 19.786
+  },
+  {
+   "palabra": "semana.",
+   "inicio": 19.857,
+   "fin": 20.429
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 20.536,
+   "fin": 20.786
+  },
+  {
+   "palabra": "te",
+   "inicio": 20.857,
+   "fin": 20.929
+  },
+  {
+   "palabra": "arma",
+   "inicio": 21.036,
+   "fin": 21.143
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.179,
+   "fin": 21.214
+  },
+  {
+   "palabra": "semana",
+   "inicio": 21.286,
+   "fin": 21.571
+  },
+  {
+   "palabra": "con",
+   "inicio": 21.643,
+   "fin": 21.714
+  },
+  {
+   "palabra": "comida",
+   "inicio": 21.786,
+   "fin": 22.071
+  },
+  {
+   "palabra": "real,",
+   "inicio": 22.214,
+   "fin": 22.643
+  },
+  {
+   "palabra": "recetas",
+   "inicio": 22.75,
+   "fin": 23.214
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.25,
+   "fin": 23.286
+  },
+  {
+   "palabra": "lista",
+   "inicio": 23.357,
+   "fin": 23.643
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.679,
+   "fin": 23.714
+  },
+  {
+   "palabra": "compra.",
+   "inicio": 23.786,
+   "fin": 24.286
+  },
+  {
+   "palabra": "Si",
+   "inicio": 24.321,
+   "fin": 24.357
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 24.429,
+   "fin": 24.714
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 24.786,
+   "fin": 25.143
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 25.179,
+   "fin": 25.571
+  },
+  {
+   "palabra": "APP",
+   "inicio": 25.714,
+   "fin": 25.857
+  },
+  {
+   "palabra": "y",
+   "inicio": 25.893,
+   "fin": 25.929
+  },
+  {
+   "palabra": "te",
+   "inicio": 26.0,
+   "fin": 26.071
+  },
+  {
+   "palabra": "envío",
+   "inicio": 26.179,
+   "fin": 26.357
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 26.429,
+   "fin": 27.0
+  },
+  {
+   "palabra": "Siete",
+   "inicio": 27.071,
+   "fin": 27.286
+  },
+  {
+   "palabra": "días",
+   "inicio": 27.357,
+   "fin": 27.643
+  },
+  {
+   "palabra": "gratis.",
+   "inicio": 27.714,
+   "fin": 28.286
+  }
+ ]
+}

@@ -1,0 +1,537 @@
+{
+ "id": "crema-cacahuate-picoteo",
+ "fondo": "crema",
+ "audio": "audio/crema-cacahuate-picoteo.mp3",
+ "duracion": 27.61,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "lugar": "cocina",
+   "accion": "lluvia",
+   "calu": "sorpresa",
+   "voz": "Dos cucharadas de crema de cacahuate: casi doscientas calorías.",
+   "titular": "2 CUCHARADAS ≈ 200",
+   "objetos": [
+    "jar",
+    "peanuts"
+   ],
+   "inicio": 0.0,
+   "fin": 3.809
+  },
+  {
+   "tipo": "dato",
+   "lugar": "noche",
+   "accion": {
+    "tipo": "apila",
+    "n": 2,
+    "objeto": "spoon",
+    "etiqueta": "cucharadas"
+   },
+   "calu": "senala",
+   "voz": "Salen del frasco en un segundo, sin pensar.",
+   "objetos": [
+    "jar"
+   ],
+   "chip": {
+    "valor": "190",
+    "unidad": "kcal",
+    "etiqueta": "2 cucharadas (32 g)"
+   },
+   "fuente": "USDA",
+   "inicio": 3.809,
+   "fin": 6.451
+  },
+  {
+   "tipo": "lista",
+   "lugar": "mesa",
+   "accion": "sube",
+   "calu": "neutral",
+   "voz": "Mira cómo cambia la cuenta según lo que elijas.",
+   "titular": "PARA PICAR, POR PORCIÓN",
+   "numerada": true,
+   "items": [
+    {
+     "texto": "Crema, 2 cucharadas",
+     "objeto": "jar",
+     "valor": "190"
+    },
+    {
+     "texto": "Almendras, un puñado",
+     "objeto": "peanuts",
+     "valor": "164"
+    },
+    {
+     "texto": "Plátano mediano",
+     "objeto": "banana",
+     "valor": "105"
+    }
+   ],
+   "inicio": 6.451,
+   "fin": 8.88
+  },
+  {
+   "tipo": "frase",
+   "lugar": "cuerpo",
+   "accion": "viaje",
+   "calu": "feliz",
+   "voz": "Ninguno está prohibido: se trata de saber cuánto entra.",
+   "titular": "SIN PROHIBIR NADA",
+   "objetos": [
+    "check-mark-button"
+   ],
+   "inicio": 8.88,
+   "fin": 12.309
+  },
+  {
+   "tipo": "frase",
+   "lugar": "cocina",
+   "accion": "come",
+   "calu": "senala",
+   "voz": "Truco de esta noche: sírvelo en un plato, no del frasco.",
+   "titular": "SÍRVELO EN UN PLATO",
+   "objetos": [
+    "fork-and-knife-with-plate"
+   ],
+   "inicio": 12.309,
+   "fin": 15.951
+  },
+  {
+   "tipo": "frase",
+   "lugar": "parque",
+   "accion": "orbita",
+   "calu": "duda",
+   "voz": "Pero eso solo funciona si sabes qué comes cada día.",
+   "titular": "¿QUÉ COMES CADA DÍA?",
+   "objetos": [
+    "calendar"
+   ],
+   "inicio": 15.951,
+   "fin": 18.88
+  },
+  {
+   "tipo": "frase",
+   "lugar": "super",
+   "accion": "lluvia",
+   "calu": "feliz",
+   "voz": "Caluru te da qué comer cada día, con tus cantidades y recetas.",
+   "titular": "CADA DÍA, RESUELTO",
+   "objetos": [
+    "mobile-phone",
+    "memo"
+   ],
+   "inicio": 18.88,
+   "fin": 22.451
+  },
+  {
+   "tipo": "cta",
+   "lugar": "mesa",
+   "calu": "senala",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru. Siete días gratis.",
+   "modo": "app",
+   "inicio": 22.451,
+   "fin": 27.61
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Dos",
+   "inicio": 0.0,
+   "fin": 0.214
+  },
+  {
+   "palabra": "cucharadas",
+   "inicio": 0.286,
+   "fin": 0.714
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.75,
+   "fin": 0.786
+  },
+  {
+   "palabra": "crema",
+   "inicio": 0.857,
+   "fin": 1.071
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.143,
+   "fin": 1.179
+  },
+  {
+   "palabra": "cacahuate:",
+   "inicio": 1.214,
+   "fin": 2.071
+  },
+  {
+   "palabra": "casi",
+   "inicio": 2.107,
+   "fin": 2.357
+  },
+  {
+   "palabra": "doscientas",
+   "inicio": 2.429,
+   "fin": 3.0
+  },
+  {
+   "palabra": "calorías.",
+   "inicio": 3.071,
+   "fin": 3.571
+  },
+  {
+   "palabra": "Salen",
+   "inicio": 3.929,
+   "fin": 4.143
+  },
+  {
+   "palabra": "del",
+   "inicio": 4.214,
+   "fin": 4.286
+  },
+  {
+   "palabra": "frasco",
+   "inicio": 4.357,
+   "fin": 4.643
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.714,
+   "fin": 4.786
+  },
+  {
+   "palabra": "un",
+   "inicio": 4.857,
+   "fin": 4.929
+  },
+  {
+   "palabra": "segundo,",
+   "inicio": 5.0,
+   "fin": 5.571
+  },
+  {
+   "palabra": "sin",
+   "inicio": 5.643,
+   "fin": 5.714
+  },
+  {
+   "palabra": "pensar.",
+   "inicio": 5.786,
+   "fin": 6.357
+  },
+  {
+   "palabra": "Mira",
+   "inicio": 6.571,
+   "fin": 6.714
+  },
+  {
+   "palabra": "cómo",
+   "inicio": 6.786,
+   "fin": 6.929
+  },
+  {
+   "palabra": "cambia",
+   "inicio": 7.0,
+   "fin": 7.286
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.321,
+   "fin": 7.357
+  },
+  {
+   "palabra": "cuenta",
+   "inicio": 7.429,
+   "fin": 7.714
+  },
+  {
+   "palabra": "según",
+   "inicio": 7.821,
+   "fin": 8.0
+  },
+  {
+   "palabra": "lo",
+   "inicio": 8.071,
+   "fin": 8.107
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.143,
+   "fin": 8.214
+  },
+  {
+   "palabra": "elijas.",
+   "inicio": 8.286,
+   "fin": 8.714
+  },
+  {
+   "palabra": "Ninguno",
+   "inicio": 9.0,
+   "fin": 9.5
+  },
+  {
+   "palabra": "está",
+   "inicio": 9.571,
+   "fin": 9.714
+  },
+  {
+   "palabra": "prohibido:",
+   "inicio": 9.786,
+   "fin": 10.429
+  },
+  {
+   "palabra": "se",
+   "inicio": 10.5,
+   "fin": 10.571
+  },
+  {
+   "palabra": "trata",
+   "inicio": 10.643,
+   "fin": 10.857
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.893,
+   "fin": 10.929
+  },
+  {
+   "palabra": "saber",
+   "inicio": 10.964,
+   "fin": 11.214
+  },
+  {
+   "palabra": "cuánto",
+   "inicio": 11.357,
+   "fin": 11.714
+  },
+  {
+   "palabra": "entra.",
+   "inicio": 11.821,
+   "fin": 12.071
+  },
+  {
+   "palabra": "Truco",
+   "inicio": 12.429,
+   "fin": 12.714
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.75,
+   "fin": 12.786
+  },
+  {
+   "palabra": "esta",
+   "inicio": 12.857,
+   "fin": 13.071
+  },
+  {
+   "palabra": "noche:",
+   "inicio": 13.143,
+   "fin": 13.714
+  },
+  {
+   "palabra": "sírvelo",
+   "inicio": 13.75,
+   "fin": 14.107
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.143,
+   "fin": 14.214
+  },
+  {
+   "palabra": "un",
+   "inicio": 14.286,
+   "fin": 14.357
+  },
+  {
+   "palabra": "plato,",
+   "inicio": 14.393,
+   "fin": 14.929
+  },
+  {
+   "palabra": "no",
+   "inicio": 15.0,
+   "fin": 15.143
+  },
+  {
+   "palabra": "del",
+   "inicio": 15.214,
+   "fin": 15.286
+  },
+  {
+   "palabra": "frasco.",
+   "inicio": 15.357,
+   "fin": 15.893
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 16.071,
+   "fin": 16.214
+  },
+  {
+   "palabra": "eso",
+   "inicio": 16.321,
+   "fin": 16.429
+  },
+  {
+   "palabra": "solo",
+   "inicio": 16.5,
+   "fin": 16.643
+  },
+  {
+   "palabra": "funciona",
+   "inicio": 16.714,
+   "fin": 17.143
+  },
+  {
+   "palabra": "si",
+   "inicio": 17.214,
+   "fin": 17.286
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 17.357,
+   "fin": 17.643
+  },
+  {
+   "palabra": "qué",
+   "inicio": 17.714,
+   "fin": 17.786
+  },
+  {
+   "palabra": "comes",
+   "inicio": 17.929,
+   "fin": 18.214
+  },
+  {
+   "palabra": "cada",
+   "inicio": 18.286,
+   "fin": 18.429
+  },
+  {
+   "palabra": "día.",
+   "inicio": 18.5,
+   "fin": 18.857
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 19.0,
+   "fin": 19.286
+  },
+  {
+   "palabra": "te",
+   "inicio": 19.357,
+   "fin": 19.429
+  },
+  {
+   "palabra": "da",
+   "inicio": 19.464,
+   "fin": 19.5
+  },
+  {
+   "palabra": "qué",
+   "inicio": 19.643,
+   "fin": 19.786
+  },
+  {
+   "palabra": "comer",
+   "inicio": 19.893,
+   "fin": 20.071
+  },
+  {
+   "palabra": "cada",
+   "inicio": 20.214,
+   "fin": 20.429
+  },
+  {
+   "palabra": "día,",
+   "inicio": 20.5,
+   "fin": 20.857
+  },
+  {
+   "palabra": "con",
+   "inicio": 20.929,
+   "fin": 21.0
+  },
+  {
+   "palabra": "tus",
+   "inicio": 21.036,
+   "fin": 21.143
+  },
+  {
+   "palabra": "cantidades",
+   "inicio": 21.214,
+   "fin": 21.714
+  },
+  {
+   "palabra": "y",
+   "inicio": 21.786,
+   "fin": 21.857
+  },
+  {
+   "palabra": "recetas.",
+   "inicio": 21.964,
+   "fin": 22.464
+  },
+  {
+   "palabra": "Si",
+   "inicio": 22.571,
+   "fin": 22.643
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 22.714,
+   "fin": 23.0
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 23.179,
+   "fin": 23.429
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 23.5,
+   "fin": 23.857
+  },
+  {
+   "palabra": "APP",
+   "inicio": 23.929,
+   "fin": 24.143
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.214,
+   "fin": 24.286
+  },
+  {
+   "palabra": "te",
+   "inicio": 24.357,
+   "fin": 24.429
+  },
+  {
+   "palabra": "envío",
+   "inicio": 24.5,
+   "fin": 24.714
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 24.786,
+   "fin": 25.357
+  },
+  {
+   "palabra": "Siete",
+   "inicio": 25.429,
+   "fin": 25.643
+  },
+  {
+   "palabra": "días",
+   "inicio": 25.714,
+   "fin": 25.929
+  },
+  {
+   "palabra": "gratis.",
+   "inicio": 26.0,
+   "fin": 26.714
+  }
+ ]
+}

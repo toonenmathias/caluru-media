@@ -1,0 +1,518 @@
+{
+ "id": "proteina-minimo-pechuga",
+ "fondo": "bosque",
+ "audio": "audio/proteina-minimo-pechuga.mp3",
+ "duracion": 25.97,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "lugar": "cocina",
+   "accion": "lluvia",
+   "calu": "sorpresa",
+   "voz": "¿Cuánta proteína necesitas al día? Se calcula con tu peso.",
+   "titular": "TU PROTEÍNA DEL DÍA",
+   "objetos": [
+    "poultry-leg",
+    "egg"
+   ],
+   "inicio": 0.0,
+   "fin": 3.451
+  },
+  {
+   "tipo": "dato",
+   "lugar": "mesa",
+   "accion": "sube",
+   "calu": "senala",
+   "voz": "Con setenta kilos, el mínimo ronda cincuenta y ocho gramos.",
+   "objetos": [
+    "balance-scale"
+   ],
+   "chip": {
+    "valor": "58",
+    "unidad": "g al día",
+    "etiqueta": "mínimo para un adulto de 70 kg"
+   },
+   "fuente": "EFSA",
+   "inicio": 3.451,
+   "fin": 6.594
+  },
+  {
+   "tipo": "dato",
+   "lugar": "cocina",
+   "accion": "come",
+   "calu": "feliz",
+   "voz": "Una pechuga cocida cubre más de la mitad.",
+   "objetos": [
+    "poultry-leg"
+   ],
+   "chip": {
+    "valor": "31",
+    "unidad": "g de proteína",
+    "etiqueta": "100 g de pechuga cocida"
+   },
+   "fuente": "USDA",
+   "inicio": 6.594,
+   "fin": 8.88
+  },
+  {
+   "tipo": "frase",
+   "lugar": "cuerpo",
+   "accion": "viaje",
+   "calu": "neutral",
+   "voz": "Es el mínimo para adultos sanos, no una meta.",
+   "titular": "MÍNIMO, NO META",
+   "objetos": [
+    "bullseye"
+   ],
+   "inicio": 8.88,
+   "fin": 11.737
+  },
+  {
+   "tipo": "frase",
+   "lugar": "super",
+   "accion": "orbita",
+   "calu": "duda",
+   "voz": "Esta noche, apunta de dónde sale tu proteína de hoy.",
+   "titular": "ANOTA TU PROTEÍNA",
+   "objetos": [
+    "memo",
+    "egg"
+   ],
+   "inicio": 11.737,
+   "fin": 14.642
+  },
+  {
+   "tipo": "frase",
+   "lugar": "noche",
+   "accion": "sube",
+   "calu": "senala",
+   "voz": "Pero eso solo funciona si sabes cuánto lleva cada plato.",
+   "titular": "¿Y CADA PLATO?",
+   "objetos": [
+    "red-question-mark"
+   ],
+   "inicio": 14.642,
+   "fin": 17.809
+  },
+  {
+   "tipo": "frase",
+   "lugar": "cocina",
+   "accion": "lluvia",
+   "calu": "feliz",
+   "voz": "Caluru calcula tu proteína y te da recetas con cantidades.",
+   "titular": "TU NÚMERO, CALCULADO",
+   "objetos": [
+    "mobile-phone",
+    "memo"
+   ],
+   "inicio": 17.809,
+   "fin": 20.844
+  },
+  {
+   "tipo": "cta",
+   "lugar": "mesa",
+   "calu": "senala",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru. Siete días gratis.",
+   "modo": "app",
+   "inicio": 20.844,
+   "fin": 25.97
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Cuánta",
+   "inicio": 0.0,
+   "fin": 0.286
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 0.357,
+   "fin": 0.786
+  },
+  {
+   "palabra": "necesitas",
+   "inicio": 0.821,
+   "fin": 1.357
+  },
+  {
+   "palabra": "al",
+   "inicio": 1.393,
+   "fin": 1.429
+  },
+  {
+   "palabra": "día?",
+   "inicio": 1.5,
+   "fin": 1.929
+  },
+  {
+   "palabra": "Se",
+   "inicio": 2.143,
+   "fin": 2.214
+  },
+  {
+   "palabra": "calcula",
+   "inicio": 2.286,
+   "fin": 2.643
+  },
+  {
+   "palabra": "con",
+   "inicio": 2.714,
+   "fin": 2.786
+  },
+  {
+   "palabra": "tu",
+   "inicio": 2.857,
+   "fin": 2.929
+  },
+  {
+   "palabra": "peso.",
+   "inicio": 3.0,
+   "fin": 3.429
+  },
+  {
+   "palabra": "Con",
+   "inicio": 3.571,
+   "fin": 3.643
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 3.714,
+   "fin": 4.0
+  },
+  {
+   "palabra": "kilos,",
+   "inicio": 4.143,
+   "fin": 4.5
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.571,
+   "fin": 4.643
+  },
+  {
+   "palabra": "mínimo",
+   "inicio": 4.714,
+   "fin": 4.929
+  },
+  {
+   "palabra": "ronda",
+   "inicio": 5.0,
+   "fin": 5.286
+  },
+  {
+   "palabra": "cincuenta",
+   "inicio": 5.357,
+   "fin": 5.714
+  },
+  {
+   "palabra": "y",
+   "inicio": 5.786,
+   "fin": 5.821
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 5.857,
+   "fin": 6.0
+  },
+  {
+   "palabra": "gramos.",
+   "inicio": 6.071,
+   "fin": 6.571
+  },
+  {
+   "palabra": "Una",
+   "inicio": 6.714,
+   "fin": 6.786
+  },
+  {
+   "palabra": "pechuga",
+   "inicio": 6.857,
+   "fin": 7.214
+  },
+  {
+   "palabra": "cocida",
+   "inicio": 7.321,
+   "fin": 7.571
+  },
+  {
+   "palabra": "cubre",
+   "inicio": 7.643,
+   "fin": 7.929
+  },
+  {
+   "palabra": "más",
+   "inicio": 8.0,
+   "fin": 8.143
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.179,
+   "fin": 8.214
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.286,
+   "fin": 8.321
+  },
+  {
+   "palabra": "mitad.",
+   "inicio": 8.357,
+   "fin": 8.714
+  },
+  {
+   "palabra": "Es",
+   "inicio": 9.0,
+   "fin": 9.071
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.143,
+   "fin": 9.214
+  },
+  {
+   "palabra": "mínimo",
+   "inicio": 9.286,
+   "fin": 9.571
+  },
+  {
+   "palabra": "para",
+   "inicio": 9.643,
+   "fin": 9.714
+  },
+  {
+   "palabra": "adultos",
+   "inicio": 9.786,
+   "fin": 10.143
+  },
+  {
+   "palabra": "sanos,",
+   "inicio": 10.25,
+   "fin": 10.714
+  },
+  {
+   "palabra": "no",
+   "inicio": 10.786,
+   "fin": 10.929
+  },
+  {
+   "palabra": "una",
+   "inicio": 11.0,
+   "fin": 11.143
+  },
+  {
+   "palabra": "meta.",
+   "inicio": 11.286,
+   "fin": 11.5
+  },
+  {
+   "palabra": "Esta",
+   "inicio": 11.857,
+   "fin": 12.071
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 12.143,
+   "fin": 12.571
+  },
+  {
+   "palabra": "apunta",
+   "inicio": 12.643,
+   "fin": 12.929
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.0,
+   "fin": 13.071
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 13.143,
+   "fin": 13.357
+  },
+  {
+   "palabra": "sale",
+   "inicio": 13.429,
+   "fin": 13.571
+  },
+  {
+   "palabra": "tu",
+   "inicio": 13.643,
+   "fin": 13.714
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 13.786,
+   "fin": 14.143
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.214,
+   "fin": 14.286
+  },
+  {
+   "palabra": "hoy.",
+   "inicio": 14.321,
+   "fin": 14.714
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 14.762,
+   "fin": 14.857
+  },
+  {
+   "palabra": "eso",
+   "inicio": 14.964,
+   "fin": 15.071
+  },
+  {
+   "palabra": "solo",
+   "inicio": 15.143,
+   "fin": 15.286
+  },
+  {
+   "palabra": "funciona",
+   "inicio": 15.357,
+   "fin": 15.786
+  },
+  {
+   "palabra": "si",
+   "inicio": 15.857,
+   "fin": 15.929
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 15.964,
+   "fin": 16.214
+  },
+  {
+   "palabra": "cuánto",
+   "inicio": 16.286,
+   "fin": 16.571
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 16.643,
+   "fin": 16.929
+  },
+  {
+   "palabra": "cada",
+   "inicio": 17.0,
+   "fin": 17.214
+  },
+  {
+   "palabra": "plato.",
+   "inicio": 17.286,
+   "fin": 17.857
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 17.929,
+   "fin": 18.143
+  },
+  {
+   "palabra": "calcula",
+   "inicio": 18.214,
+   "fin": 18.5
+  },
+  {
+   "palabra": "tu",
+   "inicio": 18.571,
+   "fin": 18.643
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 18.714,
+   "fin": 19.143
+  },
+  {
+   "palabra": "y",
+   "inicio": 19.214,
+   "fin": 19.286
+  },
+  {
+   "palabra": "te",
+   "inicio": 19.321,
+   "fin": 19.357
+  },
+  {
+   "palabra": "da",
+   "inicio": 19.429,
+   "fin": 19.5
+  },
+  {
+   "palabra": "recetas",
+   "inicio": 19.607,
+   "fin": 19.929
+  },
+  {
+   "palabra": "con",
+   "inicio": 20.0,
+   "fin": 20.071
+  },
+  {
+   "palabra": "cantidades.",
+   "inicio": 20.143,
+   "fin": 20.929
+  },
+  {
+   "palabra": "Si",
+   "inicio": 20.964,
+   "fin": 21.0
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 21.071,
+   "fin": 21.357
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 21.5,
+   "fin": 21.786
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 21.857,
+   "fin": 22.143
+  },
+  {
+   "palabra": "APP",
+   "inicio": 22.214,
+   "fin": 22.429
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.571,
+   "fin": 22.607
+  },
+  {
+   "palabra": "te",
+   "inicio": 22.643,
+   "fin": 22.714
+  },
+  {
+   "palabra": "envío",
+   "inicio": 22.821,
+   "fin": 23.071
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 23.143,
+   "fin": 23.714
+  },
+  {
+   "palabra": "Siete",
+   "inicio": 23.75,
+   "fin": 24.0
+  },
+  {
+   "palabra": "días",
+   "inicio": 24.071,
+   "fin": 24.357
+  },
+  {
+   "palabra": "gratis.",
+   "inicio": 24.429,
+   "fin": 25.071
+  }
+ ]
+}

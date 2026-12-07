@@ -1,0 +1,590 @@
+{
+ "id": "huevos-yogur-tu-numero",
+ "fondo": "crema",
+ "audio": "audio/huevos-yogur-tu-numero.mp3",
+ "duracion": 30.33,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "lugar": "cocina",
+   "accion": "lluvia",
+   "calu": "sorpresa",
+   "voz": "Dos huevos y un yogur griego: casi treinta gramos de proteína.",
+   "titular": "2 HUEVOS + YOGUR = ¿? G",
+   "objetos": [
+    "egg",
+    "bowl-with-spoon"
+   ],
+   "inicio": 0.0,
+   "fin": 4.023
+  },
+  {
+   "tipo": "dato",
+   "lugar": "mesa",
+   "accion": "come",
+   "calu": "feliz",
+   "voz": "Cada huevo grande lleva unos seis gramos de proteína.",
+   "objetos": [
+    "egg"
+   ],
+   "chip": {
+    "valor": "6,3",
+    "unidad": "g de proteína",
+    "etiqueta": "1 huevo grande"
+   },
+   "fuente": "USDA",
+   "inicio": 4.023,
+   "fin": 6.773
+  },
+  {
+   "tipo": "dato",
+   "lugar": "super",
+   "accion": "carrito",
+   "calu": "senala",
+   "voz": "Y un yogur griego natural, ciento setenta gramos, lleva diecisiete.",
+   "objetos": [
+    "bowl-with-spoon"
+   ],
+   "chip": {
+    "valor": "17",
+    "unidad": "g de proteína",
+    "etiqueta": "yogur griego, 170 g"
+   },
+   "fuente": "USDA",
+   "inicio": 6.773,
+   "fin": 10.737
+  },
+  {
+   "tipo": "frase",
+   "lugar": "cuerpo",
+   "accion": "viaje",
+   "calu": "feliz",
+   "voz": "Esos dos huevos y el yogur suman casi treinta gramos.",
+   "titular": "CASI 30 G",
+   "objetos": [
+    "flexed-biceps"
+   ],
+   "inicio": 10.737,
+   "fin": 13.951
+  },
+  {
+   "tipo": "dato",
+   "lugar": "parque",
+   "accion": "sube",
+   "calu": "senala",
+   "voz": "El mínimo europeo para adultos sanos: cero coma ochenta y tres gramos por kilo.",
+   "objetos": [
+    "bar-chart"
+   ],
+   "chip": {
+    "valor": "0,83",
+    "unidad": "g por kilo",
+    "etiqueta": "mínimo, adultos sanos"
+   },
+   "fuente": "EFSA 2012",
+   "inicio": 13.951,
+   "fin": 18.237
+  },
+  {
+   "tipo": "frase",
+   "lugar": "noche",
+   "accion": {
+    "tipo": "medidor",
+    "nivel": 50,
+    "etiqueta": "de tu mínimo"
+   },
+   "calu": "duda",
+   "voz": "Con setenta kilos, son unos cincuenta y ocho gramos al día.",
+   "titular": "70 KG = 58 G AL DÍA",
+   "objetos": [
+    "memo"
+   ],
+   "inicio": 18.237,
+   "fin": 21.284
+  },
+  {
+   "tipo": "frase",
+   "lugar": "cocina",
+   "accion": "orbita",
+   "calu": "senala",
+   "voz": "Pero eso solo funciona si sabes cuánto lleva tu plato y cuál es tu número.",
+   "titular": "¿CUÁL ES TU NÚMERO?",
+   "objetos": [
+    "thought-balloon"
+   ],
+   "inicio": 21.284,
+   "fin": 25.273
+  },
+  {
+   "tipo": "cta",
+   "lugar": "mesa",
+   "calu": "senala",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru. Siete días gratis.",
+   "modo": "app",
+   "inicio": 25.273,
+   "fin": 30.33
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Dos",
+   "inicio": 0.0,
+   "fin": 0.214
+  },
+  {
+   "palabra": "huevos",
+   "inicio": 0.286,
+   "fin": 0.643
+  },
+  {
+   "palabra": "y",
+   "inicio": 0.714,
+   "fin": 0.75
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.786,
+   "fin": 0.929
+  },
+  {
+   "palabra": "yogur",
+   "inicio": 0.964,
+   "fin": 1.286
+  },
+  {
+   "palabra": "griego:",
+   "inicio": 1.357,
+   "fin": 1.929
+  },
+  {
+   "palabra": "casi",
+   "inicio": 1.964,
+   "fin": 2.286
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 2.357,
+   "fin": 2.714
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 2.786,
+   "fin": 3.071
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.143,
+   "fin": 3.179
+  },
+  {
+   "palabra": "proteína.",
+   "inicio": 3.214,
+   "fin": 3.929
+  },
+  {
+   "palabra": "Cada",
+   "inicio": 4.143,
+   "fin": 4.286
+  },
+  {
+   "palabra": "huevo",
+   "inicio": 4.357,
+   "fin": 4.571
+  },
+  {
+   "palabra": "grande",
+   "inicio": 4.643,
+   "fin": 4.929
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 5.0,
+   "fin": 5.214
+  },
+  {
+   "palabra": "unos",
+   "inicio": 5.321,
+   "fin": 5.429
+  },
+  {
+   "palabra": "seis",
+   "inicio": 5.5,
+   "fin": 5.643
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 5.714,
+   "fin": 6.0
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.036,
+   "fin": 6.071
+  },
+  {
+   "palabra": "proteína.",
+   "inicio": 6.143,
+   "fin": 6.857
+  },
+  {
+   "palabra": "Y",
+   "inicio": 6.893,
+   "fin": 6.929
+  },
+  {
+   "palabra": "un",
+   "inicio": 7.0,
+   "fin": 7.071
+  },
+  {
+   "palabra": "yogur",
+   "inicio": 7.143,
+   "fin": 7.357
+  },
+  {
+   "palabra": "griego",
+   "inicio": 7.429,
+   "fin": 7.643
+  },
+  {
+   "palabra": "natural,",
+   "inicio": 7.714,
+   "fin": 8.286
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 8.321,
+   "fin": 8.5
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 8.571,
+   "fin": 8.857
+  },
+  {
+   "palabra": "gramos,",
+   "inicio": 8.929,
+   "fin": 9.429
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 9.464,
+   "fin": 9.714
+  },
+  {
+   "palabra": "diecisiete.",
+   "inicio": 9.786,
+   "fin": 10.786
+  },
+  {
+   "palabra": "Esos",
+   "inicio": 10.857,
+   "fin": 11.071
+  },
+  {
+   "palabra": "dos",
+   "inicio": 11.143,
+   "fin": 11.214
+  },
+  {
+   "palabra": "huevos",
+   "inicio": 11.286,
+   "fin": 11.571
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.643,
+   "fin": 11.667
+  },
+  {
+   "palabra": "el",
+   "inicio": 11.69,
+   "fin": 11.714
+  },
+  {
+   "palabra": "yogur",
+   "inicio": 11.786,
+   "fin": 12.071
+  },
+  {
+   "palabra": "suman",
+   "inicio": 12.214,
+   "fin": 12.429
+  },
+  {
+   "palabra": "casi",
+   "inicio": 12.5,
+   "fin": 12.714
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 12.857,
+   "fin": 13.143
+  },
+  {
+   "palabra": "gramos.",
+   "inicio": 13.214,
+   "fin": 13.821
+  },
+  {
+   "palabra": "El",
+   "inicio": 14.071,
+   "fin": 14.143
+  },
+  {
+   "palabra": "mínimo",
+   "inicio": 14.214,
+   "fin": 14.5
+  },
+  {
+   "palabra": "europeo",
+   "inicio": 14.536,
+   "fin": 14.929
+  },
+  {
+   "palabra": "para",
+   "inicio": 15.0,
+   "fin": 15.143
+  },
+  {
+   "palabra": "adultos",
+   "inicio": 15.286,
+   "fin": 15.5
+  },
+  {
+   "palabra": "sanos:",
+   "inicio": 15.571,
+   "fin": 16.143
+  },
+  {
+   "palabra": "cero",
+   "inicio": 16.214,
+   "fin": 16.357
+  },
+  {
+   "palabra": "coma",
+   "inicio": 16.429,
+   "fin": 16.571
+  },
+  {
+   "palabra": "ochenta",
+   "inicio": 16.643,
+   "fin": 16.929
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.0,
+   "fin": 17.071
+  },
+  {
+   "palabra": "tres",
+   "inicio": 17.107,
+   "fin": 17.143
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 17.286,
+   "fin": 17.571
+  },
+  {
+   "palabra": "por",
+   "inicio": 17.643,
+   "fin": 17.714
+  },
+  {
+   "palabra": "kilo.",
+   "inicio": 17.786,
+   "fin": 18.286
+  },
+  {
+   "palabra": "Con",
+   "inicio": 18.357,
+   "fin": 18.429
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 18.5,
+   "fin": 18.786
+  },
+  {
+   "palabra": "kilos,",
+   "inicio": 18.929,
+   "fin": 19.286
+  },
+  {
+   "palabra": "son",
+   "inicio": 19.357,
+   "fin": 19.429
+  },
+  {
+   "palabra": "unos",
+   "inicio": 19.536,
+   "fin": 19.643
+  },
+  {
+   "palabra": "cincuenta",
+   "inicio": 19.679,
+   "fin": 20.0
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.071,
+   "fin": 20.143
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 20.179,
+   "fin": 20.286
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 20.357,
+   "fin": 20.643
+  },
+  {
+   "palabra": "al",
+   "inicio": 20.714,
+   "fin": 20.786
+  },
+  {
+   "palabra": "día.",
+   "inicio": 20.857,
+   "fin": 21.357
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 21.404,
+   "fin": 21.5
+  },
+  {
+   "palabra": "eso",
+   "inicio": 21.607,
+   "fin": 21.714
+  },
+  {
+   "palabra": "solo",
+   "inicio": 21.786,
+   "fin": 21.929
+  },
+  {
+   "palabra": "funciona",
+   "inicio": 22.0,
+   "fin": 22.429
+  },
+  {
+   "palabra": "si",
+   "inicio": 22.5,
+   "fin": 22.571
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 22.643,
+   "fin": 22.929
+  },
+  {
+   "palabra": "cuánto",
+   "inicio": 23.0,
+   "fin": 23.286
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 23.321,
+   "fin": 23.5
+  },
+  {
+   "palabra": "tu",
+   "inicio": 23.571,
+   "fin": 23.643
+  },
+  {
+   "palabra": "plato",
+   "inicio": 23.714,
+   "fin": 24.071
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.107,
+   "fin": 24.143
+  },
+  {
+   "palabra": "cuál",
+   "inicio": 24.286,
+   "fin": 24.429
+  },
+  {
+   "palabra": "es",
+   "inicio": 24.5,
+   "fin": 24.571
+  },
+  {
+   "palabra": "tu",
+   "inicio": 24.643,
+   "fin": 24.714
+  },
+  {
+   "palabra": "número.",
+   "inicio": 24.75,
+   "fin": 25.357
+  },
+  {
+   "palabra": "Si",
+   "inicio": 25.393,
+   "fin": 25.429
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 25.5,
+   "fin": 25.714
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 25.786,
+   "fin": 26.214
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 26.286,
+   "fin": 26.571
+  },
+  {
+   "palabra": "APP",
+   "inicio": 26.643,
+   "fin": 27.0
+  },
+  {
+   "palabra": "y",
+   "inicio": 27.036,
+   "fin": 27.071
+  },
+  {
+   "palabra": "te",
+   "inicio": 27.143,
+   "fin": 27.214
+  },
+  {
+   "palabra": "envío",
+   "inicio": 27.286,
+   "fin": 27.5
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 27.571,
+   "fin": 28.143
+  },
+  {
+   "palabra": "Siete",
+   "inicio": 28.179,
+   "fin": 28.429
+  },
+  {
+   "palabra": "días",
+   "inicio": 28.5,
+   "fin": 28.714
+  },
+  {
+   "palabra": "gratis.",
+   "inicio": 28.786,
+   "fin": 29.429
+  }
+ ]
+}

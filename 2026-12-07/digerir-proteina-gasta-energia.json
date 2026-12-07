@@ -1,0 +1,559 @@
+{
+ "id": "digerir-proteina-gasta-energia",
+ "fondo": "crema",
+ "audio": "audio/digerir-proteina-gasta-energia.mp3",
+ "duracion": 29.76,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "lugar": "cocina",
+   "accion": "lluvia",
+   "calu": "sorpresa",
+   "voz": "Digerir proteína te cuesta energía. Digerir pan, mucho menos.",
+   "titular": "DIGERIR PROTEÍNA GASTA ENERGÍA",
+   "objetos": [
+    "egg",
+    "bread"
+   ],
+   "inicio": 0.0,
+   "fin": 4.023
+  },
+  {
+   "tipo": "dato",
+   "lugar": "cuerpo",
+   "accion": "viaje",
+   "calu": "senala",
+   "voz": "Digerirla gasta de veinte a treinta por ciento de lo que aporta.",
+   "objetos": [
+    "egg"
+   ],
+   "chip": {
+    "valor": "20-30",
+    "unidad": "% de lo que aporta",
+    "etiqueta": "proteína, al digerirla"
+   },
+   "fuente": "Westerterp 2004",
+   "inicio": 4.023,
+   "fin": 7.166
+  },
+  {
+   "tipo": "versus",
+   "lugar": "super",
+   "accion": {
+    "tipo": "balanza",
+    "pesa": "der"
+   },
+   "calu": "neutral",
+   "voz": "Con pan o arroz, bastante menos. Con grasas, casi nada.",
+   "izq": {
+    "objeto": "bread",
+    "titulo": "Pan o arroz",
+    "valor": "menos"
+   },
+   "der": {
+    "objeto": "egg",
+    "titulo": "Proteína",
+    "valor": "más",
+    "gana": true
+   },
+   "fuente": "Westerterp 2004",
+   "inicio": 7.166,
+   "fin": 10.88
+  },
+  {
+   "tipo": "frase",
+   "lugar": "mesa",
+   "accion": "sube",
+   "calu": "feliz",
+   "voz": "La proteína da más trabajo al cuerpo para deshacerla.",
+   "titular": "MÁS TRABAJO PARA TU CUERPO",
+   "objetos": [
+    "flexed-biceps"
+   ],
+   "inicio": 10.88,
+   "fin": 13.594
+  },
+  {
+   "tipo": "frase",
+   "lugar": "noche",
+   "accion": "come",
+   "calu": "senala",
+   "voz": "Esta noche, pon proteína en tu plato: huevo, pollo o lentejas.",
+   "titular": "PROTEÍNA EN TU CENA",
+   "objetos": [
+    "poultry-leg",
+    "beans"
+   ],
+   "inicio": 13.594,
+   "fin": 17.487
+  },
+  {
+   "tipo": "frase",
+   "lugar": "parque",
+   "accion": "orbita",
+   "calu": "duda",
+   "voz": "Pero eso solo funciona si sabes cuánta proteína lleva tu plato.",
+   "titular": "¿CUÁNTA LLEVA TU PLATO?",
+   "objetos": [
+    "red-question-mark"
+   ],
+   "inicio": 17.487,
+   "fin": 20.916
+  },
+  {
+   "tipo": "frase",
+   "lugar": "cocina",
+   "accion": "carrito",
+   "calu": "feliz",
+   "voz": "Caluru te da calorías y proteína de cada receta, con tus cantidades.",
+   "titular": "TUS CANTIDADES",
+   "objetos": [
+    "memo",
+    "bowl-with-spoon"
+   ],
+   "inicio": 20.916,
+   "fin": 24.63
+  },
+  {
+   "tipo": "cta",
+   "lugar": "mesa",
+   "calu": "senala",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru. Siete días gratis.",
+   "modo": "app",
+   "inicio": 24.63,
+   "fin": 29.76
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Digerir",
+   "inicio": 0.0,
+   "fin": 0.321
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 0.357,
+   "fin": 0.786
+  },
+  {
+   "palabra": "te",
+   "inicio": 0.857,
+   "fin": 0.964
+  },
+  {
+   "palabra": "cuesta",
+   "inicio": 1.0,
+   "fin": 1.314
+  },
+  {
+   "palabra": "energía.",
+   "inicio": 1.357,
+   "fin": 1.857
+  },
+  {
+   "palabra": "Digerir",
+   "inicio": 1.929,
+   "fin": 2.536
+  },
+  {
+   "palabra": "pan,",
+   "inicio": 2.571,
+   "fin": 2.857
+  },
+  {
+   "palabra": "mucho",
+   "inicio": 3.143,
+   "fin": 3.429
+  },
+  {
+   "palabra": "menos.",
+   "inicio": 3.5,
+   "fin": 4.0
+  },
+  {
+   "palabra": "Digerirla",
+   "inicio": 4.143,
+   "fin": 4.571
+  },
+  {
+   "palabra": "gasta",
+   "inicio": 4.643,
+   "fin": 4.857
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.929,
+   "fin": 5.0
+  },
+  {
+   "palabra": "veinte",
+   "inicio": 5.071,
+   "fin": 5.357
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.429,
+   "fin": 5.5
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 5.571,
+   "fin": 5.786
+  },
+  {
+   "palabra": "por",
+   "inicio": 5.857,
+   "fin": 6.0
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 6.071,
+   "fin": 6.286
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.357,
+   "fin": 6.393
+  },
+  {
+   "palabra": "lo",
+   "inicio": 6.429,
+   "fin": 6.464
+  },
+  {
+   "palabra": "que",
+   "inicio": 6.5,
+   "fin": 6.571
+  },
+  {
+   "palabra": "aporta.",
+   "inicio": 6.643,
+   "fin": 7.0
+  },
+  {
+   "palabra": "Con",
+   "inicio": 7.286,
+   "fin": 7.429
+  },
+  {
+   "palabra": "pan",
+   "inicio": 7.5,
+   "fin": 7.643
+  },
+  {
+   "palabra": "o",
+   "inicio": 7.714,
+   "fin": 7.75
+  },
+  {
+   "palabra": "arroz,",
+   "inicio": 7.786,
+   "fin": 8.214
+  },
+  {
+   "palabra": "bastante",
+   "inicio": 8.286,
+   "fin": 8.714
+  },
+  {
+   "palabra": "menos.",
+   "inicio": 8.786,
+   "fin": 9.179
+  },
+  {
+   "palabra": "Con",
+   "inicio": 9.286,
+   "fin": 9.429
+  },
+  {
+   "palabra": "grasas,",
+   "inicio": 9.5,
+   "fin": 10.0
+  },
+  {
+   "palabra": "casi",
+   "inicio": 10.071,
+   "fin": 10.357
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 10.429,
+   "fin": 10.857
+  },
+  {
+   "palabra": "La",
+   "inicio": 11.0,
+   "fin": 11.071
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 11.143,
+   "fin": 11.5
+  },
+  {
+   "palabra": "da",
+   "inicio": 11.571,
+   "fin": 11.643
+  },
+  {
+   "palabra": "más",
+   "inicio": 11.714,
+   "fin": 11.857
+  },
+  {
+   "palabra": "trabajo",
+   "inicio": 11.929,
+   "fin": 12.214
+  },
+  {
+   "palabra": "al",
+   "inicio": 12.25,
+   "fin": 12.286
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 12.357,
+   "fin": 12.643
+  },
+  {
+   "palabra": "para",
+   "inicio": 12.714,
+   "fin": 12.786
+  },
+  {
+   "palabra": "deshacerla.",
+   "inicio": 12.857,
+   "fin": 13.536
+  },
+  {
+   "palabra": "Esta",
+   "inicio": 13.714,
+   "fin": 13.929
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 14.0,
+   "fin": 14.357
+  },
+  {
+   "palabra": "pon",
+   "inicio": 14.429,
+   "fin": 14.5
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 14.571,
+   "fin": 15.0
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.071,
+   "fin": 15.143
+  },
+  {
+   "palabra": "tu",
+   "inicio": 15.179,
+   "fin": 15.214
+  },
+  {
+   "palabra": "plato:",
+   "inicio": 15.286,
+   "fin": 15.786
+  },
+  {
+   "palabra": "huevo,",
+   "inicio": 15.857,
+   "fin": 16.357
+  },
+  {
+   "palabra": "pollo",
+   "inicio": 16.5,
+   "fin": 16.643
+  },
+  {
+   "palabra": "o",
+   "inicio": 16.786,
+   "fin": 16.821
+  },
+  {
+   "palabra": "lentejas.",
+   "inicio": 16.857,
+   "fin": 17.571
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 17.607,
+   "fin": 17.714
+  },
+  {
+   "palabra": "eso",
+   "inicio": 17.786,
+   "fin": 17.929
+  },
+  {
+   "palabra": "solo",
+   "inicio": 18.0,
+   "fin": 18.143
+  },
+  {
+   "palabra": "funciona",
+   "inicio": 18.214,
+   "fin": 18.643
+  },
+  {
+   "palabra": "si",
+   "inicio": 18.714,
+   "fin": 18.786
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 18.821,
+   "fin": 19.143
+  },
+  {
+   "palabra": "cuánta",
+   "inicio": 19.214,
+   "fin": 19.429
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 19.5,
+   "fin": 19.929
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 20.0,
+   "fin": 20.214
+  },
+  {
+   "palabra": "tu",
+   "inicio": 20.286,
+   "fin": 20.357
+  },
+  {
+   "palabra": "plato.",
+   "inicio": 20.393,
+   "fin": 20.929
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 21.036,
+   "fin": 21.286
+  },
+  {
+   "palabra": "te",
+   "inicio": 21.357,
+   "fin": 21.429
+  },
+  {
+   "palabra": "da",
+   "inicio": 21.464,
+   "fin": 21.5
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 21.571,
+   "fin": 22.0
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.036,
+   "fin": 22.071
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 22.143,
+   "fin": 22.571
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.643,
+   "fin": 22.714
+  },
+  {
+   "palabra": "cada",
+   "inicio": 22.786,
+   "fin": 23.0
+  },
+  {
+   "palabra": "receta,",
+   "inicio": 23.071,
+   "fin": 23.571
+  },
+  {
+   "palabra": "con",
+   "inicio": 23.679,
+   "fin": 23.786
+  },
+  {
+   "palabra": "tus",
+   "inicio": 23.833,
+   "fin": 23.929
+  },
+  {
+   "palabra": "cantidades.",
+   "inicio": 24.0,
+   "fin": 24.714
+  },
+  {
+   "palabra": "Si",
+   "inicio": 24.75,
+   "fin": 24.786
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 24.929,
+   "fin": 25.143
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 25.214,
+   "fin": 25.571
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 25.643,
+   "fin": 26.0
+  },
+  {
+   "palabra": "APP",
+   "inicio": 26.071,
+   "fin": 26.357
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.429,
+   "fin": 26.464
+  },
+  {
+   "palabra": "te",
+   "inicio": 26.5,
+   "fin": 26.571
+  },
+  {
+   "palabra": "envío",
+   "inicio": 26.643,
+   "fin": 26.929
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 27.0,
+   "fin": 27.571
+  },
+  {
+   "palabra": "Siete",
+   "inicio": 27.607,
+   "fin": 27.857
+  },
+  {
+   "palabra": "días",
+   "inicio": 27.929,
+   "fin": 28.214
+  },
+  {
+   "palabra": "gratis.",
+   "inicio": 28.286,
+   "fin": 28.857
+  }
+ ]
+}

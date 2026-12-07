@@ -1,0 +1,564 @@
+{
+ "id": "jugo-o-naranja-en-familia",
+ "fondo": "bosque",
+ "audio": "audio/jugo-o-naranja-en-familia.mp3",
+ "duracion": 29.26,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "lugar": "cocina",
+   "accion": "lluvia",
+   "calu": "sorpresa",
+   "voz": "Una naranja entera tiene fibra. El jugo, casi nada.",
+   "titular": "NARANJA vs JUGO",
+   "objetos": [
+    "tangerine",
+    "glass-of-milk"
+   ],
+   "inicio": 0.0,
+   "fin": 3.451
+  },
+  {
+   "tipo": "versus",
+   "lugar": "mesa",
+   "accion": {
+    "tipo": "balanza",
+    "pesa": "der"
+   },
+   "calu": "neutral",
+   "voz": "Un vaso de jugo: más azúcar y casi nada de fibra.",
+   "izq": {
+    "objeto": "tumbler-glass",
+    "titulo": "Jugo, 1 vaso",
+    "valor": "21 g azúcar"
+   },
+   "der": {
+    "objeto": "tangerine",
+    "titulo": "Naranja entera",
+    "valor": "3 g fibra",
+    "gana": true
+   },
+   "fuente": "USDA",
+   "inicio": 3.451,
+   "fin": 6.88
+  },
+  {
+   "tipo": "dato",
+   "lugar": "cocina",
+   "accion": "come",
+   "calu": "feliz",
+   "voz": "En un estudio pequeño, la naranja llenó el doble que el pan.",
+   "objetos": [
+    "tangerine"
+   ],
+   "chip": {
+    "valor": "202",
+    "unidad": "%",
+    "etiqueta": "saciedad (pan blanco = 100)"
+   },
+   "fuente": "Holt 1995",
+   "inicio": 6.88,
+   "fin": 10.166
+  },
+  {
+   "tipo": "frase",
+   "lugar": "parque",
+   "accion": "orbita",
+   "calu": "senala",
+   "voz": "Fruta entera en la mesa: la toma toda la familia.",
+   "titular": "FRUTA ENTERA PARA TODOS",
+   "objetos": [
+    "red-apple",
+    "pear"
+   ],
+   "inicio": 10.166,
+   "fin": 13.237
+  },
+  {
+   "tipo": "frase",
+   "lugar": "super",
+   "accion": "carrito",
+   "calu": "neutral",
+   "voz": "El jugo no está prohibido. Solo conviene saber qué lleva.",
+   "titular": "SIN PROHIBIR NADA",
+   "objetos": [
+    "tumbler-glass"
+   ],
+   "inicio": 13.237,
+   "fin": 16.559
+  },
+  {
+   "tipo": "frase",
+   "lugar": "noche",
+   "accion": "sube",
+   "calu": "duda",
+   "voz": "Pero en tu casa no desayuna solo uno. Cada quien necesita su cantidad.",
+   "titular": "¿Y TODA LA FAMILIA?",
+   "objetos": [
+    "red-question-mark"
+   ],
+   "inicio": 16.559,
+   "fin": 20.666
+  },
+  {
+   "tipo": "frase",
+   "lugar": "cocina",
+   "accion": "lluvia",
+   "calu": "feliz",
+   "voz": "Caluru reparte una misma comida con cantidades para cada persona.",
+   "titular": "UNA OLLA, VARIOS PLATOS",
+   "objetos": [
+    "pot-of-food",
+    "mobile-phone"
+   ],
+   "inicio": 20.666,
+   "fin": 24.201
+  },
+  {
+   "tipo": "cta",
+   "lugar": "mesa",
+   "calu": "senala",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru. Siete días gratis.",
+   "modo": "app",
+   "inicio": 24.201,
+   "fin": 29.26
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Una",
+   "inicio": 0.0,
+   "fin": 0.179
+  },
+  {
+   "palabra": "naranja",
+   "inicio": 0.214,
+   "fin": 0.5
+  },
+  {
+   "palabra": "entera",
+   "inicio": 0.571,
+   "fin": 0.857
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 0.929,
+   "fin": 1.167
+  },
+  {
+   "palabra": "fibra.",
+   "inicio": 1.214,
+   "fin": 1.643
+  },
+  {
+   "palabra": "El",
+   "inicio": 1.929,
+   "fin": 2.0
+  },
+  {
+   "palabra": "jugo,",
+   "inicio": 2.071,
+   "fin": 2.571
+  },
+  {
+   "palabra": "casi",
+   "inicio": 2.643,
+   "fin": 2.929
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 2.964,
+   "fin": 3.393
+  },
+  {
+   "palabra": "Un",
+   "inicio": 3.571,
+   "fin": 3.643
+  },
+  {
+   "palabra": "vaso",
+   "inicio": 3.714,
+   "fin": 3.893
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.929,
+   "fin": 4.0
+  },
+  {
+   "palabra": "jugo:",
+   "inicio": 4.071,
+   "fin": 4.643
+  },
+  {
+   "palabra": "más",
+   "inicio": 4.679,
+   "fin": 4.857
+  },
+  {
+   "palabra": "azúcar",
+   "inicio": 4.929,
+   "fin": 5.286
+  },
+  {
+   "palabra": "y",
+   "inicio": 5.357,
+   "fin": 5.429
+  },
+  {
+   "palabra": "casi",
+   "inicio": 5.571,
+   "fin": 5.857
+  },
+  {
+   "palabra": "nada",
+   "inicio": 6.0,
+   "fin": 6.214
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.25,
+   "fin": 6.286
+  },
+  {
+   "palabra": "fibra.",
+   "inicio": 6.357,
+   "fin": 6.821
+  },
+  {
+   "palabra": "En",
+   "inicio": 7.0,
+   "fin": 7.071
+  },
+  {
+   "palabra": "un",
+   "inicio": 7.143,
+   "fin": 7.179
+  },
+  {
+   "palabra": "estudio",
+   "inicio": 7.214,
+   "fin": 7.5
+  },
+  {
+   "palabra": "pequeño,",
+   "inicio": 7.571,
+   "fin": 8.071
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.143,
+   "fin": 8.179
+  },
+  {
+   "palabra": "naranja",
+   "inicio": 8.214,
+   "fin": 8.571
+  },
+  {
+   "palabra": "llenó",
+   "inicio": 8.679,
+   "fin": 8.857
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.929,
+   "fin": 9.0
+  },
+  {
+   "palabra": "doble",
+   "inicio": 9.071,
+   "fin": 9.357
+  },
+  {
+   "palabra": "que",
+   "inicio": 9.429,
+   "fin": 9.5
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.536,
+   "fin": 9.571
+  },
+  {
+   "palabra": "pan.",
+   "inicio": 9.643,
+   "fin": 10.071
+  },
+  {
+   "palabra": "Fruta",
+   "inicio": 10.286,
+   "fin": 10.5
+  },
+  {
+   "palabra": "entera",
+   "inicio": 10.571,
+   "fin": 10.857
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.893,
+   "fin": 10.929
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.964,
+   "fin": 11.0
+  },
+  {
+   "palabra": "mesa:",
+   "inicio": 11.071,
+   "fin": 11.643
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.714,
+   "fin": 11.786
+  },
+  {
+   "palabra": "toma",
+   "inicio": 11.857,
+   "fin": 12.071
+  },
+  {
+   "palabra": "toda",
+   "inicio": 12.214,
+   "fin": 12.5
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.536,
+   "fin": 12.571
+  },
+  {
+   "palabra": "familia.",
+   "inicio": 12.643,
+   "fin": 13.179
+  },
+  {
+   "palabra": "El",
+   "inicio": 13.357,
+   "fin": 13.5
+  },
+  {
+   "palabra": "jugo",
+   "inicio": 13.571,
+   "fin": 13.786
+  },
+  {
+   "palabra": "no",
+   "inicio": 13.857,
+   "fin": 13.929
+  },
+  {
+   "palabra": "está",
+   "inicio": 14.0,
+   "fin": 14.214
+  },
+  {
+   "palabra": "prohibido.",
+   "inicio": 14.286,
+   "fin": 14.929
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 15.036,
+   "fin": 15.143
+  },
+  {
+   "palabra": "conviene",
+   "inicio": 15.214,
+   "fin": 15.429
+  },
+  {
+   "palabra": "saber",
+   "inicio": 15.5,
+   "fin": 15.786
+  },
+  {
+   "palabra": "qué",
+   "inicio": 15.857,
+   "fin": 16.0
+  },
+  {
+   "palabra": "lleva.",
+   "inicio": 16.036,
+   "fin": 16.643
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 16.679,
+   "fin": 16.786
+  },
+  {
+   "palabra": "en",
+   "inicio": 16.821,
+   "fin": 16.857
+  },
+  {
+   "palabra": "tu",
+   "inicio": 16.929,
+   "fin": 17.0
+  },
+  {
+   "palabra": "casa",
+   "inicio": 17.096,
+   "fin": 17.286
+  },
+  {
+   "palabra": "no",
+   "inicio": 17.429,
+   "fin": 17.5
+  },
+  {
+   "palabra": "desayuna",
+   "inicio": 17.571,
+   "fin": 18.0
+  },
+  {
+   "palabra": "solo",
+   "inicio": 18.071,
+   "fin": 18.286
+  },
+  {
+   "palabra": "uno.",
+   "inicio": 18.357,
+   "fin": 18.786
+  },
+  {
+   "palabra": "Cada",
+   "inicio": 18.821,
+   "fin": 19.0
+  },
+  {
+   "palabra": "quien",
+   "inicio": 19.143,
+   "fin": 19.286
+  },
+  {
+   "palabra": "necesita",
+   "inicio": 19.321,
+   "fin": 19.786
+  },
+  {
+   "palabra": "su",
+   "inicio": 19.857,
+   "fin": 19.929
+  },
+  {
+   "palabra": "cantidad.",
+   "inicio": 20.143,
+   "fin": 20.714
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 20.786,
+   "fin": 21.071
+  },
+  {
+   "palabra": "reparte",
+   "inicio": 21.143,
+   "fin": 21.464
+  },
+  {
+   "palabra": "una",
+   "inicio": 21.5,
+   "fin": 21.643
+  },
+  {
+   "palabra": "misma",
+   "inicio": 21.714,
+   "fin": 21.929
+  },
+  {
+   "palabra": "comida",
+   "inicio": 22.0,
+   "fin": 22.357
+  },
+  {
+   "palabra": "con",
+   "inicio": 22.429,
+   "fin": 22.5
+  },
+  {
+   "palabra": "cantidades",
+   "inicio": 22.607,
+   "fin": 23.071
+  },
+  {
+   "palabra": "para",
+   "inicio": 23.179,
+   "fin": 23.286
+  },
+  {
+   "palabra": "cada",
+   "inicio": 23.321,
+   "fin": 23.5
+  },
+  {
+   "palabra": "persona.",
+   "inicio": 23.571,
+   "fin": 24.286
+  },
+  {
+   "palabra": "Si",
+   "inicio": 24.321,
+   "fin": 24.357
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 24.429,
+   "fin": 24.643
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 24.714,
+   "fin": 25.143
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 25.214,
+   "fin": 25.571
+  },
+  {
+   "palabra": "APP",
+   "inicio": 25.714,
+   "fin": 25.857
+  },
+  {
+   "palabra": "y",
+   "inicio": 25.929,
+   "fin": 25.964
+  },
+  {
+   "palabra": "te",
+   "inicio": 26.0,
+   "fin": 26.071
+  },
+  {
+   "palabra": "envío",
+   "inicio": 26.143,
+   "fin": 26.429
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 26.5,
+   "fin": 27.071
+  },
+  {
+   "palabra": "Siete",
+   "inicio": 27.107,
+   "fin": 27.357
+  },
+  {
+   "palabra": "días",
+   "inicio": 27.5,
+   "fin": 27.714
+  },
+  {
+   "palabra": "gratis.",
+   "inicio": 27.786,
+   "fin": 28.357
+  }
+ ]
+}

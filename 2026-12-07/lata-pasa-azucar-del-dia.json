@@ -1,0 +1,542 @@
+{
+ "id": "lata-pasa-azucar-del-dia",
+ "fondo": "crema",
+ "audio": "audio/lata-pasa-azucar-del-dia.mp3",
+ "duracion": 28.19,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "lugar": "cocina",
+   "accion": "lluvia",
+   "calu": "sorpresa",
+   "voz": "Una lata de refresco trae casi diez cucharaditas de azúcar.",
+   "titular": "LATA = 10 CUCHARADITAS",
+   "objetos": [
+    "cup-with-straw",
+    "spoon"
+   ],
+   "inicio": 0.0,
+   "fin": 3.237
+  },
+  {
+   "tipo": "dato",
+   "lugar": "mesa",
+   "accion": {
+    "tipo": "apila",
+    "n": 10,
+    "objeto": "spoon",
+    "etiqueta": "cucharaditas"
+   },
+   "calu": "senala",
+   "voz": "Así se ve, cucharadita a cucharadita.",
+   "objetos": [
+    "cup-with-straw"
+   ],
+   "chip": {
+    "valor": "39",
+    "unidad": "g de azúcar",
+    "etiqueta": "1 lata de 355 ml"
+   },
+   "fuente": "USDA",
+   "inicio": 3.237,
+   "fin": 5.88
+  },
+  {
+   "tipo": "dato",
+   "lugar": "cuerpo",
+   "accion": {
+    "tipo": "medidor",
+    "nivel": 100,
+    "etiqueta": "azúcar del día"
+   },
+   "calu": "neutral",
+   "voz": "Lo ideal para todo el día: unas seis cucharaditas, dice la OMS.",
+   "objetos": [
+    "balance-scale"
+   ],
+   "chip": {
+    "valor": "25",
+    "unidad": "g al día",
+    "etiqueta": "lo ideal, en adultos"
+   },
+   "fuente": "OMS",
+   "inicio": 5.88,
+   "fin": 10.023
+  },
+  {
+   "tipo": "frase",
+   "lugar": "super",
+   "accion": "carrito",
+   "calu": "feliz",
+   "voz": "No está prohibida. Solo conviene saber cuánto lleva.",
+   "titular": "NO ES PROHIBIDO",
+   "objetos": [
+    "check-mark-button"
+   ],
+   "inicio": 10.023,
+   "fin": 13.023
+  },
+  {
+   "tipo": "frase",
+   "lugar": "parque",
+   "accion": "orbita",
+   "calu": "duda",
+   "voz": "En las posadas, mira la etiqueta antes de servirte otro vaso.",
+   "titular": "MIRA LA ETIQUETA",
+   "objetos": [
+    "magnifying-glass-tilted-left",
+    "cup-with-straw"
+   ],
+   "inicio": 13.023,
+   "fin": 16.356
+  },
+  {
+   "tipo": "frase",
+   "lugar": "noche",
+   "accion": "sube",
+   "calu": "senala",
+   "voz": "Pero solo sirve si sabes qué más azúcar lleva tu día.",
+   "titular": "¿Y EL RESTO DEL DÍA?",
+   "objetos": [
+    "calendar"
+   ],
+   "inicio": 16.356,
+   "fin": 19.309
+  },
+  {
+   "tipo": "frase",
+   "lugar": "cocina",
+   "accion": "lluvia",
+   "calu": "feliz",
+   "voz": "Caluru arma tu semana con comida real, cantidades y lista de compra.",
+   "titular": "TU SEMANA, ARMADA",
+   "objetos": [
+    "mobile-phone",
+    "shopping-cart"
+   ],
+   "inicio": 19.309,
+   "fin": 23.13
+  },
+  {
+   "tipo": "cta",
+   "lugar": "mesa",
+   "calu": "senala",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru. Siete días gratis.",
+   "modo": "app",
+   "inicio": 23.13,
+   "fin": 28.19
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Una",
+   "inicio": 0.0,
+   "fin": 0.143
+  },
+  {
+   "palabra": "lata",
+   "inicio": 0.214,
+   "fin": 0.429
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.464,
+   "fin": 0.5
+  },
+  {
+   "palabra": "refresco",
+   "inicio": 0.607,
+   "fin": 1.0
+  },
+  {
+   "palabra": "trae",
+   "inicio": 1.071,
+   "fin": 1.286
+  },
+  {
+   "palabra": "casi",
+   "inicio": 1.381,
+   "fin": 1.571
+  },
+  {
+   "palabra": "diez",
+   "inicio": 1.643,
+   "fin": 1.857
+  },
+  {
+   "palabra": "cucharaditas",
+   "inicio": 1.929,
+   "fin": 2.5
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.536,
+   "fin": 2.571
+  },
+  {
+   "palabra": "azúcar.",
+   "inicio": 2.643,
+   "fin": 3.179
+  },
+  {
+   "palabra": "Así",
+   "inicio": 3.357,
+   "fin": 3.571
+  },
+  {
+   "palabra": "se",
+   "inicio": 3.643,
+   "fin": 3.714
+  },
+  {
+   "palabra": "ve,",
+   "inicio": 3.786,
+   "fin": 4.071
+  },
+  {
+   "palabra": "cucharadita",
+   "inicio": 4.107,
+   "fin": 4.786
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.857,
+   "fin": 4.929
+  },
+  {
+   "palabra": "cucharadita.",
+   "inicio": 5.0,
+   "fin": 5.821
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 6.0,
+   "fin": 6.071
+  },
+  {
+   "palabra": "ideal",
+   "inicio": 6.143,
+   "fin": 6.357
+  },
+  {
+   "palabra": "para",
+   "inicio": 6.429,
+   "fin": 6.571
+  },
+  {
+   "palabra": "todo",
+   "inicio": 6.643,
+   "fin": 6.857
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.893,
+   "fin": 6.929
+  },
+  {
+   "palabra": "día:",
+   "inicio": 7.0,
+   "fin": 7.429
+  },
+  {
+   "palabra": "unas",
+   "inicio": 7.571,
+   "fin": 7.714
+  },
+  {
+   "palabra": "seis",
+   "inicio": 7.75,
+   "fin": 7.857
+  },
+  {
+   "palabra": "cucharaditas,",
+   "inicio": 7.929,
+   "fin": 8.714
+  },
+  {
+   "palabra": "dice",
+   "inicio": 8.786,
+   "fin": 9.0
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.071,
+   "fin": 9.143
+  },
+  {
+   "palabra": "OMS.",
+   "inicio": 9.214,
+   "fin": 9.964
+  },
+  {
+   "palabra": "No",
+   "inicio": 10.143,
+   "fin": 10.214
+  },
+  {
+   "palabra": "está",
+   "inicio": 10.286,
+   "fin": 10.464
+  },
+  {
+   "palabra": "prohibida.",
+   "inicio": 10.5,
+   "fin": 11.143
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 11.286,
+   "fin": 11.429
+  },
+  {
+   "palabra": "conviene",
+   "inicio": 11.5,
+   "fin": 11.786
+  },
+  {
+   "palabra": "saber",
+   "inicio": 11.857,
+   "fin": 12.071
+  },
+  {
+   "palabra": "cuánto",
+   "inicio": 12.214,
+   "fin": 12.5
+  },
+  {
+   "palabra": "lleva.",
+   "inicio": 12.571,
+   "fin": 13.0
+  },
+  {
+   "palabra": "En",
+   "inicio": 13.143,
+   "fin": 13.214
+  },
+  {
+   "palabra": "las",
+   "inicio": 13.286,
+   "fin": 13.357
+  },
+  {
+   "palabra": "posadas,",
+   "inicio": 13.429,
+   "fin": 14.0
+  },
+  {
+   "palabra": "mira",
+   "inicio": 14.071,
+   "fin": 14.214
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.25,
+   "fin": 14.286
+  },
+  {
+   "palabra": "etiqueta",
+   "inicio": 14.357,
+   "fin": 14.786
+  },
+  {
+   "palabra": "antes",
+   "inicio": 14.857,
+   "fin": 15.143
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.179,
+   "fin": 15.214
+  },
+  {
+   "palabra": "servirte",
+   "inicio": 15.321,
+   "fin": 15.643
+  },
+  {
+   "palabra": "otro",
+   "inicio": 15.714,
+   "fin": 15.857
+  },
+  {
+   "palabra": "vaso.",
+   "inicio": 15.964,
+   "fin": 16.429
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 16.476,
+   "fin": 16.571
+  },
+  {
+   "palabra": "solo",
+   "inicio": 16.643,
+   "fin": 16.786
+  },
+  {
+   "palabra": "sirve",
+   "inicio": 16.857,
+   "fin": 17.143
+  },
+  {
+   "palabra": "si",
+   "inicio": 17.214,
+   "fin": 17.286
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 17.321,
+   "fin": 17.571
+  },
+  {
+   "palabra": "qué",
+   "inicio": 17.643,
+   "fin": 17.786
+  },
+  {
+   "palabra": "más",
+   "inicio": 17.857,
+   "fin": 18.0
+  },
+  {
+   "palabra": "azúcar",
+   "inicio": 18.107,
+   "fin": 18.429
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 18.5,
+   "fin": 18.679
+  },
+  {
+   "palabra": "tu",
+   "inicio": 18.714,
+   "fin": 18.857
+  },
+  {
+   "palabra": "día.",
+   "inicio": 18.964,
+   "fin": 19.25
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 19.429,
+   "fin": 19.786
+  },
+  {
+   "palabra": "arma",
+   "inicio": 19.893,
+   "fin": 20.0
+  },
+  {
+   "palabra": "tu",
+   "inicio": 20.071,
+   "fin": 20.143
+  },
+  {
+   "palabra": "semana",
+   "inicio": 20.214,
+   "fin": 20.5
+  },
+  {
+   "palabra": "con",
+   "inicio": 20.571,
+   "fin": 20.643
+  },
+  {
+   "palabra": "comida",
+   "inicio": 20.714,
+   "fin": 21.0
+  },
+  {
+   "palabra": "real,",
+   "inicio": 21.071,
+   "fin": 21.5
+  },
+  {
+   "palabra": "cantidades",
+   "inicio": 21.607,
+   "fin": 22.143
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.179,
+   "fin": 22.214
+  },
+  {
+   "palabra": "lista",
+   "inicio": 22.286,
+   "fin": 22.571
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.607,
+   "fin": 22.643
+  },
+  {
+   "palabra": "compra.",
+   "inicio": 22.714,
+   "fin": 23.214
+  },
+  {
+   "palabra": "Si",
+   "inicio": 23.25,
+   "fin": 23.286
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 23.357,
+   "fin": 23.571
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 23.643,
+   "fin": 24.071
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 24.143,
+   "fin": 24.5
+  },
+  {
+   "palabra": "APP",
+   "inicio": 24.643,
+   "fin": 24.786
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.857,
+   "fin": 24.893
+  },
+  {
+   "palabra": "te",
+   "inicio": 24.929,
+   "fin": 25.0
+  },
+  {
+   "palabra": "envío",
+   "inicio": 25.071,
+   "fin": 25.357
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 25.464,
+   "fin": 26.0
+  },
+  {
+   "palabra": "Siete",
+   "inicio": 26.036,
+   "fin": 26.286
+  },
+  {
+   "palabra": "días",
+   "inicio": 26.357,
+   "fin": 26.643
+  },
+  {
+   "palabra": "gratis.",
+   "inicio": 26.857,
+   "fin": 27.286
+  }
+ ]
+}

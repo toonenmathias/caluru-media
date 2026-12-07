@@ -1,0 +1,599 @@
+{
+ "id": "menu-paquete-comen-mas",
+ "fondo": "salvia",
+ "audio": "audio/menu-paquete-comen-mas.mp3",
+ "duracion": 30.69,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "lugar": "super",
+   "accion": "lluvia",
+   "calu": "sorpresa",
+   "voz": "Mismas personas, dos menús. Con uno comieron bastante más.",
+   "titular": "MISMA GENTE, DOS MENÚS",
+   "objetos": [
+    "canned-food",
+    "pretzel"
+   ],
+   "inicio": 0.0,
+   "fin": 3.809
+  },
+  {
+   "tipo": "dato",
+   "lugar": "mesa",
+   "accion": "come",
+   "calu": "senala",
+   "voz": "Un estudio pequeño las dejó comer lo que quisieran, con cada menú.",
+   "objetos": [
+    "fork-and-knife-with-plate"
+   ],
+   "chip": {
+    "valor": "20",
+    "unidad": "adultos",
+    "etiqueta": "dos semanas por menú"
+   },
+   "fuente": "Hall 2019",
+   "inicio": 3.809,
+   "fin": 7.166
+  },
+  {
+   "tipo": "versus",
+   "lugar": "cocina",
+   "accion": {
+    "tipo": "balanza",
+    "pesa": "izq"
+   },
+   "calu": "neutral",
+   "voz": "Con el de paquete, comieron quinientas calorías más al día. Casi una comida extra.",
+   "izq": {
+    "objeto": "pretzel",
+    "titulo": "Menú de paquete",
+    "valor": "+500 kcal al día"
+   },
+   "der": {
+    "objeto": "pot-of-food",
+    "titulo": "Menú de comida real",
+    "valor": "menos",
+    "gana": true
+   },
+   "fuente": "Hall 2019",
+   "inicio": 7.166,
+   "fin": 11.809
+  },
+  {
+   "tipo": "frase",
+   "lugar": "noche",
+   "accion": "orbita",
+   "calu": "duda",
+   "voz": "Una pista: todo viene listo para abrir y comer, sin pensar.",
+   "titular": "LISTO PARA ABRIR",
+   "objetos": [
+    "popcorn"
+   ],
+   "inicio": 11.809,
+   "fin": 15.594
+  },
+  {
+   "tipo": "frase",
+   "lugar": "cuerpo",
+   "accion": "viaje",
+   "calu": "feliz",
+   "voz": "Esta noche, que lo que llegue a tu plato sea ingrediente de verdad.",
+   "titular": "INGREDIENTES DE VERDAD",
+   "objetos": [
+    "green-salad",
+    "egg"
+   ],
+   "inicio": 15.594,
+   "fin": 18.856
+  },
+  {
+   "tipo": "frase",
+   "lugar": "super",
+   "accion": "carrito",
+   "calu": "senala",
+   "voz": "Pero eso solo funciona si tu semana ya está planeada.",
+   "titular": "¿Y TU SEMANA?",
+   "objetos": [
+    "calendar"
+   ],
+   "inicio": 18.856,
+   "fin": 21.666
+  },
+  {
+   "tipo": "frase",
+   "lugar": "mesa",
+   "accion": "lluvia",
+   "calu": "feliz",
+   "voz": "Caluru te arma la semana con comida real, recetas y lista de compra.",
+   "titular": "SEMANA + LISTA DE COMPRA",
+   "objetos": [
+    "shopping-cart",
+    "memo"
+   ],
+   "inicio": 21.666,
+   "fin": 25.63
+  },
+  {
+   "tipo": "cta",
+   "lugar": "noche",
+   "calu": "senala",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru. Siete días gratis.",
+   "modo": "app",
+   "inicio": 25.63,
+   "fin": 30.69
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Mismas",
+   "inicio": 0.0,
+   "fin": 0.286
+  },
+  {
+   "palabra": "personas,",
+   "inicio": 0.357,
+   "fin": 1.071
+  },
+  {
+   "palabra": "dos",
+   "inicio": 1.143,
+   "fin": 1.286
+  },
+  {
+   "palabra": "menús.",
+   "inicio": 1.357,
+   "fin": 1.857
+  },
+  {
+   "palabra": "Con",
+   "inicio": 2.0,
+   "fin": 2.071
+  },
+  {
+   "palabra": "uno",
+   "inicio": 2.143,
+   "fin": 2.286
+  },
+  {
+   "palabra": "comieron",
+   "inicio": 2.357,
+   "fin": 2.714
+  },
+  {
+   "palabra": "bastante",
+   "inicio": 2.857,
+   "fin": 3.286
+  },
+  {
+   "palabra": "más.",
+   "inicio": 3.357,
+   "fin": 3.75
+  },
+  {
+   "palabra": "Un",
+   "inicio": 3.929,
+   "fin": 4.0
+  },
+  {
+   "palabra": "estudio",
+   "inicio": 4.071,
+   "fin": 4.357
+  },
+  {
+   "palabra": "pequeño",
+   "inicio": 4.393,
+   "fin": 4.714
+  },
+  {
+   "palabra": "las",
+   "inicio": 4.786,
+   "fin": 4.857
+  },
+  {
+   "palabra": "dejó",
+   "inicio": 4.893,
+   "fin": 5.036
+  },
+  {
+   "palabra": "comer",
+   "inicio": 5.071,
+   "fin": 5.357
+  },
+  {
+   "palabra": "lo",
+   "inicio": 5.429,
+   "fin": 5.5
+  },
+  {
+   "palabra": "que",
+   "inicio": 5.536,
+   "fin": 5.571
+  },
+  {
+   "palabra": "quisieran,",
+   "inicio": 5.643,
+   "fin": 6.286
+  },
+  {
+   "palabra": "con",
+   "inicio": 6.357,
+   "fin": 6.429
+  },
+  {
+   "palabra": "cada",
+   "inicio": 6.571,
+   "fin": 6.714
+  },
+  {
+   "palabra": "menú.",
+   "inicio": 6.786,
+   "fin": 7.071
+  },
+  {
+   "palabra": "Con",
+   "inicio": 7.286,
+   "fin": 7.429
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.464,
+   "fin": 7.5
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.571,
+   "fin": 7.643
+  },
+  {
+   "palabra": "paquete,",
+   "inicio": 7.679,
+   "fin": 8.143
+  },
+  {
+   "palabra": "comieron",
+   "inicio": 8.214,
+   "fin": 8.5
+  },
+  {
+   "palabra": "quinientas",
+   "inicio": 8.571,
+   "fin": 9.0
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 9.071,
+   "fin": 9.5
+  },
+  {
+   "palabra": "más",
+   "inicio": 9.571,
+   "fin": 9.714
+  },
+  {
+   "palabra": "al",
+   "inicio": 9.786,
+   "fin": 9.857
+  },
+  {
+   "palabra": "día.",
+   "inicio": 9.929,
+   "fin": 10.25
+  },
+  {
+   "palabra": "Casi",
+   "inicio": 10.357,
+   "fin": 10.643
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.714,
+   "fin": 10.786
+  },
+  {
+   "palabra": "comida",
+   "inicio": 10.857,
+   "fin": 11.143
+  },
+  {
+   "palabra": "extra.",
+   "inicio": 11.214,
+   "fin": 11.571
+  },
+  {
+   "palabra": "Una",
+   "inicio": 11.929,
+   "fin": 12.071
+  },
+  {
+   "palabra": "pista:",
+   "inicio": 12.143,
+   "fin": 12.714
+  },
+  {
+   "palabra": "todo",
+   "inicio": 12.821,
+   "fin": 12.929
+  },
+  {
+   "palabra": "viene",
+   "inicio": 12.964,
+   "fin": 13.143
+  },
+  {
+   "palabra": "listo",
+   "inicio": 13.25,
+   "fin": 13.429
+  },
+  {
+   "palabra": "para",
+   "inicio": 13.5,
+   "fin": 13.643
+  },
+  {
+   "palabra": "abrir",
+   "inicio": 13.714,
+   "fin": 13.929
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.071,
+   "fin": 14.143
+  },
+  {
+   "palabra": "comer,",
+   "inicio": 14.214,
+   "fin": 14.714
+  },
+  {
+   "palabra": "sin",
+   "inicio": 14.786,
+   "fin": 14.929
+  },
+  {
+   "palabra": "pensar.",
+   "inicio": 15.0,
+   "fin": 15.536
+  },
+  {
+   "palabra": "Esta",
+   "inicio": 15.714,
+   "fin": 15.929
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 16.0,
+   "fin": 16.429
+  },
+  {
+   "palabra": "que",
+   "inicio": 16.464,
+   "fin": 16.5
+  },
+  {
+   "palabra": "lo",
+   "inicio": 16.571,
+   "fin": 16.643
+  },
+  {
+   "palabra": "que",
+   "inicio": 16.679,
+   "fin": 16.714
+  },
+  {
+   "palabra": "llegue",
+   "inicio": 16.75,
+   "fin": 16.929
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.964,
+   "fin": 17.0
+  },
+  {
+   "palabra": "tu",
+   "inicio": 17.071,
+   "fin": 17.143
+  },
+  {
+   "palabra": "plato",
+   "inicio": 17.179,
+   "fin": 17.429
+  },
+  {
+   "palabra": "sea",
+   "inicio": 17.5,
+   "fin": 17.643
+  },
+  {
+   "palabra": "ingrediente",
+   "inicio": 17.714,
+   "fin": 18.214
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.25,
+   "fin": 18.286
+  },
+  {
+   "palabra": "verdad.",
+   "inicio": 18.357,
+   "fin": 18.929
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 18.976,
+   "fin": 19.071
+  },
+  {
+   "palabra": "eso",
+   "inicio": 19.179,
+   "fin": 19.286
+  },
+  {
+   "palabra": "solo",
+   "inicio": 19.429,
+   "fin": 19.571
+  },
+  {
+   "palabra": "funciona",
+   "inicio": 19.643,
+   "fin": 20.0
+  },
+  {
+   "palabra": "si",
+   "inicio": 20.071,
+   "fin": 20.143
+  },
+  {
+   "palabra": "tu",
+   "inicio": 20.214,
+   "fin": 20.286
+  },
+  {
+   "palabra": "semana",
+   "inicio": 20.357,
+   "fin": 20.643
+  },
+  {
+   "palabra": "ya",
+   "inicio": 20.714,
+   "fin": 20.857
+  },
+  {
+   "palabra": "está",
+   "inicio": 20.929,
+   "fin": 21.071
+  },
+  {
+   "palabra": "planeada.",
+   "inicio": 21.143,
+   "fin": 21.679
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 21.786,
+   "fin": 22.143
+  },
+  {
+   "palabra": "te",
+   "inicio": 22.214,
+   "fin": 22.286
+  },
+  {
+   "palabra": "arma",
+   "inicio": 22.393,
+   "fin": 22.5
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.536,
+   "fin": 22.571
+  },
+  {
+   "palabra": "semana",
+   "inicio": 22.643,
+   "fin": 22.929
+  },
+  {
+   "palabra": "con",
+   "inicio": 23.0,
+   "fin": 23.071
+  },
+  {
+   "palabra": "comida",
+   "inicio": 23.143,
+   "fin": 23.429
+  },
+  {
+   "palabra": "real,",
+   "inicio": 23.5,
+   "fin": 24.0
+  },
+  {
+   "palabra": "recetas",
+   "inicio": 24.071,
+   "fin": 24.571
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.643,
+   "fin": 24.679
+  },
+  {
+   "palabra": "lista",
+   "inicio": 24.714,
+   "fin": 25.0
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.071,
+   "fin": 25.107
+  },
+  {
+   "palabra": "compra.",
+   "inicio": 25.143,
+   "fin": 25.714
+  },
+  {
+   "palabra": "Si",
+   "inicio": 25.75,
+   "fin": 25.786
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 25.857,
+   "fin": 26.071
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 26.143,
+   "fin": 26.5
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 26.571,
+   "fin": 26.929
+  },
+  {
+   "palabra": "APP",
+   "inicio": 27.0,
+   "fin": 27.286
+  },
+  {
+   "palabra": "y",
+   "inicio": 27.357,
+   "fin": 27.393
+  },
+  {
+   "palabra": "te",
+   "inicio": 27.429,
+   "fin": 27.5
+  },
+  {
+   "palabra": "envío",
+   "inicio": 27.571,
+   "fin": 27.857
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 27.964,
+   "fin": 28.5
+  },
+  {
+   "palabra": "Siete",
+   "inicio": 28.536,
+   "fin": 28.786
+  },
+  {
+   "palabra": "días",
+   "inicio": 28.857,
+   "fin": 29.071
+  },
+  {
+   "palabra": "gratis.",
+   "inicio": 29.143,
+   "fin": 29.786
+  }
+ ]
+}

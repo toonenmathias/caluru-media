@@ -1,0 +1,554 @@
+{
+ "id": "croissant-vs-avena",
+ "fondo": "salvia",
+ "audio": "audio/croissant-vs-avena.mp3",
+ "duracion": 29.47,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "lugar": "cocina",
+   "accion": "lluvia",
+   "calu": "sorpresa",
+   "voz": "Un croissant te llena cuatro veces menos que la avena.",
+   "titular": "AVENA vs CROISSANT",
+   "objetos": [
+    "croissant",
+    "bowl-with-spoon"
+   ],
+   "inicio": 0.0,
+   "fin": 2.666
+  },
+  {
+   "tipo": "versus",
+   "lugar": "mesa",
+   "accion": {
+    "tipo": "balanza",
+    "pesa": "der"
+   },
+   "calu": "neutral",
+   "voz": "Misma cantidad de calorías, pero una llena mucho más.",
+   "izq": {
+    "objeto": "croissant",
+    "titulo": "Croissant",
+    "valor": "47"
+   },
+   "der": {
+    "objeto": "bowl-with-spoon",
+    "titulo": "Avena",
+    "valor": "209",
+    "gana": true
+   },
+   "fuente": "Holt 1995",
+   "inicio": 2.666,
+   "fin": 6.166
+  },
+  {
+   "tipo": "frase",
+   "lugar": "cuerpo",
+   "accion": "viaje",
+   "calu": "senala",
+   "voz": "En un estudio pequeño, probaron treinta y ocho alimentos.",
+   "titular": "ESTUDIO PEQUEÑO",
+   "objetos": [
+    "magnifying-glass-tilted-left"
+   ],
+   "inicio": 6.166,
+   "fin": 9.094
+  },
+  {
+   "tipo": "frase",
+   "lugar": "cocina",
+   "accion": "come",
+   "calu": "feliz",
+   "voz": "Esta noche, deja la avena en remojo. Mañana, desayuno listo.",
+   "titular": "AVENA LISTA DE NOCHE",
+   "objetos": [
+    "jar",
+    "glass-of-milk"
+   ],
+   "inicio": 9.094,
+   "fin": 12.951
+  },
+  {
+   "tipo": "frase",
+   "lugar": "parque",
+   "accion": "orbita",
+   "calu": "duda",
+   "voz": "Ojo: es un estudio pequeño. Sirve para elegir, no para prometer.",
+   "titular": "ELEGIR, NO PROMETER",
+   "objetos": [
+    "warning"
+   ],
+   "inicio": 12.951,
+   "fin": 17.023
+  },
+  {
+   "tipo": "frase",
+   "lugar": "super",
+   "accion": "carrito",
+   "calu": "senala",
+   "voz": "Pero un desayuno no es la semana. Faltan los otros seis días.",
+   "titular": "¿Y LOS OTROS DÍAS?",
+   "objetos": [
+    "calendar"
+   ],
+   "inicio": 17.023,
+   "fin": 20.666
+  },
+  {
+   "tipo": "frase",
+   "lugar": "noche",
+   "accion": "lluvia",
+   "calu": "feliz",
+   "voz": "Caluru te arma la semana con comida real, recetas y lista de compra.",
+   "titular": "TU SEMANA, ARMADA",
+   "objetos": [
+    "shopping-cart",
+    "mobile-phone"
+   ],
+   "inicio": 20.666,
+   "fin": 24.416
+  },
+  {
+   "tipo": "cta",
+   "lugar": "cocina",
+   "calu": "senala",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru. Siete días gratis.",
+   "modo": "app",
+   "inicio": 24.416,
+   "fin": 29.47
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Un",
+   "inicio": 0.0,
+   "fin": 0.107
+  },
+  {
+   "palabra": "croissant",
+   "inicio": 0.143,
+   "fin": 0.524
+  },
+  {
+   "palabra": "te",
+   "inicio": 0.571,
+   "fin": 0.714
+  },
+  {
+   "palabra": "llena",
+   "inicio": 0.786,
+   "fin": 0.953
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 1.0,
+   "fin": 1.375
+  },
+  {
+   "palabra": "veces",
+   "inicio": 1.429,
+   "fin": 1.714
+  },
+  {
+   "palabra": "menos",
+   "inicio": 1.786,
+   "fin": 2.107
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.143,
+   "fin": 2.262
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.286,
+   "fin": 2.339
+  },
+  {
+   "palabra": "avena.",
+   "inicio": 2.357,
+   "fin": 2.714
+  },
+  {
+   "palabra": "Misma",
+   "inicio": 2.786,
+   "fin": 3.357
+  },
+  {
+   "palabra": "cantidad",
+   "inicio": 3.536,
+   "fin": 3.714
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.75,
+   "fin": 3.786
+  },
+  {
+   "palabra": "calorías,",
+   "inicio": 3.857,
+   "fin": 4.429
+  },
+  {
+   "palabra": "pero",
+   "inicio": 4.5,
+   "fin": 4.643
+  },
+  {
+   "palabra": "una",
+   "inicio": 4.714,
+   "fin": 4.929
+  },
+  {
+   "palabra": "llena",
+   "inicio": 5.0,
+   "fin": 5.214
+  },
+  {
+   "palabra": "mucho",
+   "inicio": 5.357,
+   "fin": 5.643
+  },
+  {
+   "palabra": "más.",
+   "inicio": 5.714,
+   "fin": 6.107
+  },
+  {
+   "palabra": "En",
+   "inicio": 6.286,
+   "fin": 6.357
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.429,
+   "fin": 6.5
+  },
+  {
+   "palabra": "estudio",
+   "inicio": 6.571,
+   "fin": 6.857
+  },
+  {
+   "palabra": "pequeño,",
+   "inicio": 6.929,
+   "fin": 7.286
+  },
+  {
+   "palabra": "probaron",
+   "inicio": 7.357,
+   "fin": 7.643
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 7.714,
+   "fin": 7.929
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.0,
+   "fin": 8.071
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 8.143,
+   "fin": 8.25
+  },
+  {
+   "palabra": "alimentos.",
+   "inicio": 8.286,
+   "fin": 8.857
+  },
+  {
+   "palabra": "Esta",
+   "inicio": 9.214,
+   "fin": 9.429
+  },
+  {
+   "palabra": "noche,",
+   "inicio": 9.5,
+   "fin": 9.857
+  },
+  {
+   "palabra": "deja",
+   "inicio": 9.929,
+   "fin": 10.143
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.179,
+   "fin": 10.214
+  },
+  {
+   "palabra": "avena",
+   "inicio": 10.286,
+   "fin": 10.536
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.571,
+   "fin": 10.643
+  },
+  {
+   "palabra": "remojo.",
+   "inicio": 10.714,
+   "fin": 11.286
+  },
+  {
+   "palabra": "Mañana,",
+   "inicio": 11.357,
+   "fin": 11.857
+  },
+  {
+   "palabra": "desayuno",
+   "inicio": 11.964,
+   "fin": 12.357
+  },
+  {
+   "palabra": "listo.",
+   "inicio": 12.429,
+   "fin": 12.893
+  },
+  {
+   "palabra": "Ojo:",
+   "inicio": 13.071,
+   "fin": 13.571
+  },
+  {
+   "palabra": "es",
+   "inicio": 13.643,
+   "fin": 13.714
+  },
+  {
+   "palabra": "un",
+   "inicio": 13.75,
+   "fin": 13.786
+  },
+  {
+   "palabra": "estudio",
+   "inicio": 13.857,
+   "fin": 14.143
+  },
+  {
+   "palabra": "pequeño.",
+   "inicio": 14.214,
+   "fin": 14.643
+  },
+  {
+   "palabra": "Sirve",
+   "inicio": 14.857,
+   "fin": 15.071
+  },
+  {
+   "palabra": "para",
+   "inicio": 15.143,
+   "fin": 15.286
+  },
+  {
+   "palabra": "elegir,",
+   "inicio": 15.321,
+   "fin": 15.857
+  },
+  {
+   "palabra": "no",
+   "inicio": 15.929,
+   "fin": 16.071
+  },
+  {
+   "palabra": "para",
+   "inicio": 16.143,
+   "fin": 16.286
+  },
+  {
+   "palabra": "prometer.",
+   "inicio": 16.357,
+   "fin": 16.786
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 17.143,
+   "fin": 17.286
+  },
+  {
+   "palabra": "un",
+   "inicio": 17.321,
+   "fin": 17.357
+  },
+  {
+   "palabra": "desayuno",
+   "inicio": 17.429,
+   "fin": 17.929
+  },
+  {
+   "palabra": "no",
+   "inicio": 18.0,
+   "fin": 18.143
+  },
+  {
+   "palabra": "es",
+   "inicio": 18.214,
+   "fin": 18.357
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.393,
+   "fin": 18.429
+  },
+  {
+   "palabra": "semana.",
+   "inicio": 18.5,
+   "fin": 19.0
+  },
+  {
+   "palabra": "Faltan",
+   "inicio": 19.143,
+   "fin": 19.429
+  },
+  {
+   "palabra": "los",
+   "inicio": 19.5,
+   "fin": 19.571
+  },
+  {
+   "palabra": "otros",
+   "inicio": 19.714,
+   "fin": 19.857
+  },
+  {
+   "palabra": "seis",
+   "inicio": 19.929,
+   "fin": 20.071
+  },
+  {
+   "palabra": "días.",
+   "inicio": 20.143,
+   "fin": 20.643
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 20.786,
+   "fin": 21.071
+  },
+  {
+   "palabra": "te",
+   "inicio": 21.143,
+   "fin": 21.214
+  },
+  {
+   "palabra": "arma",
+   "inicio": 21.321,
+   "fin": 21.429
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.464,
+   "fin": 21.5
+  },
+  {
+   "palabra": "semana",
+   "inicio": 21.571,
+   "fin": 21.857
+  },
+  {
+   "palabra": "con",
+   "inicio": 21.929,
+   "fin": 22.0
+  },
+  {
+   "palabra": "comida",
+   "inicio": 22.071,
+   "fin": 22.357
+  },
+  {
+   "palabra": "real,",
+   "inicio": 22.429,
+   "fin": 22.857
+  },
+  {
+   "palabra": "recetas",
+   "inicio": 22.929,
+   "fin": 23.429
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.5,
+   "fin": 23.536
+  },
+  {
+   "palabra": "lista",
+   "inicio": 23.571,
+   "fin": 23.857
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.929,
+   "fin": 24.0
+  },
+  {
+   "palabra": "compra.",
+   "inicio": 24.071,
+   "fin": 24.5
+  },
+  {
+   "palabra": "Si",
+   "inicio": 24.536,
+   "fin": 24.571
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 24.643,
+   "fin": 24.857
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 24.929,
+   "fin": 25.357
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 25.429,
+   "fin": 25.714
+  },
+  {
+   "palabra": "APP",
+   "inicio": 25.786,
+   "fin": 26.0
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.071,
+   "fin": 26.143
+  },
+  {
+   "palabra": "te",
+   "inicio": 26.214,
+   "fin": 26.286
+  },
+  {
+   "palabra": "envío",
+   "inicio": 26.393,
+   "fin": 26.571
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 26.643,
+   "fin": 27.214
+  },
+  {
+   "palabra": "Siete",
+   "inicio": 27.25,
+   "fin": 27.5
+  },
+  {
+   "palabra": "días",
+   "inicio": 27.571,
+   "fin": 27.857
+  },
+  {
+   "palabra": "gratis.",
+   "inicio": 27.929,
+   "fin": 28.571
+  }
+ ]
+}

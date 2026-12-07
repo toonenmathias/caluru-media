@@ -1,0 +1,621 @@
+{
+ "id": "olla-lentejas-familia",
+ "fondo": "crema",
+ "audio": "audio/olla-lentejas-familia.mp3",
+ "duracion": 34.19,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "lugar": "mesa",
+   "accion": "lluvia",
+   "calu": "sorpresa",
+   "voz": "Una taza de lentejas: dieciocho gramos de proteína y dieciséis de fibra.",
+   "titular": "1 TAZA DE LENTEJAS",
+   "objetos": [
+    "beans",
+    "pot-of-food"
+   ],
+   "inicio": 0.0,
+   "fin": 4.344
+  },
+  {
+   "tipo": "dato",
+   "lugar": "cocina",
+   "accion": "come",
+   "calu": "feliz",
+   "voz": "Y solo doscientas treinta calorías, según las tablas de Estados Unidos.",
+   "objetos": [
+    "bowl-with-spoon"
+   ],
+   "chip": {
+    "valor": "230",
+    "unidad": "kcal",
+    "etiqueta": "1 taza cocida, 198 g"
+   },
+   "fuente": "USDA",
+   "inicio": 4.344,
+   "fin": 8.023
+  },
+  {
+   "tipo": "versus",
+   "lugar": "super",
+   "accion": {
+    "tipo": "balanza",
+    "pesa": "izq"
+   },
+   "calu": "neutral",
+   "voz": "Cien gramos de pechuga: treinta y un gramos de proteína. Lentejas: dieciocho, pero con fibra.",
+   "izq": {
+    "objeto": "poultry-leg",
+    "titulo": "100 g de pechuga",
+    "valor": "31 g proteína"
+   },
+   "der": {
+    "objeto": "beans",
+    "titulo": "1 taza de lentejas",
+    "valor": "18 g + fibra"
+   },
+   "fuente": "USDA",
+   "inicio": 8.023,
+   "fin": 13.594
+  },
+  {
+   "tipo": "dato",
+   "lugar": "cuerpo",
+   "accion": "viaje",
+   "calu": "senala",
+   "voz": "Y para fibra, la referencia europea para adultos es veinticinco gramos al día.",
+   "objetos": [
+    "seedling"
+   ],
+   "chip": {
+    "valor": "25",
+    "unidad": "g al día",
+    "etiqueta": "fibra, adultos"
+   },
+   "fuente": "EFSA 2010",
+   "inicio": 13.594,
+   "fin": 17.809
+  },
+  {
+   "tipo": "frase",
+   "lugar": "parque",
+   "accion": {
+    "tipo": "medidor",
+    "nivel": 62,
+    "etiqueta": "fibra"
+   },
+   "calu": "feliz",
+   "voz": "Una taza ya cubre más de la mitad.",
+   "titular": "UNA TAZA: MÁS DE LA MITAD",
+   "objetos": [
+    "leafy-green"
+   ],
+   "inicio": 17.809,
+   "fin": 19.927
+  },
+  {
+   "tipo": "frase",
+   "lugar": "mesa",
+   "accion": "orbita",
+   "calu": "duda",
+   "voz": "Pero en casa no come una sola persona: abuela, niños, tú.",
+   "titular": "¿Y TODA LA FAMILIA?",
+   "objetos": [
+    "girl",
+    "old-woman"
+   ],
+   "inicio": 19.927,
+   "fin": 24.094
+  },
+  {
+   "tipo": "frase",
+   "lugar": "cocina",
+   "accion": "lluvia",
+   "calu": "senala",
+   "voz": "Una sola olla, pero cada quien se sirve distinto. Caluru reparte las cantidades por persona.",
+   "titular": "1 OLLA, CADA QUIEN SU PORCIÓN",
+   "objetos": [
+    "pot-of-food"
+   ],
+   "inicio": 24.094,
+   "fin": 29.13
+  },
+  {
+   "tipo": "cta",
+   "lugar": "noche",
+   "calu": "senala",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru. Siete días gratis.",
+   "modo": "app",
+   "inicio": 29.13,
+   "fin": 34.19
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Una",
+   "inicio": 0.0,
+   "fin": 0.214
+  },
+  {
+   "palabra": "taza",
+   "inicio": 0.286,
+   "fin": 0.5
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.571,
+   "fin": 0.607
+  },
+  {
+   "palabra": "lentejas:",
+   "inicio": 0.643,
+   "fin": 1.5
+  },
+  {
+   "palabra": "dieciocho",
+   "inicio": 1.607,
+   "fin": 1.929
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 2.0,
+   "fin": 2.286
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.321,
+   "fin": 2.357
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 2.429,
+   "fin": 2.929
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.0,
+   "fin": 3.036
+  },
+  {
+   "palabra": "dieciséis",
+   "inicio": 3.071,
+   "fin": 3.571
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.643,
+   "fin": 3.714
+  },
+  {
+   "palabra": "fibra.",
+   "inicio": 3.857,
+   "fin": 4.429
+  },
+  {
+   "palabra": "Y",
+   "inicio": 4.464,
+   "fin": 4.5
+  },
+  {
+   "palabra": "solo",
+   "inicio": 4.571,
+   "fin": 4.714
+  },
+  {
+   "palabra": "doscientas",
+   "inicio": 4.786,
+   "fin": 5.286
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 5.321,
+   "fin": 5.5
+  },
+  {
+   "palabra": "calorías,",
+   "inicio": 5.571,
+   "fin": 6.143
+  },
+  {
+   "palabra": "según",
+   "inicio": 6.214,
+   "fin": 6.357
+  },
+  {
+   "palabra": "las",
+   "inicio": 6.429,
+   "fin": 6.5
+  },
+  {
+   "palabra": "tablas",
+   "inicio": 6.571,
+   "fin": 6.786
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.857,
+   "fin": 6.893
+  },
+  {
+   "palabra": "Estados",
+   "inicio": 6.929,
+   "fin": 7.214
+  },
+  {
+   "palabra": "Unidos.",
+   "inicio": 7.286,
+   "fin": 7.643
+  },
+  {
+   "palabra": "Cien",
+   "inicio": 8.143,
+   "fin": 8.286
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 8.357,
+   "fin": 8.643
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.679,
+   "fin": 8.714
+  },
+  {
+   "palabra": "pechuga:",
+   "inicio": 8.786,
+   "fin": 9.5
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 9.536,
+   "fin": 9.714
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.786,
+   "fin": 9.857
+  },
+  {
+   "palabra": "un",
+   "inicio": 9.904,
+   "fin": 9.953
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 10.0,
+   "fin": 10.25
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.286,
+   "fin": 10.357
+  },
+  {
+   "palabra": "proteína.",
+   "inicio": 10.429,
+   "fin": 11.214
+  },
+  {
+   "palabra": "Lentejas:",
+   "inicio": 11.25,
+   "fin": 12.0
+  },
+  {
+   "palabra": "dieciocho,",
+   "inicio": 12.071,
+   "fin": 12.643
+  },
+  {
+   "palabra": "pero",
+   "inicio": 12.714,
+   "fin": 12.857
+  },
+  {
+   "palabra": "con",
+   "inicio": 12.929,
+   "fin": 13.0
+  },
+  {
+   "palabra": "fibra.",
+   "inicio": 13.071,
+   "fin": 13.536
+  },
+  {
+   "palabra": "Y",
+   "inicio": 13.714,
+   "fin": 13.786
+  },
+  {
+   "palabra": "para",
+   "inicio": 13.857,
+   "fin": 14.0
+  },
+  {
+   "palabra": "fibra,",
+   "inicio": 14.071,
+   "fin": 14.429
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.464,
+   "fin": 14.5
+  },
+  {
+   "palabra": "referencia",
+   "inicio": 14.571,
+   "fin": 14.929
+  },
+  {
+   "palabra": "europea",
+   "inicio": 15.0,
+   "fin": 15.357
+  },
+  {
+   "palabra": "para",
+   "inicio": 15.429,
+   "fin": 15.571
+  },
+  {
+   "palabra": "adultos",
+   "inicio": 15.714,
+   "fin": 16.0
+  },
+  {
+   "palabra": "es",
+   "inicio": 16.071,
+   "fin": 16.214
+  },
+  {
+   "palabra": "veinticinco",
+   "inicio": 16.286,
+   "fin": 16.786
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 16.929,
+   "fin": 17.214
+  },
+  {
+   "palabra": "al",
+   "inicio": 17.286,
+   "fin": 17.357
+  },
+  {
+   "palabra": "día.",
+   "inicio": 17.464,
+   "fin": 17.857
+  },
+  {
+   "palabra": "Una",
+   "inicio": 17.929,
+   "fin": 18.0
+  },
+  {
+   "palabra": "taza",
+   "inicio": 18.071,
+   "fin": 18.286
+  },
+  {
+   "palabra": "ya",
+   "inicio": 18.429,
+   "fin": 18.5
+  },
+  {
+   "palabra": "cubre",
+   "inicio": 18.571,
+   "fin": 18.857
+  },
+  {
+   "palabra": "más",
+   "inicio": 18.929,
+   "fin": 19.071
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.107,
+   "fin": 19.143
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.179,
+   "fin": 19.214
+  },
+  {
+   "palabra": "mitad.",
+   "inicio": 19.286,
+   "fin": 20.0
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 20.047,
+   "fin": 20.143
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.179,
+   "fin": 20.214
+  },
+  {
+   "palabra": "casa",
+   "inicio": 20.286,
+   "fin": 20.5
+  },
+  {
+   "palabra": "no",
+   "inicio": 20.571,
+   "fin": 20.714
+  },
+  {
+   "palabra": "come",
+   "inicio": 20.821,
+   "fin": 20.929
+  },
+  {
+   "palabra": "una",
+   "inicio": 21.0,
+   "fin": 21.143
+  },
+  {
+   "palabra": "sola",
+   "inicio": 21.214,
+   "fin": 21.357
+  },
+  {
+   "palabra": "persona:",
+   "inicio": 21.5,
+   "fin": 22.143
+  },
+  {
+   "palabra": "abuela,",
+   "inicio": 22.214,
+   "fin": 22.857
+  },
+  {
+   "palabra": "niños,",
+   "inicio": 22.964,
+   "fin": 23.571
+  },
+  {
+   "palabra": "tú.",
+   "inicio": 23.607,
+   "fin": 24.143
+  },
+  {
+   "palabra": "Una",
+   "inicio": 24.214,
+   "fin": 24.357
+  },
+  {
+   "palabra": "sola",
+   "inicio": 24.429,
+   "fin": 24.643
+  },
+  {
+   "palabra": "olla,",
+   "inicio": 24.714,
+   "fin": 25.143
+  },
+  {
+   "palabra": "pero",
+   "inicio": 25.179,
+   "fin": 25.357
+  },
+  {
+   "palabra": "cada",
+   "inicio": 25.404,
+   "fin": 25.5
+  },
+  {
+   "palabra": "quien",
+   "inicio": 25.571,
+   "fin": 25.786
+  },
+  {
+   "palabra": "se",
+   "inicio": 25.857,
+   "fin": 25.929
+  },
+  {
+   "palabra": "sirve",
+   "inicio": 26.0,
+   "fin": 26.214
+  },
+  {
+   "palabra": "distinto.",
+   "inicio": 26.321,
+   "fin": 27.0
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 27.071,
+   "fin": 27.286
+  },
+  {
+   "palabra": "reparte",
+   "inicio": 27.357,
+   "fin": 27.643
+  },
+  {
+   "palabra": "las",
+   "inicio": 27.714,
+   "fin": 27.786
+  },
+  {
+   "palabra": "cantidades",
+   "inicio": 27.857,
+   "fin": 28.357
+  },
+  {
+   "palabra": "por",
+   "inicio": 28.429,
+   "fin": 28.5
+  },
+  {
+   "palabra": "persona.",
+   "inicio": 28.714,
+   "fin": 29.214
+  },
+  {
+   "palabra": "Si",
+   "inicio": 29.25,
+   "fin": 29.286
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 29.357,
+   "fin": 29.571
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 29.643,
+   "fin": 30.071
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 30.143,
+   "fin": 30.5
+  },
+  {
+   "palabra": "APP",
+   "inicio": 30.643,
+   "fin": 30.786
+  },
+  {
+   "palabra": "y",
+   "inicio": 30.857,
+   "fin": 30.893
+  },
+  {
+   "palabra": "te",
+   "inicio": 30.929,
+   "fin": 31.0
+  },
+  {
+   "palabra": "envío",
+   "inicio": 31.071,
+   "fin": 31.357
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 31.429,
+   "fin": 32.0
+  },
+  {
+   "palabra": "Siete",
+   "inicio": 32.036,
+   "fin": 32.286
+  },
+  {
+   "palabra": "días",
+   "inicio": 32.357,
+   "fin": 32.571
+  },
+  {
+   "palabra": "gratis.",
+   "inicio": 32.643,
+   "fin": 33.286
+  }
+ ]
+}

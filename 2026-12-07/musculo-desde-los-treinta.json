@@ -1,0 +1,560 @@
+{
+ "id": "musculo-desde-los-treinta",
+ "fondo": "crema",
+ "audio": "audio/musculo-desde-los-treinta.mp3",
+ "duracion": 29.69,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "lugar": "cocina",
+   "accion": "lluvia",
+   "calu": "sorpresa",
+   "voz": "Desde los treinta, el músculo baja un poco cada década.",
+   "titular": "MÚSCULO DESDE LOS 30",
+   "objetos": [
+    "flexed-biceps",
+    "bone"
+   ],
+   "inicio": 0.0,
+   "fin": 3.059
+  },
+  {
+   "tipo": "dato",
+   "lugar": "cuerpo",
+   "accion": "viaje",
+   "calu": "senala",
+   "voz": "Entre un tres y un ocho por ciento, dice una revisión científica.",
+   "objetos": [
+    "microscope"
+   ],
+   "chip": {
+    "valor": "3-8",
+    "unidad": "% por década",
+    "etiqueta": "desde los 30 años"
+   },
+   "fuente": "Volpi 2004",
+   "inicio": 3.059,
+   "fin": 6.38
+  },
+  {
+   "tipo": "frase",
+   "lugar": "cocina",
+   "accion": "come",
+   "calu": "feliz",
+   "voz": "Comer suficiente proteína ayuda. Y también moverse con fuerza.",
+   "titular": "PROTEÍNA + FUERZA",
+   "objetos": [
+    "egg",
+    "person-lifting-weights"
+   ],
+   "inicio": 6.38,
+   "fin": 10.38
+  },
+  {
+   "tipo": "frase",
+   "lugar": "mesa",
+   "accion": "orbita",
+   "calu": "neutral",
+   "voz": "En casa comen la abuela, los papás y los niños. Cada quien, distinto.",
+   "titular": "UNA OLLA, VARIAS PORCIONES",
+   "objetos": [
+    "old-woman",
+    "boy"
+   ],
+   "inicio": 10.38,
+   "fin": 14.844
+  },
+  {
+   "tipo": "frase",
+   "lugar": "super",
+   "accion": "carrito",
+   "calu": "senala",
+   "voz": "Esta semana, pon una proteína en cada comida de la casa.",
+   "titular": "PROTEÍNA EN CADA COMIDA",
+   "objetos": [
+    "egg",
+    "poultry-leg"
+   ],
+   "inicio": 14.844,
+   "fin": 17.784
+  },
+  {
+   "tipo": "frase",
+   "lugar": "noche",
+   "accion": "sube",
+   "calu": "duda",
+   "voz": "Pero eso solo funciona si cada persona recibe su cantidad.",
+   "titular": "¿CADA QUIEN SU PORCIÓN?",
+   "objetos": [
+    "red-question-mark"
+   ],
+   "inicio": 17.784,
+   "fin": 21.094
+  },
+  {
+   "tipo": "frase",
+   "lugar": "cocina",
+   "accion": "lluvia",
+   "calu": "feliz",
+   "voz": "Caluru reparte una misma olla con las cantidades de cada persona.",
+   "titular": "UNA OLLA PARA TODOS",
+   "objetos": [
+    "pot-of-food",
+    "mobile-phone"
+   ],
+   "inicio": 21.094,
+   "fin": 24.559
+  },
+  {
+   "tipo": "cta",
+   "lugar": "mesa",
+   "calu": "senala",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru. Siete días gratis.",
+   "modo": "app",
+   "inicio": 24.559,
+   "fin": 29.69
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Desde",
+   "inicio": 0.0,
+   "fin": 0.214
+  },
+  {
+   "palabra": "los",
+   "inicio": 0.286,
+   "fin": 0.357
+  },
+  {
+   "palabra": "treinta,",
+   "inicio": 0.429,
+   "fin": 0.929
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.964,
+   "fin": 1.0
+  },
+  {
+   "palabra": "músculo",
+   "inicio": 1.071,
+   "fin": 1.429
+  },
+  {
+   "palabra": "baja",
+   "inicio": 1.5,
+   "fin": 1.643
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.714,
+   "fin": 1.857
+  },
+  {
+   "palabra": "poco",
+   "inicio": 1.893,
+   "fin": 2.071
+  },
+  {
+   "palabra": "cada",
+   "inicio": 2.143,
+   "fin": 2.357
+  },
+  {
+   "palabra": "década.",
+   "inicio": 2.429,
+   "fin": 3.071
+  },
+  {
+   "palabra": "Entre",
+   "inicio": 3.179,
+   "fin": 3.286
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.357,
+   "fin": 3.429
+  },
+  {
+   "palabra": "tres",
+   "inicio": 3.5,
+   "fin": 3.714
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.786,
+   "fin": 3.821
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.857,
+   "fin": 4.0
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 4.071,
+   "fin": 4.214
+  },
+  {
+   "palabra": "por",
+   "inicio": 4.286,
+   "fin": 4.429
+  },
+  {
+   "palabra": "ciento,",
+   "inicio": 4.524,
+   "fin": 4.929
+  },
+  {
+   "palabra": "dice",
+   "inicio": 5.0,
+   "fin": 5.214
+  },
+  {
+   "palabra": "una",
+   "inicio": 5.286,
+   "fin": 5.357
+  },
+  {
+   "palabra": "revisión",
+   "inicio": 5.393,
+   "fin": 5.714
+  },
+  {
+   "palabra": "científica.",
+   "inicio": 5.821,
+   "fin": 6.357
+  },
+  {
+   "palabra": "Comer",
+   "inicio": 6.5,
+   "fin": 6.714
+  },
+  {
+   "palabra": "suficiente",
+   "inicio": 6.786,
+   "fin": 7.214
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 7.286,
+   "fin": 7.857
+  },
+  {
+   "palabra": "ayuda.",
+   "inicio": 7.964,
+   "fin": 8.571
+  },
+  {
+   "palabra": "Y",
+   "inicio": 8.607,
+   "fin": 8.643
+  },
+  {
+   "palabra": "también",
+   "inicio": 8.714,
+   "fin": 9.071
+  },
+  {
+   "palabra": "moverse",
+   "inicio": 9.143,
+   "fin": 9.571
+  },
+  {
+   "palabra": "con",
+   "inicio": 9.643,
+   "fin": 9.714
+  },
+  {
+   "palabra": "fuerza.",
+   "inicio": 9.786,
+   "fin": 10.143
+  },
+  {
+   "palabra": "En",
+   "inicio": 10.5,
+   "fin": 10.571
+  },
+  {
+   "palabra": "casa",
+   "inicio": 10.643,
+   "fin": 10.929
+  },
+  {
+   "palabra": "comen",
+   "inicio": 11.0,
+   "fin": 11.143
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.214,
+   "fin": 11.286
+  },
+  {
+   "palabra": "abuela,",
+   "inicio": 11.357,
+   "fin": 11.857
+  },
+  {
+   "palabra": "los",
+   "inicio": 11.929,
+   "fin": 12.0
+  },
+  {
+   "palabra": "papás",
+   "inicio": 12.071,
+   "fin": 12.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.536,
+   "fin": 12.571
+  },
+  {
+   "palabra": "los",
+   "inicio": 12.643,
+   "fin": 12.714
+  },
+  {
+   "palabra": "niños.",
+   "inicio": 12.786,
+   "fin": 13.357
+  },
+  {
+   "palabra": "Cada",
+   "inicio": 13.393,
+   "fin": 13.571
+  },
+  {
+   "palabra": "quien,",
+   "inicio": 13.643,
+   "fin": 14.0
+  },
+  {
+   "palabra": "distinto.",
+   "inicio": 14.107,
+   "fin": 14.857
+  },
+  {
+   "palabra": "Esta",
+   "inicio": 14.964,
+   "fin": 15.071
+  },
+  {
+   "palabra": "semana,",
+   "inicio": 15.143,
+   "fin": 15.571
+  },
+  {
+   "palabra": "pon",
+   "inicio": 15.643,
+   "fin": 15.714
+  },
+  {
+   "palabra": "una",
+   "inicio": 15.786,
+   "fin": 15.857
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 15.929,
+   "fin": 16.286
+  },
+  {
+   "palabra": "en",
+   "inicio": 16.393,
+   "fin": 16.5
+  },
+  {
+   "palabra": "cada",
+   "inicio": 16.571,
+   "fin": 16.714
+  },
+  {
+   "palabra": "comida",
+   "inicio": 16.786,
+   "fin": 17.071
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.143,
+   "fin": 17.214
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.25,
+   "fin": 17.286
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 17.357,
+   "fin": 17.857
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 17.904,
+   "fin": 18.0
+  },
+  {
+   "palabra": "eso",
+   "inicio": 18.107,
+   "fin": 18.214
+  },
+  {
+   "palabra": "solo",
+   "inicio": 18.357,
+   "fin": 18.5
+  },
+  {
+   "palabra": "funciona",
+   "inicio": 18.571,
+   "fin": 19.0
+  },
+  {
+   "palabra": "si",
+   "inicio": 19.071,
+   "fin": 19.214
+  },
+  {
+   "palabra": "cada",
+   "inicio": 19.286,
+   "fin": 19.429
+  },
+  {
+   "palabra": "persona",
+   "inicio": 19.5,
+   "fin": 19.857
+  },
+  {
+   "palabra": "recibe",
+   "inicio": 19.929,
+   "fin": 20.286
+  },
+  {
+   "palabra": "su",
+   "inicio": 20.321,
+   "fin": 20.357
+  },
+  {
+   "palabra": "cantidad.",
+   "inicio": 20.429,
+   "fin": 21.143
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 21.214,
+   "fin": 21.5
+  },
+  {
+   "palabra": "reparte",
+   "inicio": 21.571,
+   "fin": 21.857
+  },
+  {
+   "palabra": "una",
+   "inicio": 21.929,
+   "fin": 22.071
+  },
+  {
+   "palabra": "misma",
+   "inicio": 22.143,
+   "fin": 22.429
+  },
+  {
+   "palabra": "olla",
+   "inicio": 22.5,
+   "fin": 22.714
+  },
+  {
+   "palabra": "con",
+   "inicio": 22.75,
+   "fin": 22.786
+  },
+  {
+   "palabra": "las",
+   "inicio": 22.857,
+   "fin": 22.929
+  },
+  {
+   "palabra": "cantidades",
+   "inicio": 23.0,
+   "fin": 23.5
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.571,
+   "fin": 23.643
+  },
+  {
+   "palabra": "cada",
+   "inicio": 23.714,
+   "fin": 23.857
+  },
+  {
+   "palabra": "persona.",
+   "inicio": 23.929,
+   "fin": 24.643
+  },
+  {
+   "palabra": "Si",
+   "inicio": 24.679,
+   "fin": 24.714
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 24.786,
+   "fin": 25.0
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 25.071,
+   "fin": 25.5
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 25.571,
+   "fin": 25.929
+  },
+  {
+   "palabra": "APP",
+   "inicio": 26.0,
+   "fin": 26.214
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.357,
+   "fin": 26.393
+  },
+  {
+   "palabra": "te",
+   "inicio": 26.429,
+   "fin": 26.5
+  },
+  {
+   "palabra": "envío",
+   "inicio": 26.607,
+   "fin": 26.857
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 26.964,
+   "fin": 27.5
+  },
+  {
+   "palabra": "Siete",
+   "inicio": 27.536,
+   "fin": 27.786
+  },
+  {
+   "palabra": "días",
+   "inicio": 27.857,
+   "fin": 28.143
+  },
+  {
+   "palabra": "gratis.",
+   "inicio": 28.214,
+   "fin": 28.786
+  }
+ ]
+}
