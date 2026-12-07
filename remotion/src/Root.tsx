@@ -2,6 +2,7 @@ import React from 'react';
 import {AbsoluteFill, Audio, Composition, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Calu} from './Calu';
 import {Escenario} from './Escenas';
+import {Acciones, accionDe, objetosDe, planoDeAccion} from './Acciones';
 import {LUGARES, Lugar, R} from './Lugar';
 import {C, FPS, fontFamily, H, TEMAS, W} from './tema';
 import type {Escena, Guion, Palabra} from './tipos';
@@ -53,8 +54,7 @@ const lugarDe = (g: Guion, i: number): string => {
   const e = g.escenas[i];
   return e.lugar && TEMAS[e.lugar] ? e.lugar : LUGARES[(hash(g.id) + i) % LUGARES.length];
 };
-const planoDe = (e: Escena): Plano => (e.plano && PLANOS[e.plano] ? e.plano : PLANO_TIPO[e.tipo] ?? 'centro');
-const objetosDe = (e: Escena): string[] => [...new Set([...(e.objetos ?? []), e.izq?.objeto, e.der?.objeto, ...(e.items ?? []).map((x) => x.objeto)].filter(Boolean) as string[])];
+const planoDe = (e: Escena): Plano => (planoDeAccion(accionDe(e), e.plano) as Plano | null) ?? (e.plano && PLANOS[e.plano] ? e.plano : PLANO_TIPO[e.tipo] ?? 'centro');
 // Objetos que ya salieron: se van quedando sobre la encimera junto a Calu (los más recientes)
 const visibles = (g: Guion, idx: number): string[] => {
   const pila: string[] = [];
@@ -133,20 +133,23 @@ export const Reel: React.FC<Guion> = (g) => {
   const a = PLANOS[idx > 0 ? planoDe(g.escenas[idx - 1]) : planoDe(esc)], b = PLANOS[planoDe(esc)];
   const k = spring({frame: local - 1, fps, config: {damping: 14, stiffness: 120}});
   const cw = interpolate(k, [0, 1], [a.w, b.w]);
+  const caja = {l: interpolate(k, [0, 1], [a.l, b.l]), t: interpolate(k, [0, 1], [a.t, b.t]), w: cw};
   const salto = local < 12 && idx > 0 ? -Math.sin((local / 12) * Math.PI) * 44 : 0;
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
       <Lugar lugar={lugar} pan={pan * 2.2} />
       <div style={{position: 'absolute', inset: 0, transformOrigin: '50% 42%', transform: `scale(${zoom}) translateX(${pan}px)`}}>
+        <Acciones escena={esc} local={local} durF={durF} calu={caja} capa="detras" />
         {g.escenas.map((e, i) => (
           <Sequence key={i} from={Math.round(e.inicio * fps)} durationInFrames={Math.max(1, Math.round((e.fin - e.inicio) * fps))} layout="none">
             <Escenario escena={e} fondo={lugarDe(g, i)} />
           </Sequence>
         ))}
         <Encimera g={g} idx={idx} local={local} />
-        <div style={{position: 'absolute', left: interpolate(k, [0, 1], [a.l, b.l]), top: interpolate(k, [0, 1], [a.t, b.t]) + salto, width: cw, height: (cw * 1100) / 620}}>
+        <div style={{position: 'absolute', left: caja.l, top: caja.t + salto, width: cw, height: (cw * 1100) / 620}}>
           <Calu expresion={esc.calu ?? 'neutral'} hablando={hablando} cambio={ini} />
         </div>
+        <Acciones escena={esc} local={local} durF={durF} calu={caja} capa="delante" />
         {esc.tipo === 'cta' ? <Confeti local={local} /> : null}
       </div>
       <Barrido g={g} />

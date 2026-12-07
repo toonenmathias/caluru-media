@@ -1,6 +1,7 @@
 export type Palabra = {palabra: string; inicio: number; fin: number};
 export type Expresion = 'neutral' | 'sorpresa' | 'feliz' | 'duda' | 'senala';
 export type Lado = {objeto?: string; titulo: string; valor?: string; nota?: string; gana?: boolean};
+export type Accion = {tipo: string; objeto?: string; n?: number; nivel?: number; etiqueta?: string; pesa?: 'izq' | 'der'};
 export type Escena = {
   tipo: 'hook' | 'dato' | 'versus' | 'lista' | 'frase' | 'puente' | 'cta';
   voz: string;
@@ -20,6 +21,7 @@ export type Escena = {
   nota?: string;
   lugar?: 'cocina' | 'super' | 'mesa' | 'parque' | 'cuerpo' | 'noche'; // escenario de fondo
   plano?: 'centro' | 'izq' | 'mini' | 'fuera'; // dónde está Calu
+  accion?: string | Accion; // qué está pasando en pantalla mientras habla
 };
 export type Guion = {
   id: string;

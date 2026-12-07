@@ -45,6 +45,15 @@ export const Calu: React.FC<{expresion: Expresion; hablando: boolean; cambio: nu
         <text x="310" y="612" textAnchor="middle" fontFamily={fontFamily} fontWeight={800} fontSize="84" fill={C.crema} letterSpacing="1">
           Caluru
         </text>
+        {/* manos que gesticulan (siempre en movimiento; más al hablar) */}
+        <g transform={`rotate(${-10 + Math.sin(frame / 6) * (hablando ? 18 : 7)} 96 850)`}>
+          <rect x="62" y="650" width="68" height="200" rx="34" fill={C.bosqueOsc} />
+          <circle cx="96" cy="648" r="46" fill={C.piel} />
+        </g>
+        <g transform={`rotate(${10 + Math.cos(frame / 7) * (hablando ? 18 : 7)} 524 850)`} opacity={1 - senala}>
+          <rect x="490" y="650" width="68" height="200" rx="34" fill={C.bosqueOsc} />
+          <circle cx="524" cy="648" r="46" fill={C.piel} />
+        </g>
         {/* cabeza */}
         <g transform={`rotate(${tilt} 310 430)`}>
           <ellipse cx="152" cy="282" rx="26" ry="36" fill={C.pielSombra} />
