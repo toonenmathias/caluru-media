@@ -3,8 +3,7 @@ import {AbsoluteFill, Audio, staticFile, useCurrentFrame, useVideoConfig} from '
 import {fontFamily} from '../tema';
 import type {Palabra} from '../tipos';
 import {Defs, K} from './base';
-import {E, EscBeber, EscEstomago, EscIntestino, EscSangre} from './EscenasA';
-import {EscCTA, EscNoLlena, EscOMS, EscPancreas, EscReserva} from './EscenasB';
+import {REELS} from './reels';
 
 export type Viaje = {id: string; audio: string; duracion: number; palabras: Palabra[]; escenas: {inicio: number; fin: number; voz: string}[]};
 
@@ -44,22 +43,19 @@ const Subs: React.FC<{palabras: Palabra[]}> = ({palabras}) => {
   );
 };
 
-// Cada tramo: de qué escena a qué escena del guion dura, y qué componente lo dibuja
-const TRAMOS: {de: number; a: number; C: React.FC<E>}[] = [
-  {de: 0, a: 1, C: EscBeber}, {de: 2, a: 3, C: EscEstomago}, {de: 4, a: 4, C: EscIntestino}, {de: 5, a: 5, C: EscSangre},
-  {de: 6, a: 6, C: EscPancreas}, {de: 7, a: 7, C: EscReserva}, {de: 8, a: 8, C: EscNoLlena}, {de: 9, a: 9, C: EscOMS}, {de: 10, a: 10, C: EscCTA},
-];
 const limpia = (s: string) => s.toLowerCase().replace(/[^a-záéíóúñü]/g, '');
 
-export const ViajeLata: React.FC<Viaje> = (v) => {
+export const Cine: React.FC<Viaje> = (v) => {
+  const TRAMOS = REELS[v.id];
+  if (!TRAMOS) throw new Error(`No hay escenas para el reel «${v.id}» en src/cine/reels/`);
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const T = frame / fps;
   let i = TRAMOS.findIndex((x) => T >= v.escenas[x.de].inicio && T < v.escenas[x.a].fin);
   if (i < 0) i = TRAMOS.length - 1;
   const tr = TRAMOS[i], ini = v.escenas[tr.de].inicio, fin = v.escenas[tr.a].fin;
-  const c = (palabra: string) => {
-    const w = v.palabras.find((p) => p.inicio >= ini - 0.01 && p.inicio < fin && limpia(p.palabra).startsWith(limpia(palabra)));
+  const c = (palabra: string, n = 0) => {
+    const w = v.palabras.filter((p) => p.inicio >= ini - 0.01 && p.inicio < fin && limpia(p.palabra).startsWith(limpia(palabra)))[n];
     return (w ? w.inicio : fin) - ini;
   };
   const t = T - ini;

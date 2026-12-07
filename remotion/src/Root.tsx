@@ -8,8 +8,8 @@ import {LUGARES, Lugar, R} from './Lugar';
 import {C, FPS, fontFamily, H, TEMAS, W} from './tema';
 import type {Escena, Guion, Palabra} from './tipos';
 import ejemplo from './ejemplo.json';
-import {ViajeLata} from './cine/Viaje';
-import lata from './cine/lata.json';
+import {Cine} from './cine/Cine';
+import lata from './cine/datos/viaje-lata-refresco.json';
 
 // Subtítulos: grupos de 1-3 palabras; la palabra activa va en pastilla ámbar.
 const Subtitulos: React.FC<{palabras: Palabra[]; fondo: string}> = ({palabras, fondo}) => {
@@ -189,13 +189,14 @@ export const Root: React.FC = () => (
       calculateMetadata={({props}) => ({durationInFrames: Math.max(30, Math.ceil(((props as unknown as Guion).duracion ?? 10) * FPS))})}
     />
     <Composition
-      id="ViajeLata"
-      component={ViajeLata as unknown as React.FC<Record<string, unknown>>}
+      id="Cine"
+      component={Cine as unknown as React.FC<Record<string, unknown>>}
       width={W}
       height={H}
       fps={FPS}
-      durationInFrames={Math.ceil((lata as {duracion: number}).duracion * FPS)}
+      durationInFrames={300}
       defaultProps={lata as unknown as Record<string, unknown>}
+      calculateMetadata={({props}) => ({durationInFrames: Math.max(30, Math.ceil(((props as unknown as {duracion: number}).duracion ?? 10) * FPS))})}
     />
   </>
 );

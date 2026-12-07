@@ -2,8 +2,8 @@ import React from 'react';
 import {Burbujas, Cam, Chip, Estudio, Fuente, Globulo, Interior, K, Lata, P, Terron, Txt, Vineta, back, clamp, ease, easeIn, easeOut, golpe, lerp, lerpP, prog, rnd} from './base';
 import {CaluCuerpo, HOMBRO_D, Tubo, brazo} from './CaluCuerpo';
 
-// t: segundos desde que empieza la escena · d: duración · c(palabra): segundo (local) en que se dice esa palabra · f: fotograma global
-export type E = {t: number; d: number; c: (palabra: string) => number; f: number};
+export type {E} from './base';
+import type {E} from './base';
 
 // 1-2 · Calu se toma la lata; rayos X; el trago baja al estómago y la cámara se mete dentro
 export const EscBeber: React.FC<E> = ({t, d, c, f}) => {
@@ -22,7 +22,7 @@ export const EscBeber: React.FC<E> = ({t, d, c, f}) => {
   return (
     <>
       <Cam z={z} fx={fx} fy={fy}>
-        <Estudio t={t} />
+        <Estudio t={t} luces={zf < 0.02} />
         <rect x={-600} y={-600} width={2280} height={3120} fill="#000" opacity={0.45 * r} />
         <g transform="translate(540 1590) scale(1.12)">
           <CaluCuerpo frame={f} manoD={mano} codoD={codo} manoI={{x: -158 + k * 20, y: -415 - k * 30}} cabeza={-7 * k - trago * 3} boca={k > 0.6 ? 'beber' : r > 0.5 ? 'o' : 'sonrisa'} ojos={k > 0.6 ? 'cerrados' : 'abiertos'} cejas={r > 0.5 ? 0.8 : 0.2} mira={{x: 0.2, y: r > 0.5 ? 0.9 : 0}} rayos={r} salto={trago * 6} enManoD={<Lata x={0} y={-6} r={rotLata} s={0.78} />} />

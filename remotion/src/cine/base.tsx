@@ -9,6 +9,10 @@ export const K = {
   rosa: '#FF8FA8', rosaOsc: '#B8385C', pared: '#3B0A1F', sangre: '#D4233F', sangreOsc: '#7C0F24',
 };
 export type P = {x: number; y: number};
+// Lo que recibe cada escena. t: segundos desde que empieza · d: duración · c(palabra, n): segundo (local) en que se dice esa palabra (n = 0 la primera vez, 1 la segunda…) · f: fotograma global
+export type E = {t: number; d: number; c: (palabra: string, n?: number) => number; f: number};
+// Un tramo: de qué frase a qué frase del guion (índices desde 0, ambos incluidos) dura la escena C
+export type Tramo = {de: number; a: number; C: React.FC<E>};
 export const clamp = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 export const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
 export const lerpP = (a: P, b: P, t: number): P => ({x: lerp(a.x, b.x, t), y: lerp(a.y, b.y, t)});
@@ -48,7 +52,7 @@ export const Cam: React.FC<{z: number; fx: number; fy: number; rot?: number; chi
 export const Vineta: React.FC = () => <rect x={-200} y={-200} width={1480} height={2320} fill="url(#gVin)" />;
 
 // Estudio de Calu: verde bosque profundo, anillos que suben, luces flotando y suelo con perspectiva
-export const Estudio: React.FC<{t: number}> = ({t}) => (
+export const Estudio: React.FC<{t: number; luces?: boolean}> = ({t, luces = true}) => (
   <g>
     <rect x={-600} y={-600} width={2280} height={3120} fill="url(#gEstudio)" />
     {Array.from({length: 84}, (_, i) => {
@@ -56,7 +60,7 @@ export const Estudio: React.FC<{t: number}> = ({t}) => (
       const x = 90 + col * 180 + (fila % 2 ? 90 : 0), y = 1740 - fila * 150 + ((t * 26) % 150);
       return <circle key={i} cx={x} cy={y} r={40} fill="none" stroke={K.menta} strokeOpacity={0.055} strokeWidth={4} />;
     })}
-    {Array.from({length: 6}, (_, i) => (
+    {luces && Array.from({length: 6}, (_, i) => (
       <circle key={i} cx={160 + i * 170 + Math.sin(t * 0.5 + i * 2) * 60} cy={420 + rnd(i, 3) * 900 + Math.cos(t * 0.4 + i) * 50} r={110 + rnd(i) * 90} fill={i % 2 ? K.menta : K.ambar} opacity={0.07} filter="url(#suave)" />
     ))}
     <rect x={-600} y={1560} width={2280} height={1000} fill="url(#gSuelo)" />
