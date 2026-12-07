@@ -1,0 +1,420 @@
+{
+ "id": "cucharada-vs-huevo",
+ "fondo": "crema",
+ "audio": "",
+ "duracion": 23.19,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "calu": "sorpresa",
+   "voz": "Esta cucharada tiene más calorías que un huevo.",
+   "titular": "Más calorías que un huevo",
+   "objetos": [
+    "spoon",
+    "egg"
+   ],
+   "inicio": 0.0,
+   "fin": 2.809
+  },
+  {
+   "tipo": "dato",
+   "calu": "senala",
+   "voz": "Una cucharada de aceite de oliva son unas ciento veinte calorías.",
+   "objetos": [
+    "botella-aceite"
+   ],
+   "chip": {
+    "valor": "120",
+    "unidad": "kcal",
+    "etiqueta": "1 cucharada de aceite"
+   },
+   "fuente": "USDA",
+   "inicio": 2.809,
+   "fin": 6.166
+  },
+  {
+   "tipo": "versus",
+   "calu": "neutral",
+   "voz": "Un huevo, unas setenta.",
+   "izq": {
+    "objeto": "spoon",
+    "titulo": "1 cucharada de aceite",
+    "valor": "120 kcal"
+   },
+   "der": {
+    "objeto": "egg",
+    "titulo": "1 huevo",
+    "valor": "70 kcal"
+   },
+   "fuente": "USDA",
+   "inicio": 6.166,
+   "fin": 7.951
+  },
+  {
+   "tipo": "frase",
+   "calu": "feliz",
+   "voz": "El aceite no es malo. El problema es echarlo a ojo.",
+   "titular": "El problema es echarlo a ojo",
+   "objetos": [
+    "pouring-liquid"
+   ],
+   "inicio": 7.951,
+   "fin": 11.416
+  },
+  {
+   "tipo": "lista",
+   "calu": "duda",
+   "voz": "A ojo, un chorro pueden ser tres cucharadas. Medido, es una. Y eso cambia cada día, en cada plato.",
+   "titular": "El mismo plato",
+   "items": [
+    {
+     "texto": "Chorro a ojo",
+     "objeto": "pouring-liquid",
+     "valor": "360 kcal"
+    },
+    {
+     "texto": "Una cucharada medida",
+     "objeto": "spoon",
+     "valor": "120 kcal"
+    }
+   ],
+   "inicio": 11.416,
+   "fin": 18.023
+  },
+  {
+   "tipo": "cta",
+   "calu": "senala",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru. Siete días gratis.",
+   "modo": "app",
+   "inicio": 18.023,
+   "fin": 23.19
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Esta",
+   "inicio": 0.0,
+   "fin": 0.214
+  },
+  {
+   "palabra": "cucharada",
+   "inicio": 0.286,
+   "fin": 0.714
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 0.786,
+   "fin": 1.0
+  },
+  {
+   "palabra": "más",
+   "inicio": 1.143,
+   "fin": 1.286
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 1.357,
+   "fin": 1.786
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.857,
+   "fin": 1.929
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.0,
+   "fin": 2.071
+  },
+  {
+   "palabra": "huevo.",
+   "inicio": 2.143,
+   "fin": 2.714
+  },
+  {
+   "palabra": "Una",
+   "inicio": 2.929,
+   "fin": 3.0
+  },
+  {
+   "palabra": "cucharada",
+   "inicio": 3.071,
+   "fin": 3.429
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.5,
+   "fin": 3.571
+  },
+  {
+   "palabra": "aceite",
+   "inicio": 3.643,
+   "fin": 3.857
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.929,
+   "fin": 3.964
+  },
+  {
+   "palabra": "oliva",
+   "inicio": 4.0,
+   "fin": 4.286
+  },
+  {
+   "palabra": "son",
+   "inicio": 4.357,
+   "fin": 4.5
+  },
+  {
+   "palabra": "unas",
+   "inicio": 4.607,
+   "fin": 4.714
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 4.786,
+   "fin": 5.071
+  },
+  {
+   "palabra": "veinte",
+   "inicio": 5.143,
+   "fin": 5.357
+  },
+  {
+   "palabra": "calorías.",
+   "inicio": 5.5,
+   "fin": 6.0
+  },
+  {
+   "palabra": "Un",
+   "inicio": 6.286,
+   "fin": 6.429
+  },
+  {
+   "palabra": "huevo,",
+   "inicio": 6.464,
+   "fin": 6.929
+  },
+  {
+   "palabra": "unas",
+   "inicio": 7.0,
+   "fin": 7.143
+  },
+  {
+   "palabra": "setenta.",
+   "inicio": 7.214,
+   "fin": 7.643
+  },
+  {
+   "palabra": "El",
+   "inicio": 8.071,
+   "fin": 8.143
+  },
+  {
+   "palabra": "aceite",
+   "inicio": 8.214,
+   "fin": 8.571
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.643,
+   "fin": 8.786
+  },
+  {
+   "palabra": "es",
+   "inicio": 8.857,
+   "fin": 8.929
+  },
+  {
+   "palabra": "malo.",
+   "inicio": 9.0,
+   "fin": 9.286
+  },
+  {
+   "palabra": "El",
+   "inicio": 9.5,
+   "fin": 9.571
+  },
+  {
+   "palabra": "problema",
+   "inicio": 9.643,
+   "fin": 10.071
+  },
+  {
+   "palabra": "es",
+   "inicio": 10.214,
+   "fin": 10.286
+  },
+  {
+   "palabra": "echarlo",
+   "inicio": 10.357,
+   "fin": 10.714
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.786,
+   "fin": 10.857
+  },
+  {
+   "palabra": "ojo.",
+   "inicio": 10.929,
+   "fin": 11.5
+  },
+  {
+   "palabra": "A",
+   "inicio": 11.536,
+   "fin": 11.571
+  },
+  {
+   "palabra": "ojo,",
+   "inicio": 11.643,
+   "fin": 12.0
+  },
+  {
+   "palabra": "un",
+   "inicio": 12.071,
+   "fin": 12.143
+  },
+  {
+   "palabra": "chorro",
+   "inicio": 12.214,
+   "fin": 12.5
+  },
+  {
+   "palabra": "pueden",
+   "inicio": 12.547,
+   "fin": 12.714
+  },
+  {
+   "palabra": "ser",
+   "inicio": 12.786,
+   "fin": 12.857
+  },
+  {
+   "palabra": "tres",
+   "inicio": 13.0,
+   "fin": 13.143
+  },
+  {
+   "palabra": "cucharadas.",
+   "inicio": 13.214,
+   "fin": 13.786
+  },
+  {
+   "palabra": "Medido,",
+   "inicio": 14.143,
+   "fin": 14.643
+  },
+  {
+   "palabra": "es",
+   "inicio": 14.714,
+   "fin": 14.857
+  },
+  {
+   "palabra": "una.",
+   "inicio": 14.929,
+   "fin": 15.286
+  },
+  {
+   "palabra": "Y",
+   "inicio": 15.429,
+   "fin": 15.5
+  },
+  {
+   "palabra": "eso",
+   "inicio": 15.571,
+   "fin": 15.714
+  },
+  {
+   "palabra": "cambia",
+   "inicio": 15.786,
+   "fin": 16.071
+  },
+  {
+   "palabra": "cada",
+   "inicio": 16.143,
+   "fin": 16.357
+  },
+  {
+   "palabra": "día,",
+   "inicio": 16.429,
+   "fin": 16.857
+  },
+  {
+   "palabra": "en",
+   "inicio": 16.929,
+   "fin": 17.0
+  },
+  {
+   "palabra": "cada",
+   "inicio": 17.143,
+   "fin": 17.357
+  },
+  {
+   "palabra": "plato.",
+   "inicio": 17.429,
+   "fin": 17.786
+  },
+  {
+   "palabra": "Si",
+   "inicio": 18.143,
+   "fin": 18.214
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 18.286,
+   "fin": 18.5
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 18.571,
+   "fin": 18.929
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 19.0,
+   "fin": 19.357
+  },
+  {
+   "palabra": "APP",
+   "inicio": 19.429,
+   "fin": 19.714
+  },
+  {
+   "palabra": "y",
+   "inicio": 19.786,
+   "fin": 19.857
+  },
+  {
+   "palabra": "te",
+   "inicio": 19.929,
+   "fin": 20.0
+  },
+  {
+   "palabra": "envío",
+   "inicio": 20.071,
+   "fin": 20.286
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 20.357,
+   "fin": 20.929
+  },
+  {
+   "palabra": "Siete",
+   "inicio": 21.0,
+   "fin": 21.214
+  },
+  {
+   "palabra": "días",
+   "inicio": 21.286,
+   "fin": 21.571
+  },
+  {
+   "palabra": "gratis.",
+   "inicio": 21.643,
+   "fin": 22.286
+  }
+ ]
+}
