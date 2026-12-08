@@ -1,0 +1,786 @@
+{
+ "id": "jugo-naranja-malla",
+ "fondo": "crema",
+ "audio": "audio/jugo-naranja-malla.mp3",
+ "duracion": 42.19,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Para llenar tu vaso de jugo exprimes casi tres naranjas.",
+   "muestra": "Fotograma 0: media naranja aplastada girando sobre el cono del exprimidor, el corte con sus gajos a la vista, el chorro ya cayendo al vaso. La cámara se abre mientras el vaso se llena; al decir «tres naranjas» caen tres naranjas enteras, una a una con contador 1, 2, 3, junto al vaso, con un «=» entre ellas y el vaso.",
+   "inicio": 0.0,
+   "fin": 3.166
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Y lo mejor de las tres se queda en el colador.",
+   "muestra": "La cámara baja al colador del exprimidor: un montón de pulpa e hilos blancos. Al decir «lo mejor» la pulpa se ilumina; al decir «colador» entramos con zoom dentro de esa pulpa (aparece la malla de fibra vista de cerca, con hilos entrelazados).",
+   "inicio": 3.166,
+   "fin": 5.594
+  },
+  {
+   "tipo": "paso",
+   "voz": "Cada gajo está lleno de bolsitas de jugo.",
+   "muestra": "Corte de un gajo gigante en vertical, piel fina por fuera; dentro, decenas de bolsitas en forma de lágrima, brillantes, temblando como gelatina. Al decir «bolsitas» una se ilumina y crece con un chip «BOLSITAS DE JUGO».",
+   "inicio": 5.594,
+   "fin": 8.023
+  },
+  {
+   "tipo": "paso",
+   "voz": "Y cada bolsita va envuelta en fibra, como una malla.",
+   "muestra": "Plano microscopio de una sola bolsita: dentro flotan granitos de azúcar dorados; al decir «fibra» se dibuja alrededor una red de hilos blancos que la abraza y se tensa; chip «FIBRA».",
+   "inicio": 8.023,
+   "fin": 10.951
+  },
+  {
+   "tipo": "paso",
+   "voz": "Al exprimirla, la malla se rompe y el azúcar sale suelto.",
+   "muestra": "El cono del exprimidor baja como una prensa sobre las bolsitas: al decir «rompe» los hilos de la malla se parten (chasquido) y al decir «suelto» los granitos de azúcar salen disparados hacia abajo, libres, hacia el vaso.",
+   "inicio": 10.951,
+   "fin": 14.38
+  },
+  {
+   "tipo": "dato",
+   "voz": "Un vaso: más de cinco cucharaditas de azúcar, y casi sin fibra.",
+   "muestra": "Vaso de jugo en el centro; a su lado cinco cucharitas que se llenan de azúcar una a una con contador 1…5 y «21 g»; abajo una barra «FIBRA» que casi no se llena; fuente USDA.",
+   "inicio": 14.38,
+   "fin": 18.666
+  },
+  {
+   "tipo": "paso",
+   "voz": "Si te la comes entera, la malla suelta el azúcar más despacio.",
+   "muestra": "Dos relojes de arena de cristal, uno junto al otro: el de la izquierda tiene gajos y una malla blanca en el cuello, el azúcar cae grano a grano («ENTERA»); el de la derecha, sin malla, deja caer el azúcar de golpe («JUGO»).",
+   "inicio": 18.666,
+   "fin": 22.023
+  },
+  {
+   "tipo": "giro",
+   "voz": "No es la naranja, es lo que le quita el exprimidor.",
+   "muestra": "Una naranja sonriente se coloca bajo el exprimidor; el exprimidor gira y la malla de fibra sale volando hacia el colador, que se llena; rótulos «NO ES LA NARANJA» tachado y «ES EL EXPRIMIDOR».",
+   "inicio": 22.023,
+   "fin": 24.88
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien te hacía el jugo cada mañana.",
+   "muestra": "Calu en la cocina con el móvil: una miniatura del vídeo (la media naranja en el exprimidor) sale volando del móvil hasta otra ventana de cocina con una taza humeante y un delantal colgado, donde se enciende otro móvil; rótulo «JUGO CADA MAÑANA».",
+   "inicio": 24.88,
+   "fin": 27.094
+  },
+  {
+   "tipo": "regla",
+   "voz": "Mañana, cómetela en gajos: mismo sabor, y con su malla.",
+   "muestra": "Calu sentado a la mesa pela una naranja en espiral y se come los gajos; cada gajo que muerde deja ver su malla intacta (líneas blancas); chip «EN GAJOS».",
+   "inicio": 27.094,
+   "fin": 30.88
+  },
+  {
+   "tipo": "problema",
+   "voz": "Lo difícil no es saberlo: es decidir el desayuno medio dormido.",
+   "muestra": "Despertador sonando a las 7:58; Calu entra arrastrando los pies, con los ojos cerrados y bostezando, y se para entre el frutero con naranjas y el vaso de jugo: al decir «decidir» le salen signos de interrogación y mira a un lado y a otro; al decir «dormido» la mano se le va sola al vaso de siempre y las naranjas lo miran desde el frutero.",
+   "inicio": 30.88,
+   "fin": 34.523
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Caluru te lo deja decidido: los desayunos de la semana, con comida real.",
+   "muestra": "La cámara entra en el móvil: Caluru muestra «Tu semana» con los días L–D y tarjetas de desayuno que van entrando (avena con naranja en gajos, yogur con fruta, huevos con pan); el día de hoy se ilumina con «Desayuno listo ✓».",
+   "inicio": 34.523,
+   "fin": 38.666
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te lo envío.",
+   "muestra": "Un comentario donde se escribe «APP» letra a letra; llega la tarjeta de Caluru «te llegó la app ✓» y una naranja rueda hasta el exprimidor: el último medio segundo vuelve a la media naranja girando en el cono, como el primer fotograma.",
+   "inicio": 38.666,
+   "fin": 42.19
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Para",
+   "inicio": 0.0,
+   "fin": 0.143
+  },
+  {
+   "palabra": "llenar",
+   "inicio": 0.214,
+   "fin": 0.429
+  },
+  {
+   "palabra": "tu",
+   "inicio": 0.464,
+   "fin": 0.5
+  },
+  {
+   "palabra": "vaso",
+   "inicio": 0.571,
+   "fin": 0.786
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.821,
+   "fin": 0.857
+  },
+  {
+   "palabra": "jugo",
+   "inicio": 0.929,
+   "fin": 1.214
+  },
+  {
+   "palabra": "exprimes",
+   "inicio": 1.286,
+   "fin": 1.786
+  },
+  {
+   "palabra": "casi",
+   "inicio": 1.821,
+   "fin": 2.071
+  },
+  {
+   "palabra": "tres",
+   "inicio": 2.214,
+   "fin": 2.429
+  },
+  {
+   "palabra": "naranjas.",
+   "inicio": 2.5,
+   "fin": 3.143
+  },
+  {
+   "palabra": "Y",
+   "inicio": 3.286,
+   "fin": 3.321
+  },
+  {
+   "palabra": "lo",
+   "inicio": 3.357,
+   "fin": 3.429
+  },
+  {
+   "palabra": "mejor",
+   "inicio": 3.5,
+   "fin": 3.714
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.75,
+   "fin": 3.786
+  },
+  {
+   "palabra": "las",
+   "inicio": 3.857,
+   "fin": 3.929
+  },
+  {
+   "palabra": "tres",
+   "inicio": 4.0,
+   "fin": 4.214
+  },
+  {
+   "palabra": "se",
+   "inicio": 4.357,
+   "fin": 4.429
+  },
+  {
+   "palabra": "queda",
+   "inicio": 4.571,
+   "fin": 4.714
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.786,
+   "fin": 4.821
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.857,
+   "fin": 4.893
+  },
+  {
+   "palabra": "colador.",
+   "inicio": 4.929,
+   "fin": 5.536
+  },
+  {
+   "palabra": "Cada",
+   "inicio": 5.714,
+   "fin": 5.929
+  },
+  {
+   "palabra": "gajo",
+   "inicio": 6.0,
+   "fin": 6.286
+  },
+  {
+   "palabra": "está",
+   "inicio": 6.357,
+   "fin": 6.571
+  },
+  {
+   "palabra": "lleno",
+   "inicio": 6.643,
+   "fin": 6.857
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.929,
+   "fin": 7.0
+  },
+  {
+   "palabra": "bolsitas",
+   "inicio": 7.036,
+   "fin": 7.429
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.5,
+   "fin": 7.536
+  },
+  {
+   "palabra": "jugo.",
+   "inicio": 7.571,
+   "fin": 8.0
+  },
+  {
+   "palabra": "Y",
+   "inicio": 8.143,
+   "fin": 8.214
+  },
+  {
+   "palabra": "cada",
+   "inicio": 8.286,
+   "fin": 8.429
+  },
+  {
+   "palabra": "bolsita",
+   "inicio": 8.5,
+   "fin": 8.929
+  },
+  {
+   "palabra": "va",
+   "inicio": 9.0,
+   "fin": 9.071
+  },
+  {
+   "palabra": "envuelta",
+   "inicio": 9.179,
+   "fin": 9.429
+  },
+  {
+   "palabra": "en",
+   "inicio": 9.5,
+   "fin": 9.571
+  },
+  {
+   "palabra": "fibra,",
+   "inicio": 9.643,
+   "fin": 10.071
+  },
+  {
+   "palabra": "como",
+   "inicio": 10.143,
+   "fin": 10.214
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.286,
+   "fin": 10.357
+  },
+  {
+   "palabra": "malla.",
+   "inicio": 10.429,
+   "fin": 10.786
+  },
+  {
+   "palabra": "Al",
+   "inicio": 11.071,
+   "fin": 11.143
+  },
+  {
+   "palabra": "exprimirla,",
+   "inicio": 11.25,
+   "fin": 11.857
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.929,
+   "fin": 12.0
+  },
+  {
+   "palabra": "malla",
+   "inicio": 12.071,
+   "fin": 12.286
+  },
+  {
+   "palabra": "se",
+   "inicio": 12.357,
+   "fin": 12.429
+  },
+  {
+   "palabra": "rompe",
+   "inicio": 12.536,
+   "fin": 12.786
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.857,
+   "fin": 12.929
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.964,
+   "fin": 13.0
+  },
+  {
+   "palabra": "azúcar",
+   "inicio": 13.071,
+   "fin": 13.429
+  },
+  {
+   "palabra": "sale",
+   "inicio": 13.5,
+   "fin": 13.714
+  },
+  {
+   "palabra": "suelto.",
+   "inicio": 13.786,
+   "fin": 14.143
+  },
+  {
+   "palabra": "Un",
+   "inicio": 14.5,
+   "fin": 14.643
+  },
+  {
+   "palabra": "vaso:",
+   "inicio": 14.75,
+   "fin": 15.214
+  },
+  {
+   "palabra": "más",
+   "inicio": 15.286,
+   "fin": 15.429
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.5,
+   "fin": 15.643
+  },
+  {
+   "palabra": "cinco",
+   "inicio": 15.714,
+   "fin": 15.929
+  },
+  {
+   "palabra": "cucharaditas",
+   "inicio": 16.0,
+   "fin": 16.571
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.643,
+   "fin": 16.679
+  },
+  {
+   "palabra": "azúcar,",
+   "inicio": 16.714,
+   "fin": 17.286
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.321,
+   "fin": 17.357
+  },
+  {
+   "palabra": "casi",
+   "inicio": 17.5,
+   "fin": 17.786
+  },
+  {
+   "palabra": "sin",
+   "inicio": 17.857,
+   "fin": 18.0
+  },
+  {
+   "palabra": "fibra.",
+   "inicio": 18.071,
+   "fin": 18.429
+  },
+  {
+   "palabra": "Si",
+   "inicio": 18.786,
+   "fin": 18.857
+  },
+  {
+   "palabra": "te",
+   "inicio": 18.893,
+   "fin": 18.929
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.0,
+   "fin": 19.071
+  },
+  {
+   "palabra": "comes",
+   "inicio": 19.179,
+   "fin": 19.286
+  },
+  {
+   "palabra": "entera,",
+   "inicio": 19.357,
+   "fin": 19.857
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.893,
+   "fin": 19.929
+  },
+  {
+   "palabra": "malla",
+   "inicio": 20.0,
+   "fin": 20.214
+  },
+  {
+   "palabra": "suelta",
+   "inicio": 20.286,
+   "fin": 20.5
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.571,
+   "fin": 20.643
+  },
+  {
+   "palabra": "azúcar",
+   "inicio": 20.714,
+   "fin": 21.0
+  },
+  {
+   "palabra": "más",
+   "inicio": 21.143,
+   "fin": 21.286
+  },
+  {
+   "palabra": "despacio.",
+   "inicio": 21.357,
+   "fin": 21.857
+  },
+  {
+   "palabra": "No",
+   "inicio": 22.143,
+   "fin": 22.286
+  },
+  {
+   "palabra": "es",
+   "inicio": 22.357,
+   "fin": 22.429
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.5,
+   "fin": 22.536
+  },
+  {
+   "palabra": "naranja,",
+   "inicio": 22.571,
+   "fin": 23.214
+  },
+  {
+   "palabra": "es",
+   "inicio": 23.286,
+   "fin": 23.357
+  },
+  {
+   "palabra": "lo",
+   "inicio": 23.393,
+   "fin": 23.429
+  },
+  {
+   "palabra": "que",
+   "inicio": 23.5,
+   "fin": 23.571
+  },
+  {
+   "palabra": "le",
+   "inicio": 23.607,
+   "fin": 23.643
+  },
+  {
+   "palabra": "quita",
+   "inicio": 23.786,
+   "fin": 24.0
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.036,
+   "fin": 24.071
+  },
+  {
+   "palabra": "exprimidor.",
+   "inicio": 24.179,
+   "fin": 24.821
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 25.0,
+   "fin": 25.357
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.393,
+   "fin": 25.429
+  },
+  {
+   "palabra": "quien",
+   "inicio": 25.464,
+   "fin": 25.571
+  },
+  {
+   "palabra": "te",
+   "inicio": 25.607,
+   "fin": 25.643
+  },
+  {
+   "palabra": "hacía",
+   "inicio": 25.69,
+   "fin": 25.857
+  },
+  {
+   "palabra": "el",
+   "inicio": 25.893,
+   "fin": 25.929
+  },
+  {
+   "palabra": "jugo",
+   "inicio": 26.0,
+   "fin": 26.214
+  },
+  {
+   "palabra": "cada",
+   "inicio": 26.286,
+   "fin": 26.429
+  },
+  {
+   "palabra": "mañana.",
+   "inicio": 26.5,
+   "fin": 27.036
+  },
+  {
+   "palabra": "Mañana,",
+   "inicio": 27.214,
+   "fin": 27.786
+  },
+  {
+   "palabra": "cómetela",
+   "inicio": 27.821,
+   "fin": 28.214
+  },
+  {
+   "palabra": "en",
+   "inicio": 28.25,
+   "fin": 28.286
+  },
+  {
+   "palabra": "gajos:",
+   "inicio": 28.321,
+   "fin": 28.929
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 29.0,
+   "fin": 29.214
+  },
+  {
+   "palabra": "sabor,",
+   "inicio": 29.286,
+   "fin": 29.786
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.821,
+   "fin": 29.857
+  },
+  {
+   "palabra": "con",
+   "inicio": 29.929,
+   "fin": 30.071
+  },
+  {
+   "palabra": "su",
+   "inicio": 30.143,
+   "fin": 30.214
+  },
+  {
+   "palabra": "malla.",
+   "inicio": 30.286,
+   "fin": 30.786
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 31.0,
+   "fin": 31.071
+  },
+  {
+   "palabra": "difícil",
+   "inicio": 31.143,
+   "fin": 31.5
+  },
+  {
+   "palabra": "no",
+   "inicio": 31.571,
+   "fin": 31.714
+  },
+  {
+   "palabra": "es",
+   "inicio": 31.786,
+   "fin": 31.857
+  },
+  {
+   "palabra": "saberlo:",
+   "inicio": 31.893,
+   "fin": 32.5
+  },
+  {
+   "palabra": "es",
+   "inicio": 32.571,
+   "fin": 32.643
+  },
+  {
+   "palabra": "decidir",
+   "inicio": 32.714,
+   "fin": 33.0
+  },
+  {
+   "palabra": "el",
+   "inicio": 33.071,
+   "fin": 33.107
+  },
+  {
+   "palabra": "desayuno",
+   "inicio": 33.143,
+   "fin": 33.571
+  },
+  {
+   "palabra": "medio",
+   "inicio": 33.643,
+   "fin": 33.929
+  },
+  {
+   "palabra": "dormido.",
+   "inicio": 33.964,
+   "fin": 34.5
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 34.643,
+   "fin": 34.929
+  },
+  {
+   "palabra": "te",
+   "inicio": 35.0,
+   "fin": 35.071
+  },
+  {
+   "palabra": "lo",
+   "inicio": 35.107,
+   "fin": 35.143
+  },
+  {
+   "palabra": "deja",
+   "inicio": 35.214,
+   "fin": 35.429
+  },
+  {
+   "palabra": "decidido:",
+   "inicio": 35.5,
+   "fin": 36.143
+  },
+  {
+   "palabra": "los",
+   "inicio": 36.214,
+   "fin": 36.286
+  },
+  {
+   "palabra": "desayunos",
+   "inicio": 36.357,
+   "fin": 36.786
+  },
+  {
+   "palabra": "de",
+   "inicio": 36.821,
+   "fin": 36.857
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.893,
+   "fin": 36.929
+  },
+  {
+   "palabra": "semana,",
+   "inicio": 37.0,
+   "fin": 37.5
+  },
+  {
+   "palabra": "con",
+   "inicio": 37.571,
+   "fin": 37.643
+  },
+  {
+   "palabra": "comida",
+   "inicio": 37.714,
+   "fin": 38.071
+  },
+  {
+   "palabra": "real.",
+   "inicio": 38.143,
+   "fin": 38.643
+  },
+  {
+   "palabra": "Si",
+   "inicio": 38.786,
+   "fin": 38.857
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 38.929,
+   "fin": 39.143
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 39.214,
+   "fin": 39.643
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 39.714,
+   "fin": 40.0
+  },
+  {
+   "palabra": "APP",
+   "inicio": 40.071,
+   "fin": 40.357
+  },
+  {
+   "palabra": "y",
+   "inicio": 40.429,
+   "fin": 40.464
+  },
+  {
+   "palabra": "te",
+   "inicio": 40.5,
+   "fin": 40.571
+  },
+  {
+   "palabra": "lo",
+   "inicio": 40.607,
+   "fin": 40.643
+  },
+  {
+   "palabra": "envío.",
+   "inicio": 40.714,
+   "fin": 41.286
+  }
+ ]
+}
