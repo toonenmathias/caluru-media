@@ -1,0 +1,719 @@
+{
+ "id": "lentejas-por-dentro",
+ "fondo": "crema",
+ "audio": "audio/lentejas-por-dentro.mp3",
+ "duracion": 37.61,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Tu abuela tenía razón con las lentejas.",
+   "muestra": "Fotograma 0: el cucharón vuelca lentejas humeantes en el plato (cascada, salpicadura, vapor). La cámara se abre: la mano que sirve es de una abuela (solo manos y delantal); el plato brilla.",
+   "inicio": 0.0,
+   "fin": 2.094
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Un solo plato trae la proteína de casi tres huevos.",
+   "muestra": "Sobre el plato suben tres huevos que se colocan en fila contando 1, 2, 3 (el tercero queda un poco más pequeño: «casi»); rótulo «18 g DE PROTEÍNA» y un «=» entre plato y huevos.",
+   "inicio": 2.094,
+   "fin": 5.237
+  },
+  {
+   "tipo": "paso",
+   "voz": "Dentro de cada lenteja hay proteína, y una fibra que no puedes digerir.",
+   "muestra": "Zoom dentro de una lenteja partida: bloques de proteína (ladrillos color teja) y, alrededor, una cáscara trenzada de fibra blanca; chips «PROTEÍNA» y «FIBRA».",
+   "inicio": 5.237,
+   "fin": 9.237
+  },
+  {
+   "tipo": "paso",
+   "voz": "Esa fibra cruza el estómago entera y llega al final del intestino.",
+   "muestra": "Viaje por dentro: la lenteja baja al estómago, los ladrillos de proteína se sueltan y se absorben por las paredes, pero la trenza de fibra sigue intacta rodando por un tobogán de intestino con curvas hasta el tramo final.",
+   "inicio": 9.237,
+   "fin": 12.88
+  },
+  {
+   "tipo": "paso",
+   "voz": "Ahí se la comen las bacterias de tu intestino.",
+   "muestra": "Plano microscopio del final del intestino: bacterias redondas y simpáticas de colores se lanzan sobre la trenza de fibra y la mordisquean felices; burbujitas.",
+   "inicio": 12.88,
+   "fin": 15.237
+  },
+  {
+   "tipo": "dato",
+   "voz": "Un plato: más de la mitad de la fibra que necesitas hoy.",
+   "muestra": "Un frasco medidor «FIBRA DE HOY · 25 g» que se llena con lentejas hasta pasar la marca de la mitad (15,6 g) contando; fuentes «USDA · EFSA» en pequeño.",
+   "inicio": 15.237,
+   "fin": 18.594
+  },
+  {
+   "tipo": "giro",
+   "voz": "No es comida de antes: es de lo más completo del súper.",
+   "muestra": "Un estante de supermercado: la bolsa humilde de lentejas, abajo del todo, se ilumina y le crecen tres medallas («PROTEÍNA», «FIBRA», «LLENA»); rótulo «NO ES COMIDA DE ANTES» tachado.",
+   "inicio": 18.594,
+   "fin": 21.88
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien arruga la nariz cuando hay lentejas.",
+   "muestra": "Calu envía el reel: la miniatura (el cucharón) vuela a una mesa donde alguien arruga la nariz ante su plato; al llegar el móvil, la nariz se relaja y coge la cuchara; rótulo «ARRUGA LA NARIZ».",
+   "inicio": 21.88,
+   "fin": 24.451
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy, una taza ya cocida por persona, con verduras.",
+   "muestra": "Una taza medidora se llena de lentejas cocidas y se vuelca en un plato; entran zanahoria, cebolla y tomate en trozos; chip «1 TAZA POR PERSONA».",
+   "inicio": 24.451,
+   "fin": 27.666
+  },
+  {
+   "tipo": "problema",
+   "voz": "Lo difícil es la olla: cuánto echar si en casa comen cuatro.",
+   "muestra": "Calu ante una olla grande con la bolsa de lentejas en la mano; sobre la mesa cuatro platos de distinto tamaño (adulto, adulta, adolescente, niño) con interrogaciones; echa un poco, duda, echa más.",
+   "inicio": 27.666,
+   "fin": 31.166
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Caluru te da la receta con las cantidades de cada persona.",
+   "muestra": "Dentro del móvil: la receta «Lentejas» con cuatro avatares de la familia y, junto a cada uno, su cantidad que aparece con un pop; los cuatro platos de la escena anterior se llenan cada uno a su medida.",
+   "inicio": 31.166,
+   "fin": 34.13
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te lo envío.",
+   "muestra": "Se escribe «APP» en un comentario con una lenteja de avatar; llega la tarjeta de Caluru; el último medio segundo vuelve al cucharón volcando lentejas, como el primer fotograma.",
+   "inicio": 34.13,
+   "fin": 37.61
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Tu",
+   "inicio": 0.0,
+   "fin": 0.071
+  },
+  {
+   "palabra": "abuela",
+   "inicio": 0.143,
+   "fin": 0.429
+  },
+  {
+   "palabra": "tenía",
+   "inicio": 0.5,
+   "fin": 0.714
+  },
+  {
+   "palabra": "razón",
+   "inicio": 0.857,
+   "fin": 1.071
+  },
+  {
+   "palabra": "con",
+   "inicio": 1.143,
+   "fin": 1.214
+  },
+  {
+   "palabra": "las",
+   "inicio": 1.286,
+   "fin": 1.357
+  },
+  {
+   "palabra": "lentejas.",
+   "inicio": 1.393,
+   "fin": 2.071
+  },
+  {
+   "palabra": "Un",
+   "inicio": 2.214,
+   "fin": 2.357
+  },
+  {
+   "palabra": "solo",
+   "inicio": 2.393,
+   "fin": 2.571
+  },
+  {
+   "palabra": "plato",
+   "inicio": 2.643,
+   "fin": 2.929
+  },
+  {
+   "palabra": "trae",
+   "inicio": 3.0,
+   "fin": 3.143
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.214,
+   "fin": 3.286
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 3.357,
+   "fin": 3.714
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.786,
+   "fin": 3.857
+  },
+  {
+   "palabra": "casi",
+   "inicio": 3.953,
+   "fin": 4.143
+  },
+  {
+   "palabra": "tres",
+   "inicio": 4.286,
+   "fin": 4.5
+  },
+  {
+   "palabra": "huevos.",
+   "inicio": 4.571,
+   "fin": 5.179
+  },
+  {
+   "palabra": "Dentro",
+   "inicio": 5.357,
+   "fin": 5.571
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.643,
+   "fin": 5.714
+  },
+  {
+   "palabra": "cada",
+   "inicio": 5.786,
+   "fin": 5.929
+  },
+  {
+   "palabra": "lenteja",
+   "inicio": 5.964,
+   "fin": 6.429
+  },
+  {
+   "palabra": "hay",
+   "inicio": 6.5,
+   "fin": 6.643
+  },
+  {
+   "palabra": "proteína,",
+   "inicio": 6.714,
+   "fin": 7.357
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.393,
+   "fin": 7.429
+  },
+  {
+   "palabra": "una",
+   "inicio": 7.5,
+   "fin": 7.643
+  },
+  {
+   "palabra": "fibra",
+   "inicio": 7.714,
+   "fin": 7.929
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.0,
+   "fin": 8.143
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.214,
+   "fin": 8.286
+  },
+  {
+   "palabra": "puedes",
+   "inicio": 8.429,
+   "fin": 8.714
+  },
+  {
+   "palabra": "digerir.",
+   "inicio": 8.786,
+   "fin": 9.214
+  },
+  {
+   "palabra": "Esa",
+   "inicio": 9.357,
+   "fin": 9.571
+  },
+  {
+   "palabra": "fibra",
+   "inicio": 9.643,
+   "fin": 9.857
+  },
+  {
+   "palabra": "cruza",
+   "inicio": 10.0,
+   "fin": 10.214
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.25,
+   "fin": 10.286
+  },
+  {
+   "palabra": "estómago",
+   "inicio": 10.357,
+   "fin": 10.714
+  },
+  {
+   "palabra": "entera",
+   "inicio": 10.893,
+   "fin": 11.214
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.25,
+   "fin": 11.286
+  },
+  {
+   "palabra": "llega",
+   "inicio": 11.357,
+   "fin": 11.571
+  },
+  {
+   "palabra": "al",
+   "inicio": 11.643,
+   "fin": 11.714
+  },
+  {
+   "palabra": "final",
+   "inicio": 11.857,
+   "fin": 12.0
+  },
+  {
+   "palabra": "del",
+   "inicio": 12.071,
+   "fin": 12.143
+  },
+  {
+   "palabra": "intestino.",
+   "inicio": 12.214,
+   "fin": 12.929
+  },
+  {
+   "palabra": "Ahí",
+   "inicio": 13.0,
+   "fin": 13.143
+  },
+  {
+   "palabra": "se",
+   "inicio": 13.286,
+   "fin": 13.357
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.393,
+   "fin": 13.429
+  },
+  {
+   "palabra": "comen",
+   "inicio": 13.5,
+   "fin": 13.714
+  },
+  {
+   "palabra": "las",
+   "inicio": 13.75,
+   "fin": 13.786
+  },
+  {
+   "palabra": "bacterias",
+   "inicio": 13.857,
+   "fin": 14.286
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.321,
+   "fin": 14.357
+  },
+  {
+   "palabra": "tu",
+   "inicio": 14.393,
+   "fin": 14.429
+  },
+  {
+   "palabra": "intestino.",
+   "inicio": 14.5,
+   "fin": 15.143
+  },
+  {
+   "palabra": "Un",
+   "inicio": 15.357,
+   "fin": 15.429
+  },
+  {
+   "palabra": "plato:",
+   "inicio": 15.571,
+   "fin": 16.143
+  },
+  {
+   "palabra": "más",
+   "inicio": 16.179,
+   "fin": 16.286
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.357,
+   "fin": 16.429
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.464,
+   "fin": 16.5
+  },
+  {
+   "palabra": "mitad",
+   "inicio": 16.571,
+   "fin": 16.857
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.929,
+   "fin": 17.0
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.036,
+   "fin": 17.071
+  },
+  {
+   "palabra": "fibra",
+   "inicio": 17.143,
+   "fin": 17.357
+  },
+  {
+   "palabra": "que",
+   "inicio": 17.429,
+   "fin": 17.5
+  },
+  {
+   "palabra": "necesitas",
+   "inicio": 17.571,
+   "fin": 18.143
+  },
+  {
+   "palabra": "hoy.",
+   "inicio": 18.179,
+   "fin": 18.536
+  },
+  {
+   "palabra": "No",
+   "inicio": 18.714,
+   "fin": 18.786
+  },
+  {
+   "palabra": "es",
+   "inicio": 18.857,
+   "fin": 18.929
+  },
+  {
+   "palabra": "comida",
+   "inicio": 19.0,
+   "fin": 19.286
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.321,
+   "fin": 19.357
+  },
+  {
+   "palabra": "antes:",
+   "inicio": 19.429,
+   "fin": 19.929
+  },
+  {
+   "palabra": "es",
+   "inicio": 20.0,
+   "fin": 20.071
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.107,
+   "fin": 20.143
+  },
+  {
+   "palabra": "lo",
+   "inicio": 20.214,
+   "fin": 20.286
+  },
+  {
+   "palabra": "más",
+   "inicio": 20.429,
+   "fin": 20.571
+  },
+  {
+   "palabra": "completo",
+   "inicio": 20.643,
+   "fin": 21.143
+  },
+  {
+   "palabra": "del",
+   "inicio": 21.214,
+   "fin": 21.286
+  },
+  {
+   "palabra": "súper.",
+   "inicio": 21.357,
+   "fin": 21.929
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 22.0,
+   "fin": 22.357
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.393,
+   "fin": 22.429
+  },
+  {
+   "palabra": "quien",
+   "inicio": 22.464,
+   "fin": 22.571
+  },
+  {
+   "palabra": "arruga",
+   "inicio": 22.643,
+   "fin": 22.857
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.893,
+   "fin": 22.929
+  },
+  {
+   "palabra": "nariz",
+   "inicio": 23.0,
+   "fin": 23.286
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 23.321,
+   "fin": 23.5
+  },
+  {
+   "palabra": "hay",
+   "inicio": 23.571,
+   "fin": 23.643
+  },
+  {
+   "palabra": "lentejas.",
+   "inicio": 23.679,
+   "fin": 24.393
+  },
+  {
+   "palabra": "Hoy,",
+   "inicio": 24.571,
+   "fin": 25.0
+  },
+  {
+   "palabra": "una",
+   "inicio": 25.071,
+   "fin": 25.214
+  },
+  {
+   "palabra": "taza",
+   "inicio": 25.286,
+   "fin": 25.5
+  },
+  {
+   "palabra": "ya",
+   "inicio": 25.571,
+   "fin": 25.714
+  },
+  {
+   "palabra": "cocida",
+   "inicio": 25.821,
+   "fin": 26.071
+  },
+  {
+   "palabra": "por",
+   "inicio": 26.143,
+   "fin": 26.214
+  },
+  {
+   "palabra": "persona,",
+   "inicio": 26.286,
+   "fin": 26.857
+  },
+  {
+   "palabra": "con",
+   "inicio": 26.929,
+   "fin": 27.0
+  },
+  {
+   "palabra": "verduras.",
+   "inicio": 27.071,
+   "fin": 27.5
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 27.786,
+   "fin": 27.857
+  },
+  {
+   "palabra": "difícil",
+   "inicio": 27.929,
+   "fin": 28.357
+  },
+  {
+   "palabra": "es",
+   "inicio": 28.429,
+   "fin": 28.5
+  },
+  {
+   "palabra": "la",
+   "inicio": 28.571,
+   "fin": 28.643
+  },
+  {
+   "palabra": "olla:",
+   "inicio": 28.786,
+   "fin": 29.143
+  },
+  {
+   "palabra": "cuánto",
+   "inicio": 29.179,
+   "fin": 29.464
+  },
+  {
+   "palabra": "echar",
+   "inicio": 29.5,
+   "fin": 29.786
+  },
+  {
+   "palabra": "si",
+   "inicio": 29.857,
+   "fin": 29.929
+  },
+  {
+   "palabra": "en",
+   "inicio": 30.0,
+   "fin": 30.071
+  },
+  {
+   "palabra": "casa",
+   "inicio": 30.143,
+   "fin": 30.286
+  },
+  {
+   "palabra": "comen",
+   "inicio": 30.357,
+   "fin": 30.571
+  },
+  {
+   "palabra": "cuatro.",
+   "inicio": 30.643,
+   "fin": 31.214
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 31.286,
+   "fin": 31.571
+  },
+  {
+   "palabra": "te",
+   "inicio": 31.643,
+   "fin": 31.714
+  },
+  {
+   "palabra": "da",
+   "inicio": 31.75,
+   "fin": 31.786
+  },
+  {
+   "palabra": "la",
+   "inicio": 31.821,
+   "fin": 31.857
+  },
+  {
+   "palabra": "receta",
+   "inicio": 31.929,
+   "fin": 32.286
+  },
+  {
+   "palabra": "con",
+   "inicio": 32.357,
+   "fin": 32.429
+  },
+  {
+   "palabra": "las",
+   "inicio": 32.464,
+   "fin": 32.5
+  },
+  {
+   "palabra": "cantidades",
+   "inicio": 32.571,
+   "fin": 33.071
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.143,
+   "fin": 33.286
+  },
+  {
+   "palabra": "cada",
+   "inicio": 33.357,
+   "fin": 33.5
+  },
+  {
+   "palabra": "persona.",
+   "inicio": 33.571,
+   "fin": 34.214
+  },
+  {
+   "palabra": "Si",
+   "inicio": 34.25,
+   "fin": 34.286
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 34.357,
+   "fin": 34.571
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 34.643,
+   "fin": 35.071
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 35.143,
+   "fin": 35.429
+  },
+  {
+   "palabra": "APP",
+   "inicio": 35.5,
+   "fin": 35.714
+  },
+  {
+   "palabra": "y",
+   "inicio": 35.857,
+   "fin": 35.893
+  },
+  {
+   "palabra": "te",
+   "inicio": 35.929,
+   "fin": 36.0
+  },
+  {
+   "palabra": "lo",
+   "inicio": 36.071,
+   "fin": 36.107
+  },
+  {
+   "palabra": "envío.",
+   "inicio": 36.143,
+   "fin": 36.714
+  }
+ ]
+}
