@@ -231,7 +231,7 @@ jobs:
           REPO=$(python3 -c "import json;print(json.load(open('config.json'))['media']['repo'])")
           git clone -q --depth 1 --branch gh-pages "git@github.com:$REPO.git" _pages
           mkdir -p "_pages/v/$FECHA" && cp "data/cine/$CARPETA/$ID.mp4" "_pages/v/$FECHA/$ID.mp4"
-          find _pages/v -mindepth 1 -maxdepth 1 -type d ! -newermt "$(date -u -d '-45 days' +%F)" -name '20*' | while read d; do [ "$(basename "$d")" \< "$(date -u -d '-45 days' +%F)" ] && rm -rf "$d"; done
+          LIM=$(date -u -d '-3 days' +%F); for d in _pages/v/20*/; do b=$(basename "$d"); if [ "$b" \< "$LIM" ]; then rm -rf "$d"; fi; done   # Pages admite 1 GB: solo se guardan los vídeos de los últimos 3 días (Instagram ya los copió al publicar)
           (cd _pages && git add -A && git commit -qm "Reel cine $FECHA: $ID" && git push -q)
           cd _media && git remote set-url origin "git@github.com:$REPO.git"
           git add remotion/src/cine/reels remotion/src/cine/datos && (git diff --cached --quiet || (git commit -qm "Reel cine $FECHA: $ID" && git pull -q --rebase && git push -q))
