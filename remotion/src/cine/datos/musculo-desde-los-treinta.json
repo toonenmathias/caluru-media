@@ -1,0 +1,803 @@
+{
+ "id": "musculo-desde-los-treinta",
+ "fondo": "crema",
+ "audio": "audio/musculo-desde-los-treinta.mp3",
+ "duracion": 43.11,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Desde los treinta, tu cuerpo va perdiendo músculo cada década.",
+   "muestra": "Fotograma 0: el brazo por dentro, fibras como cables tensándose. Un contador de edad corre 30 → 40 → 50 → 60 y en cada salto varios cables se afinan; rótulo pequeño «3-8 % por década · Volpi 2004».",
+   "inicio": 0.0,
+   "fin": 3.166
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Y hay dos cosas que ayudan a frenarlo.",
+   "muestra": "El contador se congela; dos puertas luminosas numeradas «1» y «2» se plantan delante del músculo, cerradas, con luz saliendo por las rendijas.",
+   "inicio": 3.166,
+   "fin": 5.237
+  },
+  {
+   "tipo": "paso",
+   "voz": "Tu músculo son miles de fibras, como cables.",
+   "muestra": "Zoom dentro del bíceps: un manojo enorme de cables rojos trenzados que se contraen a la vez; la cámara recorre el manojo y uno se ilumina.",
+   "inicio": 5.237,
+   "fin": 7.951
+  },
+  {
+   "tipo": "paso",
+   "voz": "Con los años, si no las usas ni las alimentas, se afinan.",
+   "muestra": "Los cables del manojo adelgazan uno a uno hasta ser hilos; el manojo entero pierde grosor y deja hueco; un calendario pasa hojas al fondo.",
+   "inicio": 7.951,
+   "fin": 11.38
+  },
+  {
+   "tipo": "paso",
+   "voz": "Lo primero: moverlas. Levantar peso les avisa de que hacen falta.",
+   "muestra": "Se abre la puerta «1»: Calu levanta una mancuerna; por el brazo baja una señal eléctrica (rayo amarillo) hasta las fibras, que se despiertan y encienden una luz «HACEN FALTA».",
+   "inicio": 11.38,
+   "fin": 15.451
+  },
+  {
+   "tipo": "paso",
+   "voz": "Lo segundo: proteína, los ladrillos con los que se reparan.",
+   "muestra": "Se abre la puerta «2»: del plato salen ladrillos color teja que viajan por un conducto hasta el músculo; pequeños obreros los colocan y un cable fino vuelve a engordar.",
+   "inicio": 15.451,
+   "fin": 18.809
+  },
+  {
+   "tipo": "dato",
+   "voz": "Para setenta kilos, casi sesenta gramos al día.",
+   "muestra": "Una báscula marca «70 kg» y un depósito «PROTEÍNA DE HOY» sube contando hasta «58 g»; fuente «EFSA: 0,83 g por kilo» en pequeño.",
+   "inicio": 18.809,
+   "fin": 21.594
+  },
+  {
+   "tipo": "paso",
+   "voz": "Cien gramos de pollo, un yogur griego y dos huevos: listo.",
+   "muestra": "Tres alimentos caen uno a uno al depósito sumando: pechuga «31», yogur griego «17», dos huevos «12,6»; el depósito pasa la marca de 58 y suena «listo».",
+   "inicio": 21.594,
+   "fin": 25.237
+  },
+  {
+   "tipo": "giro",
+   "voz": "No es solo la edad: es lo que dejas de darle al músculo.",
+   "muestra": "Un calendario con el rótulo «LA EDAD» se aparta a un lado; detrás, el músculo con un plato vacío y una mancuerna con telarañas: «LO QUE DEJAS DE DARLE».",
+   "inicio": 25.237,
+   "fin": 28.38
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a tus padres: a ellos les urge más.",
+   "muestra": "Calu envía el reel: la miniatura (el brazo por dentro) vuela hasta un salón donde una pareja mayor lo abre junta en el móvil; rótulo «A PARTIR DE LOS 60 SE ACELERA».",
+   "inicio": 28.38,
+   "fin": 31.023
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy, proteína en las tres comidas, no solo en la cena.",
+   "muestra": "Tres platos en fila (desayuno, comida, cena): al principio solo la cena tiene su ficha de proteína; dos fichas más saltan a los otros dos platos con su check.",
+   "inicio": 31.023,
+   "fin": 34.059
+  },
+  {
+   "tipo": "problema",
+   "voz": "Lo difícil es ir sumando gramos todo el día.",
+   "muestra": "Calu en la mesa con calculadora, papeles y etiquetas volando; los números se le enredan sobre la cabeza y resopla.",
+   "inicio": 34.059,
+   "fin": 36.701
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Caluru te da cada comida con la proteína ya contada.",
+   "muestra": "Dentro del móvil: tres comidas del día en Caluru, cada tarjeta con su «proteína» ya sumada y el total arriba; la calculadora de la escena anterior se va a la basura.",
+   "inicio": 36.701,
+   "fin": 39.523
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te lo envío.",
+   "muestra": "Se escribe «APP» en un comentario; llega la tarjeta de Caluru; el último medio segundo vuelve al brazo por dentro con los cables tensándose, como el primer fotograma.",
+   "inicio": 39.523,
+   "fin": 43.11
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Desde",
+   "inicio": 0.0,
+   "fin": 0.214
+  },
+  {
+   "palabra": "los",
+   "inicio": 0.286,
+   "fin": 0.357
+  },
+  {
+   "palabra": "treinta,",
+   "inicio": 0.429,
+   "fin": 0.857
+  },
+  {
+   "palabra": "tu",
+   "inicio": 0.893,
+   "fin": 0.929
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 1.0,
+   "fin": 1.286
+  },
+  {
+   "palabra": "va",
+   "inicio": 1.321,
+   "fin": 1.357
+  },
+  {
+   "palabra": "perdiendo",
+   "inicio": 1.429,
+   "fin": 1.786
+  },
+  {
+   "palabra": "músculo",
+   "inicio": 1.857,
+   "fin": 2.214
+  },
+  {
+   "palabra": "cada",
+   "inicio": 2.357,
+   "fin": 2.571
+  },
+  {
+   "palabra": "década.",
+   "inicio": 2.643,
+   "fin": 3.143
+  },
+  {
+   "palabra": "Y",
+   "inicio": 3.286,
+   "fin": 3.357
+  },
+  {
+   "palabra": "hay",
+   "inicio": 3.429,
+   "fin": 3.5
+  },
+  {
+   "palabra": "dos",
+   "inicio": 3.607,
+   "fin": 3.714
+  },
+  {
+   "palabra": "cosas",
+   "inicio": 3.786,
+   "fin": 4.071
+  },
+  {
+   "palabra": "que",
+   "inicio": 4.107,
+   "fin": 4.143
+  },
+  {
+   "palabra": "ayudan",
+   "inicio": 4.214,
+   "fin": 4.429
+  },
+  {
+   "palabra": "a",
+   "inicio": 4.5,
+   "fin": 4.536
+  },
+  {
+   "palabra": "frenarlo.",
+   "inicio": 4.571,
+   "fin": 5.179
+  },
+  {
+   "palabra": "Tu",
+   "inicio": 5.357,
+   "fin": 5.429
+  },
+  {
+   "palabra": "músculo",
+   "inicio": 5.5,
+   "fin": 5.857
+  },
+  {
+   "palabra": "son",
+   "inicio": 5.929,
+   "fin": 6.143
+  },
+  {
+   "palabra": "miles",
+   "inicio": 6.214,
+   "fin": 6.5
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.571,
+   "fin": 6.643
+  },
+  {
+   "palabra": "fibras,",
+   "inicio": 6.714,
+   "fin": 7.214
+  },
+  {
+   "palabra": "como",
+   "inicio": 7.286,
+   "fin": 7.357
+  },
+  {
+   "palabra": "cables.",
+   "inicio": 7.429,
+   "fin": 7.929
+  },
+  {
+   "palabra": "Con",
+   "inicio": 8.071,
+   "fin": 8.214
+  },
+  {
+   "palabra": "los",
+   "inicio": 8.286,
+   "fin": 8.357
+  },
+  {
+   "palabra": "años,",
+   "inicio": 8.429,
+   "fin": 8.786
+  },
+  {
+   "palabra": "si",
+   "inicio": 8.857,
+   "fin": 8.929
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.964,
+   "fin": 9.0
+  },
+  {
+   "palabra": "las",
+   "inicio": 9.071,
+   "fin": 9.214
+  },
+  {
+   "palabra": "usas",
+   "inicio": 9.286,
+   "fin": 9.5
+  },
+  {
+   "palabra": "ni",
+   "inicio": 9.571,
+   "fin": 9.643
+  },
+  {
+   "palabra": "las",
+   "inicio": 9.714,
+   "fin": 9.786
+  },
+  {
+   "palabra": "alimentas,",
+   "inicio": 9.821,
+   "fin": 10.5
+  },
+  {
+   "palabra": "se",
+   "inicio": 10.571,
+   "fin": 10.643
+  },
+  {
+   "palabra": "afinan.",
+   "inicio": 10.714,
+   "fin": 11.143
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 11.5,
+   "fin": 11.571
+  },
+  {
+   "palabra": "primero:",
+   "inicio": 11.643,
+   "fin": 12.143
+  },
+  {
+   "palabra": "moverlas.",
+   "inicio": 12.286,
+   "fin": 12.929
+  },
+  {
+   "palabra": "Levantar",
+   "inicio": 13.143,
+   "fin": 13.5
+  },
+  {
+   "palabra": "peso",
+   "inicio": 13.571,
+   "fin": 13.857
+  },
+  {
+   "palabra": "les",
+   "inicio": 13.929,
+   "fin": 14.0
+  },
+  {
+   "palabra": "avisa",
+   "inicio": 14.036,
+   "fin": 14.286
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.321,
+   "fin": 14.357
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.429,
+   "fin": 14.5
+  },
+  {
+   "palabra": "hacen",
+   "inicio": 14.571,
+   "fin": 14.786
+  },
+  {
+   "palabra": "falta.",
+   "inicio": 14.857,
+   "fin": 15.214
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 15.571,
+   "fin": 15.643
+  },
+  {
+   "palabra": "segundo:",
+   "inicio": 15.714,
+   "fin": 16.286
+  },
+  {
+   "palabra": "proteína,",
+   "inicio": 16.393,
+   "fin": 17.071
+  },
+  {
+   "palabra": "los",
+   "inicio": 17.143,
+   "fin": 17.286
+  },
+  {
+   "palabra": "ladrillos",
+   "inicio": 17.321,
+   "fin": 17.714
+  },
+  {
+   "palabra": "con",
+   "inicio": 17.786,
+   "fin": 17.857
+  },
+  {
+   "palabra": "los",
+   "inicio": 17.893,
+   "fin": 17.929
+  },
+  {
+   "palabra": "que",
+   "inicio": 18.0,
+   "fin": 18.036
+  },
+  {
+   "palabra": "se",
+   "inicio": 18.071,
+   "fin": 18.143
+  },
+  {
+   "palabra": "reparan.",
+   "inicio": 18.214,
+   "fin": 18.857
+  },
+  {
+   "palabra": "Para",
+   "inicio": 18.929,
+   "fin": 19.0
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 19.071,
+   "fin": 19.357
+  },
+  {
+   "palabra": "kilos,",
+   "inicio": 19.5,
+   "fin": 19.929
+  },
+  {
+   "palabra": "casi",
+   "inicio": 20.0,
+   "fin": 20.143
+  },
+  {
+   "palabra": "sesenta",
+   "inicio": 20.214,
+   "fin": 20.643
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 20.714,
+   "fin": 21.0
+  },
+  {
+   "palabra": "al",
+   "inicio": 21.071,
+   "fin": 21.143
+  },
+  {
+   "palabra": "día.",
+   "inicio": 21.25,
+   "fin": 21.429
+  },
+  {
+   "palabra": "Cien",
+   "inicio": 21.714,
+   "fin": 21.857
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 21.929,
+   "fin": 22.143
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.179,
+   "fin": 22.214
+  },
+  {
+   "palabra": "pollo,",
+   "inicio": 22.286,
+   "fin": 22.786
+  },
+  {
+   "palabra": "un",
+   "inicio": 22.821,
+   "fin": 22.857
+  },
+  {
+   "palabra": "yogur",
+   "inicio": 22.929,
+   "fin": 23.143
+  },
+  {
+   "palabra": "griego",
+   "inicio": 23.214,
+   "fin": 23.571
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.643,
+   "fin": 23.714
+  },
+  {
+   "palabra": "dos",
+   "inicio": 23.786,
+   "fin": 23.929
+  },
+  {
+   "palabra": "huevos:",
+   "inicio": 24.0,
+   "fin": 24.571
+  },
+  {
+   "palabra": "listo.",
+   "inicio": 24.679,
+   "fin": 24.929
+  },
+  {
+   "palabra": "No",
+   "inicio": 25.357,
+   "fin": 25.429
+  },
+  {
+   "palabra": "es",
+   "inicio": 25.5,
+   "fin": 25.571
+  },
+  {
+   "palabra": "solo",
+   "inicio": 25.607,
+   "fin": 25.786
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.821,
+   "fin": 25.857
+  },
+  {
+   "palabra": "edad:",
+   "inicio": 25.929,
+   "fin": 26.429
+  },
+  {
+   "palabra": "es",
+   "inicio": 26.5,
+   "fin": 26.571
+  },
+  {
+   "palabra": "lo",
+   "inicio": 26.643,
+   "fin": 26.679
+  },
+  {
+   "palabra": "que",
+   "inicio": 26.714,
+   "fin": 26.857
+  },
+  {
+   "palabra": "dejas",
+   "inicio": 26.929,
+   "fin": 27.143
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.214,
+   "fin": 27.286
+  },
+  {
+   "palabra": "darle",
+   "inicio": 27.393,
+   "fin": 27.571
+  },
+  {
+   "palabra": "al",
+   "inicio": 27.607,
+   "fin": 27.643
+  },
+  {
+   "palabra": "músculo.",
+   "inicio": 27.714,
+   "fin": 28.429
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 28.5,
+   "fin": 28.857
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.881,
+   "fin": 28.904
+  },
+  {
+   "palabra": "tus",
+   "inicio": 28.929,
+   "fin": 29.0
+  },
+  {
+   "palabra": "padres:",
+   "inicio": 29.071,
+   "fin": 29.643
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.679,
+   "fin": 29.714
+  },
+  {
+   "palabra": "ellos",
+   "inicio": 29.786,
+   "fin": 30.071
+  },
+  {
+   "palabra": "les",
+   "inicio": 30.143,
+   "fin": 30.214
+  },
+  {
+   "palabra": "urge",
+   "inicio": 30.286,
+   "fin": 30.5
+  },
+  {
+   "palabra": "más.",
+   "inicio": 30.571,
+   "fin": 30.964
+  },
+  {
+   "palabra": "Hoy,",
+   "inicio": 31.143,
+   "fin": 31.5
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 31.571,
+   "fin": 31.929
+  },
+  {
+   "palabra": "en",
+   "inicio": 31.964,
+   "fin": 32.0
+  },
+  {
+   "palabra": "las",
+   "inicio": 32.071,
+   "fin": 32.143
+  },
+  {
+   "palabra": "tres",
+   "inicio": 32.214,
+   "fin": 32.357
+  },
+  {
+   "palabra": "comidas,",
+   "inicio": 32.429,
+   "fin": 33.0
+  },
+  {
+   "palabra": "no",
+   "inicio": 33.071,
+   "fin": 33.143
+  },
+  {
+   "palabra": "solo",
+   "inicio": 33.214,
+   "fin": 33.357
+  },
+  {
+   "palabra": "en",
+   "inicio": 33.393,
+   "fin": 33.429
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.464,
+   "fin": 33.5
+  },
+  {
+   "palabra": "cena.",
+   "inicio": 33.571,
+   "fin": 34.143
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 34.179,
+   "fin": 34.214
+  },
+  {
+   "palabra": "difícil",
+   "inicio": 34.286,
+   "fin": 34.643
+  },
+  {
+   "palabra": "es",
+   "inicio": 34.714,
+   "fin": 34.857
+  },
+  {
+   "palabra": "ir",
+   "inicio": 34.929,
+   "fin": 35.0
+  },
+  {
+   "palabra": "sumando",
+   "inicio": 35.071,
+   "fin": 35.357
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 35.429,
+   "fin": 35.714
+  },
+  {
+   "palabra": "todo",
+   "inicio": 35.857,
+   "fin": 36.071
+  },
+  {
+   "palabra": "el",
+   "inicio": 36.107,
+   "fin": 36.143
+  },
+  {
+   "palabra": "día.",
+   "inicio": 36.214,
+   "fin": 36.714
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 36.821,
+   "fin": 37.071
+  },
+  {
+   "palabra": "te",
+   "inicio": 37.143,
+   "fin": 37.214
+  },
+  {
+   "palabra": "da",
+   "inicio": 37.25,
+   "fin": 37.286
+  },
+  {
+   "palabra": "cada",
+   "inicio": 37.429,
+   "fin": 37.571
+  },
+  {
+   "palabra": "comida",
+   "inicio": 37.643,
+   "fin": 38.0
+  },
+  {
+   "palabra": "con",
+   "inicio": 38.036,
+   "fin": 38.071
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.143,
+   "fin": 38.179
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 38.214,
+   "fin": 38.643
+  },
+  {
+   "palabra": "ya",
+   "inicio": 38.714,
+   "fin": 38.857
+  },
+  {
+   "palabra": "contada.",
+   "inicio": 38.929,
+   "fin": 39.571
+  },
+  {
+   "palabra": "Si",
+   "inicio": 39.643,
+   "fin": 39.714
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 39.786,
+   "fin": 40.0
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 40.071,
+   "fin": 40.5
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 40.571,
+   "fin": 40.857
+  },
+  {
+   "palabra": "APP",
+   "inicio": 41.0,
+   "fin": 41.214
+  },
+  {
+   "palabra": "y",
+   "inicio": 41.286,
+   "fin": 41.357
+  },
+  {
+   "palabra": "te",
+   "inicio": 41.429,
+   "fin": 41.5
+  },
+  {
+   "palabra": "lo",
+   "inicio": 41.536,
+   "fin": 41.571
+  },
+  {
+   "palabra": "envío.",
+   "inicio": 41.643,
+   "fin": 42.214
+  }
+ ]
+}
