@@ -173,12 +173,27 @@ jobs:
           set -o pipefail
           python3 scripts/cine.py intento
           npm install -g @anthropic-ai/claude-code@latest >/dev/null
-          MODELO=$(python3 -c "import json;print(json.load(open('config.json'))['agente']['modelo_cine'])"); MODELO="${MODELO_PEDIDO:-$MODELO}"; echo "Modelo: $MODELO"
+          MODELO=$(python3 -c "import json;print(json.load(open('config.json'))['agente']['modelo_cine'])")
+          # Reparto opcional: guion y voz con modelo_cine, escenas con modelo_cine_dibujo (config.json → agente). Vacío = todo con modelo_cine.
+          DIBUJO=$(python3 -c "import json,os;a=json.load(open('config.json'))['agente'];h=a.get('dibujo_huecos') or [];print(a.get('modelo_cine_dibujo','') if (not h or os.environ.get('HUECO','') in h) else '')")
+          if [ -n "$MODELO_PEDIDO" ]; then MODELO="$MODELO_PEDIDO"; DIBUJO=""; fi
+          [ "$DIBUJO" = "$MODELO" ] && DIBUJO=""
+          echo "Modelo: $MODELO${DIBUJO:+ (guion y voz) + $DIBUJO (escenas)}"
           mkdir -p "data/cine/$CARPETA"; rm -f "data/cine/$CARPETA/LISTO.md" "data/cine/$CARPETA/FALLO.md"
           PROMPT="$(sed -e "s/{{FECHA}}/$CARPETA/g" agente/CINE.md)"
-          claude -p "$PROMPT" --model "$MODELO" \
+          : > "data/cine/$CARPETA/agente.log"
+          correr() { claude -p "$1" --model "$2" \
             --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python3 scripts/cine.py:*)" \
-            --permission-mode acceptEdits --output-format text > "data/cine/$CARPETA/agente.log" 2>&1 || { echo "::error::El agente terminó con error (detalle en agente.log, en el repo privado)"; exit 1; }
+            --permission-mode acceptEdits --output-format text >> "data/cine/$CARPETA/agente.log" 2>&1 || { echo "::error::El agente terminó con error (detalle en agente.log, en el repo privado)"; exit 1; }; }
+          if [ -n "$DIBUJO" ]; then
+            if ! ls "data/cine/$CARPETA/audio/"*.mp3 >/dev/null 2>&1; then
+              echo "Fase guion ($MODELO)"; correr "$(cat agente/CINE-fase-guion.md; echo "$PROMPT")" "$MODELO"
+              ls "data/cine/$CARPETA/audio/"*.mp3 >/dev/null 2>&1 || { echo "::error::La fase de guion no dejó guion con voz"; exit 1; }
+            fi
+            if [ ! -f "data/cine/$CARPETA/LISTO.md" ]; then echo "Fase dibujo ($DIBUJO)"; correr "$(cat agente/CINE-fase-dibujo.md; echo "$PROMPT")" "$DIBUJO"; fi
+          else
+            correr "$PROMPT" "$MODELO"
+          fi
           echo "Agente terminado."
 
       - name: Deshacer cambios del agente fuera de su sitio
