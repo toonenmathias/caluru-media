@@ -27,6 +27,9 @@ on:
       publicar_a:
         description: "Publicar a esta hora (ISO con zona, p. ej. 2026-12-08T13:30:00+00:00). Vacío = en cuanto esté"
         required: false
+      modelo:
+        description: "Modelo del agente solo para esta ejecución (p. ej. claude-sonnet-5-5). Vacío = el de config.json"
+        required: false
       huecos:
         description: 'Reels extra del mismo día, uno tras otro: lista JSON de letras, p. ej. ["b","c","d","e"] (cada uno vive en data/cine/<fecha>-<letra>/). Por defecto, solo el reel del día'
         required: false
@@ -96,6 +99,7 @@ jobs:
       AHORA: ${{ github.event_name == 'workflow_dispatch' && inputs.ahora && '1' || '0' }}
       FECHA_PEDIDA: ${{ github.event_name == 'workflow_dispatch' && inputs.fecha || '' }}
       PUBLICAR_A: ${{ github.event_name == 'workflow_dispatch' && inputs.publicar_a || '' }}
+      MODELO_PEDIDO: ${{ github.event_name == 'workflow_dispatch' && inputs.modelo || '' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -169,7 +173,7 @@ jobs:
           set -o pipefail
           python3 scripts/cine.py intento
           npm install -g @anthropic-ai/claude-code@latest >/dev/null
-          MODELO=$(python3 -c "import json;print(json.load(open('config.json'))['agente']['modelo_cine'])")
+          MODELO=$(python3 -c "import json;print(json.load(open('config.json'))['agente']['modelo_cine'])"); MODELO="${MODELO_PEDIDO:-$MODELO}"; echo "Modelo: $MODELO"
           mkdir -p "data/cine/$CARPETA"; rm -f "data/cine/$CARPETA/LISTO.md" "data/cine/$CARPETA/FALLO.md"
           PROMPT="$(sed -e "s/{{FECHA}}/$CARPETA/g" agente/CINE.md)"
           claude -p "$PROMPT" --model "$MODELO" \
