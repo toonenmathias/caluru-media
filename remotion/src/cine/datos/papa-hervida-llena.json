@@ -1,0 +1,744 @@
+{
+ "id": "papa-hervida-llena",
+ "fondo": "crema",
+ "audio": "audio/papa-hervida-llena.mp3",
+ "duracion": 40.33,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "La papa hervida llena casi siete veces más que un croissant.",
+   "muestra": "Fotograma 0: la papa cae en la olla hirviendo (salpicadura, vapor). La cámara se abre a una balanza: en un platillo el croissant, en el otro la papa; al decir «siete veces» la barra «LLENA» de la papa crece hasta ser siete veces la del croissant, contando x1…x7.",
+   "inicio": 0.0,
+   "fin": 3.166
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Con las mismas calorías. Fue la comida que más llenó.",
+   "muestra": "Las dos se sellan con la misma etiqueta «240 kcal»; al decir «la que más llenó» la papa sube a lo alto de un podio y le cae una corona de vapor.",
+   "inicio": 3.166,
+   "fin": 6.594
+  },
+  {
+   "tipo": "paso",
+   "voz": "En un estudio probaron treinta y ocho comidas, en porciones iguales de calorías.",
+   "muestra": "Mesa larga de laboratorio vista desde arriba con 38 platitos numerados que van apareciendo en oleada (pan, arroz, huevo, manzana, galletas…); cada uno con su etiqueta «240 kcal»; un cronómetro de dos horas gira.",
+   "inicio": 6.594,
+   "fin": 10.594
+  },
+  {
+   "tipo": "paso",
+   "voz": "De croissant, eso es uno. De papa hervida, más de un cuarto de kilo.",
+   "muestra": "Dos estómagos transparentes en corte, lado a lado: en el izquierdo cae un croissant y queda pequeño en el fondo; en el derecho caen papas hervidas una tras otra hasta llenarlo, con la báscula marcando 276 g.",
+   "inicio": 10.594,
+   "fin": 14.809
+  },
+  {
+   "tipo": "paso",
+   "voz": "La papa es casi toda agua: ocupa mucho sitio en el estómago.",
+   "muestra": "Zoom dentro de un trozo de papa: celdas llenas de gotas de agua azul (rótulo «77 % AGUA», USDA); el estómago del plano anterior se estira como un globo y una aguja «LLENO» sube.",
+   "inicio": 14.809,
+   "fin": 18.451
+  },
+  {
+   "tipo": "dato",
+   "voz": "Resultado: llenó más del triple que el pan blanco.",
+   "muestra": "Tres barras que crecen contando: pan blanco 100, croissant 47 (se queda corto), papa hervida 323 (rompe el techo del gráfico); fuente «Holt 1995» en pequeño.",
+   "inicio": 18.451,
+   "fin": 21.737
+  },
+  {
+   "tipo": "giro",
+   "voz": "No es la papa: es la freidora y lo que le echas encima.",
+   "muestra": "La misma papa sonriente frente a dos puertas: una freidora burbujeante con salsas encima («ES ESTO») y una olla de agua; rótulo «NO ES LA PAPA» y la papa se tira de cabeza a la olla.",
+   "inicio": 21.737,
+   "fin": 25.166
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien dejó las papas por miedo.",
+   "muestra": "Calu envía el reel desde el móvil: la miniatura (papa cayendo a la olla) vuela hasta otra cocina donde alguien mira con miedo una papa en un plato vacío; rótulo «DEJÓ LAS PAPAS».",
+   "inicio": 25.166,
+   "fin": 27.344
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy, hiérvela con piel y mide el aceite con cuchara.",
+   "muestra": "Calu saca la papa de la olla con piel, la abre humeante en el plato y vierte aceite en una cuchara (una sola) antes de echarlo; chips «CON PIEL» y «1 CUCHARA».",
+   "inicio": 27.344,
+   "fin": 30.416
+  },
+  {
+   "tipo": "problema",
+   "voz": "Lo difícil es saber qué cocinar con ella sin freírla.",
+   "muestra": "Calu con una papa en la mano frente a la freidora que le guiña con burbujas; dudas en forma de platos borrosos con interrogación; se rasca la cabeza.",
+   "inicio": 30.416,
+   "fin": 33.237
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Caluru te da recetas de comida real, con las cantidades exactas.",
+   "muestra": "Dentro del móvil: Caluru abre una receta con papa hervida; los ingredientes entran con su cantidad en gramos (papa, huevo, verduras, aceite «1 cda») y un sello «cantidades exactas ✓».",
+   "inicio": 33.237,
+   "fin": 36.916
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te lo envío.",
+   "muestra": "Se escribe «APP» letra a letra en un comentario con una papa de avatar; llega la tarjeta de Caluru; el último medio segundo vuelve a la papa cayendo en la olla, como el primer fotograma.",
+   "inicio": 36.916,
+   "fin": 40.33
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "La",
+   "inicio": 0.0,
+   "fin": 0.143
+  },
+  {
+   "palabra": "papa",
+   "inicio": 0.179,
+   "fin": 0.357
+  },
+  {
+   "palabra": "hervida",
+   "inicio": 0.404,
+   "fin": 0.714
+  },
+  {
+   "palabra": "llena",
+   "inicio": 0.786,
+   "fin": 1.0
+  },
+  {
+   "palabra": "casi",
+   "inicio": 1.036,
+   "fin": 1.286
+  },
+  {
+   "palabra": "siete",
+   "inicio": 1.357,
+   "fin": 1.643
+  },
+  {
+   "palabra": "veces",
+   "inicio": 1.714,
+   "fin": 2.0
+  },
+  {
+   "palabra": "más",
+   "inicio": 2.143,
+   "fin": 2.286
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.357,
+   "fin": 2.429
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.464,
+   "fin": 2.5
+  },
+  {
+   "palabra": "croissant.",
+   "inicio": 2.571,
+   "fin": 3.143
+  },
+  {
+   "palabra": "Con",
+   "inicio": 3.286,
+   "fin": 3.429
+  },
+  {
+   "palabra": "las",
+   "inicio": 3.5,
+   "fin": 3.643
+  },
+  {
+   "palabra": "mismas",
+   "inicio": 3.786,
+   "fin": 4.071
+  },
+  {
+   "palabra": "calorías.",
+   "inicio": 4.143,
+   "fin": 4.786
+  },
+  {
+   "palabra": "Fue",
+   "inicio": 4.929,
+   "fin": 5.0
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.071,
+   "fin": 5.107
+  },
+  {
+   "palabra": "comida",
+   "inicio": 5.143,
+   "fin": 5.429
+  },
+  {
+   "palabra": "que",
+   "inicio": 5.5,
+   "fin": 5.643
+  },
+  {
+   "palabra": "más",
+   "inicio": 5.786,
+   "fin": 5.929
+  },
+  {
+   "palabra": "llenó.",
+   "inicio": 6.0,
+   "fin": 6.5
+  },
+  {
+   "palabra": "En",
+   "inicio": 6.714,
+   "fin": 6.786
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.857,
+   "fin": 6.929
+  },
+  {
+   "palabra": "estudio",
+   "inicio": 7.0,
+   "fin": 7.286
+  },
+  {
+   "palabra": "probaron",
+   "inicio": 7.357,
+   "fin": 7.714
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 7.786,
+   "fin": 8.0
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.071,
+   "fin": 8.143
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 8.214,
+   "fin": 8.286
+  },
+  {
+   "palabra": "comidas,",
+   "inicio": 8.429,
+   "fin": 8.929
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.964,
+   "fin": 9.0
+  },
+  {
+   "palabra": "porciones",
+   "inicio": 9.071,
+   "fin": 9.429
+  },
+  {
+   "palabra": "iguales",
+   "inicio": 9.5,
+   "fin": 9.857
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.893,
+   "fin": 9.929
+  },
+  {
+   "palabra": "calorías.",
+   "inicio": 10.0,
+   "fin": 10.571
+  },
+  {
+   "palabra": "De",
+   "inicio": 10.714,
+   "fin": 10.786
+  },
+  {
+   "palabra": "croissant,",
+   "inicio": 10.857,
+   "fin": 11.357
+  },
+  {
+   "palabra": "eso",
+   "inicio": 11.429,
+   "fin": 11.643
+  },
+  {
+   "palabra": "es",
+   "inicio": 11.714,
+   "fin": 11.786
+  },
+  {
+   "palabra": "uno.",
+   "inicio": 11.857,
+   "fin": 12.071
+  },
+  {
+   "palabra": "De",
+   "inicio": 12.286,
+   "fin": 12.357
+  },
+  {
+   "palabra": "papa",
+   "inicio": 12.429,
+   "fin": 12.643
+  },
+  {
+   "palabra": "hervida,",
+   "inicio": 12.69,
+   "fin": 13.143
+  },
+  {
+   "palabra": "más",
+   "inicio": 13.214,
+   "fin": 13.357
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.429,
+   "fin": 13.5
+  },
+  {
+   "palabra": "un",
+   "inicio": 13.571,
+   "fin": 13.643
+  },
+  {
+   "palabra": "cuarto",
+   "inicio": 13.786,
+   "fin": 14.071
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.143,
+   "fin": 14.214
+  },
+  {
+   "palabra": "kilo.",
+   "inicio": 14.286,
+   "fin": 14.571
+  },
+  {
+   "palabra": "La",
+   "inicio": 14.929,
+   "fin": 15.0
+  },
+  {
+   "palabra": "papa",
+   "inicio": 15.071,
+   "fin": 15.286
+  },
+  {
+   "palabra": "es",
+   "inicio": 15.357,
+   "fin": 15.429
+  },
+  {
+   "palabra": "casi",
+   "inicio": 15.5,
+   "fin": 15.714
+  },
+  {
+   "palabra": "toda",
+   "inicio": 15.857,
+   "fin": 16.071
+  },
+  {
+   "palabra": "agua:",
+   "inicio": 16.143,
+   "fin": 16.571
+  },
+  {
+   "palabra": "ocupa",
+   "inicio": 16.643,
+   "fin": 16.929
+  },
+  {
+   "palabra": "mucho",
+   "inicio": 17.071,
+   "fin": 17.286
+  },
+  {
+   "palabra": "sitio",
+   "inicio": 17.357,
+   "fin": 17.643
+  },
+  {
+   "palabra": "en",
+   "inicio": 17.679,
+   "fin": 17.714
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.75,
+   "fin": 17.786
+  },
+  {
+   "palabra": "estómago.",
+   "inicio": 17.857,
+   "fin": 18.286
+  },
+  {
+   "palabra": "Resultado:",
+   "inicio": 18.571,
+   "fin": 19.357
+  },
+  {
+   "palabra": "llenó",
+   "inicio": 19.464,
+   "fin": 19.643
+  },
+  {
+   "palabra": "más",
+   "inicio": 19.714,
+   "fin": 19.857
+  },
+  {
+   "palabra": "del",
+   "inicio": 19.929,
+   "fin": 20.071
+  },
+  {
+   "palabra": "triple",
+   "inicio": 20.143,
+   "fin": 20.5
+  },
+  {
+   "palabra": "que",
+   "inicio": 20.536,
+   "fin": 20.571
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.643,
+   "fin": 20.714
+  },
+  {
+   "palabra": "pan",
+   "inicio": 20.786,
+   "fin": 20.929
+  },
+  {
+   "palabra": "blanco.",
+   "inicio": 21.0,
+   "fin": 21.357
+  },
+  {
+   "palabra": "No",
+   "inicio": 21.857,
+   "fin": 22.0
+  },
+  {
+   "palabra": "es",
+   "inicio": 22.071,
+   "fin": 22.214
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.25,
+   "fin": 22.286
+  },
+  {
+   "palabra": "papa:",
+   "inicio": 22.357,
+   "fin": 22.929
+  },
+  {
+   "palabra": "es",
+   "inicio": 23.0,
+   "fin": 23.071
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.107,
+   "fin": 23.143
+  },
+  {
+   "palabra": "freidora",
+   "inicio": 23.214,
+   "fin": 23.714
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.786,
+   "fin": 23.857
+  },
+  {
+   "palabra": "lo",
+   "inicio": 23.929,
+   "fin": 24.0
+  },
+  {
+   "palabra": "que",
+   "inicio": 24.036,
+   "fin": 24.071
+  },
+  {
+   "palabra": "le",
+   "inicio": 24.143,
+   "fin": 24.214
+  },
+  {
+   "palabra": "echas",
+   "inicio": 24.286,
+   "fin": 24.5
+  },
+  {
+   "palabra": "encima.",
+   "inicio": 24.571,
+   "fin": 25.0
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 25.286,
+   "fin": 25.714
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.75,
+   "fin": 25.786
+  },
+  {
+   "palabra": "quien",
+   "inicio": 25.833,
+   "fin": 25.929
+  },
+  {
+   "palabra": "dejó",
+   "inicio": 25.964,
+   "fin": 26.143
+  },
+  {
+   "palabra": "las",
+   "inicio": 26.214,
+   "fin": 26.286
+  },
+  {
+   "palabra": "papas",
+   "inicio": 26.357,
+   "fin": 26.643
+  },
+  {
+   "palabra": "por",
+   "inicio": 26.714,
+   "fin": 26.786
+  },
+  {
+   "palabra": "miedo.",
+   "inicio": 26.857,
+   "fin": 27.429
+  },
+  {
+   "palabra": "Hoy,",
+   "inicio": 27.464,
+   "fin": 27.786
+  },
+  {
+   "palabra": "hiérvela",
+   "inicio": 27.857,
+   "fin": 28.214
+  },
+  {
+   "palabra": "con",
+   "inicio": 28.286,
+   "fin": 28.429
+  },
+  {
+   "palabra": "piel",
+   "inicio": 28.5,
+   "fin": 28.786
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.821,
+   "fin": 28.857
+  },
+  {
+   "palabra": "mide",
+   "inicio": 28.929,
+   "fin": 29.071
+  },
+  {
+   "palabra": "el",
+   "inicio": 29.143,
+   "fin": 29.214
+  },
+  {
+   "palabra": "aceite",
+   "inicio": 29.321,
+   "fin": 29.571
+  },
+  {
+   "palabra": "con",
+   "inicio": 29.643,
+   "fin": 29.714
+  },
+  {
+   "palabra": "cuchara.",
+   "inicio": 29.786,
+   "fin": 30.5
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 30.536,
+   "fin": 30.571
+  },
+  {
+   "palabra": "difícil",
+   "inicio": 30.643,
+   "fin": 31.0
+  },
+  {
+   "palabra": "es",
+   "inicio": 31.036,
+   "fin": 31.071
+  },
+  {
+   "palabra": "saber",
+   "inicio": 31.107,
+   "fin": 31.357
+  },
+  {
+   "palabra": "qué",
+   "inicio": 31.429,
+   "fin": 31.5
+  },
+  {
+   "palabra": "cocinar",
+   "inicio": 31.571,
+   "fin": 31.929
+  },
+  {
+   "palabra": "con",
+   "inicio": 32.0,
+   "fin": 32.071
+  },
+  {
+   "palabra": "ella",
+   "inicio": 32.143,
+   "fin": 32.357
+  },
+  {
+   "palabra": "sin",
+   "inicio": 32.429,
+   "fin": 32.571
+  },
+  {
+   "palabra": "freírla.",
+   "inicio": 32.643,
+   "fin": 33.286
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 33.357,
+   "fin": 33.643
+  },
+  {
+   "palabra": "te",
+   "inicio": 33.679,
+   "fin": 33.714
+  },
+  {
+   "palabra": "da",
+   "inicio": 33.786,
+   "fin": 33.857
+  },
+  {
+   "palabra": "recetas",
+   "inicio": 33.964,
+   "fin": 34.286
+  },
+  {
+   "palabra": "de",
+   "inicio": 34.321,
+   "fin": 34.357
+  },
+  {
+   "palabra": "comida",
+   "inicio": 34.429,
+   "fin": 34.714
+  },
+  {
+   "palabra": "real,",
+   "inicio": 34.786,
+   "fin": 35.214
+  },
+  {
+   "palabra": "con",
+   "inicio": 35.286,
+   "fin": 35.357
+  },
+  {
+   "palabra": "las",
+   "inicio": 35.393,
+   "fin": 35.429
+  },
+  {
+   "palabra": "cantidades",
+   "inicio": 35.5,
+   "fin": 36.071
+  },
+  {
+   "palabra": "exactas.",
+   "inicio": 36.143,
+   "fin": 37.0
+  },
+  {
+   "palabra": "Si",
+   "inicio": 37.036,
+   "fin": 37.071
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 37.143,
+   "fin": 37.357
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 37.429,
+   "fin": 37.857
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 37.929,
+   "fin": 38.214
+  },
+  {
+   "palabra": "APP",
+   "inicio": 38.286,
+   "fin": 38.571
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.607,
+   "fin": 38.643
+  },
+  {
+   "palabra": "te",
+   "inicio": 38.714,
+   "fin": 38.786
+  },
+  {
+   "palabra": "lo",
+   "inicio": 38.821,
+   "fin": 38.857
+  },
+  {
+   "palabra": "envío.",
+   "inicio": 38.929,
+   "fin": 39.429
+  }
+ ]
+}
