@@ -1,6 +1,9 @@
 import React from 'react';
 import {fontFamily} from '../tema';
 
+// Dirección de arte del vídeo (la fija Cine.tsx a partir de guion.json → "arte"): tipografía del texto dibujado y color de acento
+export const ArteCtx = React.createContext<{fuente: string; peso?: number; acento: string}>({fuente: fontFamily, acento: '#F2B544'});
+
 // Estilo «cine»: escenas dibujadas a medida, fondos oscuros con luz, contorno grueso, todo en movimiento.
 export const K = {
   linea: '#06130E', menta: '#7CF0C0', crema: '#F4EEDD', ambar: '#F7B733', coral: '#FF6B4A',
@@ -81,9 +84,10 @@ export const Interior: React.FC<{t: number; tono?: 'rojo' | 'morado'}> = ({t, to
   </g>
 );
 
-export const Txt: React.FC<{x: number; y: number; s: number; c?: string; w?: number; a?: 'start' | 'middle' | 'end'; o?: number; children: React.ReactNode; ls?: number}> = ({x, y, s, c = '#fff', w = 800, a = 'middle', o = 1, children, ls = 0}) => (
-  <text x={x} y={y} fontFamily={fontFamily} fontWeight={w} fontSize={s} fill={c} textAnchor={a} opacity={o} letterSpacing={ls}>{children}</text>
-);
+export const Txt: React.FC<{x: number; y: number; s: number; c?: string; w?: number; a?: 'start' | 'middle' | 'end'; o?: number; children: React.ReactNode; ls?: number}> = ({x, y, s, c = '#fff', w = 800, a = 'middle', o = 1, children, ls = 0}) => {
+  const arte = React.useContext(ArteCtx);
+  return <text x={x} y={y} fontFamily={arte.fuente} fontWeight={arte.peso ?? w} fontSize={s} fill={c} textAnchor={a} opacity={o} letterSpacing={ls}>{children}</text>;
+};
 
 // Etiqueta que aparece con rebote
 export const Chip: React.FC<{x: number; y: number; texto: string; k: number; color?: string; tinta?: string; s?: number}> = ({x, y, texto, k, color = K.menta, tinta = K.linea, s = 1}) => {

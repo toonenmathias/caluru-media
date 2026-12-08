@@ -1,47 +1,12 @@
 import React from 'react';
 import {AbsoluteFill, Audio, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
-import {fontFamily} from '../tema';
 import type {Palabra} from '../tipos';
-import {Defs, K} from './base';
+import {Defs} from './base';
+import {AcabadoDefs, AcabadoEncima, ACABADOS, ArteCtx, Subs, Transicion, TRANSICIONES, ctxDe, filtroEscena, salto, vibra} from './arte';
+import type {Arte} from './arte';
 import {REELS} from './reels';
 
-export type Viaje = {id: string; audio: string; duracion: number; palabras: Palabra[]; escenas: {inicio: number; fin: number; voz: string}[]};
-
-// Subtítulos arriba (la imagen es la protagonista): 1-3 palabras, la activa en pastilla ámbar
-const Subs: React.FC<{palabras: Palabra[]}> = ({palabras}) => {
-  const frame = useCurrentFrame();
-  const {fps} = useVideoConfig();
-  const t = frame / fps;
-  const grupos = React.useMemo(() => {
-    const g: Palabra[][] = [];
-    let act: Palabra[] = [];
-    for (const p of palabras) {
-      const largo = act.reduce((s, x) => s + x.palabra.length + 1, 0) + p.palabra.length;
-      const pausa = act.length ? p.inicio - act[act.length - 1].fin > 0.35 : false;
-      if (act.length && (act.length >= 3 || largo > 20 || pausa)) { g.push(act); act = []; }
-      act.push(p);
-      if (/[.!?…:,]$/.test(p.palabra)) { g.push(act); act = []; }
-    }
-    if (act.length) g.push(act);
-    return g;
-  }, [palabras]);
-  const gi = grupos.findIndex((g, i) => t >= g[0].inicio - 0.05 && t < (grupos[i + 1]?.[0].inicio ?? g[g.length - 1].fin + 0.6) - 0.05);
-  if (gi < 0) return null;
-  const g = grupos[gi];
-  const ent = Math.min(1, 0.86 + Math.max(0, t - g[0].inicio + 0.05) * 1.6);
-  return (
-    <div style={{position: 'absolute', left: 30, width: 1020, top: 262, height: 120, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 0, transform: `scale(${ent})`}}>
-      {g.map((p, i) => {
-        const activa = t >= p.inicio - 0.03 && t < (g[i + 1]?.inicio ?? p.fin + 0.3);
-        return (
-          <span key={i} style={{display: 'inline-block', transform: `scale(${activa ? 1 + 0.14 * Math.max(0, 1 - (t - p.inicio) / 0.16) : 1})`, fontFamily, fontWeight: 800, fontSize: 66, lineHeight: 1, padding: '12px 13px 8px', borderRadius: 22, background: activa ? K.ambar : 'transparent', color: activa ? K.linea : '#fff', textShadow: activa ? 'none' : '0 4px 0 rgba(0,0,0,0.55), 0 0 18px rgba(0,0,0,0.75)', whiteSpace: 'nowrap'}}>
-            {p.palabra.replace(/[.,;:]+$/, '')}
-          </span>
-        );
-      })}
-    </div>
-  );
-};
+export type Viaje = {id: string; audio: string; duracion: number; palabras: Palabra[]; escenas: {inicio: number; fin: number; voz: string}[]; arte?: Arte};
 
 const limpia = (s: string) => s.toLowerCase().replace(/[^a-záéíóúñü]/g, '');
 
@@ -59,14 +24,24 @@ export const Cine: React.FC<Viaje> = (v) => {
     return (w ? w.inicio : fin) - ini;
   };
   const t = T - ini;
+  const acabado = ACABADOS.includes(v.arte?.acabado ?? '') ? (v.arte?.acabado as string) : 'limpio';
+  const trans = TRANSICIONES.includes(v.arte?.transicion ?? '') ? (v.arte?.transicion as string) : 'flash';
+  const ctx = ctxDe(v.arte);
+  const z = salto(trans, t, i === 0);
   return (
     <AbsoluteFill style={{background: '#04130D', overflow: 'hidden'}}>
-      <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{position: 'absolute', inset: 0}}>
-        <Defs />
-        <tr.C t={t} d={fin - ini} c={c} f={frame} />
-        {i > 0 && t < 0.14 ? <rect width={1080} height={1920} fill="#fff" opacity={0.3 * (1 - t / 0.14)} /> : null}
-      </svg>
-      <Subs palabras={v.palabras} />
+      <ArteCtx.Provider value={ctx}>
+        <svg viewBox="0 0 1080 1920" width={1080} height={1920} style={{position: 'absolute', inset: 0}}>
+          <Defs />
+          <AcabadoDefs acabado={acabado} frame={frame} />
+          <g filter={filtroEscena(acabado)} transform={[vibra(acabado, frame), z !== 1 ? `translate(540 960) scale(${z}) translate(-540 -960)` : undefined].filter(Boolean).join(' ') || undefined}>
+            <tr.C t={t} d={fin - ini} c={c} f={frame} />
+          </g>
+          <AcabadoEncima acabado={acabado} />
+          <Transicion tipo={trans} desde={t} hasta={i === TRAMOS.length - 1 ? 9 : fin - T} acento={ctx.acento} primera={i === 0} />
+        </svg>
+      </ArteCtx.Provider>
+      <Subs palabras={v.palabras} arte={v.arte} />
       {v.audio ? <Audio src={staticFile(v.audio)} /> : null}
     </AbsoluteFill>
   );
