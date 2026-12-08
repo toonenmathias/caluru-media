@@ -1,0 +1,796 @@
+{
+ "id": "experimento-comida-paquete",
+ "fondo": "crema",
+ "audio": "audio/experimento-comida-paquete.mp3",
+ "duracion": 43.61,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Veinte personas vivieron un mes en un laboratorio, comiendo todo lo que quisieran.",
+   "muestra": "Fotograma 0: la puerta del laboratorio se cierra y el cerrojo gira. Por la ventanilla, veinte siluetas con bandejas (contador 1…20); un calendario de 28 días pasa hojas volando.",
+   "inicio": 0.0,
+   "fin": 4.166
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Con un menú comieron quinientas calorías más cada día.",
+   "muestra": "Dos bandejas lado a lado; sobre una se dispara un contador «+500 kcal» que hace vibrar la pantalla; la otra se queda quieta. Aún no se dice cuál es cuál (bandejas tapadas con campana).",
+   "inicio": 4.166,
+   "fin": 7.38
+  },
+  {
+   "tipo": "paso",
+   "voz": "Dos semanas comida de paquete; dos semanas, comida real.",
+   "muestra": "Se levantan las campanas: a la izquierda bandeja de envases, bolsas y cajas de colores; a la derecha platos de comida real (pollo, arroz, verduras, fruta). Un calendario se parte en dos mitades de 14 días y las bandejas se intercambian.",
+   "inicio": 7.38,
+   "fin": 10.951
+  },
+  {
+   "tipo": "paso",
+   "voz": "Las bandejas llevaban las mismas calorías, azúcar, grasa y fibra.",
+   "muestra": "Una balanza de cuatro platillos: en cada lado suben iguales cuatro barras «CALORÍAS», «AZÚCAR», «GRASA», «FIBRA» hasta quedar niveladas con un «=» que hace clic.",
+   "inicio": 10.951,
+   "fin": 14.809
+  },
+  {
+   "tipo": "paso",
+   "voz": "Podían comer hasta llenarse. Nadie les decía cuánto.",
+   "muestra": "Vista dentro del estómago de una persona como un depósito con aguja «LLENO»: con la bandeja de paquete los bocados entran rápidos y la aguja tarda; un científico al fondo solo apunta en su libreta, sin intervenir.",
+   "inicio": 14.809,
+   "fin": 17.951
+  },
+  {
+   "tipo": "dato",
+   "voz": "Con la de paquete: quinientas calorías más al día y casi un kilo más.",
+   "muestra": "La bandeja de paquete sobre una báscula: contador que sube a «+508 kcal/día» y la aguja marca «+0,9 kg en 2 semanas»; fuente «Hall 2019, Cell Metabolism».",
+   "inicio": 17.951,
+   "fin": 21.951
+  },
+  {
+   "tipo": "paso",
+   "voz": "Con la comida real, las mismas personas bajaron casi un kilo.",
+   "muestra": "Las mismas veinte siluetas cambian de bandeja; la báscula gira al otro lado y marca «−0,9 kg»; rótulo «MISMAS PERSONAS».",
+   "inicio": 21.951,
+   "fin": 25.451
+  },
+  {
+   "tipo": "giro",
+   "voz": "No era su fuerza de voluntad: era lo que había en la bandeja.",
+   "muestra": "Un músculo de brazo dibujado con el rótulo «FUERZA DE VOLUNTAD» se tacha; la cámara baja a la bandeja, que se ilumina: «ERA LA BANDEJA».",
+   "inicio": 25.451,
+   "fin": 28.63
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien cree que le falta fuerza de voluntad.",
+   "muestra": "Calu envía el reel: la miniatura (las dos bandejas) vuela hasta un sofá donde alguien mira con culpa una bolsa vacía; al llegar el móvil se enciende y la culpa (una nube gris) se deshace.",
+   "inicio": 28.63,
+   "fin": 31.201
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy, cambia una cosa de paquete por su versión de verdad.",
+   "muestra": "Encimera: un paquete se abre como una puerta y de dentro sale su versión real (de la bolsa de papas fritas, una papa; del yogur de sabores, yogur natural con fruta); flecha de intercambio y chip «1 CAMBIO».",
+   "inicio": 31.201,
+   "fin": 34.237
+  },
+  {
+   "tipo": "problema",
+   "voz": "Lo difícil es el súper: ahí decides qué entra en casa.",
+   "muestra": "Calu empuja un carrito por un pasillo de estantes llenos de envases que le hacen señas con brazos; la puerta de casa al fondo con una flecha «LO QUE ENTRA».",
+   "inicio": 34.237,
+   "fin": 37.487
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Caluru te hace la lista de la compra con comida real.",
+   "muestra": "Dentro del móvil: Caluru despliega «Lista de la compra» y los productos reales caen uno a uno con su check (pollo, huevos, lentejas, tomates, fruta); el carrito se llena solo de comida real.",
+   "inicio": 37.487,
+   "fin": 40.13
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te lo envío.",
+   "muestra": "Se escribe «APP» en un comentario; llega la tarjeta de Caluru; el último medio segundo vuelve a la puerta del laboratorio cerrándose, como el primer fotograma.",
+   "inicio": 40.13,
+   "fin": 43.61
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Veinte",
+   "inicio": 0.0,
+   "fin": 0.286
+  },
+  {
+   "palabra": "personas",
+   "inicio": 0.357,
+   "fin": 0.714
+  },
+  {
+   "palabra": "vivieron",
+   "inicio": 0.786,
+   "fin": 1.143
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.214,
+   "fin": 1.286
+  },
+  {
+   "palabra": "mes",
+   "inicio": 1.357,
+   "fin": 1.571
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.607,
+   "fin": 1.643
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.714,
+   "fin": 1.75
+  },
+  {
+   "palabra": "laboratorio,",
+   "inicio": 1.786,
+   "fin": 2.5
+  },
+  {
+   "palabra": "comiendo",
+   "inicio": 2.571,
+   "fin": 3.0
+  },
+  {
+   "palabra": "todo",
+   "inicio": 3.071,
+   "fin": 3.286
+  },
+  {
+   "palabra": "lo",
+   "inicio": 3.321,
+   "fin": 3.357
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.429,
+   "fin": 3.5
+  },
+  {
+   "palabra": "quisieran.",
+   "inicio": 3.571,
+   "fin": 4.143
+  },
+  {
+   "palabra": "Con",
+   "inicio": 4.286,
+   "fin": 4.357
+  },
+  {
+   "palabra": "un",
+   "inicio": 4.429,
+   "fin": 4.5
+  },
+  {
+   "palabra": "menú",
+   "inicio": 4.571,
+   "fin": 4.786
+  },
+  {
+   "palabra": "comieron",
+   "inicio": 4.857,
+   "fin": 5.214
+  },
+  {
+   "palabra": "quinientas",
+   "inicio": 5.321,
+   "fin": 5.714
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 5.786,
+   "fin": 6.214
+  },
+  {
+   "palabra": "más",
+   "inicio": 6.286,
+   "fin": 6.5
+  },
+  {
+   "palabra": "cada",
+   "inicio": 6.571,
+   "fin": 6.786
+  },
+  {
+   "palabra": "día.",
+   "inicio": 6.857,
+   "fin": 7.143
+  },
+  {
+   "palabra": "Dos",
+   "inicio": 7.5,
+   "fin": 7.571
+  },
+  {
+   "palabra": "semanas",
+   "inicio": 7.643,
+   "fin": 8.0
+  },
+  {
+   "palabra": "comida",
+   "inicio": 8.071,
+   "fin": 8.357
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.393,
+   "fin": 8.429
+  },
+  {
+   "palabra": "paquete;",
+   "inicio": 8.5,
+   "fin": 9.214
+  },
+  {
+   "palabra": "dos",
+   "inicio": 9.286,
+   "fin": 9.357
+  },
+  {
+   "palabra": "semanas,",
+   "inicio": 9.429,
+   "fin": 10.0
+  },
+  {
+   "palabra": "comida",
+   "inicio": 10.107,
+   "fin": 10.357
+  },
+  {
+   "palabra": "real.",
+   "inicio": 10.429,
+   "fin": 10.893
+  },
+  {
+   "palabra": "Las",
+   "inicio": 11.071,
+   "fin": 11.214
+  },
+  {
+   "palabra": "bandejas",
+   "inicio": 11.286,
+   "fin": 11.571
+  },
+  {
+   "palabra": "llevaban",
+   "inicio": 11.607,
+   "fin": 11.929
+  },
+  {
+   "palabra": "las",
+   "inicio": 12.036,
+   "fin": 12.143
+  },
+  {
+   "palabra": "mismas",
+   "inicio": 12.214,
+   "fin": 12.5
+  },
+  {
+   "palabra": "calorías,",
+   "inicio": 12.571,
+   "fin": 13.143
+  },
+  {
+   "palabra": "azúcar,",
+   "inicio": 13.25,
+   "fin": 13.786
+  },
+  {
+   "palabra": "grasa",
+   "inicio": 13.857,
+   "fin": 14.143
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.286,
+   "fin": 14.357
+  },
+  {
+   "palabra": "fibra.",
+   "inicio": 14.429,
+   "fin": 14.821
+  },
+  {
+   "palabra": "Podían",
+   "inicio": 14.929,
+   "fin": 15.214
+  },
+  {
+   "palabra": "comer",
+   "inicio": 15.286,
+   "fin": 15.5
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 15.536,
+   "fin": 15.714
+  },
+  {
+   "palabra": "llenarse.",
+   "inicio": 15.786,
+   "fin": 16.429
+  },
+  {
+   "palabra": "Nadie",
+   "inicio": 16.571,
+   "fin": 16.857
+  },
+  {
+   "palabra": "les",
+   "inicio": 16.929,
+   "fin": 17.0
+  },
+  {
+   "palabra": "decía",
+   "inicio": 17.071,
+   "fin": 17.286
+  },
+  {
+   "palabra": "cuánto.",
+   "inicio": 17.357,
+   "fin": 17.893
+  },
+  {
+   "palabra": "Con",
+   "inicio": 18.071,
+   "fin": 18.143
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.179,
+   "fin": 18.214
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.286,
+   "fin": 18.357
+  },
+  {
+   "palabra": "paquete:",
+   "inicio": 18.429,
+   "fin": 19.0
+  },
+  {
+   "palabra": "quinientas",
+   "inicio": 19.107,
+   "fin": 19.429
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 19.5,
+   "fin": 19.929
+  },
+  {
+   "palabra": "más",
+   "inicio": 20.0,
+   "fin": 20.143
+  },
+  {
+   "palabra": "al",
+   "inicio": 20.214,
+   "fin": 20.286
+  },
+  {
+   "palabra": "día",
+   "inicio": 20.357,
+   "fin": 20.571
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.643,
+   "fin": 20.714
+  },
+  {
+   "palabra": "casi",
+   "inicio": 20.786,
+   "fin": 21.071
+  },
+  {
+   "palabra": "un",
+   "inicio": 21.143,
+   "fin": 21.214
+  },
+  {
+   "palabra": "kilo",
+   "inicio": 21.286,
+   "fin": 21.5
+  },
+  {
+   "palabra": "más.",
+   "inicio": 21.571,
+   "fin": 21.929
+  },
+  {
+   "palabra": "Con",
+   "inicio": 22.071,
+   "fin": 22.214
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.25,
+   "fin": 22.286
+  },
+  {
+   "palabra": "comida",
+   "inicio": 22.357,
+   "fin": 22.571
+  },
+  {
+   "palabra": "real,",
+   "inicio": 22.643,
+   "fin": 23.071
+  },
+  {
+   "palabra": "las",
+   "inicio": 23.143,
+   "fin": 23.286
+  },
+  {
+   "palabra": "mismas",
+   "inicio": 23.357,
+   "fin": 23.643
+  },
+  {
+   "palabra": "personas",
+   "inicio": 23.714,
+   "fin": 24.0
+  },
+  {
+   "palabra": "bajaron",
+   "inicio": 24.071,
+   "fin": 24.429
+  },
+  {
+   "palabra": "casi",
+   "inicio": 24.5,
+   "fin": 24.786
+  },
+  {
+   "palabra": "un",
+   "inicio": 24.821,
+   "fin": 24.857
+  },
+  {
+   "palabra": "kilo.",
+   "inicio": 25.0,
+   "fin": 25.5
+  },
+  {
+   "palabra": "No",
+   "inicio": 25.571,
+   "fin": 25.643
+  },
+  {
+   "palabra": "era",
+   "inicio": 25.714,
+   "fin": 25.857
+  },
+  {
+   "palabra": "su",
+   "inicio": 25.929,
+   "fin": 26.0
+  },
+  {
+   "palabra": "fuerza",
+   "inicio": 26.036,
+   "fin": 26.214
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.286,
+   "fin": 26.357
+  },
+  {
+   "palabra": "voluntad:",
+   "inicio": 26.429,
+   "fin": 27.0
+  },
+  {
+   "palabra": "era",
+   "inicio": 27.071,
+   "fin": 27.143
+  },
+  {
+   "palabra": "lo",
+   "inicio": 27.214,
+   "fin": 27.286
+  },
+  {
+   "palabra": "que",
+   "inicio": 27.357,
+   "fin": 27.429
+  },
+  {
+   "palabra": "había",
+   "inicio": 27.5,
+   "fin": 27.714
+  },
+  {
+   "palabra": "en",
+   "inicio": 27.75,
+   "fin": 27.786
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.857,
+   "fin": 27.893
+  },
+  {
+   "palabra": "bandeja.",
+   "inicio": 27.929,
+   "fin": 28.714
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 28.75,
+   "fin": 29.143
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.179,
+   "fin": 29.214
+  },
+  {
+   "palabra": "quien",
+   "inicio": 29.25,
+   "fin": 29.429
+  },
+  {
+   "palabra": "cree",
+   "inicio": 29.476,
+   "fin": 29.571
+  },
+  {
+   "palabra": "que",
+   "inicio": 29.643,
+   "fin": 29.679
+  },
+  {
+   "palabra": "le",
+   "inicio": 29.714,
+   "fin": 29.786
+  },
+  {
+   "palabra": "falta",
+   "inicio": 29.857,
+   "fin": 30.143
+  },
+  {
+   "palabra": "fuerza",
+   "inicio": 30.179,
+   "fin": 30.429
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.464,
+   "fin": 30.5
+  },
+  {
+   "palabra": "voluntad.",
+   "inicio": 30.571,
+   "fin": 31.286
+  },
+  {
+   "palabra": "Hoy,",
+   "inicio": 31.321,
+   "fin": 31.786
+  },
+  {
+   "palabra": "cambia",
+   "inicio": 31.857,
+   "fin": 32.0
+  },
+  {
+   "palabra": "una",
+   "inicio": 32.107,
+   "fin": 32.214
+  },
+  {
+   "palabra": "cosa",
+   "inicio": 32.321,
+   "fin": 32.429
+  },
+  {
+   "palabra": "de",
+   "inicio": 32.5,
+   "fin": 32.571
+  },
+  {
+   "palabra": "paquete",
+   "inicio": 32.643,
+   "fin": 32.929
+  },
+  {
+   "palabra": "por",
+   "inicio": 33.0,
+   "fin": 33.071
+  },
+  {
+   "palabra": "su",
+   "inicio": 33.143,
+   "fin": 33.214
+  },
+  {
+   "palabra": "versión",
+   "inicio": 33.321,
+   "fin": 33.571
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.643,
+   "fin": 33.679
+  },
+  {
+   "palabra": "verdad.",
+   "inicio": 33.714,
+   "fin": 34.286
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 34.357,
+   "fin": 34.429
+  },
+  {
+   "palabra": "difícil",
+   "inicio": 34.5,
+   "fin": 34.857
+  },
+  {
+   "palabra": "es",
+   "inicio": 34.893,
+   "fin": 34.929
+  },
+  {
+   "palabra": "el",
+   "inicio": 35.0,
+   "fin": 35.071
+  },
+  {
+   "palabra": "súper:",
+   "inicio": 35.107,
+   "fin": 35.643
+  },
+  {
+   "palabra": "ahí",
+   "inicio": 35.714,
+   "fin": 35.857
+  },
+  {
+   "palabra": "decides",
+   "inicio": 35.929,
+   "fin": 36.429
+  },
+  {
+   "palabra": "qué",
+   "inicio": 36.5,
+   "fin": 36.571
+  },
+  {
+   "palabra": "entra",
+   "inicio": 36.643,
+   "fin": 36.857
+  },
+  {
+   "palabra": "en",
+   "inicio": 36.929,
+   "fin": 37.0
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 37.096,
+   "fin": 37.5
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 37.607,
+   "fin": 37.929
+  },
+  {
+   "palabra": "te",
+   "inicio": 37.964,
+   "fin": 38.0
+  },
+  {
+   "palabra": "hace",
+   "inicio": 38.071,
+   "fin": 38.214
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.25,
+   "fin": 38.286
+  },
+  {
+   "palabra": "lista",
+   "inicio": 38.357,
+   "fin": 38.571
+  },
+  {
+   "palabra": "de",
+   "inicio": 38.607,
+   "fin": 38.643
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.679,
+   "fin": 38.714
+  },
+  {
+   "palabra": "compra",
+   "inicio": 38.786,
+   "fin": 39.071
+  },
+  {
+   "palabra": "con",
+   "inicio": 39.143,
+   "fin": 39.286
+  },
+  {
+   "palabra": "comida",
+   "inicio": 39.393,
+   "fin": 39.643
+  },
+  {
+   "palabra": "real.",
+   "inicio": 39.714,
+   "fin": 40.214
+  },
+  {
+   "palabra": "Si",
+   "inicio": 40.25,
+   "fin": 40.286
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 40.357,
+   "fin": 40.571
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 40.643,
+   "fin": 41.071
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 41.107,
+   "fin": 41.429
+  },
+  {
+   "palabra": "APP",
+   "inicio": 41.5,
+   "fin": 41.857
+  },
+  {
+   "palabra": "y",
+   "inicio": 41.893,
+   "fin": 41.929
+  },
+  {
+   "palabra": "te",
+   "inicio": 42.0,
+   "fin": 42.071
+  },
+  {
+   "palabra": "lo",
+   "inicio": 42.107,
+   "fin": 42.143
+  },
+  {
+   "palabra": "envío.",
+   "inicio": 42.25,
+   "fin": 42.714
+  }
+ ]
+}
