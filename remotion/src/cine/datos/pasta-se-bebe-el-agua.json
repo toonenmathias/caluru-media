@@ -1,0 +1,559 @@
+{
+ "id": "pasta-se-bebe-el-agua",
+ "fondo": "crema",
+ "audio": "audio/pasta-se-bebe-el-agua.mp3",
+ "duracion": 29.9,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Tu pasta seca sale de la olla pesando más del doble.",
+   "muestra": "Fondo A. Fotograma 0: el manojo de espaguetis secos, grande, cayendo en abanico dentro de la olla en corte (pared de acero con degradado, agua celeste hirviendo con burbujas). Las puntas entran en el agua y se doblan; los fideos se van hundiendo, se curvan y se vuelven más gruesos y más claros. Al decir «doble», junto a la olla queda la silueta fina del manojo seco y dentro la pasta cocida ocupa el doble de alto; la cámara se acerca a un fideo.",
+   "inicio": 0.0,
+   "fin": 3.166
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Mira dentro de un fideo.",
+   "muestra": "Fondo A → B. La cámara sigue un solo espagueti que sale hacia la cámara y su punta cortada crece hasta llenar la pantalla: un disco dorado en corte. Al decir «dentro», el fondo vira a ámbar profundo con resplandor y se ve el interior: granitos apretados.",
+   "inicio": 3.166,
+   "fin": 4.594
+  },
+  {
+   "tipo": "paso",
+   "voz": "Cada fideo guarda granitos de almidón, secos y apretados.",
+   "muestra": "Fondo B. El disco del fideo en corte, grande y centrado: decenas de granitos de almidón color trigo, pequeños, facetados y apretados unos contra otros, unidos por una red fina. Al decir «granitos», uno del centro se ilumina y la cámara se acerca a él; al decir «apretados», todos se comprimen un poco más (el disco late hacia dentro).",
+   "inicio": 4.594,
+   "fin": 8.166
+  },
+  {
+   "tipo": "paso",
+   "voz": "Con el calor se hinchan y se beben el agua.",
+   "muestra": "Fondo B. Al decir «calor», un resplandor cálido sube desde abajo. Desde el borde del disco entran gotas celestes que viajan hacia los granitos; al decir «hinchan», los granitos se redondean y crecen hasta el doble, se vuelven translúcidos con un tinte celeste; al decir «agua», el disco entero se ensancha y unas motas blancas escapan por el borde (lo que enturbia el agua de la olla).",
+   "inicio": 8.166,
+   "fin": 10.594
+  },
+  {
+   "tipo": "dato",
+   "voz": "Cien gramos secos salen pesando unos doscientos treinta.",
+   "muestra": "Fondo A. Una báscula blanca, grande y centrada. Al decir «cien», sobre ella está el manojo seco y la pantalla marca «100 g». Al decir «salen», el manojo se transforma en un nido de pasta cocida, brillante y voluminoso, y la cifra sube contando hasta «230 g» en «doscientos treinta». Fuente pequeña: USDA.",
+   "inicio": 10.594,
+   "fin": 13.737
+  },
+  {
+   "tipo": "giro",
+   "voz": "No es más comida: es agua.",
+   "muestra": "Fondo A. El nido de pasta cocida, grande. Al decir «comida», se vuelve translúcido y se ve que dentro casi todo es celeste; al decir «agua», el celeste sale del nido como un chorro hacia un vaso a la derecha, que se llena, y del nido queda el manojo seco del principio, del mismo tamaño que antes.",
+   "inicio": 13.737,
+   "fin": 15.951
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien siempre hace pasta de más.",
+   "muestra": "Fondo A. La olla de antes, ahora rebosando de espaguetis cocidos que asoman por el borde y caen por los lados, con vapor suave. Al decir «Mándaselo», una miniatura del reel (el manojo cayendo en la olla, con botón de play) sale volando en arco hacia la olla; al decir «más», la pasta rebosa un poco más y un fideo se descuelga.",
+   "inicio": 15.951,
+   "fin": 18.166
+  },
+  {
+   "tipo": "regla",
+   "voz": "Pésala seca, antes de echarla al agua.",
+   "muestra": "Fondo A. La báscula blanca vacía. Al decir «Pésala», el manojo seco cae sobre ella y la pantalla marca el peso; al decir «echarla», el manojo se levanta y la cámara lo sigue hasta que entra en la olla de agua celeste, ya medido.",
+   "inicio": 18.166,
+   "fin": 20.737
+  },
+  {
+   "tipo": "problema",
+   "voz": "Lo difícil es saber cuánta echar para cada uno.",
+   "muestra": "Fondo A. Vista cenital de la mesa: cuatro platos vacíos de tamaños distintos en fila. Encima flota el manojo seco, que va de un plato a otro sin decidirse y se abre y se cierra; al decir «cada uno», sobre él aparece un «¿?» suave.",
+   "inicio": 20.737,
+   "fin": 23.559
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Caluru te da la receta con la pasta de cada persona.",
+   "muestra": "Fondo A. El móvil grande y centrado, pantalla llena desde el primer cuadro: receta «Espaguetis» con el grupo familiar; cuatro filas (Tú, Ana, Leo, Mía) con un círculo de color de avatar y, al decir «pasta», cada fila recibe su manojo seco de distinto grosor que se llena uno tras otro; al decir «persona», ✓ verde en cada fila.",
+   "inicio": 23.559,
+   "fin": 26.38
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te lo envío.",
+   "muestra": "Fondo A. Desde el primer cuadro, un comentario blanco grande con el nido de pasta de avatar y «APP» enorme ya escrito; al decir «envío», sube la tarjeta verde de Caluru. El último medio segundo vuelve el manojo cayendo en la olla del primer fotograma (bucle).",
+   "inicio": 26.38,
+   "fin": 29.9
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Tu",
+   "inicio": 0.0,
+   "fin": 0.143
+  },
+  {
+   "palabra": "pasta",
+   "inicio": 0.179,
+   "fin": 0.429
+  },
+  {
+   "palabra": "seca",
+   "inicio": 0.5,
+   "fin": 0.786
+  },
+  {
+   "palabra": "sale",
+   "inicio": 0.893,
+   "fin": 1.0
+  },
+  {
+   "palabra": "de",
+   "inicio": 1.071,
+   "fin": 1.107
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.143,
+   "fin": 1.214
+  },
+  {
+   "palabra": "olla",
+   "inicio": 1.286,
+   "fin": 1.5
+  },
+  {
+   "palabra": "pesando",
+   "inicio": 1.607,
+   "fin": 1.929
+  },
+  {
+   "palabra": "más",
+   "inicio": 2.071,
+   "fin": 2.214
+  },
+  {
+   "palabra": "del",
+   "inicio": 2.286,
+   "fin": 2.429
+  },
+  {
+   "palabra": "doble.",
+   "inicio": 2.5,
+   "fin": 3.036
+  },
+  {
+   "palabra": "Mira",
+   "inicio": 3.286,
+   "fin": 3.429
+  },
+  {
+   "palabra": "dentro",
+   "inicio": 3.5,
+   "fin": 3.714
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.786,
+   "fin": 3.857
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.893,
+   "fin": 3.929
+  },
+  {
+   "palabra": "fideo.",
+   "inicio": 4.0,
+   "fin": 4.536
+  },
+  {
+   "palabra": "Cada",
+   "inicio": 4.714,
+   "fin": 4.857
+  },
+  {
+   "palabra": "fideo",
+   "inicio": 4.929,
+   "fin": 5.286
+  },
+  {
+   "palabra": "guarda",
+   "inicio": 5.393,
+   "fin": 5.571
+  },
+  {
+   "palabra": "granitos",
+   "inicio": 5.679,
+   "fin": 6.0
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.036,
+   "fin": 6.071
+  },
+  {
+   "palabra": "almidón,",
+   "inicio": 6.143,
+   "fin": 6.714
+  },
+  {
+   "palabra": "secos",
+   "inicio": 6.786,
+   "fin": 7.143
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.214,
+   "fin": 7.25
+  },
+  {
+   "palabra": "apretados.",
+   "inicio": 7.286,
+   "fin": 8.107
+  },
+  {
+   "palabra": "Con",
+   "inicio": 8.286,
+   "fin": 8.357
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.429,
+   "fin": 8.5
+  },
+  {
+   "palabra": "calor",
+   "inicio": 8.571,
+   "fin": 8.786
+  },
+  {
+   "palabra": "se",
+   "inicio": 8.857,
+   "fin": 9.0
+  },
+  {
+   "palabra": "hinchan",
+   "inicio": 9.107,
+   "fin": 9.429
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.464,
+   "fin": 9.5
+  },
+  {
+   "palabra": "se",
+   "inicio": 9.571,
+   "fin": 9.643
+  },
+  {
+   "palabra": "beben",
+   "inicio": 9.714,
+   "fin": 9.929
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.0,
+   "fin": 10.071
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 10.143,
+   "fin": 10.536
+  },
+  {
+   "palabra": "Cien",
+   "inicio": 10.714,
+   "fin": 10.857
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 10.929,
+   "fin": 11.179
+  },
+  {
+   "palabra": "secos",
+   "inicio": 11.214,
+   "fin": 11.571
+  },
+  {
+   "palabra": "salen",
+   "inicio": 11.643,
+   "fin": 11.857
+  },
+  {
+   "palabra": "pesando",
+   "inicio": 11.964,
+   "fin": 12.214
+  },
+  {
+   "palabra": "unos",
+   "inicio": 12.321,
+   "fin": 12.429
+  },
+  {
+   "palabra": "doscientos",
+   "inicio": 12.5,
+   "fin": 13.0
+  },
+  {
+   "palabra": "treinta.",
+   "inicio": 13.143,
+   "fin": 13.786
+  },
+  {
+   "palabra": "No",
+   "inicio": 13.857,
+   "fin": 13.929
+  },
+  {
+   "palabra": "es",
+   "inicio": 14.0,
+   "fin": 14.071
+  },
+  {
+   "palabra": "más",
+   "inicio": 14.143,
+   "fin": 14.214
+  },
+  {
+   "palabra": "comida:",
+   "inicio": 14.286,
+   "fin": 14.929
+  },
+  {
+   "palabra": "es",
+   "inicio": 15.036,
+   "fin": 15.143
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 15.214,
+   "fin": 15.821
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 16.071,
+   "fin": 16.429
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.464,
+   "fin": 16.5
+  },
+  {
+   "palabra": "quien",
+   "inicio": 16.536,
+   "fin": 16.714
+  },
+  {
+   "palabra": "siempre",
+   "inicio": 16.786,
+   "fin": 17.071
+  },
+  {
+   "palabra": "hace",
+   "inicio": 17.107,
+   "fin": 17.286
+  },
+  {
+   "palabra": "pasta",
+   "inicio": 17.357,
+   "fin": 17.643
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.679,
+   "fin": 17.714
+  },
+  {
+   "palabra": "más.",
+   "inicio": 17.786,
+   "fin": 18.143
+  },
+  {
+   "palabra": "Pésala",
+   "inicio": 18.286,
+   "fin": 18.714
+  },
+  {
+   "palabra": "seca,",
+   "inicio": 18.821,
+   "fin": 19.214
+  },
+  {
+   "palabra": "antes",
+   "inicio": 19.286,
+   "fin": 19.571
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.643,
+   "fin": 19.679
+  },
+  {
+   "palabra": "echarla",
+   "inicio": 19.714,
+   "fin": 20.0
+  },
+  {
+   "palabra": "al",
+   "inicio": 20.071,
+   "fin": 20.143
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 20.214,
+   "fin": 20.643
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 20.857,
+   "fin": 20.929
+  },
+  {
+   "palabra": "difícil",
+   "inicio": 21.0,
+   "fin": 21.429
+  },
+  {
+   "palabra": "es",
+   "inicio": 21.5,
+   "fin": 21.571
+  },
+  {
+   "palabra": "saber",
+   "inicio": 21.607,
+   "fin": 21.857
+  },
+  {
+   "palabra": "cuánta",
+   "inicio": 21.929,
+   "fin": 22.214
+  },
+  {
+   "palabra": "echar",
+   "inicio": 22.286,
+   "fin": 22.571
+  },
+  {
+   "palabra": "para",
+   "inicio": 22.643,
+   "fin": 22.714
+  },
+  {
+   "palabra": "cada",
+   "inicio": 22.786,
+   "fin": 23.0
+  },
+  {
+   "palabra": "uno.",
+   "inicio": 23.071,
+   "fin": 23.571
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 23.679,
+   "fin": 24.0
+  },
+  {
+   "palabra": "te",
+   "inicio": 24.036,
+   "fin": 24.071
+  },
+  {
+   "palabra": "da",
+   "inicio": 24.143,
+   "fin": 24.214
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.25,
+   "fin": 24.286
+  },
+  {
+   "palabra": "receta",
+   "inicio": 24.393,
+   "fin": 24.643
+  },
+  {
+   "palabra": "con",
+   "inicio": 24.714,
+   "fin": 24.786
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.857,
+   "fin": 24.929
+  },
+  {
+   "palabra": "pasta",
+   "inicio": 25.0,
+   "fin": 25.286
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.357,
+   "fin": 25.429
+  },
+  {
+   "palabra": "cada",
+   "inicio": 25.5,
+   "fin": 25.643
+  },
+  {
+   "palabra": "persona.",
+   "inicio": 25.714,
+   "fin": 26.429
+  },
+  {
+   "palabra": "Si",
+   "inicio": 26.5,
+   "fin": 26.571
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 26.643,
+   "fin": 26.857
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 26.929,
+   "fin": 27.357
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 27.429,
+   "fin": 27.786
+  },
+  {
+   "palabra": "APP",
+   "inicio": 27.857,
+   "fin": 28.071
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.143,
+   "fin": 28.179
+  },
+  {
+   "palabra": "te",
+   "inicio": 28.214,
+   "fin": 28.286
+  },
+  {
+   "palabra": "lo",
+   "inicio": 28.357,
+   "fin": 28.393
+  },
+  {
+   "palabra": "envío.",
+   "inicio": 28.429,
+   "fin": 29.0
+  }
+ ],
+ "arte": {
+  "subs": "pastilla",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "flash"
+ }
+}
