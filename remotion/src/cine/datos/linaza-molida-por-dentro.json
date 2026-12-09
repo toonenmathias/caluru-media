@@ -1,0 +1,1021 @@
+{
+ "id": "linaza-molida-por-dentro",
+ "fondo": "crema",
+ "audio": "audio/linaza-molida-por-dentro.mp3",
+ "duracion": 54.33,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Una cucharada de linaza al día: esto es lo que hace dentro de ti.",
+   "muestra": "Fondo A. Fotograma 0: cuchara de madera llena de linaza, grande y centrada, con semillas brillantes cayendo alrededor; la cuchara baja despacio hasta posarse en la mesa y la cámara se acerca.",
+   "inicio": 0.0,
+   "fin": 4.237
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Pero antes, un aviso: si te la tragas entera, puede salir tal como entró.",
+   "muestra": "Fondo B. El intestino como un tubo rosa brillante en serpentina, grande y centrado. Al decir «entera», una semilla entra por arriba y recorre todo el tubo; al decir «salir», sale por abajo intacta, igual de brillante.",
+   "inicio": 4.237,
+   "fin": 8.666
+  },
+  {
+   "tipo": "dato",
+   "voz": "Su cáscara es tan dura que tu digestión casi no logra abrirla.",
+   "muestra": "Fondo B (más rojizo, pliegues suaves). Una semilla gigante y brillante, centrada, medio sumergida en un líquido verde amarillento con burbujas (los jugos del estómago); las burbujas chocan contra la cáscara y resbalan: al decir «abrirla», la semilla sigue cerrada.",
+   "inicio": 8.666,
+   "fin": 12.094
+  },
+  {
+   "tipo": "paso",
+   "voz": "Por eso hay que molerla: ahí es cuando suelta lo que guarda.",
+   "muestra": "Fondo A. Un montón de linaza molida (polvo dorado) sobre un plato gris, grande y centrado. Al decir «molerla», las semillas enteras que caen se deshacen en polvo al tocar el montón; al decir «suelta», un resplandor dorado sale del centro.",
+   "inicio": 12.094,
+   "fin": 15.594
+  },
+  {
+   "tipo": "dato",
+   "voz": "Una cucharada molida trae alrededor de un gramo y medio de omega tres vegetal: más o menos lo recomendado para un adulto en un día.",
+   "muestra": "Fondo A. El montón molido a la izquierda y, a su lado, un tubo de vidrio alto que se llena de aceite dorado gota a gota hasta una marca; rótulo único «≈ 1,6 g de omega-3» al decir «gramo y medio»; al decir «en un día», el tubo llega a la marca y brilla. Fuente pequeña: «USDA FoodData Central · NIH».",
+   "inicio": 15.594,
+   "fin": 22.094
+  },
+  {
+   "tipo": "dato",
+   "voz": "Con agua, su fibra se vuelve un gel resbaladizo que ayuda a tu intestino a moverse.",
+   "muestra": "Fondo A. Un vaso de agua grande y centrado; al decir «agua», una cuchara vuelca linaza molida; al decir «gel», el agua se vuelve ámbar y espesa y una cucharilla levanta un hilo viscoso. Al decir «intestino», corte al tubo rosa en serpentina (fondo B) por el que avanzan suaves ondas de luz.",
+   "inicio": 22.094,
+   "fin": 26.451
+  },
+  {
+   "tipo": "dato",
+   "voz": "Además, es el alimento con más lignanos que se conoce: unos antioxidantes de la planta.",
+   "muestra": "Fondo C. Una semilla grande y centrada; al decir «lignanos», de su cáscara salen pequeñas gotas verde menta brillantes que la rodean y orbitan despacio como un anillo.",
+   "inicio": 26.451,
+   "fin": 31.237
+  },
+  {
+   "tipo": "dato",
+   "voz": "En un ensayo, treinta gramos al día, unas cuatro cucharadas, durante seis meses, bajaron la presión arterial de personas con enfermedad arterial.",
+   "muestra": "Fondo D. Arriba, cuatro cucharas pequeñas de linaza en fila (aparecen al decir «cuatro cucharadas»); en el centro, grande, un manómetro redondo de presión arterial sin cifras cuya aguja baja despacio de la zona roja hacia la verde al decir «bajaron». Rótulo único: «30 g al día · 6 meses». Fuente pequeña: «Rodriguez-Leyva et al., Hypertension, 2013».",
+   "inicio": 31.237,
+   "fin": 38.666
+  },
+  {
+   "tipo": "giro",
+   "voz": "Así que el truco no es comer linaza: es comerla molida.",
+   "muestra": "Fondo A. Un mortero de piedra grande y centrado con semillas dentro; al decir «molida», el mazo baja, gira y las semillas se vuelven polvo dorado con un destello.",
+   "inicio": 38.666,
+   "fin": 42.237
+  },
+  {
+   "tipo": "regla",
+   "voz": "Y guárdala en frío y bien cerrada, para que no se ponga rancia.",
+   "muestra": "Fondo A. Un frasco de vidrio con linaza molida, grande y centrado; al decir «cerrada», la tapa baja y se enrosca; al decir «frío», una luz azulada fría lo envuelve y aparece escarcha suave en el vidrio.",
+   "inicio": 42.237,
+   "fin": 45.63
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Y si lo difícil es organizarte para comer bien cada día, Caluru te arma el plan de comidas de la semana.",
+   "muestra": "Fondo A. El móvil del kit grande y centrado, con la pantalla del plan llena desde el primer instante: días de la semana y comidas de comida real («Yogur con fruta y semillas», «Pollo con arroz y verduras», «Tortilla con ensalada»); las filas aparecen al decir «plan».",
+   "inicio": 45.63,
+   "fin": 50.737
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te lo envío.",
+   "muestra": "Fondo A. Desde el primer instante «APP» grande dentro de un comentario; Calu (solo aquí) y la tarjeta de Caluru; el último medio segundo vuelve la cuchara de linaza del primer fotograma.",
+   "inicio": 50.737,
+   "fin": 54.33
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Una",
+   "inicio": 0.0,
+   "fin": 0.214
+  },
+  {
+   "palabra": "cucharada",
+   "inicio": 0.25,
+   "fin": 0.643
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.679,
+   "fin": 0.714
+  },
+  {
+   "palabra": "linaza",
+   "inicio": 0.786,
+   "fin": 1.214
+  },
+  {
+   "palabra": "al",
+   "inicio": 1.286,
+   "fin": 1.429
+  },
+  {
+   "palabra": "día:",
+   "inicio": 1.5,
+   "fin": 2.071
+  },
+  {
+   "palabra": "esto",
+   "inicio": 2.214,
+   "fin": 2.357
+  },
+  {
+   "palabra": "es",
+   "inicio": 2.571,
+   "fin": 2.643
+  },
+  {
+   "palabra": "lo",
+   "inicio": 2.679,
+   "fin": 2.714
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.786,
+   "fin": 2.857
+  },
+  {
+   "palabra": "hace",
+   "inicio": 2.929,
+   "fin": 3.143
+  },
+  {
+   "palabra": "dentro",
+   "inicio": 3.214,
+   "fin": 3.5
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.571,
+   "fin": 3.643
+  },
+  {
+   "palabra": "ti.",
+   "inicio": 3.714,
+   "fin": 4.107
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 4.357,
+   "fin": 4.5
+  },
+  {
+   "palabra": "antes,",
+   "inicio": 4.679,
+   "fin": 4.929
+  },
+  {
+   "palabra": "un",
+   "inicio": 5.0,
+   "fin": 5.071
+  },
+  {
+   "palabra": "aviso:",
+   "inicio": 5.143,
+   "fin": 5.786
+  },
+  {
+   "palabra": "si",
+   "inicio": 5.857,
+   "fin": 5.929
+  },
+  {
+   "palabra": "te",
+   "inicio": 5.964,
+   "fin": 6.0
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.036,
+   "fin": 6.071
+  },
+  {
+   "palabra": "tragas",
+   "inicio": 6.143,
+   "fin": 6.429
+  },
+  {
+   "palabra": "entera,",
+   "inicio": 6.571,
+   "fin": 6.929
+  },
+  {
+   "palabra": "puede",
+   "inicio": 6.964,
+   "fin": 7.214
+  },
+  {
+   "palabra": "salir",
+   "inicio": 7.286,
+   "fin": 7.643
+  },
+  {
+   "palabra": "tal",
+   "inicio": 7.714,
+   "fin": 7.857
+  },
+  {
+   "palabra": "como",
+   "inicio": 7.929,
+   "fin": 8.071
+  },
+  {
+   "palabra": "entró.",
+   "inicio": 8.179,
+   "fin": 8.429
+  },
+  {
+   "palabra": "Su",
+   "inicio": 8.786,
+   "fin": 8.929
+  },
+  {
+   "palabra": "cáscara",
+   "inicio": 9.0,
+   "fin": 9.286
+  },
+  {
+   "palabra": "es",
+   "inicio": 9.357,
+   "fin": 9.429
+  },
+  {
+   "palabra": "tan",
+   "inicio": 9.5,
+   "fin": 9.643
+  },
+  {
+   "palabra": "dura",
+   "inicio": 9.714,
+   "fin": 9.929
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.0,
+   "fin": 10.071
+  },
+  {
+   "palabra": "tu",
+   "inicio": 10.143,
+   "fin": 10.179
+  },
+  {
+   "palabra": "digestión",
+   "inicio": 10.214,
+   "fin": 10.643
+  },
+  {
+   "palabra": "casi",
+   "inicio": 10.714,
+   "fin": 11.0
+  },
+  {
+   "palabra": "no",
+   "inicio": 11.071,
+   "fin": 11.143
+  },
+  {
+   "palabra": "logra",
+   "inicio": 11.214,
+   "fin": 11.429
+  },
+  {
+   "palabra": "abrirla.",
+   "inicio": 11.5,
+   "fin": 11.929
+  },
+  {
+   "palabra": "Por",
+   "inicio": 12.214,
+   "fin": 12.286
+  },
+  {
+   "palabra": "eso",
+   "inicio": 12.357,
+   "fin": 12.571
+  },
+  {
+   "palabra": "hay",
+   "inicio": 12.643,
+   "fin": 12.714
+  },
+  {
+   "palabra": "que",
+   "inicio": 12.786,
+   "fin": 12.857
+  },
+  {
+   "palabra": "molerla:",
+   "inicio": 12.893,
+   "fin": 13.571
+  },
+  {
+   "palabra": "ahí",
+   "inicio": 13.643,
+   "fin": 13.857
+  },
+  {
+   "palabra": "es",
+   "inicio": 14.0,
+   "fin": 14.071
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 14.143,
+   "fin": 14.357
+  },
+  {
+   "palabra": "suelta",
+   "inicio": 14.429,
+   "fin": 14.714
+  },
+  {
+   "palabra": "lo",
+   "inicio": 14.75,
+   "fin": 14.786
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.821,
+   "fin": 14.857
+  },
+  {
+   "palabra": "guarda.",
+   "inicio": 14.929,
+   "fin": 15.286
+  },
+  {
+   "palabra": "Una",
+   "inicio": 15.714,
+   "fin": 15.857
+  },
+  {
+   "palabra": "cucharada",
+   "inicio": 15.929,
+   "fin": 16.286
+  },
+  {
+   "palabra": "molida",
+   "inicio": 16.357,
+   "fin": 16.643
+  },
+  {
+   "palabra": "trae",
+   "inicio": 16.714,
+   "fin": 16.893
+  },
+  {
+   "palabra": "alrededor",
+   "inicio": 16.929,
+   "fin": 17.357
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.393,
+   "fin": 17.429
+  },
+  {
+   "palabra": "un",
+   "inicio": 17.5,
+   "fin": 17.571
+  },
+  {
+   "palabra": "gramo",
+   "inicio": 17.643,
+   "fin": 17.857
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.893,
+   "fin": 17.929
+  },
+  {
+   "palabra": "medio",
+   "inicio": 18.0,
+   "fin": 18.214
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.286,
+   "fin": 18.321
+  },
+  {
+   "palabra": "omega",
+   "inicio": 18.357,
+   "fin": 18.571
+  },
+  {
+   "palabra": "tres",
+   "inicio": 18.714,
+   "fin": 18.857
+  },
+  {
+   "palabra": "vegetal:",
+   "inicio": 18.929,
+   "fin": 19.643
+  },
+  {
+   "palabra": "más",
+   "inicio": 19.679,
+   "fin": 19.786
+  },
+  {
+   "palabra": "o",
+   "inicio": 19.857,
+   "fin": 19.893
+  },
+  {
+   "palabra": "menos",
+   "inicio": 19.929,
+   "fin": 20.143
+  },
+  {
+   "palabra": "lo",
+   "inicio": 20.179,
+   "fin": 20.214
+  },
+  {
+   "palabra": "recomendado",
+   "inicio": 20.286,
+   "fin": 20.714
+  },
+  {
+   "palabra": "para",
+   "inicio": 20.786,
+   "fin": 20.929
+  },
+  {
+   "palabra": "un",
+   "inicio": 21.0,
+   "fin": 21.071
+  },
+  {
+   "palabra": "adulto",
+   "inicio": 21.214,
+   "fin": 21.393
+  },
+  {
+   "palabra": "en",
+   "inicio": 21.429,
+   "fin": 21.5
+  },
+  {
+   "palabra": "un",
+   "inicio": 21.536,
+   "fin": 21.571
+  },
+  {
+   "palabra": "día.",
+   "inicio": 21.643,
+   "fin": 22.036
+  },
+  {
+   "palabra": "Con",
+   "inicio": 22.214,
+   "fin": 22.357
+  },
+  {
+   "palabra": "agua,",
+   "inicio": 22.429,
+   "fin": 22.786
+  },
+  {
+   "palabra": "su",
+   "inicio": 22.857,
+   "fin": 22.929
+  },
+  {
+   "palabra": "fibra",
+   "inicio": 23.0,
+   "fin": 23.214
+  },
+  {
+   "palabra": "se",
+   "inicio": 23.286,
+   "fin": 23.357
+  },
+  {
+   "palabra": "vuelve",
+   "inicio": 23.393,
+   "fin": 23.643
+  },
+  {
+   "palabra": "un",
+   "inicio": 23.679,
+   "fin": 23.714
+  },
+  {
+   "palabra": "gel",
+   "inicio": 23.786,
+   "fin": 23.929
+  },
+  {
+   "palabra": "resbaladizo",
+   "inicio": 24.0,
+   "fin": 24.571
+  },
+  {
+   "palabra": "que",
+   "inicio": 24.643,
+   "fin": 24.714
+  },
+  {
+   "palabra": "ayuda",
+   "inicio": 24.786,
+   "fin": 25.0
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.036,
+   "fin": 25.071
+  },
+  {
+   "palabra": "tu",
+   "inicio": 25.143,
+   "fin": 25.214
+  },
+  {
+   "palabra": "intestino",
+   "inicio": 25.286,
+   "fin": 25.643
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.714,
+   "fin": 25.75
+  },
+  {
+   "palabra": "moverse.",
+   "inicio": 25.786,
+   "fin": 26.5
+  },
+  {
+   "palabra": "Además,",
+   "inicio": 26.571,
+   "fin": 27.071
+  },
+  {
+   "palabra": "es",
+   "inicio": 27.143,
+   "fin": 27.214
+  },
+  {
+   "palabra": "el",
+   "inicio": 27.25,
+   "fin": 27.286
+  },
+  {
+   "palabra": "alimento",
+   "inicio": 27.357,
+   "fin": 27.714
+  },
+  {
+   "palabra": "con",
+   "inicio": 27.786,
+   "fin": 27.857
+  },
+  {
+   "palabra": "más",
+   "inicio": 28.0,
+   "fin": 28.143
+  },
+  {
+   "palabra": "lignanos",
+   "inicio": 28.214,
+   "fin": 28.643
+  },
+  {
+   "palabra": "que",
+   "inicio": 28.679,
+   "fin": 28.714
+  },
+  {
+   "palabra": "se",
+   "inicio": 28.786,
+   "fin": 28.857
+  },
+  {
+   "palabra": "conoce:",
+   "inicio": 28.929,
+   "fin": 29.5
+  },
+  {
+   "palabra": "unos",
+   "inicio": 29.571,
+   "fin": 29.714
+  },
+  {
+   "palabra": "antioxidantes",
+   "inicio": 29.786,
+   "fin": 30.429
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.464,
+   "fin": 30.5
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.536,
+   "fin": 30.571
+  },
+  {
+   "palabra": "planta.",
+   "inicio": 30.643,
+   "fin": 31.0
+  },
+  {
+   "palabra": "En",
+   "inicio": 31.357,
+   "fin": 31.429
+  },
+  {
+   "palabra": "un",
+   "inicio": 31.5,
+   "fin": 31.536
+  },
+  {
+   "palabra": "ensayo,",
+   "inicio": 31.571,
+   "fin": 32.143
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 32.214,
+   "fin": 32.429
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 32.5,
+   "fin": 32.714
+  },
+  {
+   "palabra": "al",
+   "inicio": 32.786,
+   "fin": 32.857
+  },
+  {
+   "palabra": "día,",
+   "inicio": 32.929,
+   "fin": 33.286
+  },
+  {
+   "palabra": "unas",
+   "inicio": 33.357,
+   "fin": 33.571
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 33.643,
+   "fin": 33.857
+  },
+  {
+   "palabra": "cucharadas,",
+   "inicio": 33.929,
+   "fin": 34.5
+  },
+  {
+   "palabra": "durante",
+   "inicio": 34.571,
+   "fin": 34.786
+  },
+  {
+   "palabra": "seis",
+   "inicio": 34.929,
+   "fin": 35.071
+  },
+  {
+   "palabra": "meses,",
+   "inicio": 35.143,
+   "fin": 35.643
+  },
+  {
+   "palabra": "bajaron",
+   "inicio": 35.714,
+   "fin": 36.0
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.036,
+   "fin": 36.071
+  },
+  {
+   "palabra": "presión",
+   "inicio": 36.143,
+   "fin": 36.357
+  },
+  {
+   "palabra": "arterial",
+   "inicio": 36.429,
+   "fin": 36.786
+  },
+  {
+   "palabra": "de",
+   "inicio": 36.821,
+   "fin": 36.857
+  },
+  {
+   "palabra": "personas",
+   "inicio": 36.929,
+   "fin": 37.286
+  },
+  {
+   "palabra": "con",
+   "inicio": 37.321,
+   "fin": 37.357
+  },
+  {
+   "palabra": "enfermedad",
+   "inicio": 37.429,
+   "fin": 37.929
+  },
+  {
+   "palabra": "arterial.",
+   "inicio": 38.0,
+   "fin": 38.714
+  },
+  {
+   "palabra": "Así",
+   "inicio": 38.786,
+   "fin": 38.929
+  },
+  {
+   "palabra": "que",
+   "inicio": 39.0,
+   "fin": 39.071
+  },
+  {
+   "palabra": "el",
+   "inicio": 39.107,
+   "fin": 39.143
+  },
+  {
+   "palabra": "truco",
+   "inicio": 39.214,
+   "fin": 39.5
+  },
+  {
+   "palabra": "no",
+   "inicio": 39.571,
+   "fin": 39.714
+  },
+  {
+   "palabra": "es",
+   "inicio": 39.786,
+   "fin": 39.857
+  },
+  {
+   "palabra": "comer",
+   "inicio": 39.929,
+   "fin": 40.143
+  },
+  {
+   "palabra": "linaza:",
+   "inicio": 40.214,
+   "fin": 40.857
+  },
+  {
+   "palabra": "es",
+   "inicio": 40.929,
+   "fin": 41.071
+  },
+  {
+   "palabra": "comerla",
+   "inicio": 41.143,
+   "fin": 41.5
+  },
+  {
+   "palabra": "molida.",
+   "inicio": 41.571,
+   "fin": 42.179
+  },
+  {
+   "palabra": "Y",
+   "inicio": 42.357,
+   "fin": 42.429
+  },
+  {
+   "palabra": "guárdala",
+   "inicio": 42.5,
+   "fin": 42.786
+  },
+  {
+   "palabra": "en",
+   "inicio": 42.857,
+   "fin": 42.929
+  },
+  {
+   "palabra": "frío",
+   "inicio": 42.964,
+   "fin": 43.214
+  },
+  {
+   "palabra": "y",
+   "inicio": 43.286,
+   "fin": 43.357
+  },
+  {
+   "palabra": "bien",
+   "inicio": 43.429,
+   "fin": 43.643
+  },
+  {
+   "palabra": "cerrada,",
+   "inicio": 43.75,
+   "fin": 44.214
+  },
+  {
+   "palabra": "para",
+   "inicio": 44.286,
+   "fin": 44.357
+  },
+  {
+   "palabra": "que",
+   "inicio": 44.393,
+   "fin": 44.429
+  },
+  {
+   "palabra": "no",
+   "inicio": 44.5,
+   "fin": 44.571
+  },
+  {
+   "palabra": "se",
+   "inicio": 44.643,
+   "fin": 44.714
+  },
+  {
+   "palabra": "ponga",
+   "inicio": 44.786,
+   "fin": 44.929
+  },
+  {
+   "palabra": "rancia.",
+   "inicio": 45.0,
+   "fin": 45.714
+  },
+  {
+   "palabra": "Y",
+   "inicio": 45.75,
+   "fin": 45.786
+  },
+  {
+   "palabra": "si",
+   "inicio": 45.821,
+   "fin": 45.857
+  },
+  {
+   "palabra": "lo",
+   "inicio": 45.929,
+   "fin": 46.0
+  },
+  {
+   "palabra": "difícil",
+   "inicio": 46.071,
+   "fin": 46.357
+  },
+  {
+   "palabra": "es",
+   "inicio": 46.429,
+   "fin": 46.5
+  },
+  {
+   "palabra": "organizarte",
+   "inicio": 46.607,
+   "fin": 47.071
+  },
+  {
+   "palabra": "para",
+   "inicio": 47.143,
+   "fin": 47.214
+  },
+  {
+   "palabra": "comer",
+   "inicio": 47.286,
+   "fin": 47.5
+  },
+  {
+   "palabra": "bien",
+   "inicio": 47.571,
+   "fin": 47.786
+  },
+  {
+   "palabra": "cada",
+   "inicio": 47.857,
+   "fin": 48.0
+  },
+  {
+   "palabra": "día,",
+   "inicio": 48.071,
+   "fin": 48.5
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 48.607,
+   "fin": 48.857
+  },
+  {
+   "palabra": "te",
+   "inicio": 48.929,
+   "fin": 49.0
+  },
+  {
+   "palabra": "arma",
+   "inicio": 49.071,
+   "fin": 49.143
+  },
+  {
+   "palabra": "el",
+   "inicio": 49.214,
+   "fin": 49.286
+  },
+  {
+   "palabra": "plan",
+   "inicio": 49.357,
+   "fin": 49.5
+  },
+  {
+   "palabra": "de",
+   "inicio": 49.536,
+   "fin": 49.571
+  },
+  {
+   "palabra": "comidas",
+   "inicio": 49.643,
+   "fin": 50.0
+  },
+  {
+   "palabra": "de",
+   "inicio": 50.036,
+   "fin": 50.071
+  },
+  {
+   "palabra": "la",
+   "inicio": 50.143,
+   "fin": 50.179
+  },
+  {
+   "palabra": "semana.",
+   "inicio": 50.214,
+   "fin": 50.714
+  },
+  {
+   "palabra": "Si",
+   "inicio": 50.857,
+   "fin": 50.929
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 51.0,
+   "fin": 51.214
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 51.286,
+   "fin": 51.714
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 51.786,
+   "fin": 52.071
+  },
+  {
+   "palabra": "APP",
+   "inicio": 52.214,
+   "fin": 52.429
+  },
+  {
+   "palabra": "y",
+   "inicio": 52.571,
+   "fin": 52.643
+  },
+  {
+   "palabra": "te",
+   "inicio": 52.679,
+   "fin": 52.714
+  },
+  {
+   "palabra": "lo",
+   "inicio": 52.786,
+   "fin": 52.857
+  },
+  {
+   "palabra": "envío.",
+   "inicio": 52.929,
+   "fin": 53.429
+  }
+ ],
+ "arte": {
+  "subs": "pastilla",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "flash"
+ }
+}

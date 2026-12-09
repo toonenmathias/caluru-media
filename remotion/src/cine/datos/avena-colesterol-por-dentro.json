@@ -1,0 +1,1046 @@
+{
+ "id": "avena-colesterol-por-dentro",
+ "fondo": "crema",
+ "audio": "audio/avena-colesterol-por-dentro.mp3",
+ "duracion": 51.9,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Si comes avena todos los días, dentro de ti pasa esto.",
+   "muestra": "Fondo A. Fotograma 0: cuenco de avena desde arriba, grande y centrado; caen copos dentro; al decir «todos los días» se posan unas rodajas de plátano y unos arándanos. La cámara se acerca despacio.",
+   "inicio": 0.0,
+   "fin": 3.38
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Tu colesterol malo baja. Y lo raro es que su fibra nunca llega a entrar en tu sangre.",
+   "muestra": "Fondo B. Un vaso sanguíneo horizontal cortado a lo largo, grande y centrado: glóbulos rojos (aros) y bolitas amarillas de colesterol fluyen despacio. Al decir «baja», varias bolitas amarillas se apagan y quedan menos. Al decir «su fibra», una fila de copos de avena pasa por debajo del vaso, por fuera, sin entrar.",
+   "inicio": 3.38,
+   "fin": 8.023
+  },
+  {
+   "tipo": "dato",
+   "voz": "Fíjate en lo pegajosa que queda cuando la cueces: eso es su fibra, el betaglucano.",
+   "muestra": "Fondo cálido desenfocado (círculos de luz). Una olla metálica con avena cocida, grande y centrada; una cuchara de madera sube y levanta un hilo espeso y pegajoso que se estira. Al decir «betaglucano», el hilo brilla.",
+   "inicio": 8.023,
+   "fin": 12.737
+  },
+  {
+   "tipo": "dato",
+   "voz": "En tu intestino vuelve a hacerlo y forma un gel espeso.",
+   "muestra": "Fondo C. Dentro del intestino: los copos entran por el centro del túnel y, al decir «gel», se deshacen en una nube translúcida y espesa que ocupa el centro.",
+   "inicio": 12.737,
+   "fin": 15.809
+  },
+  {
+   "tipo": "dato",
+   "voz": "En ese gel se queda pegada la bilis, el detergente con el que tu hígado deshace la grasa.",
+   "muestra": "Fondo C. Gotas verdes (bilis) rodean una gota naranja grande (grasa) y, al decir «deshace», la rompen en gotitas pequeñas. Antes, al decir «pegada», otras gotas verdes quedan atrapadas dentro de la nube de gel.",
+   "inicio": 15.809,
+   "fin": 20.309
+  },
+  {
+   "tipo": "dato",
+   "voz": "Lo normal es que tu cuerpo la recicle: la bilis regresa al hígado y se vuelve a usar.",
+   "muestra": "Fondo B. El hígado (granate rojizo, forma suave) arriba; abajo, una franja rosa horizontal (el intestino). Un circuito verde en bucle baja del hígado a la franja y vuelve a subir; cuentas verdes circulan por él dando la vuelta completa al decir «regresa».",
+   "inicio": 20.309,
+   "fin": 24.844
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero pegada al gel, sale de tu cuerpo con él. Y a tu hígado le toca fabricar bilis nueva.",
+   "muestra": "Mismo plano. Al decir «gel», aparece la nube de gel en la franja rosa y las cuentas verdes se quedan en ella; al decir «sale», gel y cuentas se van por un lado del plano y el tramo de vuelta del bucle queda vacío. Al decir «fabricar», el hígado late y de él brotan cuentas verdes nuevas.",
+   "inicio": 24.844,
+   "fin": 29.951
+  },
+  {
+   "tipo": "dato",
+   "voz": "¿De qué la hace? De colesterol. Y lo toma de tu sangre.",
+   "muestra": "Fondo B. La cámara sube: el vaso sanguíneo queda encima del hígado. Al decir «colesterol», bolitas amarillas bajan del vaso al hígado y dentro se vuelven verdes; al decir «tu sangre», en el vaso quedan menos amarillas.",
+   "inicio": 29.951,
+   "fin": 33.237
+  },
+  {
+   "tipo": "dato",
+   "voz": "Con unos tres gramos de esa fibra al día, un tazón grande de avena, en los ensayos el colesterol malo baja en pocas semanas.",
+   "muestra": "Fondo A. Tazones de avena en fila hacia el fondo de la mesa, uno por día, que van apareciendo; rótulo único «3 g de fibra al día» al decirlo. Al decir «baja», inserto del vaso con pocas bolitas amarillas. Fuente pequeña: «Whitehead et al., Am J Clin Nutr, 2014».",
+   "inicio": 33.237,
+   "fin": 39.809
+  },
+  {
+   "tipo": "giro",
+   "voz": "Así que la avena no te limpia la sangre: pone a tu hígado a hacerlo.",
+   "muestra": "Fondo B. Plano resumen: arriba el vaso con pocas amarillas, los copos pasando por debajo sin entrar y, abajo, el hígado tomando bolitas amarillas al decir «hígado».",
+   "inicio": 39.809,
+   "fin": 43.487
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Y para comer así sin pensarlo cada mañana, Caluru te arma el plan de comidas de toda la semana.",
+   "muestra": "Fondo A. El cuenco de avena pequeño arriba; el móvil del kit grande y centrado, con la pantalla del plan llena desde el primer instante: los días de la semana y, en el desayuno, «Avena con plátano y arándanos»; las filas aparecen al decir «plan».",
+   "inicio": 43.487,
+   "fin": 48.451
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te lo envío.",
+   "muestra": "Fondo A. Desde el primer instante «APP» grande dentro de un comentario; Calu (solo aquí) y la tarjeta de Caluru; el último medio segundo vuelve el cuenco del primer fotograma.",
+   "inicio": 48.451,
+   "fin": 51.9
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "fin": 0.143
+  },
+  {
+   "palabra": "comes",
+   "inicio": 0.214,
+   "fin": 0.429
+  },
+  {
+   "palabra": "avena",
+   "inicio": 0.571,
+   "fin": 0.786
+  },
+  {
+   "palabra": "todos",
+   "inicio": 0.857,
+   "fin": 1.143
+  },
+  {
+   "palabra": "los",
+   "inicio": 1.214,
+   "fin": 1.286
+  },
+  {
+   "palabra": "días,",
+   "inicio": 1.321,
+   "fin": 1.786
+  },
+  {
+   "palabra": "dentro",
+   "inicio": 1.857,
+   "fin": 2.143
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.179,
+   "fin": 2.214
+  },
+  {
+   "palabra": "ti",
+   "inicio": 2.357,
+   "fin": 2.5
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 2.536,
+   "fin": 2.857
+  },
+  {
+   "palabra": "esto.",
+   "inicio": 3.0,
+   "fin": 3.214
+  },
+  {
+   "palabra": "Tu",
+   "inicio": 3.5,
+   "fin": 3.643
+  },
+  {
+   "palabra": "colesterol",
+   "inicio": 3.75,
+   "fin": 4.143
+  },
+  {
+   "palabra": "malo",
+   "inicio": 4.214,
+   "fin": 4.5
+  },
+  {
+   "palabra": "baja.",
+   "inicio": 4.643,
+   "fin": 5.071
+  },
+  {
+   "palabra": "Y",
+   "inicio": 5.214,
+   "fin": 5.286
+  },
+  {
+   "palabra": "lo",
+   "inicio": 5.321,
+   "fin": 5.357
+  },
+  {
+   "palabra": "raro",
+   "inicio": 5.429,
+   "fin": 5.643
+  },
+  {
+   "palabra": "es",
+   "inicio": 5.714,
+   "fin": 5.786
+  },
+  {
+   "palabra": "que",
+   "inicio": 5.821,
+   "fin": 5.857
+  },
+  {
+   "palabra": "su",
+   "inicio": 5.929,
+   "fin": 6.0
+  },
+  {
+   "palabra": "fibra",
+   "inicio": 6.071,
+   "fin": 6.357
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 6.429,
+   "fin": 6.643
+  },
+  {
+   "palabra": "llega",
+   "inicio": 6.714,
+   "fin": 6.953
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.976,
+   "fin": 7.0
+  },
+  {
+   "palabra": "entrar",
+   "inicio": 7.107,
+   "fin": 7.286
+  },
+  {
+   "palabra": "en",
+   "inicio": 7.321,
+   "fin": 7.357
+  },
+  {
+   "palabra": "tu",
+   "inicio": 7.429,
+   "fin": 7.5
+  },
+  {
+   "palabra": "sangre.",
+   "inicio": 7.536,
+   "fin": 8.0
+  },
+  {
+   "palabra": "Fíjate",
+   "inicio": 8.143,
+   "fin": 8.429
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.5,
+   "fin": 8.571
+  },
+  {
+   "palabra": "lo",
+   "inicio": 8.607,
+   "fin": 8.643
+  },
+  {
+   "palabra": "pegajosa",
+   "inicio": 8.714,
+   "fin": 9.214
+  },
+  {
+   "palabra": "que",
+   "inicio": 9.25,
+   "fin": 9.286
+  },
+  {
+   "palabra": "queda",
+   "inicio": 9.357,
+   "fin": 9.571
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 9.607,
+   "fin": 9.786
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.821,
+   "fin": 9.857
+  },
+  {
+   "palabra": "cueces:",
+   "inicio": 9.929,
+   "fin": 10.571
+  },
+  {
+   "palabra": "eso",
+   "inicio": 10.643,
+   "fin": 10.857
+  },
+  {
+   "palabra": "es",
+   "inicio": 10.929,
+   "fin": 11.0
+  },
+  {
+   "palabra": "su",
+   "inicio": 11.071,
+   "fin": 11.143
+  },
+  {
+   "palabra": "fibra,",
+   "inicio": 11.214,
+   "fin": 11.643
+  },
+  {
+   "palabra": "el",
+   "inicio": 11.714,
+   "fin": 11.786
+  },
+  {
+   "palabra": "betaglucano.",
+   "inicio": 11.857,
+   "fin": 12.571
+  },
+  {
+   "palabra": "En",
+   "inicio": 12.857,
+   "fin": 13.0
+  },
+  {
+   "palabra": "tu",
+   "inicio": 13.036,
+   "fin": 13.071
+  },
+  {
+   "palabra": "intestino",
+   "inicio": 13.143,
+   "fin": 13.643
+  },
+  {
+   "palabra": "vuelve",
+   "inicio": 13.679,
+   "fin": 13.929
+  },
+  {
+   "palabra": "a",
+   "inicio": 13.964,
+   "fin": 14.0
+  },
+  {
+   "palabra": "hacerlo",
+   "inicio": 14.096,
+   "fin": 14.357
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.5,
+   "fin": 14.571
+  },
+  {
+   "palabra": "forma",
+   "inicio": 14.643,
+   "fin": 14.857
+  },
+  {
+   "palabra": "un",
+   "inicio": 14.929,
+   "fin": 15.0
+  },
+  {
+   "palabra": "gel",
+   "inicio": 15.071,
+   "fin": 15.214
+  },
+  {
+   "palabra": "espeso.",
+   "inicio": 15.286,
+   "fin": 15.714
+  },
+  {
+   "palabra": "En",
+   "inicio": 15.929,
+   "fin": 16.071
+  },
+  {
+   "palabra": "ese",
+   "inicio": 16.179,
+   "fin": 16.286
+  },
+  {
+   "palabra": "gel",
+   "inicio": 16.393,
+   "fin": 16.5
+  },
+  {
+   "palabra": "se",
+   "inicio": 16.571,
+   "fin": 16.643
+  },
+  {
+   "palabra": "queda",
+   "inicio": 16.714,
+   "fin": 16.857
+  },
+  {
+   "palabra": "pegada",
+   "inicio": 16.929,
+   "fin": 17.214
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.286,
+   "fin": 17.357
+  },
+  {
+   "palabra": "bilis,",
+   "inicio": 17.464,
+   "fin": 17.857
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.893,
+   "fin": 17.929
+  },
+  {
+   "palabra": "detergente",
+   "inicio": 17.964,
+   "fin": 18.5
+  },
+  {
+   "palabra": "con",
+   "inicio": 18.571,
+   "fin": 18.643
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.679,
+   "fin": 18.714
+  },
+  {
+   "palabra": "que",
+   "inicio": 18.75,
+   "fin": 18.786
+  },
+  {
+   "palabra": "tu",
+   "inicio": 18.857,
+   "fin": 18.929
+  },
+  {
+   "palabra": "hígado",
+   "inicio": 19.0,
+   "fin": 19.286
+  },
+  {
+   "palabra": "deshace",
+   "inicio": 19.321,
+   "fin": 19.643
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.714,
+   "fin": 19.786
+  },
+  {
+   "palabra": "grasa.",
+   "inicio": 19.821,
+   "fin": 20.286
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 20.429,
+   "fin": 20.5
+  },
+  {
+   "palabra": "normal",
+   "inicio": 20.571,
+   "fin": 20.857
+  },
+  {
+   "palabra": "es",
+   "inicio": 20.893,
+   "fin": 20.929
+  },
+  {
+   "palabra": "que",
+   "inicio": 21.0,
+   "fin": 21.036
+  },
+  {
+   "palabra": "tu",
+   "inicio": 21.071,
+   "fin": 21.214
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 21.262,
+   "fin": 21.5
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.536,
+   "fin": 21.571
+  },
+  {
+   "palabra": "recicle:",
+   "inicio": 21.643,
+   "fin": 22.286
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.321,
+   "fin": 22.357
+  },
+  {
+   "palabra": "bilis",
+   "inicio": 22.429,
+   "fin": 22.786
+  },
+  {
+   "palabra": "regresa",
+   "inicio": 22.893,
+   "fin": 23.214
+  },
+  {
+   "palabra": "al",
+   "inicio": 23.286,
+   "fin": 23.357
+  },
+  {
+   "palabra": "hígado",
+   "inicio": 23.429,
+   "fin": 23.714
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.786,
+   "fin": 23.857
+  },
+  {
+   "palabra": "se",
+   "inicio": 23.929,
+   "fin": 24.0
+  },
+  {
+   "palabra": "vuelve",
+   "inicio": 24.071,
+   "fin": 24.286
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.321,
+   "fin": 24.357
+  },
+  {
+   "palabra": "usar.",
+   "inicio": 24.429,
+   "fin": 24.929
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 24.964,
+   "fin": 25.071
+  },
+  {
+   "palabra": "pegada",
+   "inicio": 25.143,
+   "fin": 25.5
+  },
+  {
+   "palabra": "al",
+   "inicio": 25.571,
+   "fin": 25.643
+  },
+  {
+   "palabra": "gel,",
+   "inicio": 25.714,
+   "fin": 26.143
+  },
+  {
+   "palabra": "sale",
+   "inicio": 26.214,
+   "fin": 26.429
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.464,
+   "fin": 26.5
+  },
+  {
+   "palabra": "tu",
+   "inicio": 26.571,
+   "fin": 26.643
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 26.714,
+   "fin": 27.0
+  },
+  {
+   "palabra": "con",
+   "inicio": 27.071,
+   "fin": 27.214
+  },
+  {
+   "palabra": "él.",
+   "inicio": 27.286,
+   "fin": 27.5
+  },
+  {
+   "palabra": "Y",
+   "inicio": 27.643,
+   "fin": 27.714
+  },
+  {
+   "palabra": "a",
+   "inicio": 27.75,
+   "fin": 27.786
+  },
+  {
+   "palabra": "tu",
+   "inicio": 27.857,
+   "fin": 27.929
+  },
+  {
+   "palabra": "hígado",
+   "inicio": 27.964,
+   "fin": 28.286
+  },
+  {
+   "palabra": "le",
+   "inicio": 28.321,
+   "fin": 28.357
+  },
+  {
+   "palabra": "toca",
+   "inicio": 28.429,
+   "fin": 28.571
+  },
+  {
+   "palabra": "fabricar",
+   "inicio": 28.643,
+   "fin": 29.0
+  },
+  {
+   "palabra": "bilis",
+   "inicio": 29.071,
+   "fin": 29.429
+  },
+  {
+   "palabra": "nueva.",
+   "inicio": 29.464,
+   "fin": 29.786
+  },
+  {
+   "palabra": "¿De",
+   "inicio": 30.071,
+   "fin": 30.143
+  },
+  {
+   "palabra": "qué",
+   "inicio": 30.214,
+   "fin": 30.286
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.357,
+   "fin": 30.429
+  },
+  {
+   "palabra": "hace?",
+   "inicio": 30.464,
+   "fin": 30.893
+  },
+  {
+   "palabra": "De",
+   "inicio": 31.071,
+   "fin": 31.143
+  },
+  {
+   "palabra": "colesterol.",
+   "inicio": 31.214,
+   "fin": 31.857
+  },
+  {
+   "palabra": "Y",
+   "inicio": 32.0,
+   "fin": 32.036
+  },
+  {
+   "palabra": "lo",
+   "inicio": 32.071,
+   "fin": 32.143
+  },
+  {
+   "palabra": "toma",
+   "inicio": 32.286,
+   "fin": 32.5
+  },
+  {
+   "palabra": "de",
+   "inicio": 32.536,
+   "fin": 32.571
+  },
+  {
+   "palabra": "tu",
+   "inicio": 32.643,
+   "fin": 32.714
+  },
+  {
+   "palabra": "sangre.",
+   "inicio": 32.786,
+   "fin": 33.143
+  },
+  {
+   "palabra": "Con",
+   "inicio": 33.357,
+   "fin": 33.5
+  },
+  {
+   "palabra": "unos",
+   "inicio": 33.607,
+   "fin": 33.714
+  },
+  {
+   "palabra": "tres",
+   "inicio": 33.786,
+   "fin": 33.929
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 34.0,
+   "fin": 34.286
+  },
+  {
+   "palabra": "de",
+   "inicio": 34.321,
+   "fin": 34.357
+  },
+  {
+   "palabra": "esa",
+   "inicio": 34.429,
+   "fin": 34.571
+  },
+  {
+   "palabra": "fibra",
+   "inicio": 34.643,
+   "fin": 34.857
+  },
+  {
+   "palabra": "al",
+   "inicio": 34.929,
+   "fin": 35.0
+  },
+  {
+   "palabra": "día,",
+   "inicio": 35.071,
+   "fin": 35.429
+  },
+  {
+   "palabra": "un",
+   "inicio": 35.5,
+   "fin": 35.571
+  },
+  {
+   "palabra": "tazón",
+   "inicio": 35.607,
+   "fin": 35.857
+  },
+  {
+   "palabra": "grande",
+   "inicio": 35.929,
+   "fin": 36.143
+  },
+  {
+   "palabra": "de",
+   "inicio": 36.214,
+   "fin": 36.25
+  },
+  {
+   "palabra": "avena,",
+   "inicio": 36.286,
+   "fin": 36.786
+  },
+  {
+   "palabra": "en",
+   "inicio": 36.821,
+   "fin": 36.857
+  },
+  {
+   "palabra": "los",
+   "inicio": 36.929,
+   "fin": 37.0
+  },
+  {
+   "palabra": "ensayos",
+   "inicio": 37.071,
+   "fin": 37.5
+  },
+  {
+   "palabra": "el",
+   "inicio": 37.571,
+   "fin": 37.643
+  },
+  {
+   "palabra": "colesterol",
+   "inicio": 37.714,
+   "fin": 38.071
+  },
+  {
+   "palabra": "malo",
+   "inicio": 38.143,
+   "fin": 38.357
+  },
+  {
+   "palabra": "baja",
+   "inicio": 38.5,
+   "fin": 38.714
+  },
+  {
+   "palabra": "en",
+   "inicio": 38.821,
+   "fin": 38.929
+  },
+  {
+   "palabra": "pocas",
+   "inicio": 38.976,
+   "fin": 39.143
+  },
+  {
+   "palabra": "semanas.",
+   "inicio": 39.214,
+   "fin": 39.786
+  },
+  {
+   "palabra": "Así",
+   "inicio": 39.929,
+   "fin": 40.107
+  },
+  {
+   "palabra": "que",
+   "inicio": 40.143,
+   "fin": 40.214
+  },
+  {
+   "palabra": "la",
+   "inicio": 40.25,
+   "fin": 40.286
+  },
+  {
+   "palabra": "avena",
+   "inicio": 40.357,
+   "fin": 40.643
+  },
+  {
+   "palabra": "no",
+   "inicio": 40.714,
+   "fin": 40.786
+  },
+  {
+   "palabra": "te",
+   "inicio": 40.857,
+   "fin": 40.929
+  },
+  {
+   "palabra": "limpia",
+   "inicio": 41.0,
+   "fin": 41.286
+  },
+  {
+   "palabra": "la",
+   "inicio": 41.321,
+   "fin": 41.357
+  },
+  {
+   "palabra": "sangre:",
+   "inicio": 41.429,
+   "fin": 42.0
+  },
+  {
+   "palabra": "pone",
+   "inicio": 42.107,
+   "fin": 42.214
+  },
+  {
+   "palabra": "a",
+   "inicio": 42.25,
+   "fin": 42.286
+  },
+  {
+   "palabra": "tu",
+   "inicio": 42.357,
+   "fin": 42.429
+  },
+  {
+   "palabra": "hígado",
+   "inicio": 42.5,
+   "fin": 42.857
+  },
+  {
+   "palabra": "a",
+   "inicio": 42.875,
+   "fin": 42.893
+  },
+  {
+   "palabra": "hacerlo.",
+   "inicio": 42.911,
+   "fin": 43.571
+  },
+  {
+   "palabra": "Y",
+   "inicio": 43.607,
+   "fin": 43.643
+  },
+  {
+   "palabra": "para",
+   "inicio": 43.714,
+   "fin": 43.786
+  },
+  {
+   "palabra": "comer",
+   "inicio": 43.857,
+   "fin": 44.071
+  },
+  {
+   "palabra": "así",
+   "inicio": 44.143,
+   "fin": 44.286
+  },
+  {
+   "palabra": "sin",
+   "inicio": 44.357,
+   "fin": 44.5
+  },
+  {
+   "palabra": "pensarlo",
+   "inicio": 44.536,
+   "fin": 45.0
+  },
+  {
+   "palabra": "cada",
+   "inicio": 45.071,
+   "fin": 45.286
+  },
+  {
+   "palabra": "mañana,",
+   "inicio": 45.357,
+   "fin": 45.857
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 45.964,
+   "fin": 46.214
+  },
+  {
+   "palabra": "te",
+   "inicio": 46.25,
+   "fin": 46.286
+  },
+  {
+   "palabra": "arma",
+   "inicio": 46.357,
+   "fin": 46.5
+  },
+  {
+   "palabra": "el",
+   "inicio": 46.571,
+   "fin": 46.643
+  },
+  {
+   "palabra": "plan",
+   "inicio": 46.714,
+   "fin": 46.786
+  },
+  {
+   "palabra": "de",
+   "inicio": 46.857,
+   "fin": 46.893
+  },
+  {
+   "palabra": "comidas",
+   "inicio": 46.929,
+   "fin": 47.357
+  },
+  {
+   "palabra": "de",
+   "inicio": 47.393,
+   "fin": 47.429
+  },
+  {
+   "palabra": "toda",
+   "inicio": 47.571,
+   "fin": 47.786
+  },
+  {
+   "palabra": "la",
+   "inicio": 47.857,
+   "fin": 47.893
+  },
+  {
+   "palabra": "semana.",
+   "inicio": 47.929,
+   "fin": 48.5
+  },
+  {
+   "palabra": "Si",
+   "inicio": 48.571,
+   "fin": 48.643
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 48.714,
+   "fin": 48.929
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 49.0,
+   "fin": 49.429
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 49.5,
+   "fin": 49.786
+  },
+  {
+   "palabra": "APP",
+   "inicio": 49.857,
+   "fin": 50.143
+  },
+  {
+   "palabra": "y",
+   "inicio": 50.179,
+   "fin": 50.214
+  },
+  {
+   "palabra": "te",
+   "inicio": 50.286,
+   "fin": 50.357
+  },
+  {
+   "palabra": "lo",
+   "inicio": 50.393,
+   "fin": 50.429
+  },
+  {
+   "palabra": "envío.",
+   "inicio": 50.536,
+   "fin": 51.0
+  }
+ ],
+ "arte": {
+  "subs": "pastilla",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "flash"
+ }
+}
