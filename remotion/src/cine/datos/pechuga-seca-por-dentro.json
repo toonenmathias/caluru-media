@@ -1,0 +1,571 @@
+{
+ "id": "pechuga-seca-por-dentro",
+ "fondo": "crema",
+ "audio": "audio/pechuga-seca-por-dentro.mp3",
+ "duracion": 29.4,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Por qué tu pechuga de pollo queda seca?",
+   "muestra": "Fondo A. Fotograma 0: la pechuga cruda, rosada y brillante, grande (dos tercios del ancho), cae en la sartén negra vista en tres cuartos; al tocar el aceite saltan gotitas y burbujas en el borde. Al decir «pechuga», la cámara empuja despacio; al decir «seca», la superficie empieza a dorarse desde los bordes y la pechuga encoge un poco: asoma un hilo de jugo celeste a su alrededor.",
+   "inicio": 0.0,
+   "fin": 2.023
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Mira qué pasa por dentro.",
+   "muestra": "Fondo A que se va a rosa. La pechuga flota sola, grande, y al decir «Mira» se abre en dos como un libro (la mitad de arriba se levanta y sale de cuadro): el corte muestra decenas de círculos (las fibras) brillando con agua celeste. Al decir «dentro», la cámara se hunde en el corte.",
+   "inicio": 2.023,
+   "fin": 3.809
+  },
+  {
+   "tipo": "paso",
+   "voz": "Sus fibras guardan agua, como esponjas.",
+   "muestra": "Fondo B. Cinco fibras como tubos-esponja horizontales, rosas, con poros, ocupando el centro. Al decir «agua», se llenan de gotas celestes que tiemblan dentro de los poros; al decir «esponjas», respiran (se hinchan y deshinchan despacio) y una gota resbala por fuera.",
+   "inicio": 3.809,
+   "fin": 5.951
+  },
+  {
+   "tipo": "paso",
+   "voz": "El calor las encoge y las exprime.",
+   "muestra": "Fondo B. Desde abajo sube el resplandor paprika del calor. Al decir «encoge», los tubos se acortan y se arrugan, pasan de rosa a blanco dorado; al decir «exprime», las gotas celestes salen disparadas por los extremos y caen hacia abajo, hacia la sartén.",
+   "inicio": 5.951,
+   "fin": 8.023
+  },
+  {
+   "tipo": "paso",
+   "voz": "Ese jugo de la sartén es casi todo agua.",
+   "muestra": "Fondo A. Las gotas celestes caen desde arriba en la sartén, donde la pechuga ya dorada está rodeada de un charco de jugo que crece. Al decir «agua», el charco brilla celeste y una gota rebota.",
+   "inicio": 8.023,
+   "fin": 10.416
+  },
+  {
+   "tipo": "dato",
+   "voz": "Cien gramos crudos acaban en unos setenta y tres.",
+   "muestra": "Fondo A. Una báscula de cocina blanca, centrada, con la pechuga cruda encima; la pantalla marca «100 g» al decir «Cien». Al decir «acaban», la pechuga se dora y encoge sobre la báscula mientras unas gotas celestes se escapan; la cifra baja y se para en «73 g» al decir «setenta». Fuente pequeña: USDA.",
+   "inicio": 10.416,
+   "fin": 13.094
+  },
+  {
+   "tipo": "giro",
+   "voz": "No es la pechuga: es el minuto de más.",
+   "muestra": "Fondo A, vista desde arriba: la sartén con la pechuga dorada en el centro y, alrededor de la sartén, un aro-reloj de cocina con una aguja que gira. Al decir «No es la pechuga», la pechuga está jugosa; al decir «minuto de más», la aguja cruza la marca y entra en la zona paprika: la pechuga suelta otro chorro de agua celeste y se arruga.",
+   "inicio": 13.094,
+   "fin": 15.559
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien deja el pollo como suela.",
+   "muestra": "Fondo A. La pechuga reseca en un plato blanco; al decir «Mándaselo», una miniatura del reel (la pechuga cayendo en la sartén, con un botón de play) sale volando en arco hacia arriba; al decir «suela», la pechuga se aplana y le salen las rayas de una suela de zapato.",
+   "inicio": 15.559,
+   "fin": 17.737
+  },
+  {
+   "tipo": "regla",
+   "voz": "Aplánala: se hace pareja y más rápido.",
+   "muestra": "Fondo A, vista de lado sobre la mesa: la pechuga cruda en forma de cuña (gorda en un extremo, fina en el otro). Al decir «Aplánala», un rodillo de madera pasa por encima y la deja del mismo grosor; al decir «pareja», una línea de luz la recorre a la misma altura; al decir «rápido», el resplandor paprika la dora entera a la vez.",
+   "inicio": 17.737,
+   "fin": 20.273
+  },
+  {
+   "tipo": "problema",
+   "voz": "Lo difícil es vigilar el reloj mientras cocinas.",
+   "muestra": "Fondo A. La sartén con la pechuga y su aro-reloj; la aguja gira cada vez más rápido y se emborrona, y a un lado asoma una olla que hierve y empuja su tapa: todo a la vez. Al decir «cocinas», la aguja no se sabe dónde va.",
+   "inicio": 20.273,
+   "fin": 22.844
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Caluru te lleva el reloj: modo cocina con temporizador.",
+   "muestra": "Fondo A. El móvil grande y centrado con la pantalla llena desde el primer cuadro: modo cocina, «Paso 2 de 4», la pechuga aplanada dibujada en su sartén y el mismo aro-reloj que antes, ahora ordenado. Al decir «reloj», el aro empieza a llenarse; al decir «temporizador», se completa y sale un ✓ verde.",
+   "inicio": 22.844,
+   "fin": 25.987
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te lo envío.",
+   "muestra": "Fondo A. Desde el primer cuadro, un comentario grande con la pechuga dorada de avatar y «APP» enorme; al decir «envío» sube la tarjeta de Caluru. El último medio segundo vuelve la pechuga cayendo en la sartén del fotograma 0 (bucle).",
+   "inicio": 25.987,
+   "fin": 29.4
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Por",
+   "inicio": 0.0,
+   "fin": 0.143
+  },
+  {
+   "palabra": "qué",
+   "inicio": 0.179,
+   "fin": 0.214
+  },
+  {
+   "palabra": "tu",
+   "inicio": 0.286,
+   "fin": 0.357
+  },
+  {
+   "palabra": "pechuga",
+   "inicio": 0.429,
+   "fin": 0.714
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.75,
+   "fin": 0.786
+  },
+  {
+   "palabra": "pollo",
+   "inicio": 0.857,
+   "fin": 1.143
+  },
+  {
+   "palabra": "queda",
+   "inicio": 1.25,
+   "fin": 1.357
+  },
+  {
+   "palabra": "seca?",
+   "inicio": 1.429,
+   "fin": 2.071
+  },
+  {
+   "palabra": "Mira",
+   "inicio": 2.143,
+   "fin": 2.357
+  },
+  {
+   "palabra": "qué",
+   "inicio": 2.429,
+   "fin": 2.571
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 2.643,
+   "fin": 2.857
+  },
+  {
+   "palabra": "por",
+   "inicio": 2.929,
+   "fin": 3.071
+  },
+  {
+   "palabra": "dentro.",
+   "inicio": 3.179,
+   "fin": 3.679
+  },
+  {
+   "palabra": "Sus",
+   "inicio": 3.929,
+   "fin": 4.071
+  },
+  {
+   "palabra": "fibras",
+   "inicio": 4.143,
+   "fin": 4.429
+  },
+  {
+   "palabra": "guardan",
+   "inicio": 4.536,
+   "fin": 4.786
+  },
+  {
+   "palabra": "agua,",
+   "inicio": 4.893,
+   "fin": 5.214
+  },
+  {
+   "palabra": "como",
+   "inicio": 5.286,
+   "fin": 5.357
+  },
+  {
+   "palabra": "esponjas.",
+   "inicio": 5.429,
+   "fin": 5.964
+  },
+  {
+   "palabra": "El",
+   "inicio": 6.071,
+   "fin": 6.143
+  },
+  {
+   "palabra": "calor",
+   "inicio": 6.214,
+   "fin": 6.429
+  },
+  {
+   "palabra": "las",
+   "inicio": 6.536,
+   "fin": 6.643
+  },
+  {
+   "palabra": "encoge",
+   "inicio": 6.714,
+   "fin": 7.071
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.143,
+   "fin": 7.179
+  },
+  {
+   "palabra": "las",
+   "inicio": 7.214,
+   "fin": 7.357
+  },
+  {
+   "palabra": "exprime.",
+   "inicio": 7.5,
+   "fin": 7.857
+  },
+  {
+   "palabra": "Ese",
+   "inicio": 8.143,
+   "fin": 8.286
+  },
+  {
+   "palabra": "jugo",
+   "inicio": 8.357,
+   "fin": 8.571
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.607,
+   "fin": 8.643
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.679,
+   "fin": 8.714
+  },
+  {
+   "palabra": "sartén",
+   "inicio": 8.786,
+   "fin": 9.143
+  },
+  {
+   "palabra": "es",
+   "inicio": 9.214,
+   "fin": 9.286
+  },
+  {
+   "palabra": "casi",
+   "inicio": 9.357,
+   "fin": 9.571
+  },
+  {
+   "palabra": "todo",
+   "inicio": 9.714,
+   "fin": 9.929
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 10.0,
+   "fin": 10.5
+  },
+  {
+   "palabra": "Cien",
+   "inicio": 10.536,
+   "fin": 10.643
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 10.714,
+   "fin": 11.0
+  },
+  {
+   "palabra": "crudos",
+   "inicio": 11.071,
+   "fin": 11.357
+  },
+  {
+   "palabra": "acaban",
+   "inicio": 11.429,
+   "fin": 11.714
+  },
+  {
+   "palabra": "en",
+   "inicio": 11.786,
+   "fin": 11.857
+  },
+  {
+   "palabra": "unos",
+   "inicio": 11.964,
+   "fin": 12.071
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 12.143,
+   "fin": 12.429
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.5,
+   "fin": 12.571
+  },
+  {
+   "palabra": "tres.",
+   "inicio": 12.643,
+   "fin": 13.143
+  },
+  {
+   "palabra": "No",
+   "inicio": 13.214,
+   "fin": 13.286
+  },
+  {
+   "palabra": "es",
+   "inicio": 13.357,
+   "fin": 13.429
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.5,
+   "fin": 13.536
+  },
+  {
+   "palabra": "pechuga:",
+   "inicio": 13.571,
+   "fin": 14.214
+  },
+  {
+   "palabra": "es",
+   "inicio": 14.286,
+   "fin": 14.357
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.393,
+   "fin": 14.429
+  },
+  {
+   "palabra": "minuto",
+   "inicio": 14.5,
+   "fin": 14.929
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.0,
+   "fin": 15.071
+  },
+  {
+   "palabra": "más.",
+   "inicio": 15.107,
+   "fin": 15.643
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 15.679,
+   "fin": 16.071
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.107,
+   "fin": 16.143
+  },
+  {
+   "palabra": "quien",
+   "inicio": 16.179,
+   "fin": 16.286
+  },
+  {
+   "palabra": "deja",
+   "inicio": 16.357,
+   "fin": 16.5
+  },
+  {
+   "palabra": "el",
+   "inicio": 16.571,
+   "fin": 16.643
+  },
+  {
+   "palabra": "pollo",
+   "inicio": 16.714,
+   "fin": 16.929
+  },
+  {
+   "palabra": "como",
+   "inicio": 17.036,
+   "fin": 17.143
+  },
+  {
+   "palabra": "suela.",
+   "inicio": 17.179,
+   "fin": 17.786
+  },
+  {
+   "palabra": "Aplánala:",
+   "inicio": 17.857,
+   "fin": 18.571
+  },
+  {
+   "palabra": "se",
+   "inicio": 18.607,
+   "fin": 18.643
+  },
+  {
+   "palabra": "hace",
+   "inicio": 18.714,
+   "fin": 18.857
+  },
+  {
+   "palabra": "pareja",
+   "inicio": 18.929,
+   "fin": 19.286
+  },
+  {
+   "palabra": "y",
+   "inicio": 19.357,
+   "fin": 19.429
+  },
+  {
+   "palabra": "más",
+   "inicio": 19.5,
+   "fin": 19.643
+  },
+  {
+   "palabra": "rápido.",
+   "inicio": 19.714,
+   "fin": 20.357
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 20.393,
+   "fin": 20.429
+  },
+  {
+   "palabra": "difícil",
+   "inicio": 20.5,
+   "fin": 20.857
+  },
+  {
+   "palabra": "es",
+   "inicio": 20.893,
+   "fin": 20.929
+  },
+  {
+   "palabra": "vigilar",
+   "inicio": 21.0,
+   "fin": 21.357
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.393,
+   "fin": 21.429
+  },
+  {
+   "palabra": "reloj",
+   "inicio": 21.5,
+   "fin": 21.786
+  },
+  {
+   "palabra": "mientras",
+   "inicio": 21.821,
+   "fin": 22.143
+  },
+  {
+   "palabra": "cocinas.",
+   "inicio": 22.214,
+   "fin": 22.857
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 22.964,
+   "fin": 23.286
+  },
+  {
+   "palabra": "te",
+   "inicio": 23.357,
+   "fin": 23.429
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 23.5,
+   "fin": 23.714
+  },
+  {
+   "palabra": "el",
+   "inicio": 23.75,
+   "fin": 23.786
+  },
+  {
+   "palabra": "reloj:",
+   "inicio": 23.857,
+   "fin": 24.357
+  },
+  {
+   "palabra": "modo",
+   "inicio": 24.429,
+   "fin": 24.571
+  },
+  {
+   "palabra": "cocina",
+   "inicio": 24.643,
+   "fin": 25.0
+  },
+  {
+   "palabra": "con",
+   "inicio": 25.071,
+   "fin": 25.143
+  },
+  {
+   "palabra": "temporizador.",
+   "inicio": 25.214,
+   "fin": 26.071
+  },
+  {
+   "palabra": "Si",
+   "inicio": 26.107,
+   "fin": 26.143
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 26.214,
+   "fin": 26.5
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 26.679,
+   "fin": 26.929
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 27.0,
+   "fin": 27.357
+  },
+  {
+   "palabra": "APP",
+   "inicio": 27.429,
+   "fin": 27.643
+  },
+  {
+   "palabra": "y",
+   "inicio": 27.714,
+   "fin": 27.75
+  },
+  {
+   "palabra": "te",
+   "inicio": 27.786,
+   "fin": 27.857
+  },
+  {
+   "palabra": "lo",
+   "inicio": 27.893,
+   "fin": 27.929
+  },
+  {
+   "palabra": "envío.",
+   "inicio": 28.0,
+   "fin": 28.5
+  }
+ ],
+ "arte": {
+  "subs": "pastilla",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "flash"
+ }
+}
