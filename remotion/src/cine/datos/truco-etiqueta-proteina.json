@@ -1,0 +1,691 @@
+{
+ "id": "truco-etiqueta-proteina",
+ "fondo": "crema",
+ "audio": "audio/truco-etiqueta-proteina.mp3",
+ "duracion": 38.9,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Si quieres comer más proteína, este truco del súper te lo pone fácil.",
+   "muestra": "Fotograma 0: la pistola etiquetadora estampa un número grande sobre un bote, la etiqueta nutricional se despega y vuela a cámara, el carrito frena en seco; el pasillo del súper se abre al fondo.",
+   "inicio": 0.0,
+   "fin": 3.88
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Mirar solo los gramos de proteína de la etiqueta engaña.",
+   "muestra": "Dos envases lado a lado presumen del mismo rótulo «PROTEÍNA» en grande; una lupa baja al resto de la etiqueta y uno de ellos esconde una columna de calorías altísima que se despliega como un acordeón.",
+   "inicio": 3.88,
+   "fin": 6.951
+  },
+  {
+   "tipo": "paso",
+   "voz": "Coge la proteína por cien gramos y multiplícala por cien.",
+   "muestra": "De una etiqueta nutricional se ilumina la fila «Proteínas · por 100 g»; la cifra salta a la cinta de la caja y un sello «×100» le cae encima con un golpe.",
+   "inicio": 6.951,
+   "fin": 10.094
+  },
+  {
+   "tipo": "paso",
+   "voz": "Divídela entre las calorías por cien gramos.",
+   "muestra": "Se ilumina la fila «Energía (kcal) · por 100 g»; salta bajo una raya de quebrado y la caja registradora imprime el resultado en un tique que sale ondeando.",
+   "inicio": 10.094,
+   "fin": 12.451
+  },
+  {
+   "tipo": "dato",
+   "voz": "Más de diez: mucha proteína para pocas calorías.",
+   "muestra": "El proteinómetro del manillar del carrito: la aguja sube a la zona verde «MÁS DE 10», se enciende una luz y el producto salta solo al carrito.",
+   "inicio": 12.451,
+   "fin": 15.594
+  },
+  {
+   "tipo": "dato",
+   "voz": "Entre siete y diez, está bien. Menos de siete, casi todo son otras calorías.",
+   "muestra": "La aguja baja a la zona media «7–10» (luz ámbar, el producto entra tranquilo) y luego a «MENOS DE 7»: el envase se abre y casi todo lo que sale son fichas de otros colores (grasa y carbohidratos), con solo unas pocas de proteína.",
+   "inicio": 15.594,
+   "fin": 20.737
+  },
+  {
+   "tipo": "dato",
+   "voz": "Un yogur griego sin grasa saca diecisiete; un huevo, casi nueve.",
+   "muestra": "La pistola etiquetadora estampa «17» en un yogur griego natural y «8,7» en un huevo; ambos pasan por el proteinómetro (verde y ámbar). Fuente: «USDA FoodData Central».",
+   "inicio": 20.737,
+   "fin": 24.844
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien lee etiquetas contigo en el súper.",
+   "muestra": "Calu envía el reel: la miniatura (la pistola etiquetadora) vuela al otro lado del pasillo, a alguien que gira un bote con el ceño fruncido leyendo la letra pequeña; al llegar el móvil, sonríe y saca su propia etiquetadora.",
+   "inicio": 24.844,
+   "fin": 27.451
+  },
+  {
+   "tipo": "regla",
+   "voz": "Guárdalo para tu próxima compra.",
+   "muestra": "El tique con la fórmula (proteína ×100 ÷ calorías) se dobla y se guarda con una pinza en la lista de la compra pegada al carrito; icono de guardar que se rellena.",
+   "inicio": 27.451,
+   "fin": 29.309
+  },
+  {
+   "tipo": "problema",
+   "voz": "Y si no quieres hacer cuentas en cada pasillo:",
+   "muestra": "Calu en medio del pasillo, rodeado de tiques larguísimos que le salen de los bolsillos y se le enredan, con una calculadora en cada mano; la cola de carritos espera detrás.",
+   "inicio": 29.309,
+   "fin": 31.701
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Caluru te da la proteína y las calorías de cada comida ya contadas.",
+   "muestra": "Dentro del móvil (pantalla de la app del kit): las comidas del día con su proteína y sus calorías al lado, que aparecen con un pop; los tiques de Calu se enrollan solos y desaparecen.",
+   "inicio": 31.701,
+   "fin": 35.309
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te lo envío.",
+   "muestra": "Desde el primer instante «APP» grande, estampado por la pistola etiquetadora dentro de un comentario; llega la tarjeta de Caluru; el último medio segundo vuelve la etiquetadora del primer fotograma.",
+   "inicio": 35.309,
+   "fin": 38.9
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Si",
+   "inicio": 0.0,
+   "fin": 0.143
+  },
+  {
+   "palabra": "quieres",
+   "inicio": 0.214,
+   "fin": 0.429
+  },
+  {
+   "palabra": "comer",
+   "inicio": 0.5,
+   "fin": 0.643
+  },
+  {
+   "palabra": "más",
+   "inicio": 0.786,
+   "fin": 0.929
+  },
+  {
+   "palabra": "proteína,",
+   "inicio": 1.0,
+   "fin": 1.643
+  },
+  {
+   "palabra": "este",
+   "inicio": 1.75,
+   "fin": 1.857
+  },
+  {
+   "palabra": "truco",
+   "inicio": 1.929,
+   "fin": 2.143
+  },
+  {
+   "palabra": "del",
+   "inicio": 2.214,
+   "fin": 2.286
+  },
+  {
+   "palabra": "súper",
+   "inicio": 2.357,
+   "fin": 2.643
+  },
+  {
+   "palabra": "te",
+   "inicio": 2.714,
+   "fin": 2.786
+  },
+  {
+   "palabra": "lo",
+   "inicio": 2.821,
+   "fin": 2.857
+  },
+  {
+   "palabra": "pone",
+   "inicio": 2.929,
+   "fin": 3.143
+  },
+  {
+   "palabra": "fácil.",
+   "inicio": 3.214,
+   "fin": 3.786
+  },
+  {
+   "palabra": "Mirar",
+   "inicio": 4.0,
+   "fin": 4.214
+  },
+  {
+   "palabra": "solo",
+   "inicio": 4.286,
+   "fin": 4.5
+  },
+  {
+   "palabra": "los",
+   "inicio": 4.571,
+   "fin": 4.643
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 4.714,
+   "fin": 4.929
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.0,
+   "fin": 5.036
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 5.071,
+   "fin": 5.5
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.536,
+   "fin": 5.571
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.607,
+   "fin": 5.643
+  },
+  {
+   "palabra": "etiqueta",
+   "inicio": 5.714,
+   "fin": 6.143
+  },
+  {
+   "palabra": "engaña.",
+   "inicio": 6.286,
+   "fin": 6.929
+  },
+  {
+   "palabra": "Coge",
+   "inicio": 7.071,
+   "fin": 7.25
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.286,
+   "fin": 7.321
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 7.357,
+   "fin": 7.786
+  },
+  {
+   "palabra": "por",
+   "inicio": 7.857,
+   "fin": 7.929
+  },
+  {
+   "palabra": "cien",
+   "inicio": 8.071,
+   "fin": 8.143
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 8.214,
+   "fin": 8.571
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.714,
+   "fin": 8.75
+  },
+  {
+   "palabra": "multiplícala",
+   "inicio": 8.786,
+   "fin": 9.429
+  },
+  {
+   "palabra": "por",
+   "inicio": 9.5,
+   "fin": 9.571
+  },
+  {
+   "palabra": "cien.",
+   "inicio": 9.643,
+   "fin": 10.143
+  },
+  {
+   "palabra": "Divídela",
+   "inicio": 10.214,
+   "fin": 10.571
+  },
+  {
+   "palabra": "entre",
+   "inicio": 10.679,
+   "fin": 10.786
+  },
+  {
+   "palabra": "las",
+   "inicio": 10.857,
+   "fin": 10.929
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 11.0,
+   "fin": 11.357
+  },
+  {
+   "palabra": "por",
+   "inicio": 11.429,
+   "fin": 11.571
+  },
+  {
+   "palabra": "cien",
+   "inicio": 11.643,
+   "fin": 11.714
+  },
+  {
+   "palabra": "gramos.",
+   "inicio": 11.857,
+   "fin": 12.214
+  },
+  {
+   "palabra": "Más",
+   "inicio": 12.571,
+   "fin": 12.714
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.786,
+   "fin": 12.857
+  },
+  {
+   "palabra": "diez:",
+   "inicio": 12.929,
+   "fin": 13.5
+  },
+  {
+   "palabra": "mucha",
+   "inicio": 13.571,
+   "fin": 13.786
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 13.857,
+   "fin": 14.286
+  },
+  {
+   "palabra": "para",
+   "inicio": 14.357,
+   "fin": 14.5
+  },
+  {
+   "palabra": "pocas",
+   "inicio": 14.643,
+   "fin": 14.857
+  },
+  {
+   "palabra": "calorías.",
+   "inicio": 14.929,
+   "fin": 15.571
+  },
+  {
+   "palabra": "Entre",
+   "inicio": 15.714,
+   "fin": 16.0
+  },
+  {
+   "palabra": "siete",
+   "inicio": 16.071,
+   "fin": 16.286
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.429,
+   "fin": 16.5
+  },
+  {
+   "palabra": "diez,",
+   "inicio": 16.571,
+   "fin": 17.071
+  },
+  {
+   "palabra": "está",
+   "inicio": 17.179,
+   "fin": 17.321
+  },
+  {
+   "palabra": "bien.",
+   "inicio": 17.357,
+   "fin": 17.643
+  },
+  {
+   "palabra": "Menos",
+   "inicio": 17.929,
+   "fin": 18.143
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.214,
+   "fin": 18.286
+  },
+  {
+   "palabra": "siete,",
+   "inicio": 18.357,
+   "fin": 18.857
+  },
+  {
+   "palabra": "casi",
+   "inicio": 18.929,
+   "fin": 19.071
+  },
+  {
+   "palabra": "todo",
+   "inicio": 19.214,
+   "fin": 19.429
+  },
+  {
+   "palabra": "son",
+   "inicio": 19.5,
+   "fin": 19.643
+  },
+  {
+   "palabra": "otras",
+   "inicio": 19.714,
+   "fin": 20.0
+  },
+  {
+   "palabra": "calorías.",
+   "inicio": 20.071,
+   "fin": 20.571
+  },
+  {
+   "palabra": "Un",
+   "inicio": 20.857,
+   "fin": 20.929
+  },
+  {
+   "palabra": "yogur",
+   "inicio": 21.0,
+   "fin": 21.214
+  },
+  {
+   "palabra": "griego",
+   "inicio": 21.286,
+   "fin": 21.571
+  },
+  {
+   "palabra": "sin",
+   "inicio": 21.643,
+   "fin": 21.714
+  },
+  {
+   "palabra": "grasa",
+   "inicio": 21.786,
+   "fin": 22.071
+  },
+  {
+   "palabra": "saca",
+   "inicio": 22.143,
+   "fin": 22.357
+  },
+  {
+   "palabra": "diecisiete;",
+   "inicio": 22.429,
+   "fin": 23.286
+  },
+  {
+   "palabra": "un",
+   "inicio": 23.357,
+   "fin": 23.429
+  },
+  {
+   "palabra": "huevo,",
+   "inicio": 23.5,
+   "fin": 24.0
+  },
+  {
+   "palabra": "casi",
+   "inicio": 24.036,
+   "fin": 24.286
+  },
+  {
+   "palabra": "nueve.",
+   "inicio": 24.321,
+   "fin": 24.929
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 24.964,
+   "fin": 25.357
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.393,
+   "fin": 25.429
+  },
+  {
+   "palabra": "quien",
+   "inicio": 25.464,
+   "fin": 25.571
+  },
+  {
+   "palabra": "lee",
+   "inicio": 25.643,
+   "fin": 25.786
+  },
+  {
+   "palabra": "etiquetas",
+   "inicio": 25.857,
+   "fin": 26.286
+  },
+  {
+   "palabra": "contigo",
+   "inicio": 26.357,
+   "fin": 26.714
+  },
+  {
+   "palabra": "en",
+   "inicio": 26.75,
+   "fin": 26.786
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.857,
+   "fin": 26.893
+  },
+  {
+   "palabra": "súper.",
+   "inicio": 26.929,
+   "fin": 27.5
+  },
+  {
+   "palabra": "Guárdalo",
+   "inicio": 27.571,
+   "fin": 27.929
+  },
+  {
+   "palabra": "para",
+   "inicio": 28.0,
+   "fin": 28.071
+  },
+  {
+   "palabra": "tu",
+   "inicio": 28.143,
+   "fin": 28.286
+  },
+  {
+   "palabra": "próxima",
+   "inicio": 28.321,
+   "fin": 28.643
+  },
+  {
+   "palabra": "compra.",
+   "inicio": 28.714,
+   "fin": 29.357
+  },
+  {
+   "palabra": "Y",
+   "inicio": 29.429,
+   "fin": 29.5
+  },
+  {
+   "palabra": "si",
+   "inicio": 29.571,
+   "fin": 29.643
+  },
+  {
+   "palabra": "no",
+   "inicio": 29.679,
+   "fin": 29.714
+  },
+  {
+   "palabra": "quieres",
+   "inicio": 29.786,
+   "fin": 30.0
+  },
+  {
+   "palabra": "hacer",
+   "inicio": 30.036,
+   "fin": 30.286
+  },
+  {
+   "palabra": "cuentas",
+   "inicio": 30.357,
+   "fin": 30.643
+  },
+  {
+   "palabra": "en",
+   "inicio": 30.714,
+   "fin": 30.786
+  },
+  {
+   "palabra": "cada",
+   "inicio": 30.857,
+   "fin": 31.0
+  },
+  {
+   "palabra": "pasillo:",
+   "inicio": 31.071,
+   "fin": 31.714
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 31.821,
+   "fin": 32.143
+  },
+  {
+   "palabra": "te",
+   "inicio": 32.179,
+   "fin": 32.214
+  },
+  {
+   "palabra": "da",
+   "inicio": 32.286,
+   "fin": 32.321
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.357,
+   "fin": 32.429
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 32.5,
+   "fin": 32.929
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.953,
+   "fin": 32.976
+  },
+  {
+   "palabra": "las",
+   "inicio": 33.0,
+   "fin": 33.143
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 33.214,
+   "fin": 33.571
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.643,
+   "fin": 33.714
+  },
+  {
+   "palabra": "cada",
+   "inicio": 33.786,
+   "fin": 33.929
+  },
+  {
+   "palabra": "comida",
+   "inicio": 34.0,
+   "fin": 34.357
+  },
+  {
+   "palabra": "ya",
+   "inicio": 34.429,
+   "fin": 34.571
+  },
+  {
+   "palabra": "contadas.",
+   "inicio": 34.643,
+   "fin": 35.357
+  },
+  {
+   "palabra": "Si",
+   "inicio": 35.429,
+   "fin": 35.5
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 35.571,
+   "fin": 35.786
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 35.857,
+   "fin": 36.286
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 36.357,
+   "fin": 36.714
+  },
+  {
+   "palabra": "APP",
+   "inicio": 36.786,
+   "fin": 37.071
+  },
+  {
+   "palabra": "y",
+   "inicio": 37.143,
+   "fin": 37.179
+  },
+  {
+   "palabra": "te",
+   "inicio": 37.214,
+   "fin": 37.286
+  },
+  {
+   "palabra": "lo",
+   "inicio": 37.357,
+   "fin": 37.393
+  },
+  {
+   "palabra": "envío.",
+   "inicio": 37.429,
+   "fin": 38.0
+  }
+ ],
+ "arte": {
+  "subs": "pastilla",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "flash"
+ }
+}

@@ -1,0 +1,808 @@
+{
+ "id": "papa-contra-arroz",
+ "fondo": "crema",
+ "audio": "audio/papa-contra-arroz.mp3",
+ "duracion": 45.69,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Papa contra arroz, a cuatro asaltos.",
+   "muestra": "Fotograma 0: el mazo golpea la campana; la papa (guantes rojos) y el cuenco de arroz (guantes azules) chocan guantes en el ring del mantel; Calu cruza con el cartel «ASALTO 1».",
+   "inicio": 0.0,
+   "fin": 2.166
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Y no gana quien tú crees.",
+   "muestra": "El marcador de fichas giratorias «PAPA 0 · ARROZ 0» tiembla; el público (tenedores y cucharas en las gradas) apuesta por el arroz con banderines azules y la papa guiña un ojo.",
+   "inicio": 2.166,
+   "fin": 4.094
+  },
+  {
+   "tipo": "dato",
+   "voz": "Primer asalto, llenar: de treinta y ocho alimentos, la papa hervida fue la que más llenó.",
+   "muestra": "Una fila larga de treinta y ocho alimentos pequeños hace de jurado; un medidor de «LLENA» (un estómago-globo que se infla) sube con cada uno y con la papa hervida se infla más que con ninguno: sube al podio. Fuente: «Holt et al., Eur J Clin Nutr, 1995».",
+   "inicio": 4.094,
+   "fin": 9.059
+  },
+  {
+   "tipo": "dato",
+   "voz": "Más del doble que el arroz blanco.",
+   "muestra": "Dos medidores lado a lado: el de la papa sube más del doble que el del arroz; la papa conecta un directo suave y la ficha del marcador gira: «PAPA 1 · ARROZ 0».",
+   "inicio": 9.059,
+   "fin": 10.951
+  },
+  {
+   "tipo": "dato",
+   "voz": "Segundo, calorías: cien gramos de papa hervida, ochenta y siete; de arroz, ciento treinta.",
+   "muestra": "Cartel «ASALTO 2». Una báscula de cocina con dos platitos de «100 g»: sobre la papa aparece «87 kcal», sobre el arroz «130 kcal» (los números aparecen al decirlos); marcador «2 · 0». Fuente: «USDA FoodData Central».",
+   "inicio": 10.951,
+   "fin": 16.487
+  },
+  {
+   "tipo": "dato",
+   "voz": "Tercero, nutrientes: una papa con piel trae más potasio que un plátano, y vitamina C.",
+   "muestra": "Cartel «ASALTO 3». La papa abre su piel como una capa y de dentro salen fichas «POTASIO» que superan en una balanza a las de un plátano que mira asombrado, más un destello «VITAMINA C»; marcador «3 · 0». Fuente: «USDA FoodData Central».",
+   "inicio": 16.487,
+   "fin": 21.88
+  },
+  {
+   "tipo": "paso",
+   "voz": "Cuarto, el truco: cuécela, enfríala en la nevera y parte de su almidón se vuelve resistente.",
+   "muestra": "Cartel «ASALTO 4». La papa se mete en una olla (vapor), luego en una nevera que se abre con luz fría: por dentro, sus cadenas de almidón sueltas se trenzan y se endurecen como cuerdas («ALMIDÓN RESISTENTE»). Fuente: «Raatz et al., Food Chem, 2016».",
+   "inicio": 21.88,
+   "fin": 27.094
+  },
+  {
+   "tipo": "giro",
+   "voz": "Ese alimenta a tus bacterias. Y ojo: al arroz le pasa lo mismo.",
+   "muestra": "Al final del intestino, bacterias redondas y simpáticas mordisquean las cuerdas de almidón; después el cuenco de arroz sale también de la nevera con sus propias cuerdas: el árbitro (Calu) levanta los dos guantes: «EMPATE».",
+   "inicio": 27.094,
+   "fin": 31.13
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien quitó la papa por miedo.",
+   "muestra": "Calu envía el reel: la miniatura (la campana del ring) vuela a una cocina donde alguien aparta las papas del plato con el tenedor; al llegar el móvil, las vuelve a acercar.",
+   "inicio": 31.13,
+   "fin": 33.344
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy: hervida, con piel, y que sobre para mañana.",
+   "muestra": "Una olla con papas con piel hirviendo; un táper se llena con las que sobran y entra en la nevera con una etiqueta «MAÑANA»; la papa y el arroz se dan la mano en el ring.",
+   "inicio": 33.344,
+   "fin": 36.487
+  },
+  {
+   "tipo": "problema",
+   "voz": "Lo difícil es saber cuánta poner en tu plato.",
+   "muestra": "Calu con un cucharón ante un plato vacío y un montón de papas: pone una, duda, pone tres, quita dos; interrogantes sobre el plato.",
+   "inicio": 36.487,
+   "fin": 38.844
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Caluru te da cada receta con sus cantidades y calorías ya contadas.",
+   "muestra": "Dentro del móvil (pantalla de receta de la app del kit): una receta con papa con sus cantidades en gramos y sus calorías, que aparecen con un pop; el plato de Calu se llena con la cantidad justa.",
+   "inicio": 38.844,
+   "fin": 42.344
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te lo envío.",
+   "muestra": "Desde el primer instante «APP» grande en el cartel de asalto que pasea Calu, dentro de un comentario; llega la tarjeta de Caluru; el último medio segundo vuelve la campana del primer fotograma.",
+   "inicio": 42.344,
+   "fin": 45.69
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Papa",
+   "inicio": 0.0,
+   "fin": 0.214
+  },
+  {
+   "palabra": "contra",
+   "inicio": 0.286,
+   "fin": 0.596
+  },
+  {
+   "palabra": "arroz,",
+   "inicio": 0.643,
+   "fin": 1.0
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.214,
+   "fin": 1.25
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 1.286,
+   "fin": 1.661
+  },
+  {
+   "palabra": "asaltos.",
+   "inicio": 1.714,
+   "fin": 2.214
+  },
+  {
+   "palabra": "Y",
+   "inicio": 2.286,
+   "fin": 2.5
+  },
+  {
+   "palabra": "no",
+   "inicio": 2.571,
+   "fin": 2.679
+  },
+  {
+   "palabra": "gana",
+   "inicio": 2.714,
+   "fin": 2.964
+  },
+  {
+   "palabra": "quien",
+   "inicio": 3.0,
+   "fin": 3.214
+  },
+  {
+   "palabra": "tú",
+   "inicio": 3.286,
+   "fin": 3.393
+  },
+  {
+   "palabra": "crees.",
+   "inicio": 3.429,
+   "fin": 3.786
+  },
+  {
+   "palabra": "Primer",
+   "inicio": 4.214,
+   "fin": 4.429
+  },
+  {
+   "palabra": "asalto,",
+   "inicio": 4.5,
+   "fin": 5.143
+  },
+  {
+   "palabra": "llenar:",
+   "inicio": 5.214,
+   "fin": 5.857
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.893,
+   "fin": 5.929
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 6.0,
+   "fin": 6.214
+  },
+  {
+   "palabra": "y",
+   "inicio": 6.238,
+   "fin": 6.262
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 6.286,
+   "fin": 6.429
+  },
+  {
+   "palabra": "alimentos,",
+   "inicio": 6.5,
+   "fin": 7.143
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.179,
+   "fin": 7.214
+  },
+  {
+   "palabra": "papa",
+   "inicio": 7.286,
+   "fin": 7.5
+  },
+  {
+   "palabra": "hervida",
+   "inicio": 7.536,
+   "fin": 7.929
+  },
+  {
+   "palabra": "fue",
+   "inicio": 7.953,
+   "fin": 8.0
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.071,
+   "fin": 8.143
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.214,
+   "fin": 8.357
+  },
+  {
+   "palabra": "más",
+   "inicio": 8.429,
+   "fin": 8.571
+  },
+  {
+   "palabra": "llenó.",
+   "inicio": 8.643,
+   "fin": 9.143
+  },
+  {
+   "palabra": "Más",
+   "inicio": 9.179,
+   "fin": 9.286
+  },
+  {
+   "palabra": "del",
+   "inicio": 9.357,
+   "fin": 9.429
+  },
+  {
+   "palabra": "doble",
+   "inicio": 9.571,
+   "fin": 9.786
+  },
+  {
+   "palabra": "que",
+   "inicio": 9.857,
+   "fin": 9.929
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.964,
+   "fin": 10.0
+  },
+  {
+   "palabra": "arroz",
+   "inicio": 10.071,
+   "fin": 10.286
+  },
+  {
+   "palabra": "blanco.",
+   "inicio": 10.321,
+   "fin": 10.857
+  },
+  {
+   "palabra": "Segundo,",
+   "inicio": 11.071,
+   "fin": 11.5
+  },
+  {
+   "palabra": "calorías:",
+   "inicio": 11.714,
+   "fin": 12.5
+  },
+  {
+   "palabra": "cien",
+   "inicio": 12.536,
+   "fin": 12.643
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 12.714,
+   "fin": 13.0
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.036,
+   "fin": 13.071
+  },
+  {
+   "palabra": "papa",
+   "inicio": 13.143,
+   "fin": 13.357
+  },
+  {
+   "palabra": "hervida,",
+   "inicio": 13.404,
+   "fin": 13.857
+  },
+  {
+   "palabra": "ochenta",
+   "inicio": 13.929,
+   "fin": 14.214
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.262,
+   "fin": 14.31
+  },
+  {
+   "palabra": "siete;",
+   "inicio": 14.357,
+   "fin": 14.857
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.893,
+   "fin": 14.929
+  },
+  {
+   "palabra": "arroz,",
+   "inicio": 15.0,
+   "fin": 15.5
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 15.536,
+   "fin": 15.786
+  },
+  {
+   "palabra": "treinta.",
+   "inicio": 15.857,
+   "fin": 16.571
+  },
+  {
+   "palabra": "Tercero,",
+   "inicio": 16.607,
+   "fin": 17.143
+  },
+  {
+   "palabra": "nutrientes:",
+   "inicio": 17.286,
+   "fin": 18.143
+  },
+  {
+   "palabra": "una",
+   "inicio": 18.214,
+   "fin": 18.286
+  },
+  {
+   "palabra": "papa",
+   "inicio": 18.357,
+   "fin": 18.571
+  },
+  {
+   "palabra": "con",
+   "inicio": 18.643,
+   "fin": 18.714
+  },
+  {
+   "palabra": "piel",
+   "inicio": 18.786,
+   "fin": 19.0
+  },
+  {
+   "palabra": "trae",
+   "inicio": 19.071,
+   "fin": 19.286
+  },
+  {
+   "palabra": "más",
+   "inicio": 19.321,
+   "fin": 19.5
+  },
+  {
+   "palabra": "potasio",
+   "inicio": 19.571,
+   "fin": 19.929
+  },
+  {
+   "palabra": "que",
+   "inicio": 20.0,
+   "fin": 20.071
+  },
+  {
+   "palabra": "un",
+   "inicio": 20.107,
+   "fin": 20.143
+  },
+  {
+   "palabra": "plátano,",
+   "inicio": 20.214,
+   "fin": 20.714
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.786,
+   "fin": 20.857
+  },
+  {
+   "palabra": "vitamina",
+   "inicio": 20.929,
+   "fin": 21.357
+  },
+  {
+   "palabra": "C.",
+   "inicio": 21.429,
+   "fin": 21.571
+  },
+  {
+   "palabra": "Cuarto,",
+   "inicio": 22.0,
+   "fin": 22.571
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.643,
+   "fin": 22.714
+  },
+  {
+   "palabra": "truco:",
+   "inicio": 22.786,
+   "fin": 23.357
+  },
+  {
+   "palabra": "cuécela,",
+   "inicio": 23.393,
+   "fin": 23.929
+  },
+  {
+   "palabra": "enfríala",
+   "inicio": 24.036,
+   "fin": 24.429
+  },
+  {
+   "palabra": "en",
+   "inicio": 24.464,
+   "fin": 24.5
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.536,
+   "fin": 24.571
+  },
+  {
+   "palabra": "nevera",
+   "inicio": 24.643,
+   "fin": 24.929
+  },
+  {
+   "palabra": "y",
+   "inicio": 25.0,
+   "fin": 25.071
+  },
+  {
+   "palabra": "parte",
+   "inicio": 25.143,
+   "fin": 25.357
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.393,
+   "fin": 25.429
+  },
+  {
+   "palabra": "su",
+   "inicio": 25.5,
+   "fin": 25.571
+  },
+  {
+   "palabra": "almidón",
+   "inicio": 25.643,
+   "fin": 25.929
+  },
+  {
+   "palabra": "se",
+   "inicio": 26.0,
+   "fin": 26.071
+  },
+  {
+   "palabra": "vuelve",
+   "inicio": 26.143,
+   "fin": 26.357
+  },
+  {
+   "palabra": "resistente.",
+   "inicio": 26.429,
+   "fin": 27.107
+  },
+  {
+   "palabra": "Ese",
+   "inicio": 27.214,
+   "fin": 27.5
+  },
+  {
+   "palabra": "alimenta",
+   "inicio": 27.571,
+   "fin": 28.071
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.107,
+   "fin": 28.143
+  },
+  {
+   "palabra": "tus",
+   "inicio": 28.179,
+   "fin": 28.286
+  },
+  {
+   "palabra": "bacterias.",
+   "inicio": 28.357,
+   "fin": 29.071
+  },
+  {
+   "palabra": "Y",
+   "inicio": 29.143,
+   "fin": 29.214
+  },
+  {
+   "palabra": "ojo:",
+   "inicio": 29.286,
+   "fin": 29.643
+  },
+  {
+   "palabra": "al",
+   "inicio": 29.714,
+   "fin": 29.786
+  },
+  {
+   "palabra": "arroz",
+   "inicio": 29.857,
+   "fin": 30.143
+  },
+  {
+   "palabra": "le",
+   "inicio": 30.214,
+   "fin": 30.286
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 30.357,
+   "fin": 30.571
+  },
+  {
+   "palabra": "lo",
+   "inicio": 30.643,
+   "fin": 30.714
+  },
+  {
+   "palabra": "mismo.",
+   "inicio": 30.81,
+   "fin": 31.214
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 31.25,
+   "fin": 31.643
+  },
+  {
+   "palabra": "a",
+   "inicio": 31.679,
+   "fin": 31.714
+  },
+  {
+   "palabra": "quien",
+   "inicio": 31.75,
+   "fin": 31.857
+  },
+  {
+   "palabra": "quitó",
+   "inicio": 31.929,
+   "fin": 32.107
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.143,
+   "fin": 32.214
+  },
+  {
+   "palabra": "papa",
+   "inicio": 32.286,
+   "fin": 32.5
+  },
+  {
+   "palabra": "por",
+   "inicio": 32.571,
+   "fin": 32.643
+  },
+  {
+   "palabra": "miedo.",
+   "inicio": 32.714,
+   "fin": 33.429
+  },
+  {
+   "palabra": "Hoy:",
+   "inicio": 33.464,
+   "fin": 33.929
+  },
+  {
+   "palabra": "hervida,",
+   "inicio": 33.964,
+   "fin": 34.5
+  },
+  {
+   "palabra": "con",
+   "inicio": 34.571,
+   "fin": 34.643
+  },
+  {
+   "palabra": "piel,",
+   "inicio": 34.786,
+   "fin": 35.071
+  },
+  {
+   "palabra": "y",
+   "inicio": 35.107,
+   "fin": 35.143
+  },
+  {
+   "palabra": "que",
+   "inicio": 35.214,
+   "fin": 35.286
+  },
+  {
+   "palabra": "sobre",
+   "inicio": 35.429,
+   "fin": 35.714
+  },
+  {
+   "palabra": "para",
+   "inicio": 35.786,
+   "fin": 35.857
+  },
+  {
+   "palabra": "mañana.",
+   "inicio": 35.929,
+   "fin": 36.571
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 36.607,
+   "fin": 36.643
+  },
+  {
+   "palabra": "difícil",
+   "inicio": 36.714,
+   "fin": 37.071
+  },
+  {
+   "palabra": "es",
+   "inicio": 37.107,
+   "fin": 37.143
+  },
+  {
+   "palabra": "saber",
+   "inicio": 37.179,
+   "fin": 37.5
+  },
+  {
+   "palabra": "cuánta",
+   "inicio": 37.536,
+   "fin": 37.786
+  },
+  {
+   "palabra": "poner",
+   "inicio": 37.857,
+   "fin": 38.071
+  },
+  {
+   "palabra": "en",
+   "inicio": 38.143,
+   "fin": 38.214
+  },
+  {
+   "palabra": "tu",
+   "inicio": 38.25,
+   "fin": 38.286
+  },
+  {
+   "palabra": "plato.",
+   "inicio": 38.357,
+   "fin": 38.857
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 38.964,
+   "fin": 39.214
+  },
+  {
+   "palabra": "te",
+   "inicio": 39.286,
+   "fin": 39.357
+  },
+  {
+   "palabra": "da",
+   "inicio": 39.429,
+   "fin": 39.5
+  },
+  {
+   "palabra": "cada",
+   "inicio": 39.571,
+   "fin": 39.714
+  },
+  {
+   "palabra": "receta",
+   "inicio": 39.786,
+   "fin": 40.143
+  },
+  {
+   "palabra": "con",
+   "inicio": 40.214,
+   "fin": 40.286
+  },
+  {
+   "palabra": "sus",
+   "inicio": 40.357,
+   "fin": 40.429
+  },
+  {
+   "palabra": "cantidades",
+   "inicio": 40.536,
+   "fin": 40.929
+  },
+  {
+   "palabra": "y",
+   "inicio": 40.964,
+   "fin": 41.0
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 41.071,
+   "fin": 41.5
+  },
+  {
+   "palabra": "ya",
+   "inicio": 41.571,
+   "fin": 41.643
+  },
+  {
+   "palabra": "contadas.",
+   "inicio": 41.714,
+   "fin": 42.429
+  },
+  {
+   "palabra": "Si",
+   "inicio": 42.464,
+   "fin": 42.5
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 42.571,
+   "fin": 42.786
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 42.857,
+   "fin": 43.286
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 43.357,
+   "fin": 43.643
+  },
+  {
+   "palabra": "APP",
+   "inicio": 43.714,
+   "fin": 44.0
+  },
+  {
+   "palabra": "y",
+   "inicio": 44.036,
+   "fin": 44.071
+  },
+  {
+   "palabra": "te",
+   "inicio": 44.143,
+   "fin": 44.179
+  },
+  {
+   "palabra": "lo",
+   "inicio": 44.214,
+   "fin": 44.286
+  },
+  {
+   "palabra": "envío.",
+   "inicio": 44.393,
+   "fin": 44.786
+  }
+ ],
+ "arte": {
+  "subs": "pastilla",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "flash"
+ }
+}

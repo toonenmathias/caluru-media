@@ -1,0 +1,766 @@
+{
+ "id": "pesas-para-vivir-mas",
+ "fondo": "crema",
+ "audio": "audio/pesas-para-vivir-mas.mp3",
+ "duracion": 43.47,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Por qué quien levanta pesas suele vivir más?",
+   "muestra": "Fotograma 0: la mancuerna cae, rebota con polvo de magnesio y se abre como un escudo de fibras rojas delante de un corazón pequeño que late; la cámara rodea el escudo.",
+   "inicio": 0.0,
+   "fin": 2.523
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Tu músculo te protege de tres formas.",
+   "muestra": "El escudo se despliega en tres puestos de guardia numerados 1, 2 y 3 (tres casetas rojas de fibras), que se encienden uno tras otro.",
+   "inicio": 2.523,
+   "fin": 4.844
+  },
+  {
+   "tipo": "dato",
+   "voz": "Uno: el azúcar. La mayor parte del que la insulina saca de tu sangre acaba en tus músculos.",
+   "muestra": "Un río rojo (la sangre) lleno de terrones de azúcar; una llave dorada «INSULINA» abre compuertas y una brigada de esponjas rojas (el músculo) se bebe ocho de cada diez terrones; el río queda casi limpio. Fuente: «DeFronzo y Tripathy, Diabetes Care, 2009».",
+   "inicio": 4.844,
+   "fin": 10.237
+  },
+  {
+   "tipo": "dato",
+   "voz": "Dos: la reserva. En cuidados intensivos, los pacientes con poco músculo murieron más del doble.",
+   "muestra": "El almacén de reserva: estantes de ladrillos de proteína; una cinta lleva ladrillos hacia una cama de hospital (solo la cama, un gotero y un monitor con latido). Dos almacenes lado a lado, uno lleno y otro casi vacío: el monitor del vacío parpadea débil. Sereno, sin personas enfermas. Fuente: «Weijs et al., Critical Care, 2014».",
+   "inicio": 10.237,
+   "fin": 15.987
+  },
+  {
+   "tipo": "dato",
+   "voz": "Tres: las caídas. Tras romperse la cadera, uno de cada cuatro mayores muere en un año.",
+   "muestra": "Un pie con zapatilla tropieza en un bordillo: unas piernas fuertes de fibras rojas tensan una red de rescate y lo sostienen. Después, cuatro bastones en fila y uno se apaga suavemente. Fuente: «Walsh et al., Osteoporos Int, 2023».",
+   "inicio": 15.987,
+   "fin": 21.523
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y si ya eres mayor? Personas de noventa años levantaron pesas ocho semanas:",
+   "muestra": "Un gimnasio diminuto y cálido: unas manos arrugadas con reloj antiguo agarran una pesa pequeña y la levantan; un calendario de ocho semanas pasa hojas; velas de «90» en una tarta al fondo.",
+   "inicio": 21.523,
+   "fin": 26.023
+  },
+  {
+   "tipo": "dato",
+   "voz": "su fuerza casi se triplicó.",
+   "muestra": "Un dinamómetro de feria (el martillo y la campana): la marca sube de una raya a casi tres y roza la campana, que suena; confeti. Fuente: «Fiatarone et al., JAMA, 1990».",
+   "inicio": 26.023,
+   "fin": 28.094
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien cree que las pesas son solo para verse grande.",
+   "muestra": "Calu envía el reel: la miniatura (la mancuerna-escudo) vuela hasta alguien que mira con desdén un cartel de culturista; al llegar el móvil, el cartel se da la vuelta y muestra los tres puestos de guardia.",
+   "inicio": 28.094,
+   "fin": 31.201
+  },
+  {
+   "tipo": "regla",
+   "voz": "No necesitas músculos grandes: dos días de fuerza por semana.",
+   "muestra": "Una semana de siete casillas: dos se marcan con una pesa pequeña; el escudo de fibras se mantiene firme sin crecer. Fuente: «OMS, 2020».",
+   "inicio": 31.201,
+   "fin": 34.63
+  },
+  {
+   "tipo": "problema",
+   "voz": "Y tu músculo se hace con la proteína que comes.",
+   "muestra": "Los ladrillos de proteína del almacén salen de un plato de comida real (huevo, lentejas, pollo, yogur): cada alimento suelta sus ladrillos, pero llevan un «¿cuánta?» encima.",
+   "inicio": 34.63,
+   "fin": 37.13
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Caluru te da la proteína de cada comida ya contada.",
+   "muestra": "Dentro del móvil (pantalla de la app del kit): las comidas del día con su proteína al lado, que aparece con un pop; los «¿cuánta?» se convierten en números y los ladrillos llenan el almacén.",
+   "inicio": 37.13,
+   "fin": 39.987
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te lo envío.",
+   "muestra": "Desde el primer instante «APP» grande, escrito en un comentario sobre el escudo rojo; llega la tarjeta de Caluru; el último medio segundo vuelve la mancuerna rebotando del primer fotograma.",
+   "inicio": 39.987,
+   "fin": 43.47
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Por",
+   "inicio": 0.0,
+   "fin": 0.143
+  },
+  {
+   "palabra": "qué",
+   "inicio": 0.179,
+   "fin": 0.214
+  },
+  {
+   "palabra": "quien",
+   "inicio": 0.286,
+   "fin": 0.429
+  },
+  {
+   "palabra": "levanta",
+   "inicio": 0.5,
+   "fin": 0.786
+  },
+  {
+   "palabra": "pesas",
+   "inicio": 0.857,
+   "fin": 1.286
+  },
+  {
+   "palabra": "suele",
+   "inicio": 1.357,
+   "fin": 1.571
+  },
+  {
+   "palabra": "vivir",
+   "inicio": 1.643,
+   "fin": 1.857
+  },
+  {
+   "palabra": "más?",
+   "inicio": 2.0,
+   "fin": 2.429
+  },
+  {
+   "palabra": "Tu",
+   "inicio": 2.643,
+   "fin": 2.714
+  },
+  {
+   "palabra": "músculo",
+   "inicio": 2.75,
+   "fin": 3.071
+  },
+  {
+   "palabra": "te",
+   "inicio": 3.143,
+   "fin": 3.214
+  },
+  {
+   "palabra": "protege",
+   "inicio": 3.286,
+   "fin": 3.643
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.679,
+   "fin": 3.714
+  },
+  {
+   "palabra": "tres",
+   "inicio": 3.857,
+   "fin": 4.0
+  },
+  {
+   "palabra": "formas.",
+   "inicio": 4.071,
+   "fin": 4.857
+  },
+  {
+   "palabra": "Uno:",
+   "inicio": 4.964,
+   "fin": 5.429
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.5,
+   "fin": 5.571
+  },
+  {
+   "palabra": "azúcar.",
+   "inicio": 5.643,
+   "fin": 6.357
+  },
+  {
+   "palabra": "La",
+   "inicio": 6.429,
+   "fin": 6.5
+  },
+  {
+   "palabra": "mayor",
+   "inicio": 6.571,
+   "fin": 6.714
+  },
+  {
+   "palabra": "parte",
+   "inicio": 6.786,
+   "fin": 7.0
+  },
+  {
+   "palabra": "del",
+   "inicio": 7.071,
+   "fin": 7.143
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.179,
+   "fin": 7.214
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.286,
+   "fin": 7.321
+  },
+  {
+   "palabra": "insulina",
+   "inicio": 7.357,
+   "fin": 7.714
+  },
+  {
+   "palabra": "saca",
+   "inicio": 7.786,
+   "fin": 8.0
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.071,
+   "fin": 8.107
+  },
+  {
+   "palabra": "tu",
+   "inicio": 8.143,
+   "fin": 8.214
+  },
+  {
+   "palabra": "sangre",
+   "inicio": 8.286,
+   "fin": 8.643
+  },
+  {
+   "palabra": "acaba",
+   "inicio": 8.75,
+   "fin": 9.071
+  },
+  {
+   "palabra": "en",
+   "inicio": 9.107,
+   "fin": 9.143
+  },
+  {
+   "palabra": "tus",
+   "inicio": 9.214,
+   "fin": 9.286
+  },
+  {
+   "palabra": "músculos.",
+   "inicio": 9.357,
+   "fin": 10.214
+  },
+  {
+   "palabra": "Dos:",
+   "inicio": 10.357,
+   "fin": 10.786
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.821,
+   "fin": 10.857
+  },
+  {
+   "palabra": "reserva.",
+   "inicio": 10.929,
+   "fin": 11.714
+  },
+  {
+   "palabra": "En",
+   "inicio": 11.786,
+   "fin": 11.857
+  },
+  {
+   "palabra": "cuidados",
+   "inicio": 11.893,
+   "fin": 12.214
+  },
+  {
+   "palabra": "intensivos,",
+   "inicio": 12.286,
+   "fin": 12.929
+  },
+  {
+   "palabra": "los",
+   "inicio": 13.0,
+   "fin": 13.071
+  },
+  {
+   "palabra": "pacientes",
+   "inicio": 13.143,
+   "fin": 13.5
+  },
+  {
+   "palabra": "con",
+   "inicio": 13.571,
+   "fin": 13.643
+  },
+  {
+   "palabra": "poco",
+   "inicio": 13.786,
+   "fin": 14.0
+  },
+  {
+   "palabra": "músculo",
+   "inicio": 14.071,
+   "fin": 14.429
+  },
+  {
+   "palabra": "murieron",
+   "inicio": 14.571,
+   "fin": 15.0
+  },
+  {
+   "palabra": "más",
+   "inicio": 15.036,
+   "fin": 15.214
+  },
+  {
+   "palabra": "del",
+   "inicio": 15.286,
+   "fin": 15.357
+  },
+  {
+   "palabra": "doble.",
+   "inicio": 15.429,
+   "fin": 16.071
+  },
+  {
+   "palabra": "Tres:",
+   "inicio": 16.107,
+   "fin": 16.714
+  },
+  {
+   "palabra": "las",
+   "inicio": 16.786,
+   "fin": 16.929
+  },
+  {
+   "palabra": "caídas.",
+   "inicio": 17.0,
+   "fin": 17.714
+  },
+  {
+   "palabra": "Tras",
+   "inicio": 17.75,
+   "fin": 17.929
+  },
+  {
+   "palabra": "romperse",
+   "inicio": 18.0,
+   "fin": 18.357
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.393,
+   "fin": 18.429
+  },
+  {
+   "palabra": "cadera,",
+   "inicio": 18.5,
+   "fin": 19.0
+  },
+  {
+   "palabra": "uno",
+   "inicio": 19.071,
+   "fin": 19.143
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.214,
+   "fin": 19.286
+  },
+  {
+   "palabra": "cada",
+   "inicio": 19.321,
+   "fin": 19.5
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 19.571,
+   "fin": 19.786
+  },
+  {
+   "palabra": "mayores",
+   "inicio": 19.857,
+   "fin": 20.286
+  },
+  {
+   "palabra": "muere",
+   "inicio": 20.429,
+   "fin": 20.643
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.714,
+   "fin": 20.786
+  },
+  {
+   "palabra": "un",
+   "inicio": 20.857,
+   "fin": 20.929
+  },
+  {
+   "palabra": "año.",
+   "inicio": 21.0,
+   "fin": 21.429
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 21.643,
+   "fin": 21.786
+  },
+  {
+   "palabra": "si",
+   "inicio": 21.857,
+   "fin": 21.929
+  },
+  {
+   "palabra": "ya",
+   "inicio": 22.0,
+   "fin": 22.143
+  },
+  {
+   "palabra": "eres",
+   "inicio": 22.25,
+   "fin": 22.357
+  },
+  {
+   "palabra": "mayor?",
+   "inicio": 22.429,
+   "fin": 22.714
+  },
+  {
+   "palabra": "Personas",
+   "inicio": 23.0,
+   "fin": 23.357
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.429,
+   "fin": 23.5
+  },
+  {
+   "palabra": "noventa",
+   "inicio": 23.536,
+   "fin": 23.857
+  },
+  {
+   "palabra": "años",
+   "inicio": 23.929,
+   "fin": 24.143
+  },
+  {
+   "palabra": "levantaron",
+   "inicio": 24.286,
+   "fin": 24.643
+  },
+  {
+   "palabra": "pesas",
+   "inicio": 24.75,
+   "fin": 25.0
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 25.143,
+   "fin": 25.357
+  },
+  {
+   "palabra": "semanas:",
+   "inicio": 25.429,
+   "fin": 26.071
+  },
+  {
+   "palabra": "su",
+   "inicio": 26.143,
+   "fin": 26.214
+  },
+  {
+   "palabra": "fuerza",
+   "inicio": 26.286,
+   "fin": 26.643
+  },
+  {
+   "palabra": "casi",
+   "inicio": 26.786,
+   "fin": 27.071
+  },
+  {
+   "palabra": "se",
+   "inicio": 27.143,
+   "fin": 27.214
+  },
+  {
+   "palabra": "triplicó.",
+   "inicio": 27.321,
+   "fin": 27.714
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 28.214,
+   "fin": 28.643
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.679,
+   "fin": 28.714
+  },
+  {
+   "palabra": "quien",
+   "inicio": 28.75,
+   "fin": 28.929
+  },
+  {
+   "palabra": "cree",
+   "inicio": 28.964,
+   "fin": 29.071
+  },
+  {
+   "palabra": "que",
+   "inicio": 29.143,
+   "fin": 29.214
+  },
+  {
+   "palabra": "las",
+   "inicio": 29.286,
+   "fin": 29.357
+  },
+  {
+   "palabra": "pesas",
+   "inicio": 29.429,
+   "fin": 29.714
+  },
+  {
+   "palabra": "son",
+   "inicio": 29.786,
+   "fin": 29.857
+  },
+  {
+   "palabra": "solo",
+   "inicio": 29.929,
+   "fin": 30.143
+  },
+  {
+   "palabra": "para",
+   "inicio": 30.214,
+   "fin": 30.357
+  },
+  {
+   "palabra": "verse",
+   "inicio": 30.5,
+   "fin": 30.643
+  },
+  {
+   "palabra": "grande.",
+   "inicio": 30.714,
+   "fin": 31.286
+  },
+  {
+   "palabra": "No",
+   "inicio": 31.321,
+   "fin": 31.357
+  },
+  {
+   "palabra": "necesitas",
+   "inicio": 31.429,
+   "fin": 31.929
+  },
+  {
+   "palabra": "músculos",
+   "inicio": 32.0,
+   "fin": 32.357
+  },
+  {
+   "palabra": "grandes:",
+   "inicio": 32.429,
+   "fin": 33.0
+  },
+  {
+   "palabra": "dos",
+   "inicio": 33.071,
+   "fin": 33.214
+  },
+  {
+   "palabra": "días",
+   "inicio": 33.286,
+   "fin": 33.5
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.536,
+   "fin": 33.571
+  },
+  {
+   "palabra": "fuerza",
+   "inicio": 33.643,
+   "fin": 33.929
+  },
+  {
+   "palabra": "por",
+   "inicio": 34.0,
+   "fin": 34.071
+  },
+  {
+   "palabra": "semana.",
+   "inicio": 34.143,
+   "fin": 34.714
+  },
+  {
+   "palabra": "Y",
+   "inicio": 34.75,
+   "fin": 34.786
+  },
+  {
+   "palabra": "tu",
+   "inicio": 34.857,
+   "fin": 34.929
+  },
+  {
+   "palabra": "músculo",
+   "inicio": 35.0,
+   "fin": 35.357
+  },
+  {
+   "palabra": "se",
+   "inicio": 35.429,
+   "fin": 35.5
+  },
+  {
+   "palabra": "hace",
+   "inicio": 35.536,
+   "fin": 35.643
+  },
+  {
+   "palabra": "con",
+   "inicio": 35.714,
+   "fin": 35.786
+  },
+  {
+   "palabra": "la",
+   "inicio": 35.857,
+   "fin": 35.893
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 35.929,
+   "fin": 36.357
+  },
+  {
+   "palabra": "que",
+   "inicio": 36.429,
+   "fin": 36.571
+  },
+  {
+   "palabra": "comes.",
+   "inicio": 36.714,
+   "fin": 37.143
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 37.25,
+   "fin": 37.5
+  },
+  {
+   "palabra": "te",
+   "inicio": 37.571,
+   "fin": 37.643
+  },
+  {
+   "palabra": "da",
+   "inicio": 37.679,
+   "fin": 37.714
+  },
+  {
+   "palabra": "la",
+   "inicio": 37.75,
+   "fin": 37.786
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 37.857,
+   "fin": 38.286
+  },
+  {
+   "palabra": "de",
+   "inicio": 38.321,
+   "fin": 38.357
+  },
+  {
+   "palabra": "cada",
+   "inicio": 38.5,
+   "fin": 38.643
+  },
+  {
+   "palabra": "comida",
+   "inicio": 38.714,
+   "fin": 39.071
+  },
+  {
+   "palabra": "ya",
+   "inicio": 39.214,
+   "fin": 39.357
+  },
+  {
+   "palabra": "contada.",
+   "inicio": 39.464,
+   "fin": 40.071
+  },
+  {
+   "palabra": "Si",
+   "inicio": 40.107,
+   "fin": 40.143
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 40.214,
+   "fin": 40.429
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 40.5,
+   "fin": 40.929
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 41.0,
+   "fin": 41.286
+  },
+  {
+   "palabra": "APP",
+   "inicio": 41.357,
+   "fin": 41.643
+  },
+  {
+   "palabra": "y",
+   "inicio": 41.714,
+   "fin": 41.75
+  },
+  {
+   "palabra": "te",
+   "inicio": 41.786,
+   "fin": 41.857
+  },
+  {
+   "palabra": "lo",
+   "inicio": 41.893,
+   "fin": 41.929
+  },
+  {
+   "palabra": "envío.",
+   "inicio": 42.0,
+   "fin": 42.571
+  }
+ ],
+ "arte": {
+  "subs": "pastilla",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "flash"
+ }
+}

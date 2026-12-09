@@ -1,0 +1,986 @@
+{
+ "id": "comidas-atractivo-ciencia",
+ "fondo": "crema",
+ "audio": "audio/comidas-atractivo-ciencia.mp3",
+ "duracion": 54.04,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Sabías que hay comidas que te hacen ver más atractivo según la ciencia?",
+   "muestra": "Fotograma 0: las bombillas del espejo se encienden una a una; los cuatro alimentos echan del tocador al pintalabios y la brocha y posan. Sello pequeño de laboratorio «SEGÚN LA CIENCIA» al decirlo.",
+   "inicio": 0.0,
+   "fin": 3.737
+  },
+  {
+   "tipo": "paso",
+   "voz": "Número uno. La zanahoria.",
+   "muestra": "Un «1» hecho de bombillas se enciende; la zanahoria salta al centro del tocador bajo un foco, sacude las hojas como melena.",
+   "inicio": 3.737,
+   "fin": 5.666
+  },
+  {
+   "tipo": "paso",
+   "voz": "Está llena de carotenoides, lo que pinta de naranja y rojo a las verduras.",
+   "muestra": "Zoom dentro de la zanahoria: botes diminutos de pigmento naranja y rojo salen en fila y pintan a brochazos un pimiento, un tomate y una calabaza que estaban en blanco. Chip «CAROTENOIDES».",
+   "inicio": 5.666,
+   "fin": 9.594
+  },
+  {
+   "tipo": "dato",
+   "voz": "En un estudio, la gente que comió más frutas y verduras por seis semanas agarró un dorado en la piel",
+   "muestra": "Un calendario de seis semanas pasa hojas (1…6) mientras caen platos de fruta y verdura; al lado, una muestra de piel (como carta de color) va ganando un tono dorado cálido y un medidor de color lo marca. Fuente: «Whitehead et al., PLoS ONE, 2012».",
+   "inicio": 9.594,
+   "fin": 14.666
+  },
+  {
+   "tipo": "dato",
+   "voz": "y a los demás les pareció más atractivo.",
+   "muestra": "Dos retratos enmarcados de la misma cara ilustrada (solo cambia el tono cálido de la piel); manos de un jurado levantan paletas y eligen el dorado; el marco elegido se ilumina.",
+   "inicio": 14.666,
+   "fin": 16.927
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero tu cuerpo necesita grasa para absorberlos.",
+   "muestra": "Dentro del intestino: los botes de pigmento naranja llegan a una pared con una compuerta cerrada y rebotan; en la compuerta, una cerradura con forma de gota: «FALTA GRASA».",
+   "inicio": 16.927,
+   "fin": 19.344
+  },
+  {
+   "tipo": "paso",
+   "voz": "Por eso, número dos. El aguacate.",
+   "muestra": "Un «2» de bombillas; el aguacate entra y se abre en dos, el hueso brilla y de la pulpa saltan gotas de grasa verde-dorada.",
+   "inicio": 19.344,
+   "fin": 21.951
+  },
+  {
+   "tipo": "regla",
+   "voz": "Cómelo junto con tu verdura naranja y absorbes varias veces más.",
+   "muestra": "Un bol con zanahoria rallada y aguacate; por dentro, las gotas de grasa hacen de barcas, recogen los botes de pigmento y cruzan la compuerta, que ahora se abre: primero una barca, luego muchas en fila (sin número). Fuente: «Unlu et al., J. Nutr., 2005».",
+   "inicio": 21.951,
+   "fin": 25.451
+  },
+  {
+   "tipo": "paso",
+   "voz": "Para tener la piel firme necesitas colágeno y tu cuerpo no lo puede fabricar sin vitamina C.",
+   "muestra": "Corte de la piel: una red de cuerdas (colágeno) la sostiene tensa como una cama elástica; se ve una obra parada, con andamio y cartel «FALTA VITAMINA C», y las cuerdas se aflojan.",
+   "inicio": 25.451,
+   "fin": 30.594
+  },
+  {
+   "tipo": "paso",
+   "voz": "Número tres. El kiwi.",
+   "muestra": "Un «3» de bombillas; un kiwi partido gira mostrando su corona de semillas y se pone un casco de obra.",
+   "inicio": 30.594,
+   "fin": 32.451
+  },
+  {
+   "tipo": "dato",
+   "voz": "Uno solo te da casi toda la vitamina C del día,",
+   "muestra": "Un medidor «VITAMINA C DE HOY» que un solo kiwi llena casi hasta arriba (sin cifra). Fuente: «USDA FoodData Central».",
+   "inicio": 32.451,
+   "fin": 35.166
+  },
+  {
+   "tipo": "giro",
+   "voz": "pero la vitamina C solo es el albañil. Le faltan los ladrillos.",
+   "muestra": "El kiwi albañil, con paleta y casco, ante el muro a medio hacer; mira su carretilla: vacía. Se encoge de hombros; los huecos de los ladrillos parpadean.",
+   "inicio": 35.166,
+   "fin": 38.88
+  },
+  {
+   "tipo": "paso",
+   "voz": "Número cuatro. Las lentejas.",
+   "muestra": "Un «4» de bombillas; un cucharón vuelca lentejas en la carretilla y, al caer, cada lenteja se vuelve un ladrillo.",
+   "inicio": 38.88,
+   "fin": 40.987
+  },
+  {
+   "tipo": "paso",
+   "voz": "Te dan la proteína de la que está hecho tu colágeno y también tu pelo.",
+   "muestra": "Los ladrillos-lenteja suben por una cinta; el kiwi albañil remata la red de colágeno y la piel se tensa de nuevo; al decir «pelo», un mechón crece trenzado con los mismos ladrillos y brilla.",
+   "inicio": 40.987,
+   "fin": 44.559
+  },
+  {
+   "tipo": "paso",
+   "voz": "Zanahoria, aguacate, kiwi y lentejas.",
+   "muestra": "Los cuatro en fila sobre el tocador bajo sus números 1-2-3-4; cada uno da un salto justo cuando se le nombra.",
+   "inicio": 44.559,
+   "fin": 47.487
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hazlos un hábito, porque tu belleza empieza en el plato.",
+   "muestra": "Los cuatro saltan a un plato; un calendario pequeño se llena de marcas; el espejo del camerino refleja el plato donde antes había maquillaje y Calu lo levanta sonriendo.",
+   "inicio": 47.487,
+   "fin": 50.594
+  },
+  {
+   "tipo": "cta",
+   "voz": "Sígueme para más hábitos que te cambian la vida.",
+   "muestra": "Un botón «Seguir» grande se pulsa y pasa a «Siguiendo» con una marca; las bombillas hacen la ola; el último medio segundo vuelve al espejo del primer fotograma.",
+   "inicio": 50.594,
+   "fin": 54.04
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Sabías",
+   "inicio": 0.0,
+   "fin": 0.357
+  },
+  {
+   "palabra": "que",
+   "inicio": 0.429,
+   "fin": 0.5
+  },
+  {
+   "palabra": "hay",
+   "inicio": 0.571,
+   "fin": 0.643
+  },
+  {
+   "palabra": "comidas",
+   "inicio": 0.714,
+   "fin": 1.071
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.107,
+   "fin": 1.143
+  },
+  {
+   "palabra": "te",
+   "inicio": 1.214,
+   "fin": 1.286
+  },
+  {
+   "palabra": "hacen",
+   "inicio": 1.321,
+   "fin": 1.5
+  },
+  {
+   "palabra": "ver",
+   "inicio": 1.571,
+   "fin": 1.714
+  },
+  {
+   "palabra": "más",
+   "inicio": 1.786,
+   "fin": 1.929
+  },
+  {
+   "palabra": "atractivo",
+   "inicio": 2.0,
+   "fin": 2.5
+  },
+  {
+   "palabra": "según",
+   "inicio": 2.571,
+   "fin": 2.786
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.857,
+   "fin": 2.929
+  },
+  {
+   "palabra": "ciencia?",
+   "inicio": 3.0,
+   "fin": 3.357
+  },
+  {
+   "palabra": "Número",
+   "inicio": 3.857,
+   "fin": 4.071
+  },
+  {
+   "palabra": "uno.",
+   "inicio": 4.143,
+   "fin": 4.714
+  },
+  {
+   "palabra": "La",
+   "inicio": 4.786,
+   "fin": 4.857
+  },
+  {
+   "palabra": "zanahoria.",
+   "inicio": 4.929,
+   "fin": 5.5
+  },
+  {
+   "palabra": "Está",
+   "inicio": 5.786,
+   "fin": 6.071
+  },
+  {
+   "palabra": "llena",
+   "inicio": 6.143,
+   "fin": 6.357
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.429,
+   "fin": 6.5
+  },
+  {
+   "palabra": "carotenoides,",
+   "inicio": 6.571,
+   "fin": 7.357
+  },
+  {
+   "palabra": "lo",
+   "inicio": 7.429,
+   "fin": 7.5
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.536,
+   "fin": 7.571
+  },
+  {
+   "palabra": "pinta",
+   "inicio": 7.643,
+   "fin": 7.857
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.929,
+   "fin": 7.964
+  },
+  {
+   "palabra": "naranja",
+   "inicio": 8.0,
+   "fin": 8.357
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.393,
+   "fin": 8.429
+  },
+  {
+   "palabra": "rojo",
+   "inicio": 8.5,
+   "fin": 8.714
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.786,
+   "fin": 8.821
+  },
+  {
+   "palabra": "las",
+   "inicio": 8.857,
+   "fin": 8.929
+  },
+  {
+   "palabra": "verduras.",
+   "inicio": 9.0,
+   "fin": 9.571
+  },
+  {
+   "palabra": "En",
+   "inicio": 9.714,
+   "fin": 9.786
+  },
+  {
+   "palabra": "un",
+   "inicio": 9.857,
+   "fin": 9.929
+  },
+  {
+   "palabra": "estudio,",
+   "inicio": 10.036,
+   "fin": 10.571
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.643,
+   "fin": 10.714
+  },
+  {
+   "palabra": "gente",
+   "inicio": 10.75,
+   "fin": 10.929
+  },
+  {
+   "palabra": "que",
+   "inicio": 11.0,
+   "fin": 11.071
+  },
+  {
+   "palabra": "comió",
+   "inicio": 11.143,
+   "fin": 11.357
+  },
+  {
+   "palabra": "más",
+   "inicio": 11.393,
+   "fin": 11.571
+  },
+  {
+   "palabra": "frutas",
+   "inicio": 11.607,
+   "fin": 11.857
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.929,
+   "fin": 11.976
+  },
+  {
+   "palabra": "verduras",
+   "inicio": 12.024,
+   "fin": 12.357
+  },
+  {
+   "palabra": "por",
+   "inicio": 12.429,
+   "fin": 12.5
+  },
+  {
+   "palabra": "seis",
+   "inicio": 12.571,
+   "fin": 12.714
+  },
+  {
+   "palabra": "semanas",
+   "inicio": 12.786,
+   "fin": 13.214
+  },
+  {
+   "palabra": "agarró",
+   "inicio": 13.357,
+   "fin": 13.679
+  },
+  {
+   "palabra": "un",
+   "inicio": 13.714,
+   "fin": 13.786
+  },
+  {
+   "palabra": "dorado",
+   "inicio": 13.821,
+   "fin": 14.143
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.179,
+   "fin": 14.214
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.286,
+   "fin": 14.357
+  },
+  {
+   "palabra": "piel",
+   "inicio": 14.429,
+   "fin": 14.571
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.786,
+   "fin": 14.857
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.881,
+   "fin": 14.904
+  },
+  {
+   "palabra": "los",
+   "inicio": 14.929,
+   "fin": 15.0
+  },
+  {
+   "palabra": "demás",
+   "inicio": 15.071,
+   "fin": 15.357
+  },
+  {
+   "palabra": "les",
+   "inicio": 15.429,
+   "fin": 15.5
+  },
+  {
+   "palabra": "pareció",
+   "inicio": 15.571,
+   "fin": 15.929
+  },
+  {
+   "palabra": "más",
+   "inicio": 16.0,
+   "fin": 16.214
+  },
+  {
+   "palabra": "atractivo.",
+   "inicio": 16.286,
+   "fin": 17.0
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 17.047,
+   "fin": 17.143
+  },
+  {
+   "palabra": "tu",
+   "inicio": 17.214,
+   "fin": 17.286
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 17.321,
+   "fin": 17.571
+  },
+  {
+   "palabra": "necesita",
+   "inicio": 17.619,
+   "fin": 18.0
+  },
+  {
+   "palabra": "grasa",
+   "inicio": 18.071,
+   "fin": 18.357
+  },
+  {
+   "palabra": "para",
+   "inicio": 18.429,
+   "fin": 18.5
+  },
+  {
+   "palabra": "absorberlos.",
+   "inicio": 18.571,
+   "fin": 19.429
+  },
+  {
+   "palabra": "Por",
+   "inicio": 19.464,
+   "fin": 19.5
+  },
+  {
+   "palabra": "eso,",
+   "inicio": 19.571,
+   "fin": 20.071
+  },
+  {
+   "palabra": "número",
+   "inicio": 20.143,
+   "fin": 20.429
+  },
+  {
+   "palabra": "dos.",
+   "inicio": 20.5,
+   "fin": 21.0
+  },
+  {
+   "palabra": "El",
+   "inicio": 21.071,
+   "fin": 21.143
+  },
+  {
+   "palabra": "aguacate.",
+   "inicio": 21.214,
+   "fin": 21.786
+  },
+  {
+   "palabra": "Cómelo",
+   "inicio": 22.071,
+   "fin": 22.357
+  },
+  {
+   "palabra": "junto",
+   "inicio": 22.393,
+   "fin": 22.571
+  },
+  {
+   "palabra": "con",
+   "inicio": 22.643,
+   "fin": 22.714
+  },
+  {
+   "palabra": "tu",
+   "inicio": 22.786,
+   "fin": 22.857
+  },
+  {
+   "palabra": "verdura",
+   "inicio": 22.929,
+   "fin": 23.143
+  },
+  {
+   "palabra": "naranja",
+   "inicio": 23.214,
+   "fin": 23.571
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.714,
+   "fin": 23.786
+  },
+  {
+   "palabra": "absorbes",
+   "inicio": 23.857,
+   "fin": 24.214
+  },
+  {
+   "palabra": "varias",
+   "inicio": 24.286,
+   "fin": 24.643
+  },
+  {
+   "palabra": "veces",
+   "inicio": 24.714,
+   "fin": 25.0
+  },
+  {
+   "palabra": "más.",
+   "inicio": 25.071,
+   "fin": 25.429
+  },
+  {
+   "palabra": "Para",
+   "inicio": 25.571,
+   "fin": 25.714
+  },
+  {
+   "palabra": "tener",
+   "inicio": 25.786,
+   "fin": 26.0
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.071,
+   "fin": 26.143
+  },
+  {
+   "palabra": "piel",
+   "inicio": 26.214,
+   "fin": 26.286
+  },
+  {
+   "palabra": "firme",
+   "inicio": 26.357,
+   "fin": 26.643
+  },
+  {
+   "palabra": "necesitas",
+   "inicio": 26.679,
+   "fin": 27.143
+  },
+  {
+   "palabra": "colágeno",
+   "inicio": 27.214,
+   "fin": 27.643
+  },
+  {
+   "palabra": "y",
+   "inicio": 27.857,
+   "fin": 27.929
+  },
+  {
+   "palabra": "tu",
+   "inicio": 28.0,
+   "fin": 28.071
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 28.107,
+   "fin": 28.429
+  },
+  {
+   "palabra": "no",
+   "inicio": 28.5,
+   "fin": 28.571
+  },
+  {
+   "palabra": "lo",
+   "inicio": 28.643,
+   "fin": 28.714
+  },
+  {
+   "palabra": "puede",
+   "inicio": 28.786,
+   "fin": 28.929
+  },
+  {
+   "palabra": "fabricar",
+   "inicio": 29.0,
+   "fin": 29.357
+  },
+  {
+   "palabra": "sin",
+   "inicio": 29.429,
+   "fin": 29.571
+  },
+  {
+   "palabra": "vitamina",
+   "inicio": 29.643,
+   "fin": 30.0
+  },
+  {
+   "palabra": "C.",
+   "inicio": 30.071,
+   "fin": 30.464
+  },
+  {
+   "palabra": "Número",
+   "inicio": 30.714,
+   "fin": 30.929
+  },
+  {
+   "palabra": "tres.",
+   "inicio": 31.071,
+   "fin": 31.357
+  },
+  {
+   "palabra": "El",
+   "inicio": 31.643,
+   "fin": 31.714
+  },
+  {
+   "palabra": "kiwi.",
+   "inicio": 31.857,
+   "fin": 32.5
+  },
+  {
+   "palabra": "Uno",
+   "inicio": 32.571,
+   "fin": 32.643
+  },
+  {
+   "palabra": "solo",
+   "inicio": 32.786,
+   "fin": 33.0
+  },
+  {
+   "palabra": "te",
+   "inicio": 33.071,
+   "fin": 33.143
+  },
+  {
+   "palabra": "da",
+   "inicio": 33.214,
+   "fin": 33.286
+  },
+  {
+   "palabra": "casi",
+   "inicio": 33.357,
+   "fin": 33.571
+  },
+  {
+   "palabra": "toda",
+   "inicio": 33.643,
+   "fin": 33.857
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.893,
+   "fin": 33.929
+  },
+  {
+   "palabra": "vitamina",
+   "inicio": 34.0,
+   "fin": 34.429
+  },
+  {
+   "palabra": "C",
+   "inicio": 34.5,
+   "fin": 34.643
+  },
+  {
+   "palabra": "del",
+   "inicio": 34.714,
+   "fin": 34.786
+  },
+  {
+   "palabra": "día,",
+   "inicio": 34.857,
+   "fin": 35.214
+  },
+  {
+   "palabra": "pero",
+   "inicio": 35.286,
+   "fin": 35.393
+  },
+  {
+   "palabra": "la",
+   "inicio": 35.429,
+   "fin": 35.5
+  },
+  {
+   "palabra": "vitamina",
+   "inicio": 35.571,
+   "fin": 35.857
+  },
+  {
+   "palabra": "C",
+   "inicio": 36.0,
+   "fin": 36.143
+  },
+  {
+   "palabra": "solo",
+   "inicio": 36.214,
+   "fin": 36.429
+  },
+  {
+   "palabra": "es",
+   "inicio": 36.5,
+   "fin": 36.571
+  },
+  {
+   "palabra": "el",
+   "inicio": 36.607,
+   "fin": 36.643
+  },
+  {
+   "palabra": "albañil.",
+   "inicio": 36.714,
+   "fin": 37.357
+  },
+  {
+   "palabra": "Le",
+   "inicio": 37.429,
+   "fin": 37.5
+  },
+  {
+   "palabra": "faltan",
+   "inicio": 37.571,
+   "fin": 37.857
+  },
+  {
+   "palabra": "los",
+   "inicio": 37.929,
+   "fin": 38.0
+  },
+  {
+   "palabra": "ladrillos.",
+   "inicio": 38.071,
+   "fin": 38.929
+  },
+  {
+   "palabra": "Número",
+   "inicio": 39.0,
+   "fin": 39.214
+  },
+  {
+   "palabra": "cuatro.",
+   "inicio": 39.357,
+   "fin": 40.0
+  },
+  {
+   "palabra": "Las",
+   "inicio": 40.071,
+   "fin": 40.143
+  },
+  {
+   "palabra": "lentejas.",
+   "inicio": 40.214,
+   "fin": 41.071
+  },
+  {
+   "palabra": "Te",
+   "inicio": 41.107,
+   "fin": 41.143
+  },
+  {
+   "palabra": "dan",
+   "inicio": 41.214,
+   "fin": 41.286
+  },
+  {
+   "palabra": "la",
+   "inicio": 41.321,
+   "fin": 41.357
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 41.429,
+   "fin": 41.786
+  },
+  {
+   "palabra": "de",
+   "inicio": 41.857,
+   "fin": 41.929
+  },
+  {
+   "palabra": "la",
+   "inicio": 41.964,
+   "fin": 42.0
+  },
+  {
+   "palabra": "que",
+   "inicio": 42.071,
+   "fin": 42.143
+  },
+  {
+   "palabra": "está",
+   "inicio": 42.214,
+   "fin": 42.357
+  },
+  {
+   "palabra": "hecho",
+   "inicio": 42.429,
+   "fin": 42.571
+  },
+  {
+   "palabra": "tu",
+   "inicio": 42.643,
+   "fin": 42.714
+  },
+  {
+   "palabra": "colágeno",
+   "inicio": 42.821,
+   "fin": 43.286
+  },
+  {
+   "palabra": "y",
+   "inicio": 43.357,
+   "fin": 43.429
+  },
+  {
+   "palabra": "también",
+   "inicio": 43.5,
+   "fin": 43.857
+  },
+  {
+   "palabra": "tu",
+   "inicio": 43.929,
+   "fin": 44.0
+  },
+  {
+   "palabra": "pelo.",
+   "inicio": 44.071,
+   "fin": 44.643
+  },
+  {
+   "palabra": "Zanahoria,",
+   "inicio": 44.679,
+   "fin": 45.357
+  },
+  {
+   "palabra": "aguacate,",
+   "inicio": 45.464,
+   "fin": 46.143
+  },
+  {
+   "palabra": "kiwi",
+   "inicio": 46.214,
+   "fin": 46.571
+  },
+  {
+   "palabra": "y",
+   "inicio": 46.607,
+   "fin": 46.643
+  },
+  {
+   "palabra": "lentejas.",
+   "inicio": 46.714,
+   "fin": 47.5
+  },
+  {
+   "palabra": "Hazlos",
+   "inicio": 47.607,
+   "fin": 47.857
+  },
+  {
+   "palabra": "un",
+   "inicio": 47.893,
+   "fin": 47.929
+  },
+  {
+   "palabra": "hábito,",
+   "inicio": 48.0,
+   "fin": 48.476
+  },
+  {
+   "palabra": "porque",
+   "inicio": 48.524,
+   "fin": 48.643
+  },
+  {
+   "palabra": "tu",
+   "inicio": 48.714,
+   "fin": 48.786
+  },
+  {
+   "palabra": "belleza",
+   "inicio": 48.821,
+   "fin": 49.286
+  },
+  {
+   "palabra": "empieza",
+   "inicio": 49.357,
+   "fin": 49.786
+  },
+  {
+   "palabra": "en",
+   "inicio": 49.821,
+   "fin": 49.857
+  },
+  {
+   "palabra": "el",
+   "inicio": 49.929,
+   "fin": 50.0
+  },
+  {
+   "palabra": "plato.",
+   "inicio": 50.071,
+   "fin": 50.643
+  },
+  {
+   "palabra": "Sígueme",
+   "inicio": 50.714,
+   "fin": 51.071
+  },
+  {
+   "palabra": "para",
+   "inicio": 51.179,
+   "fin": 51.286
+  },
+  {
+   "palabra": "más",
+   "inicio": 51.321,
+   "fin": 51.429
+  },
+  {
+   "palabra": "hábitos",
+   "inicio": 51.464,
+   "fin": 51.786
+  },
+  {
+   "palabra": "que",
+   "inicio": 51.857,
+   "fin": 51.893
+  },
+  {
+   "palabra": "te",
+   "inicio": 51.929,
+   "fin": 52.0
+  },
+  {
+   "palabra": "cambian",
+   "inicio": 52.143,
+   "fin": 52.429
+  },
+  {
+   "palabra": "la",
+   "inicio": 52.464,
+   "fin": 52.5
+  },
+  {
+   "palabra": "vida.",
+   "inicio": 52.571,
+   "fin": 53.143
+  }
+ ],
+ "arte": {
+  "subs": "pastilla",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "flash"
+ }
+}

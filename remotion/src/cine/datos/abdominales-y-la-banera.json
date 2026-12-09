@@ -1,0 +1,731 @@
+{
+ "id": "abdominales-y-la-banera",
+ "fondo": "crema",
+ "audio": "audio/abdominales-y-la-banera.mp3",
+ "duracion": 38.76,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Se puede perder la barriga haciendo abdominales?",
+   "muestra": "Fotograma 0: el juguete de cuerda hace abdominales a toda velocidad en el borde de la bañera, el contador corre; la cinta métrica alrededor de la boya «BARRIGA» no se mueve. Un interrogante de vaho se dibuja en el espejo.",
+   "inicio": 0.0,
+   "fin": 2.523
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Dos estudios lo pusieron a prueba.",
+   "muestra": "Dos portapapeles con pinza caen y se cuelgan de los azulejos, numerados «1» y «2», cada uno con su juguete de cuerda dibujado; un sello «A PRUEBA» los marca.",
+   "inicio": 2.523,
+   "fin": 4.594
+  },
+  {
+   "tipo": "dato",
+   "voz": "Seis semanas de abdominales, cinco días por semana: la grasa de la barriga no cambió.",
+   "muestra": "Un calendario de seis semanas se llena de marcas (cinco por semana) mientras el juguete no para; al final la cinta métrica de la boya «BARRIGA» marca lo mismo que al principio y la aguja de un medidor no se mueve: «SIN CAMBIO». Fuente: «Vispute et al., J Strength Cond Res, 2011».",
+   "inicio": 4.594,
+   "fin": 9.451
+  },
+  {
+   "tipo": "dato",
+   "voz": "En otro entrenaron una sola pierna durante doce semanas.",
+   "muestra": "Segundo juguete de hojalata: empuja una prensa diminuta con UNA sola pierna (la otra quieta, con un lacito); doce hojas de calendario pasan volando. Fuente: «Ramírez-Campillo et al., J Strength Cond Res, 2013».",
+   "inicio": 9.451,
+   "fin": 12.594
+  },
+  {
+   "tipo": "giro",
+   "voz": "Esa pierna no perdió grasa: la perdieron los brazos y el tronco.",
+   "muestra": "Las boyas de la bañera: la de «PIERNA» sigue a la misma altura (parpadea, sorprendida) mientras las de «BRAZOS» y «TRONCO» bajan; el juguete mira su pierna entrenada y se rasca la cabeza.",
+   "inicio": 12.594,
+   "fin": 16.309
+  },
+  {
+   "tipo": "paso",
+   "voz": "Porque el músculo no se come la grasa que tiene encima.",
+   "muestra": "Corte por dentro: un músculo rojo trabajando (fibras que se encogen) y, justo encima, una capa ámbar de grasa; el músculo intenta morderla y no llega: en vez de eso, de TODAS las capas de alrededor salen gotitas hacia una tubería de cobre (la sangre) que se las lleva.",
+   "inicio": 16.309,
+   "fin": 19.166
+  },
+  {
+   "tipo": "paso",
+   "voz": "Es como una bañera: quitas el tapón y el agua baja igual en toda.",
+   "muestra": "Plano general de la bañera llena de agua ámbar con las cuatro boyas; una mano quita el tapón con cadena, remolino en el desagüe, y el nivel baja igual en toda la bañera: las cuatro boyas descienden a la vez, a la misma altura.",
+   "inicio": 19.166,
+   "fin": 22.951
+  },
+  {
+   "tipo": "envia",
+   "voz": "Envíaselo a tu amigo de los cien abdominales cada noche.",
+   "muestra": "Calu envía el reel: la miniatura (el juguete de cuerda) vuela a un dormitorio de noche donde otro juguete de cuerda hace abdominales sobre la alfombra con un contador «100»; al llegar el móvil, se para a mirarlo.",
+   "inicio": 22.951,
+   "fin": 25.951
+  },
+  {
+   "tipo": "regla",
+   "voz": "Los abdominales hacen la tableta; lo que la tapa se va de todo el cuerpo.",
+   "muestra": "Una tableta de chocolate con sus onzas bien marcadas (la «tableta») tapada por una manta ámbar; la manta no se levanta solo por ahí: adelgaza entera y a la vez, como el nivel de la bañera, hasta dejar ver las onzas.",
+   "inicio": 25.951,
+   "fin": 30.059
+  },
+  {
+   "tipo": "problema",
+   "voz": "Y eso depende sobre todo de cuánto comes.",
+   "muestra": "El grifo de la bañera es lo que comes: Calu lo abre y lo cierra a ojo, sin saber cuánto entra; el nivel sube y baja sin control; un contador del grifo gira con interrogantes.",
+   "inicio": 30.059,
+   "fin": 32.523
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Caluru te arma la semana con las calorías ya contadas.",
+   "muestra": "Dentro del móvil (pantalla de la app del kit): el plan de la semana con las calorías de cada comida ya puestas; el contador del grifo deja los interrogantes y marca un número fijo; Calu suelta el grifo, tranquilo.",
+   "inicio": 32.523,
+   "fin": 35.273
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te lo envío.",
+   "muestra": "Desde el primer instante «APP» grande escrito con vaho en el espejo del baño, dentro de un comentario; llega la tarjeta de Caluru; el último medio segundo vuelve el juguete de cuerda del primer fotograma.",
+   "inicio": 35.273,
+   "fin": 38.76
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Se",
+   "inicio": 0.0,
+   "fin": 0.143
+  },
+  {
+   "palabra": "puede",
+   "inicio": 0.214,
+   "fin": 0.357
+  },
+  {
+   "palabra": "perder",
+   "inicio": 0.429,
+   "fin": 0.714
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.75,
+   "fin": 0.786
+  },
+  {
+   "palabra": "barriga",
+   "inicio": 0.857,
+   "fin": 1.214
+  },
+  {
+   "palabra": "haciendo",
+   "inicio": 1.25,
+   "fin": 1.571
+  },
+  {
+   "palabra": "abdominales?",
+   "inicio": 1.643,
+   "fin": 2.429
+  },
+  {
+   "palabra": "Dos",
+   "inicio": 2.643,
+   "fin": 2.786
+  },
+  {
+   "palabra": "estudios",
+   "inicio": 2.893,
+   "fin": 3.286
+  },
+  {
+   "palabra": "lo",
+   "inicio": 3.357,
+   "fin": 3.429
+  },
+  {
+   "palabra": "pusieron",
+   "inicio": 3.5,
+   "fin": 3.786
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.857,
+   "fin": 3.893
+  },
+  {
+   "palabra": "prueba.",
+   "inicio": 3.929,
+   "fin": 4.286
+  },
+  {
+   "palabra": "Seis",
+   "inicio": 4.714,
+   "fin": 4.857
+  },
+  {
+   "palabra": "semanas",
+   "inicio": 4.929,
+   "fin": 5.286
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.357,
+   "fin": 5.404
+  },
+  {
+   "palabra": "abdominales,",
+   "inicio": 5.453,
+   "fin": 6.214
+  },
+  {
+   "palabra": "cinco",
+   "inicio": 6.286,
+   "fin": 6.5
+  },
+  {
+   "palabra": "días",
+   "inicio": 6.571,
+   "fin": 6.786
+  },
+  {
+   "palabra": "por",
+   "inicio": 6.857,
+   "fin": 6.929
+  },
+  {
+   "palabra": "semana:",
+   "inicio": 7.0,
+   "fin": 7.571
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.643,
+   "fin": 7.714
+  },
+  {
+   "palabra": "grasa",
+   "inicio": 7.75,
+   "fin": 8.0
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.024,
+   "fin": 8.047
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.071,
+   "fin": 8.143
+  },
+  {
+   "palabra": "barriga",
+   "inicio": 8.179,
+   "fin": 8.571
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.714,
+   "fin": 8.857
+  },
+  {
+   "palabra": "cambió.",
+   "inicio": 8.929,
+   "fin": 9.393
+  },
+  {
+   "palabra": "En",
+   "inicio": 9.571,
+   "fin": 9.714
+  },
+  {
+   "palabra": "otro",
+   "inicio": 9.786,
+   "fin": 9.929
+  },
+  {
+   "palabra": "entrenaron",
+   "inicio": 10.071,
+   "fin": 10.5
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.571,
+   "fin": 10.714
+  },
+  {
+   "palabra": "sola",
+   "inicio": 10.786,
+   "fin": 10.929
+  },
+  {
+   "palabra": "pierna",
+   "inicio": 11.0,
+   "fin": 11.286
+  },
+  {
+   "palabra": "durante",
+   "inicio": 11.357,
+   "fin": 11.643
+  },
+  {
+   "palabra": "doce",
+   "inicio": 11.714,
+   "fin": 11.929
+  },
+  {
+   "palabra": "semanas.",
+   "inicio": 12.0,
+   "fin": 12.571
+  },
+  {
+   "palabra": "Esa",
+   "inicio": 12.714,
+   "fin": 12.857
+  },
+  {
+   "palabra": "pierna",
+   "inicio": 12.929,
+   "fin": 13.214
+  },
+  {
+   "palabra": "no",
+   "inicio": 13.357,
+   "fin": 13.429
+  },
+  {
+   "palabra": "perdió",
+   "inicio": 13.5,
+   "fin": 13.786
+  },
+  {
+   "palabra": "grasa:",
+   "inicio": 13.821,
+   "fin": 14.357
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.429,
+   "fin": 14.5
+  },
+  {
+   "palabra": "perdieron",
+   "inicio": 14.571,
+   "fin": 14.857
+  },
+  {
+   "palabra": "los",
+   "inicio": 14.929,
+   "fin": 15.0
+  },
+  {
+   "palabra": "brazos",
+   "inicio": 15.071,
+   "fin": 15.429
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.5,
+   "fin": 15.536
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.571,
+   "fin": 15.643
+  },
+  {
+   "palabra": "tronco.",
+   "inicio": 15.714,
+   "fin": 16.25
+  },
+  {
+   "palabra": "Porque",
+   "inicio": 16.429,
+   "fin": 16.643
+  },
+  {
+   "palabra": "el",
+   "inicio": 16.679,
+   "fin": 16.714
+  },
+  {
+   "palabra": "músculo",
+   "inicio": 16.786,
+   "fin": 17.143
+  },
+  {
+   "palabra": "no",
+   "inicio": 17.286,
+   "fin": 17.357
+  },
+  {
+   "palabra": "se",
+   "inicio": 17.429,
+   "fin": 17.571
+  },
+  {
+   "palabra": "come",
+   "inicio": 17.679,
+   "fin": 17.786
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.857,
+   "fin": 17.893
+  },
+  {
+   "palabra": "grasa",
+   "inicio": 17.929,
+   "fin": 18.214
+  },
+  {
+   "palabra": "que",
+   "inicio": 18.25,
+   "fin": 18.286
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 18.429,
+   "fin": 18.571
+  },
+  {
+   "palabra": "encima.",
+   "inicio": 18.679,
+   "fin": 19.143
+  },
+  {
+   "palabra": "Es",
+   "inicio": 19.286,
+   "fin": 19.357
+  },
+  {
+   "palabra": "como",
+   "inicio": 19.429,
+   "fin": 19.571
+  },
+  {
+   "palabra": "una",
+   "inicio": 19.643,
+   "fin": 19.714
+  },
+  {
+   "palabra": "bañera:",
+   "inicio": 19.786,
+   "fin": 20.429
+  },
+  {
+   "palabra": "quitas",
+   "inicio": 20.464,
+   "fin": 20.714
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.75,
+   "fin": 20.786
+  },
+  {
+   "palabra": "tapón",
+   "inicio": 20.857,
+   "fin": 21.143
+  },
+  {
+   "palabra": "y",
+   "inicio": 21.286,
+   "fin": 21.321
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.357,
+   "fin": 21.429
+  },
+  {
+   "palabra": "agua",
+   "inicio": 21.536,
+   "fin": 21.643
+  },
+  {
+   "palabra": "baja",
+   "inicio": 21.714,
+   "fin": 21.929
+  },
+  {
+   "palabra": "igual",
+   "inicio": 22.0,
+   "fin": 22.286
+  },
+  {
+   "palabra": "en",
+   "inicio": 22.321,
+   "fin": 22.357
+  },
+  {
+   "palabra": "toda.",
+   "inicio": 22.5,
+   "fin": 22.893
+  },
+  {
+   "palabra": "Envíaselo",
+   "inicio": 23.071,
+   "fin": 23.571
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.596,
+   "fin": 23.619
+  },
+  {
+   "palabra": "tu",
+   "inicio": 23.643,
+   "fin": 23.714
+  },
+  {
+   "palabra": "amigo",
+   "inicio": 23.786,
+   "fin": 24.0
+  },
+  {
+   "palabra": "de",
+   "inicio": 24.036,
+   "fin": 24.071
+  },
+  {
+   "palabra": "los",
+   "inicio": 24.143,
+   "fin": 24.214
+  },
+  {
+   "palabra": "cien",
+   "inicio": 24.286,
+   "fin": 24.429
+  },
+  {
+   "palabra": "abdominales",
+   "inicio": 24.5,
+   "fin": 25.071
+  },
+  {
+   "palabra": "cada",
+   "inicio": 25.143,
+   "fin": 25.357
+  },
+  {
+   "palabra": "noche.",
+   "inicio": 25.429,
+   "fin": 25.893
+  },
+  {
+   "palabra": "Los",
+   "inicio": 26.071,
+   "fin": 26.214
+  },
+  {
+   "palabra": "abdominales",
+   "inicio": 26.286,
+   "fin": 26.786
+  },
+  {
+   "palabra": "hacen",
+   "inicio": 26.857,
+   "fin": 27.143
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.179,
+   "fin": 27.214
+  },
+  {
+   "palabra": "tableta;",
+   "inicio": 27.286,
+   "fin": 27.929
+  },
+  {
+   "palabra": "lo",
+   "inicio": 27.964,
+   "fin": 28.0
+  },
+  {
+   "palabra": "que",
+   "inicio": 28.071,
+   "fin": 28.143
+  },
+  {
+   "palabra": "la",
+   "inicio": 28.179,
+   "fin": 28.214
+  },
+  {
+   "palabra": "tapa",
+   "inicio": 28.286,
+   "fin": 28.571
+  },
+  {
+   "palabra": "se",
+   "inicio": 28.714,
+   "fin": 28.786
+  },
+  {
+   "palabra": "va",
+   "inicio": 28.857,
+   "fin": 28.929
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.0,
+   "fin": 29.071
+  },
+  {
+   "palabra": "todo",
+   "inicio": 29.214,
+   "fin": 29.357
+  },
+  {
+   "palabra": "el",
+   "inicio": 29.429,
+   "fin": 29.464
+  },
+  {
+   "palabra": "cuerpo.",
+   "inicio": 29.5,
+   "fin": 30.143
+  },
+  {
+   "palabra": "Y",
+   "inicio": 30.179,
+   "fin": 30.214
+  },
+  {
+   "palabra": "eso",
+   "inicio": 30.321,
+   "fin": 30.429
+  },
+  {
+   "palabra": "depende",
+   "inicio": 30.571,
+   "fin": 30.786
+  },
+  {
+   "palabra": "sobre",
+   "inicio": 30.857,
+   "fin": 31.071
+  },
+  {
+   "palabra": "todo",
+   "inicio": 31.143,
+   "fin": 31.357
+  },
+  {
+   "palabra": "de",
+   "inicio": 31.393,
+   "fin": 31.429
+  },
+  {
+   "palabra": "cuánto",
+   "inicio": 31.571,
+   "fin": 31.893
+  },
+  {
+   "palabra": "comes.",
+   "inicio": 31.929,
+   "fin": 32.571
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 32.643,
+   "fin": 32.929
+  },
+  {
+   "palabra": "te",
+   "inicio": 32.964,
+   "fin": 33.0
+  },
+  {
+   "palabra": "arma",
+   "inicio": 33.071,
+   "fin": 33.214
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.25,
+   "fin": 33.286
+  },
+  {
+   "palabra": "semana",
+   "inicio": 33.357,
+   "fin": 33.643
+  },
+  {
+   "palabra": "con",
+   "inicio": 33.714,
+   "fin": 33.786
+  },
+  {
+   "palabra": "las",
+   "inicio": 33.857,
+   "fin": 33.929
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 34.0,
+   "fin": 34.429
+  },
+  {
+   "palabra": "ya",
+   "inicio": 34.5,
+   "fin": 34.571
+  },
+  {
+   "palabra": "contadas.",
+   "inicio": 34.643,
+   "fin": 35.357
+  },
+  {
+   "palabra": "Si",
+   "inicio": 35.393,
+   "fin": 35.429
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 35.5,
+   "fin": 35.786
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 35.929,
+   "fin": 36.214
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 36.286,
+   "fin": 36.571
+  },
+  {
+   "palabra": "APP",
+   "inicio": 36.643,
+   "fin": 36.929
+  },
+  {
+   "palabra": "y",
+   "inicio": 36.964,
+   "fin": 37.0
+  },
+  {
+   "palabra": "te",
+   "inicio": 37.071,
+   "fin": 37.143
+  },
+  {
+   "palabra": "lo",
+   "inicio": 37.179,
+   "fin": 37.214
+  },
+  {
+   "palabra": "envío.",
+   "inicio": 37.286,
+   "fin": 37.857
+  }
+ ],
+ "arte": {
+  "subs": "pastilla",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "flash"
+ }
+}

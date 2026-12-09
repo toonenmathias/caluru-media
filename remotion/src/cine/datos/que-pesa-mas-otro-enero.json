@@ -1,0 +1,473 @@
+{
+ "id": "que-pesa-mas-otro-enero",
+ "fondo": "crema",
+ "audio": "audio/que-pesa-mas-otro-enero.mp3",
+ "duracion": 23.54,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Qué crees que pesa más?",
+   "muestra": "Fotograma 0: la báscula de dos platos se balancea; el interrogante de tiza oscila sobre el fiel; Calu la mira desde abajo y la cámara sube hacia los platos vacíos.",
+   "inicio": 0.0,
+   "fin": 1.309
+  },
+  {
+   "tipo": "golpe",
+   "voz": "¿Una barra con cien kilos?",
+   "muestra": "Una barra olímpica cargada de discos cae sobre el plato izquierdo con un golpe seco: polvo de magnesio, el plato baja de un tirón y la cadena se tensa; en los discos se lee «100 kg».",
+   "inicio": 1.309,
+   "fin": 2.951
+  },
+  {
+   "tipo": "paso",
+   "voz": "¿Dos garrafones de agua?",
+   "muestra": "Dos garrafones azules ruedan y suben al plato derecho, el agua se agita dentro con olas; el fiel duda entre los dos lados. Fuente pequeña en la etiqueta: «20 litros de agua = 20 kilos».",
+   "inicio": 2.951,
+   "fin": 4.38
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿O saber que querías bajar esos kilos, o ganar ese músculo, y llegar a otro enero igual?",
+   "muestra": "Se vacían los platos. Sobre uno planea una hoja de calendario «ENERO» con una lista escrita a mano de dos renglones sin tachar (al decirlos, cada renglón se subraya); la hoja se posa, ligera… y su plato se hunde hasta el suelo con estruendo mientras el otro, con la barra y los garrafones, sube.",
+   "inicio": 4.38,
+   "fin": 9.309
+  },
+  {
+   "tipo": "paso",
+   "voz": "Ese peso, el de seguir igual, lo cargas todo el año.",
+   "muestra": "La hoja se convierte en una mochila de hojas de calendario a la espalda de Calu, que camina de perfil por un camino que cruza las cuatro estaciones (flores, sol, hojas secas, nieve); con cada mes cae otra hoja dentro y la mochila abulta y pesa más.",
+   "inicio": 9.309,
+   "fin": 12.737
+  },
+  {
+   "tipo": "dato",
+   "voz": "Lo más pesado es no llegar a lo que estabas destinado a hacer.",
+   "muestra": "Calu se detiene ante una cuesta; arriba, una puerta entreabierta con luz cálida. La mochila tira de él hacia atrás; Calu suelta las correas y la mochila cae: las hojas salen volando.",
+   "inicio": 12.737,
+   "fin": 15.951
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Empieza por lo que comes: Caluru te arma el plan de comidas de toda la semana.",
+   "muestra": "Las hojas que volaban se ordenan en siete columnas (lunes a domingo) y entran en el móvil: la pantalla del plan semanal de la app se llena de comidas reales, día a día, con un pop por día. Calu, ya sin mochila, sube la cuesta ligero.",
+   "inicio": 15.951,
+   "fin": 20.094
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te lo envío.",
+   "muestra": "Desde el primer instante «APP» grande, escrito en un comentario, sobre el plato de la báscula que ahora sube; llega la tarjeta de Caluru; el último medio segundo vuelve la báscula balanceándose del primer fotograma.",
+   "inicio": 20.094,
+   "fin": 23.54
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Qué",
+   "inicio": 0.0,
+   "fin": 0.107
+  },
+  {
+   "palabra": "crees",
+   "inicio": 0.143,
+   "fin": 0.357
+  },
+  {
+   "palabra": "que",
+   "inicio": 0.429,
+   "fin": 0.5
+  },
+  {
+   "palabra": "pesa",
+   "inicio": 0.571,
+   "fin": 0.786
+  },
+  {
+   "palabra": "más?",
+   "inicio": 0.857,
+   "fin": 1.25
+  },
+  {
+   "palabra": "¿Una",
+   "inicio": 1.429,
+   "fin": 1.571
+  },
+  {
+   "palabra": "barra",
+   "inicio": 1.643,
+   "fin": 1.857
+  },
+  {
+   "palabra": "con",
+   "inicio": 1.929,
+   "fin": 2.071
+  },
+  {
+   "palabra": "cien",
+   "inicio": 2.143,
+   "fin": 2.286
+  },
+  {
+   "palabra": "kilos?",
+   "inicio": 2.357,
+   "fin": 2.893
+  },
+  {
+   "palabra": "¿Dos",
+   "inicio": 3.071,
+   "fin": 3.214
+  },
+  {
+   "palabra": "garrafones",
+   "inicio": 3.286,
+   "fin": 3.714
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.75,
+   "fin": 3.786
+  },
+  {
+   "palabra": "agua?",
+   "inicio": 3.857,
+   "fin": 4.143
+  },
+  {
+   "palabra": "¿O",
+   "inicio": 4.5,
+   "fin": 4.643
+  },
+  {
+   "palabra": "saber",
+   "inicio": 4.714,
+   "fin": 4.929
+  },
+  {
+   "palabra": "que",
+   "inicio": 4.964,
+   "fin": 5.0
+  },
+  {
+   "palabra": "querías",
+   "inicio": 5.071,
+   "fin": 5.357
+  },
+  {
+   "palabra": "bajar",
+   "inicio": 5.429,
+   "fin": 5.643
+  },
+  {
+   "palabra": "esos",
+   "inicio": 5.714,
+   "fin": 5.857
+  },
+  {
+   "palabra": "kilos,",
+   "inicio": 5.929,
+   "fin": 6.429
+  },
+  {
+   "palabra": "o",
+   "inicio": 6.464,
+   "fin": 6.5
+  },
+  {
+   "palabra": "ganar",
+   "inicio": 6.571,
+   "fin": 6.786
+  },
+  {
+   "palabra": "ese",
+   "inicio": 6.893,
+   "fin": 7.0
+  },
+  {
+   "palabra": "músculo,",
+   "inicio": 7.071,
+   "fin": 7.571
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.607,
+   "fin": 7.643
+  },
+  {
+   "palabra": "llegar",
+   "inicio": 7.714,
+   "fin": 7.929
+  },
+  {
+   "palabra": "a",
+   "inicio": 8.0,
+   "fin": 8.036
+  },
+  {
+   "palabra": "otro",
+   "inicio": 8.071,
+   "fin": 8.25
+  },
+  {
+   "palabra": "enero",
+   "inicio": 8.286,
+   "fin": 8.571
+  },
+  {
+   "palabra": "igual?",
+   "inicio": 8.643,
+   "fin": 9.0
+  },
+  {
+   "palabra": "Ese",
+   "inicio": 9.429,
+   "fin": 9.643
+  },
+  {
+   "palabra": "peso,",
+   "inicio": 9.714,
+   "fin": 10.214
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.25,
+   "fin": 10.286
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.357,
+   "fin": 10.429
+  },
+  {
+   "palabra": "seguir",
+   "inicio": 10.5,
+   "fin": 10.714
+  },
+  {
+   "palabra": "igual,",
+   "inicio": 10.786,
+   "fin": 11.214
+  },
+  {
+   "palabra": "lo",
+   "inicio": 11.286,
+   "fin": 11.357
+  },
+  {
+   "palabra": "cargas",
+   "inicio": 11.429,
+   "fin": 11.857
+  },
+  {
+   "palabra": "todo",
+   "inicio": 12.0,
+   "fin": 12.143
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.179,
+   "fin": 12.214
+  },
+  {
+   "palabra": "año.",
+   "inicio": 12.286,
+   "fin": 12.679
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 12.857,
+   "fin": 12.929
+  },
+  {
+   "palabra": "más",
+   "inicio": 13.0,
+   "fin": 13.071
+  },
+  {
+   "palabra": "pesado",
+   "inicio": 13.143,
+   "fin": 13.429
+  },
+  {
+   "palabra": "es",
+   "inicio": 13.5,
+   "fin": 13.571
+  },
+  {
+   "palabra": "no",
+   "inicio": 13.643,
+   "fin": 13.714
+  },
+  {
+   "palabra": "llegar",
+   "inicio": 13.786,
+   "fin": 14.0
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.071,
+   "fin": 14.107
+  },
+  {
+   "palabra": "lo",
+   "inicio": 14.143,
+   "fin": 14.179
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.214,
+   "fin": 14.286
+  },
+  {
+   "palabra": "estabas",
+   "inicio": 14.357,
+   "fin": 14.643
+  },
+  {
+   "palabra": "destinado",
+   "inicio": 14.75,
+   "fin": 15.214
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.232,
+   "fin": 15.25
+  },
+  {
+   "palabra": "hacer.",
+   "inicio": 15.268,
+   "fin": 15.821
+  },
+  {
+   "palabra": "Empieza",
+   "inicio": 16.071,
+   "fin": 16.357
+  },
+  {
+   "palabra": "por",
+   "inicio": 16.429,
+   "fin": 16.571
+  },
+  {
+   "palabra": "lo",
+   "inicio": 16.607,
+   "fin": 16.643
+  },
+  {
+   "palabra": "que",
+   "inicio": 16.679,
+   "fin": 16.714
+  },
+  {
+   "palabra": "comes:",
+   "inicio": 16.786,
+   "fin": 17.429
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 17.536,
+   "fin": 17.857
+  },
+  {
+   "palabra": "te",
+   "inicio": 17.929,
+   "fin": 18.0
+  },
+  {
+   "palabra": "arma",
+   "inicio": 18.071,
+   "fin": 18.143
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.214,
+   "fin": 18.286
+  },
+  {
+   "palabra": "plan",
+   "inicio": 18.357,
+   "fin": 18.429
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.5,
+   "fin": 18.536
+  },
+  {
+   "palabra": "comidas",
+   "inicio": 18.571,
+   "fin": 18.929
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.0,
+   "fin": 19.071
+  },
+  {
+   "palabra": "toda",
+   "inicio": 19.214,
+   "fin": 19.357
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.429,
+   "fin": 19.5
+  },
+  {
+   "palabra": "semana.",
+   "inicio": 19.571,
+   "fin": 19.929
+  },
+  {
+   "palabra": "Si",
+   "inicio": 20.214,
+   "fin": 20.286
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 20.357,
+   "fin": 20.571
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 20.643,
+   "fin": 21.071
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 21.143,
+   "fin": 21.429
+  },
+  {
+   "palabra": "APP",
+   "inicio": 21.5,
+   "fin": 21.714
+  },
+  {
+   "palabra": "y",
+   "inicio": 21.786,
+   "fin": 21.857
+  },
+  {
+   "palabra": "te",
+   "inicio": 21.893,
+   "fin": 21.929
+  },
+  {
+   "palabra": "lo",
+   "inicio": 22.0,
+   "fin": 22.071
+  },
+  {
+   "palabra": "envío.",
+   "inicio": 22.143,
+   "fin": 22.643
+  }
+ ],
+ "arte": {
+  "subs": "golpe",
+  "fuente": "anton",
+  "acabado": "grano",
+  "acento": "#E4572E",
+  "transicion": "salto"
+ }
+}

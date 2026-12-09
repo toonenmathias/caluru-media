@@ -1,0 +1,741 @@
+{
+ "id": "grasa-sale-por-la-boca",
+ "fondo": "crema",
+ "audio": "audio/grasa-sale-por-la-boca.mp3",
+ "duracion": 39.76,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Cuando pierdes grasa, no se quema: sale por tu boca.",
+   "muestra": "Fotograma 0: Calu de perfil sopla burbujas de refresco con gotas de grasa ámbar deshaciéndose dentro. Al decir «no se quema», una llamita intenta prender una gota y se apaga con un «pff»; al decir «boca», el chorro de burbujas llena el plano.",
+   "inicio": 0.0,
+   "fin": 3.38
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Y la mayoría de médicos y entrenadores encuestados falló.",
+   "muestra": "Una fila de fichas de examen con batas blancas y silbatos de entrenador (sin caras reales): caen sellos rojos de «X» sobre casi todas y solo unas pocas reciben marca verde. Fuente: «Meerman y Brown, BMJ, 2014».",
+   "inicio": 3.38,
+   "fin": 6.594
+  },
+  {
+   "tipo": "paso",
+   "voz": "Cada gota de grasa está hecha de carbono, hidrógeno y oxígeno.",
+   "muestra": "Zoom dentro de una gota: está hecha de canicas; al nombrarlas se iluminan por turnos las negras («CARBONO»), las blancas pequeñas («HIDRÓGENO») y las azules («OXÍGENO»).",
+   "inicio": 6.594,
+   "fin": 10.38
+  },
+  {
+   "tipo": "paso",
+   "voz": "Tu cuerpo la junta con el oxígeno que respiras y la rompe en trocitos.",
+   "muestra": "El taller de gaseosa por dentro: con una inspiración bajan por un tubo de cristal mensajeros azules de oxígeno, se agarran a la gota y la desmontan en trocitos (parejas y tríos de canicas) que saltan chispeando.",
+   "inicio": 10.38,
+   "fin": 14.023
+  },
+  {
+   "tipo": "dato",
+   "voz": "De cada diez kilos de grasa, casi ocho y medio salen por tus pulmones,",
+   "muestra": "Diez pesas de kilo en fila («10 kg») sobre la báscula antigua; ocho y casi media se convierten una a una en burbujas que suben por dos fuelles de cobre (los pulmones) y por la chimenea-trombón hasta la boca; contador «8,4 kg». Fuente: «Meerman y Brown, BMJ, 2014».",
+   "inicio": 14.023,
+   "fin": 17.737
+  },
+  {
+   "tipo": "giro",
+   "voz": "convertidos en el gas de los refrescos.",
+   "muestra": "Las burbujas que salen de la boca resultan ser las mismas que suben en un vaso de refresco recién servido (plano del vaso con hielo y burbujas); chip «CO₂: EL GAS DE LOS REFRESCOS».",
+   "inicio": 17.737,
+   "fin": 19.523
+  },
+  {
+   "tipo": "dato",
+   "voz": "El resto sale como agua: en el sudor, el pis y las lágrimas.",
+   "muestra": "La pesa y media que queda («1,6 kg») se derrite en gotas de agua que caen en tres frasquitos con su dibujo: una gota de sudor en una frente, un váter pequeño y simpático, una lágrima; cada uno se llena al nombrarlo.",
+   "inicio": 19.523,
+   "fin": 23.594
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien cree que la grasa se suda.",
+   "muestra": "Calu envía el reel: la miniatura (el chorro de burbujas) vuela hasta alguien envuelto en plástico dentro de una sauna, chorreando; al llegar el móvil se quita el plástico y respira hondo; rótulo «¿SE SUDA?» tachado.",
+   "inicio": 23.594,
+   "fin": 25.951
+  },
+  {
+   "tipo": "regla",
+   "voz": "Respirar más deprisa no sirve, solo te mareas: muévete.",
+   "muestra": "Calu respira a toda prisa: los fuelles se agitan pero no sale ni una burbuja más y le dan vueltas estrellitas; al decir «muévete», echa a andar sobre un pedal del taller y entonces sí salen muchas más burbujas.",
+   "inicio": 25.951,
+   "fin": 29.809
+  },
+  {
+   "tipo": "problema",
+   "voz": "Y come un poco menos de lo que gastas. Contarlo es lo pesado.",
+   "muestra": "La báscula antigua con dos platos «COMES» y «GASTAS»: un plato de comida real un poco más pequeño la inclina del lado de «gastas»; después Calu, con calculadora y lápiz, suma papelitos de calorías que se le amontonan y se le caen.",
+   "inicio": 29.809,
+   "fin": 33.237
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Caluru te da las calorías de cada comida ya contadas.",
+   "muestra": "Dentro del móvil (pantalla de la app del kit): las comidas del día y, junto a cada una, sus calorías que aparecen con un pop, ya sumadas; los papelitos de Calu salen volando.",
+   "inicio": 33.237,
+   "fin": 36.166
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te lo envío.",
+   "muestra": "Desde el primer instante se lee «APP» grande escrito con burbujas en un comentario; llega la tarjeta de Caluru; el último medio segundo vuelve al chorro de burbujas del primer fotograma.",
+   "inicio": 36.166,
+   "fin": 39.76
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Cuando",
+   "inicio": 0.0,
+   "fin": 0.214
+  },
+  {
+   "palabra": "pierdes",
+   "inicio": 0.286,
+   "fin": 0.571
+  },
+  {
+   "palabra": "grasa,",
+   "inicio": 0.643,
+   "fin": 1.071
+  },
+  {
+   "palabra": "no",
+   "inicio": 1.143,
+   "fin": 1.214
+  },
+  {
+   "palabra": "se",
+   "inicio": 1.286,
+   "fin": 1.429
+  },
+  {
+   "palabra": "quema:",
+   "inicio": 1.464,
+   "fin": 2.0
+  },
+  {
+   "palabra": "sale",
+   "inicio": 2.143,
+   "fin": 2.429
+  },
+  {
+   "palabra": "por",
+   "inicio": 2.5,
+   "fin": 2.643
+  },
+  {
+   "palabra": "tu",
+   "inicio": 2.714,
+   "fin": 2.786
+  },
+  {
+   "palabra": "boca.",
+   "inicio": 2.857,
+   "fin": 3.357
+  },
+  {
+   "palabra": "Y",
+   "inicio": 3.5,
+   "fin": 3.536
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.571,
+   "fin": 3.643
+  },
+  {
+   "palabra": "mayoría",
+   "inicio": 3.714,
+   "fin": 4.0
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.036,
+   "fin": 4.071
+  },
+  {
+   "palabra": "médicos",
+   "inicio": 4.143,
+   "fin": 4.5
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.536,
+   "fin": 4.571
+  },
+  {
+   "palabra": "entrenadores",
+   "inicio": 4.643,
+   "fin": 5.071
+  },
+  {
+   "palabra": "encuestados",
+   "inicio": 5.143,
+   "fin": 5.714
+  },
+  {
+   "palabra": "falló.",
+   "inicio": 5.929,
+   "fin": 6.5
+  },
+  {
+   "palabra": "Cada",
+   "inicio": 6.714,
+   "fin": 6.929
+  },
+  {
+   "palabra": "gota",
+   "inicio": 7.0,
+   "fin": 7.143
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.214,
+   "fin": 7.286
+  },
+  {
+   "palabra": "grasa",
+   "inicio": 7.357,
+   "fin": 7.643
+  },
+  {
+   "palabra": "está",
+   "inicio": 7.714,
+   "fin": 7.929
+  },
+  {
+   "palabra": "hecha",
+   "inicio": 8.0,
+   "fin": 8.143
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.214,
+   "fin": 8.286
+  },
+  {
+   "palabra": "carbono,",
+   "inicio": 8.357,
+   "fin": 8.929
+  },
+  {
+   "palabra": "hidrógeno",
+   "inicio": 9.0,
+   "fin": 9.571
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.607,
+   "fin": 9.643
+  },
+  {
+   "palabra": "oxígeno.",
+   "inicio": 9.714,
+   "fin": 10.357
+  },
+  {
+   "palabra": "Tu",
+   "inicio": 10.5,
+   "fin": 10.571
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 10.643,
+   "fin": 10.857
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.929,
+   "fin": 11.0
+  },
+  {
+   "palabra": "junta",
+   "inicio": 11.036,
+   "fin": 11.214
+  },
+  {
+   "palabra": "con",
+   "inicio": 11.286,
+   "fin": 11.357
+  },
+  {
+   "palabra": "el",
+   "inicio": 11.429,
+   "fin": 11.464
+  },
+  {
+   "palabra": "oxígeno",
+   "inicio": 11.5,
+   "fin": 11.893
+  },
+  {
+   "palabra": "que",
+   "inicio": 11.929,
+   "fin": 12.0
+  },
+  {
+   "palabra": "respiras",
+   "inicio": 12.071,
+   "fin": 12.571
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.643,
+   "fin": 12.679
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.714,
+   "fin": 12.786
+  },
+  {
+   "palabra": "rompe",
+   "inicio": 12.857,
+   "fin": 13.143
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.179,
+   "fin": 13.214
+  },
+  {
+   "palabra": "trocitos.",
+   "inicio": 13.286,
+   "fin": 13.964
+  },
+  {
+   "palabra": "De",
+   "inicio": 14.143,
+   "fin": 14.214
+  },
+  {
+   "palabra": "cada",
+   "inicio": 14.25,
+   "fin": 14.429
+  },
+  {
+   "palabra": "diez",
+   "inicio": 14.5,
+   "fin": 14.714
+  },
+  {
+   "palabra": "kilos",
+   "inicio": 14.786,
+   "fin": 15.0
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.036,
+   "fin": 15.071
+  },
+  {
+   "palabra": "grasa,",
+   "inicio": 15.143,
+   "fin": 15.571
+  },
+  {
+   "palabra": "casi",
+   "inicio": 15.607,
+   "fin": 15.857
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 15.929,
+   "fin": 16.071
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.143,
+   "fin": 16.214
+  },
+  {
+   "palabra": "medio",
+   "inicio": 16.321,
+   "fin": 16.464
+  },
+  {
+   "palabra": "salen",
+   "inicio": 16.5,
+   "fin": 16.786
+  },
+  {
+   "palabra": "por",
+   "inicio": 16.857,
+   "fin": 16.929
+  },
+  {
+   "palabra": "tus",
+   "inicio": 16.964,
+   "fin": 17.071
+  },
+  {
+   "palabra": "pulmones,",
+   "inicio": 17.143,
+   "fin": 17.714
+  },
+  {
+   "palabra": "convertidos",
+   "inicio": 17.857,
+   "fin": 18.214
+  },
+  {
+   "palabra": "en",
+   "inicio": 18.286,
+   "fin": 18.357
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.393,
+   "fin": 18.429
+  },
+  {
+   "palabra": "gas",
+   "inicio": 18.5,
+   "fin": 18.643
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.679,
+   "fin": 18.714
+  },
+  {
+   "palabra": "los",
+   "inicio": 18.786,
+   "fin": 18.857
+  },
+  {
+   "palabra": "refrescos.",
+   "inicio": 18.929,
+   "fin": 19.429
+  },
+  {
+   "palabra": "El",
+   "inicio": 19.643,
+   "fin": 19.786
+  },
+  {
+   "palabra": "resto",
+   "inicio": 19.929,
+   "fin": 20.143
+  },
+  {
+   "palabra": "sale",
+   "inicio": 20.214,
+   "fin": 20.429
+  },
+  {
+   "palabra": "como",
+   "inicio": 20.5,
+   "fin": 20.643
+  },
+  {
+   "palabra": "agua:",
+   "inicio": 20.714,
+   "fin": 21.214
+  },
+  {
+   "palabra": "en",
+   "inicio": 21.286,
+   "fin": 21.357
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.393,
+   "fin": 21.429
+  },
+  {
+   "palabra": "sudor,",
+   "inicio": 21.5,
+   "fin": 22.0
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.071,
+   "fin": 22.143
+  },
+  {
+   "palabra": "pis",
+   "inicio": 22.286,
+   "fin": 22.571
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.643,
+   "fin": 22.679
+  },
+  {
+   "palabra": "las",
+   "inicio": 22.714,
+   "fin": 22.857
+  },
+  {
+   "palabra": "lágrimas.",
+   "inicio": 22.929,
+   "fin": 23.429
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 23.714,
+   "fin": 24.143
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.179,
+   "fin": 24.214
+  },
+  {
+   "palabra": "quien",
+   "inicio": 24.262,
+   "fin": 24.357
+  },
+  {
+   "palabra": "cree",
+   "inicio": 24.429,
+   "fin": 24.571
+  },
+  {
+   "palabra": "que",
+   "inicio": 24.607,
+   "fin": 24.643
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.714,
+   "fin": 24.786
+  },
+  {
+   "palabra": "grasa",
+   "inicio": 24.857,
+   "fin": 25.071
+  },
+  {
+   "palabra": "se",
+   "inicio": 25.143,
+   "fin": 25.214
+  },
+  {
+   "palabra": "suda.",
+   "inicio": 25.286,
+   "fin": 25.571
+  },
+  {
+   "palabra": "Respirar",
+   "inicio": 26.071,
+   "fin": 26.429
+  },
+  {
+   "palabra": "más",
+   "inicio": 26.5,
+   "fin": 26.571
+  },
+  {
+   "palabra": "deprisa",
+   "inicio": 26.643,
+   "fin": 27.071
+  },
+  {
+   "palabra": "no",
+   "inicio": 27.143,
+   "fin": 27.214
+  },
+  {
+   "palabra": "sirve,",
+   "inicio": 27.286,
+   "fin": 27.857
+  },
+  {
+   "palabra": "solo",
+   "inicio": 27.929,
+   "fin": 28.071
+  },
+  {
+   "palabra": "te",
+   "inicio": 28.143,
+   "fin": 28.214
+  },
+  {
+   "palabra": "mareas:",
+   "inicio": 28.286,
+   "fin": 29.0
+  },
+  {
+   "palabra": "muévete.",
+   "inicio": 29.071,
+   "fin": 29.75
+  },
+  {
+   "palabra": "Y",
+   "inicio": 29.929,
+   "fin": 30.0
+  },
+  {
+   "palabra": "come",
+   "inicio": 30.071,
+   "fin": 30.214
+  },
+  {
+   "palabra": "un",
+   "inicio": 30.286,
+   "fin": 30.357
+  },
+  {
+   "palabra": "poco",
+   "inicio": 30.393,
+   "fin": 30.571
+  },
+  {
+   "palabra": "menos",
+   "inicio": 30.643,
+   "fin": 30.857
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.893,
+   "fin": 30.929
+  },
+  {
+   "palabra": "lo",
+   "inicio": 31.0,
+   "fin": 31.036
+  },
+  {
+   "palabra": "que",
+   "inicio": 31.071,
+   "fin": 31.143
+  },
+  {
+   "palabra": "gastas.",
+   "inicio": 31.214,
+   "fin": 31.679
+  },
+  {
+   "palabra": "Contarlo",
+   "inicio": 31.786,
+   "fin": 32.357
+  },
+  {
+   "palabra": "es",
+   "inicio": 32.429,
+   "fin": 32.5
+  },
+  {
+   "palabra": "lo",
+   "inicio": 32.536,
+   "fin": 32.571
+  },
+  {
+   "palabra": "pesado.",
+   "inicio": 32.643,
+   "fin": 33.286
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 33.357,
+   "fin": 33.643
+  },
+  {
+   "palabra": "te",
+   "inicio": 33.714,
+   "fin": 33.786
+  },
+  {
+   "palabra": "da",
+   "inicio": 33.821,
+   "fin": 33.857
+  },
+  {
+   "palabra": "las",
+   "inicio": 33.929,
+   "fin": 34.0
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 34.071,
+   "fin": 34.429
+  },
+  {
+   "palabra": "de",
+   "inicio": 34.5,
+   "fin": 34.571
+  },
+  {
+   "palabra": "cada",
+   "inicio": 34.643,
+   "fin": 34.786
+  },
+  {
+   "palabra": "comida",
+   "inicio": 34.857,
+   "fin": 35.214
+  },
+  {
+   "palabra": "ya",
+   "inicio": 35.286,
+   "fin": 35.429
+  },
+  {
+   "palabra": "contadas.",
+   "inicio": 35.5,
+   "fin": 36.214
+  },
+  {
+   "palabra": "Si",
+   "inicio": 36.286,
+   "fin": 36.357
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 36.429,
+   "fin": 36.643
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 36.714,
+   "fin": 37.143
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 37.214,
+   "fin": 37.571
+  },
+  {
+   "palabra": "APP",
+   "inicio": 37.643,
+   "fin": 37.929
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.0,
+   "fin": 38.071
+  },
+  {
+   "palabra": "te",
+   "inicio": 38.107,
+   "fin": 38.143
+  },
+  {
+   "palabra": "lo",
+   "inicio": 38.214,
+   "fin": 38.286
+  },
+  {
+   "palabra": "envío.",
+   "inicio": 38.393,
+   "fin": 38.857
+  }
+ ],
+ "arte": {
+  "subs": "pastilla",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "flash"
+ }
+}

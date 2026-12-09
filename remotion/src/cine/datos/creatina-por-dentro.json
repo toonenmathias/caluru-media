@@ -1,0 +1,704 @@
+{
+ "id": "creatina-por-dentro",
+ "fondo": "crema",
+ "audio": "audio/creatina-por-dentro.mp3",
+ "duracion": 34.9,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Qué le hace la creatina a tu cuerpo desde que la tomas?",
+   "muestra": "Fotograma 0: la cucharada de polvo blanco cae a cámara lenta en el vaso, remolino de granos que se encienden como chispas; la cámara se mete en el remolino.",
+   "inicio": 0.0,
+   "fin": 2.69
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Casi toda viaja directo a tus músculos.",
+   "muestra": "Los granos-chispa corren por una red de cables luminosos (la sangre) y casi todos toman el mismo desvío hacia un gran edificio rojo de fibras: «MÚSCULO»; solo unos pocos siguen de largo. Fuente: «Kreider et al., ISSN, 2017».",
+   "inicio": 2.69,
+   "fin": 4.916
+  },
+  {
+   "tipo": "paso",
+   "voz": "Allí se guarda como la batería de tus esfuerzos más cortos e intensos.",
+   "muestra": "Dentro del músculo: una sala de baterías; los granos se enchufan y las pilas se cargan con barras que suben. Al decir «cortos e intensos», una pesa sube de golpe y un velocista de palitos sale disparado mientras una pila se vacía en un destello.",
+   "inicio": 4.916,
+   "fin": 8.701
+  },
+  {
+   "tipo": "dato",
+   "voz": "Con tres a cinco gramos al día, esas reservas se van llenando.",
+   "muestra": "Una cucharita rasa con marca «3–5 g» se repite día tras día en un calendario; con cada día la sala de baterías sube un nivel hasta quedar casi llena. Fuente: «Kreider et al., ISSN, 2017».",
+   "inicio": 8.701,
+   "fin": 12.023
+  },
+  {
+   "tipo": "dato",
+   "voz": "También llega a tu cerebro: en Alemania, una dosis alta ayudó a rendir a personas sin dormir.",
+   "muestra": "Un cable sube hasta la torre de control (el cerebro) en turno de noche: reloj de madrugada, tazas de café, pantallas con bostezos que se apagan; llega la chispa y las pantallas vuelven a encenderse y a resolver pruebas (fichas que encajan). Fuente: «Gordji-Nejad et al., Sci Rep, 2024».",
+   "inicio": 12.023,
+   "fin": 16.987
+  },
+  {
+   "tipo": "giro",
+   "voz": "Y en personas sanas, los estudios no encuentran daño en los riñones.",
+   "muestra": "Dos estaciones de filtrado con forma de alubia (los riñones), funcionando limpias; dos inspectores de bata con lupa y portapapeles revisan tuberías y válvulas y ponen un sello verde «SIN DAÑO». Fuente: «Antonio et al., JISSN, 2021».",
+   "inicio": 16.987,
+   "fin": 20.487
+  },
+  {
+   "tipo": "envia",
+   "voz": "Envíaselo a ese amigo que cree que la creatina daña los riñones.",
+   "muestra": "Calu envía el reel: la miniatura (la cucharada cayendo) vuela hasta un amigo que aparta el bote de creatina con cara de susto y un cartel de calavera imaginario; al llegar el móvil, la calavera se cae.",
+   "inicio": 20.487,
+   "fin": 23.523
+  },
+  {
+   "tipo": "regla",
+   "voz": "Si te haces análisis, avisa a tu médico.",
+   "muestra": "Una hoja de análisis con una línea marcada con interrogante; Calu se la enseña a una médica (bata, estetoscopio) y señala el bote; ella asiente y anota.",
+   "inicio": 23.523,
+   "fin": 25.904
+  },
+  {
+   "tipo": "problema",
+   "voz": "Pero es un extra: la base es comida real.",
+   "muestra": "La cucharita de polvo, diminuta, junto a un gran plato de comida real (huevos, legumbres, verduras, arroz) que entra y ocupa casi todo el plano; debajo, los cimientos de la central están hechos de platos de comida.",
+   "inicio": 25.904,
+   "fin": 28.737
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Caluru te arma el plan de la semana con comida real.",
+   "muestra": "Dentro del móvil (pantalla del plan semanal de la app del kit): los siete días se llenan de platos de comida real con un pop cada uno; la cucharita queda a un lado, pequeña.",
+   "inicio": 28.737,
+   "fin": 31.38
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te lo envío.",
+   "muestra": "Desde el primer instante «APP» grande, escrito con chispas en un comentario; llega la tarjeta de Caluru; el último medio segundo vuelve la cucharada cayendo del primer fotograma.",
+   "inicio": 31.38,
+   "fin": 34.9
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Qué",
+   "inicio": 0.0,
+   "fin": 0.143
+  },
+  {
+   "palabra": "le",
+   "inicio": 0.179,
+   "fin": 0.214
+  },
+  {
+   "palabra": "hace",
+   "inicio": 0.286,
+   "fin": 0.429
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.5,
+   "fin": 0.571
+  },
+  {
+   "palabra": "creatina",
+   "inicio": 0.643,
+   "fin": 1.0
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.024,
+   "fin": 1.047
+  },
+  {
+   "palabra": "tu",
+   "inicio": 1.071,
+   "fin": 1.214
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 1.25,
+   "fin": 1.5
+  },
+  {
+   "palabra": "desde",
+   "inicio": 1.571,
+   "fin": 1.786
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.821,
+   "fin": 1.857
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.893,
+   "fin": 1.929
+  },
+  {
+   "palabra": "tomas?",
+   "inicio": 2.0,
+   "fin": 2.714
+  },
+  {
+   "palabra": "Casi",
+   "inicio": 2.81,
+   "fin": 3.0
+  },
+  {
+   "palabra": "toda",
+   "inicio": 3.071,
+   "fin": 3.286
+  },
+  {
+   "palabra": "viaja",
+   "inicio": 3.393,
+   "fin": 3.571
+  },
+  {
+   "palabra": "directo",
+   "inicio": 3.643,
+   "fin": 3.953
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.976,
+   "fin": 4.0
+  },
+  {
+   "palabra": "tus",
+   "inicio": 4.036,
+   "fin": 4.143
+  },
+  {
+   "palabra": "músculos.",
+   "inicio": 4.214,
+   "fin": 4.929
+  },
+  {
+   "palabra": "Allí",
+   "inicio": 5.036,
+   "fin": 5.214
+  },
+  {
+   "palabra": "se",
+   "inicio": 5.286,
+   "fin": 5.429
+  },
+  {
+   "palabra": "guarda",
+   "inicio": 5.536,
+   "fin": 5.714
+  },
+  {
+   "palabra": "como",
+   "inicio": 5.786,
+   "fin": 5.857
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.929,
+   "fin": 6.0
+  },
+  {
+   "palabra": "batería",
+   "inicio": 6.036,
+   "fin": 6.357
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.393,
+   "fin": 6.429
+  },
+  {
+   "palabra": "tus",
+   "inicio": 6.5,
+   "fin": 6.571
+  },
+  {
+   "palabra": "esfuerzos",
+   "inicio": 6.643,
+   "fin": 7.143
+  },
+  {
+   "palabra": "más",
+   "inicio": 7.214,
+   "fin": 7.357
+  },
+  {
+   "palabra": "cortos",
+   "inicio": 7.429,
+   "fin": 7.786
+  },
+  {
+   "palabra": "e",
+   "inicio": 7.857,
+   "fin": 7.929
+  },
+  {
+   "palabra": "intensos.",
+   "inicio": 8.036,
+   "fin": 8.714
+  },
+  {
+   "palabra": "Con",
+   "inicio": 8.821,
+   "fin": 8.929
+  },
+  {
+   "palabra": "tres",
+   "inicio": 9.036,
+   "fin": 9.143
+  },
+  {
+   "palabra": "a",
+   "inicio": 9.214,
+   "fin": 9.286
+  },
+  {
+   "palabra": "cinco",
+   "inicio": 9.321,
+   "fin": 9.5
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 9.571,
+   "fin": 9.857
+  },
+  {
+   "palabra": "al",
+   "inicio": 9.893,
+   "fin": 9.929
+  },
+  {
+   "palabra": "día,",
+   "inicio": 10.0,
+   "fin": 10.357
+  },
+  {
+   "palabra": "esas",
+   "inicio": 10.429,
+   "fin": 10.571
+  },
+  {
+   "palabra": "reservas",
+   "inicio": 10.643,
+   "fin": 11.071
+  },
+  {
+   "palabra": "se",
+   "inicio": 11.107,
+   "fin": 11.143
+  },
+  {
+   "palabra": "van",
+   "inicio": 11.214,
+   "fin": 11.357
+  },
+  {
+   "palabra": "llenando.",
+   "inicio": 11.429,
+   "fin": 12.071
+  },
+  {
+   "palabra": "También",
+   "inicio": 12.143,
+   "fin": 12.429
+  },
+  {
+   "palabra": "llega",
+   "inicio": 12.464,
+   "fin": 12.679
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.714,
+   "fin": 12.75
+  },
+  {
+   "palabra": "tu",
+   "inicio": 12.786,
+   "fin": 12.857
+  },
+  {
+   "palabra": "cerebro:",
+   "inicio": 12.893,
+   "fin": 13.5
+  },
+  {
+   "palabra": "en",
+   "inicio": 13.536,
+   "fin": 13.571
+  },
+  {
+   "palabra": "Alemania,",
+   "inicio": 13.643,
+   "fin": 14.143
+  },
+  {
+   "palabra": "una",
+   "inicio": 14.214,
+   "fin": 14.357
+  },
+  {
+   "palabra": "dosis",
+   "inicio": 14.393,
+   "fin": 14.643
+  },
+  {
+   "palabra": "alta",
+   "inicio": 14.714,
+   "fin": 15.0
+  },
+  {
+   "palabra": "ayudó",
+   "inicio": 15.071,
+   "fin": 15.357
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.393,
+   "fin": 15.429
+  },
+  {
+   "palabra": "rendir",
+   "inicio": 15.536,
+   "fin": 15.714
+  },
+  {
+   "palabra": "a",
+   "inicio": 15.75,
+   "fin": 15.786
+  },
+  {
+   "palabra": "personas",
+   "inicio": 15.857,
+   "fin": 16.286
+  },
+  {
+   "palabra": "sin",
+   "inicio": 16.393,
+   "fin": 16.5
+  },
+  {
+   "palabra": "dormir.",
+   "inicio": 16.571,
+   "fin": 17.071
+  },
+  {
+   "palabra": "Y",
+   "inicio": 17.107,
+   "fin": 17.143
+  },
+  {
+   "palabra": "en",
+   "inicio": 17.214,
+   "fin": 17.286
+  },
+  {
+   "palabra": "personas",
+   "inicio": 17.429,
+   "fin": 17.643
+  },
+  {
+   "palabra": "sanas,",
+   "inicio": 17.714,
+   "fin": 18.143
+  },
+  {
+   "palabra": "los",
+   "inicio": 18.214,
+   "fin": 18.286
+  },
+  {
+   "palabra": "estudios",
+   "inicio": 18.357,
+   "fin": 18.714
+  },
+  {
+   "palabra": "no",
+   "inicio": 18.786,
+   "fin": 18.857
+  },
+  {
+   "palabra": "encuentran",
+   "inicio": 18.964,
+   "fin": 19.357
+  },
+  {
+   "palabra": "daño",
+   "inicio": 19.429,
+   "fin": 19.571
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.643,
+   "fin": 19.679
+  },
+  {
+   "palabra": "los",
+   "inicio": 19.714,
+   "fin": 19.786
+  },
+  {
+   "palabra": "riñones.",
+   "inicio": 19.857,
+   "fin": 20.5
+  },
+  {
+   "palabra": "Envíaselo",
+   "inicio": 20.607,
+   "fin": 21.0
+  },
+  {
+   "palabra": "a",
+   "inicio": 21.024,
+   "fin": 21.047
+  },
+  {
+   "palabra": "ese",
+   "inicio": 21.071,
+   "fin": 21.143
+  },
+  {
+   "palabra": "amigo",
+   "inicio": 21.214,
+   "fin": 21.429
+  },
+  {
+   "palabra": "que",
+   "inicio": 21.5,
+   "fin": 21.643
+  },
+  {
+   "palabra": "cree",
+   "inicio": 21.69,
+   "fin": 21.786
+  },
+  {
+   "palabra": "que",
+   "inicio": 21.821,
+   "fin": 21.857
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.929,
+   "fin": 22.0
+  },
+  {
+   "palabra": "creatina",
+   "inicio": 22.107,
+   "fin": 22.429
+  },
+  {
+   "palabra": "daña",
+   "inicio": 22.5,
+   "fin": 22.714
+  },
+  {
+   "palabra": "los",
+   "inicio": 22.786,
+   "fin": 22.857
+  },
+  {
+   "palabra": "riñones.",
+   "inicio": 22.929,
+   "fin": 23.571
+  },
+  {
+   "palabra": "Si",
+   "inicio": 23.643,
+   "fin": 23.714
+  },
+  {
+   "palabra": "te",
+   "inicio": 23.786,
+   "fin": 23.857
+  },
+  {
+   "palabra": "haces",
+   "inicio": 23.929,
+   "fin": 24.071
+  },
+  {
+   "palabra": "análisis,",
+   "inicio": 24.107,
+   "fin": 24.714
+  },
+  {
+   "palabra": "avisa",
+   "inicio": 24.821,
+   "fin": 25.071
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.107,
+   "fin": 25.143
+  },
+  {
+   "palabra": "tu",
+   "inicio": 25.214,
+   "fin": 25.286
+  },
+  {
+   "palabra": "médico.",
+   "inicio": 25.393,
+   "fin": 25.929
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 26.024,
+   "fin": 26.214
+  },
+  {
+   "palabra": "es",
+   "inicio": 26.286,
+   "fin": 26.357
+  },
+  {
+   "palabra": "un",
+   "inicio": 26.393,
+   "fin": 26.429
+  },
+  {
+   "palabra": "extra:",
+   "inicio": 26.5,
+   "fin": 27.0
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.071,
+   "fin": 27.143
+  },
+  {
+   "palabra": "base",
+   "inicio": 27.214,
+   "fin": 27.571
+  },
+  {
+   "palabra": "es",
+   "inicio": 27.643,
+   "fin": 27.714
+  },
+  {
+   "palabra": "comida",
+   "inicio": 27.786,
+   "fin": 28.143
+  },
+  {
+   "palabra": "real.",
+   "inicio": 28.214,
+   "fin": 28.786
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 28.857,
+   "fin": 29.071
+  },
+  {
+   "palabra": "te",
+   "inicio": 29.143,
+   "fin": 29.214
+  },
+  {
+   "palabra": "arma",
+   "inicio": 29.321,
+   "fin": 29.429
+  },
+  {
+   "palabra": "el",
+   "inicio": 29.464,
+   "fin": 29.5
+  },
+  {
+   "palabra": "plan",
+   "inicio": 29.571,
+   "fin": 29.714
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.75,
+   "fin": 29.786
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.821,
+   "fin": 29.857
+  },
+  {
+   "palabra": "semana",
+   "inicio": 29.929,
+   "fin": 30.214
+  },
+  {
+   "palabra": "con",
+   "inicio": 30.286,
+   "fin": 30.429
+  },
+  {
+   "palabra": "comida",
+   "inicio": 30.5,
+   "fin": 30.857
+  },
+  {
+   "palabra": "real.",
+   "inicio": 30.929,
+   "fin": 31.429
+  },
+  {
+   "palabra": "Si",
+   "inicio": 31.5,
+   "fin": 31.571
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 31.643,
+   "fin": 31.857
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 31.929,
+   "fin": 32.357
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 32.429,
+   "fin": 32.714
+  },
+  {
+   "palabra": "APP",
+   "inicio": 32.786,
+   "fin": 33.071
+  },
+  {
+   "palabra": "y",
+   "inicio": 33.143,
+   "fin": 33.179
+  },
+  {
+   "palabra": "te",
+   "inicio": 33.214,
+   "fin": 33.286
+  },
+  {
+   "palabra": "lo",
+   "inicio": 33.321,
+   "fin": 33.357
+  },
+  {
+   "palabra": "envío.",
+   "inicio": 33.429,
+   "fin": 34.0
+  }
+ ],
+ "arte": {
+  "subs": "pastilla",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "flash"
+ }
+}
