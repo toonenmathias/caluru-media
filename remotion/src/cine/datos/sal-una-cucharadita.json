@@ -1,0 +1,561 @@
+{
+ "id": "sal-una-cucharadita",
+ "fondo": "crema",
+ "audio": "audio/sal-una-cucharadita.mp3",
+ "duracion": 28.83,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "La sal recomendada para todo tu día cabe en una cucharadita.",
+   "muestra": "Fotograma 0: cucharadita plateada grande y centrada sobre fondo crema; un hilo fino de sal cae desde arriba y el montón crece con brillos. En «cucharadita» el montón llega al borde y aparece «5 g» grande con la fuente OMS. Al final de la frase la cámara empuja despacio hacia el montón y los granos se ven como lo que son: cubitos translúcidos perfectos (antes del segundo 3).",
+   "inicio": 0.0,
+   "fin": 3.309
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Y de media comemos más del doble.",
+   "muestra": "Desde el macro de cubitos la cámara se abre: la sal sigue cayendo, desborda la cucharadita y forma a su lado un montón que crece hasta ser más del doble; la cifra «5 g» queda pequeña junto al montón.",
+   "inicio": 3.309,
+   "fin": 5.523
+  },
+  {
+   "tipo": "dato",
+   "voz": "Once gramos: unas dos cucharaditas.",
+   "muestra": "El montón se reparte: dos cucharaditas llenas en fila, una junto a otra; cuentan 1, 2 al llenarse y aparece «11 g» grande con la fuente OMS.",
+   "inicio": 5.523,
+   "fin": 7.88
+  },
+  {
+   "tipo": "paso",
+   "voz": "Mucha ni la ves: viene dentro del pan.",
+   "muestra": "Una rebanada de pan grande y centrada, miga clara con poros. En «dentro» la cámara se mete en la miga: entre los poros brillan, uno a uno, cubitos de sal escondidos.",
+   "inicio": 7.88,
+   "fin": 10.451
+  },
+  {
+   "tipo": "paso",
+   "voz": "En tu sangre, la sal tira del agua.",
+   "muestra": "Interior del cuerpo, rosa profundo con resplandor: un cubo de sal translúcido flota en el centro; en «tira» las gotas de agua azul que flotan alrededor se dirigen hacia él y lo rodean como una nube.",
+   "inicio": 10.451,
+   "fin": 12.451
+  },
+  {
+   "tipo": "paso",
+   "voz": "Por eso lo salado te da tanta sed.",
+   "muestra": "Un vaso de agua grande sobre la mesa clara: el nivel baja deprisa, como bebido de un trago, hasta el fondo en «sed»; queda una gota resbalando por el cristal.",
+   "inicio": 12.451,
+   "fin": 14.523
+  },
+  {
+   "tipo": "giro",
+   "voz": "Esa agua extra puede subir tu presión.",
+   "muestra": "Corte simple de un vaso sanguíneo de lado a lado: el líquido de dentro va aumentando y las paredes se abomban hacia fuera con cada latido; en «presión» el latido se marca más.",
+   "inicio": 14.523,
+   "fin": 16.809
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien sala el plato sin probarlo.",
+   "muestra": "Un plato de sopa humeante centrado; encima, un salero que no para de sacudirse y soltar sal. En «Mándaselo» una miniatura del reel entra volando y aterriza junto al plato; en «probarlo» el salero se queda quieto.",
+   "inicio": 16.809,
+   "fin": 18.88
+  },
+  {
+   "tipo": "regla",
+   "voz": "Cocina fresco y prueba antes de salar.",
+   "muestra": "Sartén vista desde arriba con tomate y calabacín frescos chisporroteando; en «prueba» una cuchara de madera entra, sale con un poco y sube; solo en «salar» cae una pizca pequeña.",
+   "inicio": 18.88,
+   "fin": 21.166
+  },
+  {
+   "tipo": "problema",
+   "voz": "Lo difícil es saber qué comprar.",
+   "muestra": "Una bolsa de papel vacía en el centro; encima, alimentos frescos aparecen y se desvanecen uno tras otro (tomate, huevo, papa) sin decidirse a entrar.",
+   "inicio": 21.166,
+   "fin": 23.094
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Caluru te hace la lista con comida real.",
+   "muestra": "El móvil grande y centrado sobre el mismo fondo, con la lista de la compra ya en pantalla desde el primer cuadro: tomates, huevos, lentejas, papas, espinacas (cada uno con su dibujito); en «lista» se van marcando las filas una a una y en «real» la bolsa de papel de la frase anterior asoma llena junto al móvil.",
+   "inicio": 23.094,
+   "fin": 25.416
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te lo envío.",
+   "muestra": "Desde el primer cuadro, burbuja de comentario blanca con la cucharadita de sal de avatar y «APP» enorme; en «envío» sube la tarjeta verde de Caluru. El último medio segundo vuelve a la cucharadita llenándose del fotograma 0.",
+   "inicio": 25.416,
+   "fin": 28.83
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "La",
+   "inicio": 0.0,
+   "fin": 0.143
+  },
+  {
+   "palabra": "sal",
+   "inicio": 0.214,
+   "fin": 0.286
+  },
+  {
+   "palabra": "recomendada",
+   "inicio": 0.357,
+   "fin": 0.857
+  },
+  {
+   "palabra": "para",
+   "inicio": 0.929,
+   "fin": 1.071
+  },
+  {
+   "palabra": "todo",
+   "inicio": 1.214,
+   "fin": 1.357
+  },
+  {
+   "palabra": "tu",
+   "inicio": 1.429,
+   "fin": 1.571
+  },
+  {
+   "palabra": "día",
+   "inicio": 1.679,
+   "fin": 1.786
+  },
+  {
+   "palabra": "cabe",
+   "inicio": 1.929,
+   "fin": 2.143
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.214,
+   "fin": 2.286
+  },
+  {
+   "palabra": "una",
+   "inicio": 2.357,
+   "fin": 2.5
+  },
+  {
+   "palabra": "cucharadita.",
+   "inicio": 2.571,
+   "fin": 3.143
+  },
+  {
+   "palabra": "Y",
+   "inicio": 3.429,
+   "fin": 3.5
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.536,
+   "fin": 3.571
+  },
+  {
+   "palabra": "media",
+   "inicio": 3.643,
+   "fin": 3.929
+  },
+  {
+   "palabra": "comemos",
+   "inicio": 4.0,
+   "fin": 4.429
+  },
+  {
+   "palabra": "más",
+   "inicio": 4.5,
+   "fin": 4.714
+  },
+  {
+   "palabra": "del",
+   "inicio": 4.786,
+   "fin": 4.857
+  },
+  {
+   "palabra": "doble.",
+   "inicio": 4.929,
+   "fin": 5.286
+  },
+  {
+   "palabra": "Once",
+   "inicio": 5.643,
+   "fin": 5.857
+  },
+  {
+   "palabra": "gramos:",
+   "inicio": 5.929,
+   "fin": 6.5
+  },
+  {
+   "palabra": "unas",
+   "inicio": 6.643,
+   "fin": 6.786
+  },
+  {
+   "palabra": "dos",
+   "inicio": 6.857,
+   "fin": 7.0
+  },
+  {
+   "palabra": "cucharaditas.",
+   "inicio": 7.071,
+   "fin": 7.714
+  },
+  {
+   "palabra": "Mucha",
+   "inicio": 8.0,
+   "fin": 8.357
+  },
+  {
+   "palabra": "ni",
+   "inicio": 8.429,
+   "fin": 8.5
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.571,
+   "fin": 8.643
+  },
+  {
+   "palabra": "ves:",
+   "inicio": 8.714,
+   "fin": 9.143
+  },
+  {
+   "palabra": "viene",
+   "inicio": 9.214,
+   "fin": 9.429
+  },
+  {
+   "palabra": "dentro",
+   "inicio": 9.5,
+   "fin": 9.786
+  },
+  {
+   "palabra": "del",
+   "inicio": 9.857,
+   "fin": 9.929
+  },
+  {
+   "palabra": "pan.",
+   "inicio": 10.0,
+   "fin": 10.393
+  },
+  {
+   "palabra": "En",
+   "inicio": 10.571,
+   "fin": 10.643
+  },
+  {
+   "palabra": "tu",
+   "inicio": 10.714,
+   "fin": 10.786
+  },
+  {
+   "palabra": "sangre,",
+   "inicio": 10.857,
+   "fin": 11.286
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.321,
+   "fin": 11.357
+  },
+  {
+   "palabra": "sal",
+   "inicio": 11.429,
+   "fin": 11.643
+  },
+  {
+   "palabra": "tira",
+   "inicio": 11.714,
+   "fin": 11.929
+  },
+  {
+   "palabra": "del",
+   "inicio": 12.0,
+   "fin": 12.071
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 12.143,
+   "fin": 12.464
+  },
+  {
+   "palabra": "Por",
+   "inicio": 12.571,
+   "fin": 12.714
+  },
+  {
+   "palabra": "eso",
+   "inicio": 12.821,
+   "fin": 12.929
+  },
+  {
+   "palabra": "lo",
+   "inicio": 12.964,
+   "fin": 13.0
+  },
+  {
+   "palabra": "salado",
+   "inicio": 13.107,
+   "fin": 13.357
+  },
+  {
+   "palabra": "te",
+   "inicio": 13.429,
+   "fin": 13.5
+  },
+  {
+   "palabra": "da",
+   "inicio": 13.571,
+   "fin": 13.643
+  },
+  {
+   "palabra": "tanta",
+   "inicio": 13.786,
+   "fin": 14.071
+  },
+  {
+   "palabra": "sed.",
+   "inicio": 14.143,
+   "fin": 14.5
+  },
+  {
+   "palabra": "Esa",
+   "inicio": 14.643,
+   "fin": 14.786
+  },
+  {
+   "palabra": "agua",
+   "inicio": 14.857,
+   "fin": 15.071
+  },
+  {
+   "palabra": "extra",
+   "inicio": 15.143,
+   "fin": 15.429
+  },
+  {
+   "palabra": "puede",
+   "inicio": 15.5,
+   "fin": 15.714
+  },
+  {
+   "palabra": "subir",
+   "inicio": 15.786,
+   "fin": 16.0
+  },
+  {
+   "palabra": "tu",
+   "inicio": 16.071,
+   "fin": 16.143
+  },
+  {
+   "palabra": "presión.",
+   "inicio": 16.214,
+   "fin": 16.75
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 16.929,
+   "fin": 17.286
+  },
+  {
+   "palabra": "a",
+   "inicio": 17.321,
+   "fin": 17.357
+  },
+  {
+   "palabra": "quien",
+   "inicio": 17.393,
+   "fin": 17.5
+  },
+  {
+   "palabra": "sala",
+   "inicio": 17.571,
+   "fin": 17.714
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.786,
+   "fin": 17.821
+  },
+  {
+   "palabra": "plato",
+   "inicio": 17.857,
+   "fin": 18.143
+  },
+  {
+   "palabra": "sin",
+   "inicio": 18.214,
+   "fin": 18.286
+  },
+  {
+   "palabra": "probarlo.",
+   "inicio": 18.357,
+   "fin": 18.786
+  },
+  {
+   "palabra": "Cocina",
+   "inicio": 19.0,
+   "fin": 19.286
+  },
+  {
+   "palabra": "fresco",
+   "inicio": 19.357,
+   "fin": 19.714
+  },
+  {
+   "palabra": "y",
+   "inicio": 19.786,
+   "fin": 19.857
+  },
+  {
+   "palabra": "prueba",
+   "inicio": 19.929,
+   "fin": 20.214
+  },
+  {
+   "palabra": "antes",
+   "inicio": 20.286,
+   "fin": 20.571
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.643,
+   "fin": 20.679
+  },
+  {
+   "palabra": "salar.",
+   "inicio": 20.714,
+   "fin": 21.143
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 21.286,
+   "fin": 21.357
+  },
+  {
+   "palabra": "difícil",
+   "inicio": 21.429,
+   "fin": 21.857
+  },
+  {
+   "palabra": "es",
+   "inicio": 21.893,
+   "fin": 21.929
+  },
+  {
+   "palabra": "saber",
+   "inicio": 22.0,
+   "fin": 22.286
+  },
+  {
+   "palabra": "qué",
+   "inicio": 22.357,
+   "fin": 22.5
+  },
+  {
+   "palabra": "comprar.",
+   "inicio": 22.571,
+   "fin": 23.0
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 23.214,
+   "fin": 23.571
+  },
+  {
+   "palabra": "te",
+   "inicio": 23.643,
+   "fin": 23.714
+  },
+  {
+   "palabra": "hace",
+   "inicio": 23.762,
+   "fin": 23.857
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.893,
+   "fin": 23.929
+  },
+  {
+   "palabra": "lista",
+   "inicio": 24.0,
+   "fin": 24.286
+  },
+  {
+   "palabra": "con",
+   "inicio": 24.357,
+   "fin": 24.429
+  },
+  {
+   "palabra": "comida",
+   "inicio": 24.5,
+   "fin": 24.857
+  },
+  {
+   "palabra": "real.",
+   "inicio": 24.929,
+   "fin": 25.5
+  },
+  {
+   "palabra": "Si",
+   "inicio": 25.536,
+   "fin": 25.571
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 25.643,
+   "fin": 25.857
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 25.929,
+   "fin": 26.286
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 26.357,
+   "fin": 26.714
+  },
+  {
+   "palabra": "APP",
+   "inicio": 26.786,
+   "fin": 27.0
+  },
+  {
+   "palabra": "y",
+   "inicio": 27.071,
+   "fin": 27.107
+  },
+  {
+   "palabra": "te",
+   "inicio": 27.143,
+   "fin": 27.214
+  },
+  {
+   "palabra": "lo",
+   "inicio": 27.25,
+   "fin": 27.286
+  },
+  {
+   "palabra": "envío.",
+   "inicio": 27.357,
+   "fin": 27.929
+  }
+ ],
+ "arte": {
+  "subs": "pastilla",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "flash"
+ }
+}
