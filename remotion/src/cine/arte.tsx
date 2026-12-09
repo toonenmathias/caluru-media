@@ -32,6 +32,8 @@ export const FUENTES: Record<string, {fuente: string; peso?: number}> = {
   serif: {fuente: serif, peso: 400},
   lilita: {fuente: lilita, peso: 400},
 };
+// Contorno oscuro macizo para las palabras blancas del subtítulo clásico: se leen igual sobre fondo claro que oscuro.
+const BORDE_SUB = [[5,0],[-5,0],[0,5],[0,-5],[4,4],[-4,4],[4,-4],[-4,-4],[5,2],[-5,2],[5,-2],[-5,-2],[2,5],[-2,5],[2,-5],[-2,-5]].map(([x, y]) => `${x}px ${y}px 0 #16211B`).join(', ') + ', 0 9px 0 rgba(22,33,27,0.35)';
 export const SUBS = ['pastilla', 'recorte', 'rotulador', 'golpe', 'dymo', 'comic'];
 export const ACABADOS = ['limpio', 'papel', 'riso', 'grano'];
 export const TRANSICIONES = ['flash', 'cortina', 'salto', 'ninguna'];
@@ -148,7 +150,7 @@ export const Subs: React.FC<{palabras: Palabra[]; arte?: Arte}> = ({palabras, ar
     <div style={{...caja, top: 262, height: 120, gap: 0, transform: `scale(${ent})`}}>
       {g.map((p, i) => {
         const a = activa(i);
-        return <span key={i} style={{display: 'inline-block', transform: `scale(${a ? pop(p) : 1})`, fontFamily: poppins, fontWeight: 800, fontSize: 66, lineHeight: 1, padding: '12px 13px 8px', borderRadius: 22, background: a ? acento : 'transparent', color: a ? '#16211B' : '#fff', textShadow: a ? 'none' : '0 4px 0 rgba(0,0,0,0.55), 0 0 18px rgba(0,0,0,0.6)', margin: '0 2px'}}>{sinPunto(p.palabra)}</span>;
+        return <span key={i} style={{display: 'inline-block', transform: `scale(${a ? pop(p) : 1})`, fontFamily: poppins, fontWeight: 800, fontSize: 66, lineHeight: 1, padding: '12px 13px 8px', borderRadius: 22, background: a ? acento : 'transparent', color: a ? '#16211B' : '#fff', textShadow: a ? 'none' : BORDE_SUB, margin: '0 2px'}}>{sinPunto(p.palabra)}</span>;
       })}
     </div>
   );
