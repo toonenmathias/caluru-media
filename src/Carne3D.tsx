@@ -149,5 +149,5 @@ export const Carne3D: React.FC = () => {
   const gi = G.reduce((m, g, i) => (t >= g[0][1] - 0.04 ? i : m), -1), g = gi >= 0 && t < G[gi][G[gi].length - 1][2] + 0.5 ? G[gi] : null; const fl = [T.baja, T.gira, T.corta].reduce((m, x) => Math.max(m, t >= x - 0.05 ? 1 - clamp((t - x) / 0.13) : 0), 0) * 0.75;
   return <AbsoluteFill style={{background: '#2a1622'}}><AbsoluteFill ref={caja} /><AbsoluteFill style={{background: '#fff3dc', opacity: fl}} />
     {g && <div style={{position: 'absolute', top: 268, left: 40, right: 40, display: 'flex', justifyContent: 'center', gap: 6, fontFamily, fontWeight: 800, fontSize: 78, transform: `scale(${0.86 + 0.14 * clamp((t - g[0][1] + 0.04) / 0.1)})`}}>{g.map((p, i) => { const ac = t >= p[1] - 0.03 && t < (g[i + 1]?.[1] ?? p[2] + 0.5) - 0.03; return <span key={i} style={{padding: '2px 18px', borderRadius: 22, background: ac ? '#F2B544' : 'transparent', color: ac ? '#16110f' : '#fff', WebkitTextStroke: ac ? '0' : '10px #16110f', paintOrder: 'stroke fill'}}>{p[0]}</span>; })}</div>}
-    <Audio src={staticFile('s9/voz.wav')} /><Audio src={staticFile('s9/sfx.wav')} /></AbsoluteFill>;
+    </AbsoluteFill>;
 };
