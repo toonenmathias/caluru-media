@@ -1,0 +1,11 @@
+import React from 'react';
+import {Composition, registerRoot} from 'remotion';
+import {Palabra, Reel3D, Video} from './kit';
+import camaron from './v/camaron'; import p_camaron from './voces/camaron.json';
+import chocolate from './v/chocolate'; import p_chocolate from './voces/chocolate.json';
+import claras from './v/claras'; import p_claras from './voces/claras.json';
+import menta from './v/menta'; import p_menta from './voces/menta.json';
+import fresa from './v/fresa'; import p_fresa from './voces/fresa.json';
+const L: [string, Video, Palabra[]][] = [['camaron', camaron, p_camaron as Palabra[]], ['chocolate', chocolate, p_chocolate as Palabra[]], ['claras', claras, p_claras as Palabra[]], ['menta', menta, p_menta as Palabra[]], ['fresa', fresa, p_fresa as Palabra[]]];
+const C = L.map(([id, V, P]) => ({id, d: Math.round((P[P.length - 1][2] + 1) * 30), c: () => <Reel3D V={V} P={P} />}));
+registerRoot(() => <>{C.map((x) => <Composition key={x.id} id={x.id} component={x.c} width={1080} height={1920} fps={30} durationInFrames={x.d} />)}</>);

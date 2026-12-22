@@ -31,7 +31,7 @@ jobs:
         with: {node-version: "20"}
       - run: npm install --no-audit --no-fund && npx remotion browser ensure
       - run: |
-          for n in 1 2 3; do npx remotion render src/index.tsx ${{ matrix.comp }} out/${{ matrix.comp }}-${{ matrix.i }}.mp4 --frames=${{ matrix.r }} --muted --gl=swangle --concurrency=2 --crf=17 --timeout=240000 && exit 0; done; exit 1
+          for n in 1 2 3; do npx remotion render src/reels.tsx ${{ matrix.comp }} out/${{ matrix.comp }}-${{ matrix.i }}.mp4 --frames=${{ matrix.r }} --muted --gl=swangle --concurrency=2 --crf=17 --timeout=240000 && exit 0; done; exit 1
       - uses: actions/upload-artifact@v4
         with: {name: "${{ matrix.comp }}-${{ matrix.i }}", path: out, retention-days: 5}
   unir:
