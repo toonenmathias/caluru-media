@@ -184,7 +184,7 @@ jobs:
           : > "data/cine/$CARPETA/agente.log"
           correr() { claude -p "$1" --model "$2" \
             --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python3 scripts/cine.py:*)" \
-            --permission-mode acceptEdits --output-format text >> "data/cine/$CARPETA/agente.log" 2>&1 || { echo "::error::El agente terminó con error (detalle en agente.log, en el repo privado)"; exit 1; }; }
+            --permission-mode acceptEdits --output-format json >> "data/cine/$CARPETA/agente.log" 2>&1 || { echo "::error::El agente terminó con error (detalle en agente.log, en el repo privado)"; exit 1; }; }
           if [ -n "$DIBUJO" ]; then
             if ! ls "data/cine/$CARPETA/audio/"*.mp3 >/dev/null 2>&1; then
               echo "Fase guion ($MODELO)"; correr "$(cat agente/CINE-fase-guion.md; echo "$PROMPT")" "$MODELO"
