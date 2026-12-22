@@ -1,0 +1,1 @@
+{"name":"nube3d","private":true,"license":"UNLICENSED","dependencies":{"@remotion/cli":"4.0.473","@remotion/google-fonts":"4.0.473","react":"19.2.3","react-dom":"19.2.3","remotion":"4.0.473","three":"0.180.0"},"devDependencies":{"@types/react":"19.2.7","@types/three":"0.180.0","typescript":"5.9.3"}}

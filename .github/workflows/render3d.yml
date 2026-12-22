@@ -1,0 +1,47 @@
+name: Render 3D
+on:
+  push:
+    branches: [render3d]
+    paths: ["pedido.json"]
+permissions: {contents: read}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: {m: "${{ steps.p.outputs.m }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'P'
+          import json
+          L=json.load(open('pedido.json')); L=L if isinstance(L,list) else [L]; o=[]
+          for d in L:
+              n,k=d['frames'],d['trozos']
+              for i in range(k): o.append({'comp':d['comp'],'i':f'{i:02d}','r':f"{n*i//k}-{n*(i+1)//k-1}"})
+          print('m='+json.dumps({'include':o}))
+          P
+  trozo:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy: {fail-fast: false, matrix: "${{ fromJSON(needs.plan.outputs.m) }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: "20"}
+      - run: npm install --no-audit --no-fund && npx remotion browser ensure
+      - run: |
+          for n in 1 2 3; do npx remotion render src/index.tsx ${{ matrix.comp }} out/${{ matrix.comp }}-${{ matrix.i }}.mp4 --frames=${{ matrix.r }} --muted --gl=swangle --concurrency=2 --crf=17 --timeout=240000 && exit 0; done; exit 1
+      - uses: actions/upload-artifact@v4
+        with: {name: "${{ matrix.comp }}-${{ matrix.i }}", path: out, retention-days: 5}
+  unir:
+    needs: [plan, trozo]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: t, merge-multiple: true}
+      - run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null; mkdir f; cd t
+          for c in $(ls *.mp4 | sed -E 's/-[0-9]+\.mp4$//' | sort -u); do ls $c-*.mp4 | sort | sed "s/.*/file '&'/" > $c.txt; ffmpeg -y -loglevel error -f concat -safe 0 -i $c.txt -c copy ../f/$c.mp4; ffmpeg -y -loglevel error -i ../f/$c.mp4 -vf "fps=2,scale=240:-1,tile=9x8" -frames:v 1 ../f/$c.jpg; done; ls -la ../f
+      - uses: actions/upload-artifact@v4
+        with: {name: final, path: f, retention-days: 10}
