@@ -1,0 +1,854 @@
+{
+ "id": "leche-en-la-puerta-del-refri",
+ "fondo": "crema",
+ "audio": "audio/leche-en-la-puerta-del-refri.mp3",
+ "duracion": 47.94,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Dónde guardas la leche? ¿En la puerta? Cuidado.",
+   "muestra": "Lugar: cocina de noche, un refrigerador abierto cortado de frente como casa de muñecas, luz azul-blanca dentro y cocina naranja fuera. Elementos: la botella de leche en la puerta, grande y a la izquierda, con carita de pánico y una gota de sudor; dos botes de salsa y un tarro de mostaza a su lado con gafas de sol, tranquilos; una mano en primer plano a punto de cerrar la puerta; ondas de aire naranja que entran; huevos en una huevera y un tomate dentro. Acciones: con «leche» la botella da un salto y se agarra a la repisa; con «Cuidado» la mano cierra la puerta de golpe y la botella se tambalea, los botes quietos. Paso: el zoom entra por la puerta hacia el plano 2.",
+   "inicio": 0.0,
+   "fin": 2.683
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Repartimos el refri; el inquilino de la puerta te sorprenderá.",
+   "muestra": "Lugar: el refri entero de frente, como edificio de cinco pisos con cartelitos en cada estante (puerta, arriba, medio, abajo) que se encienden uno a uno. Elementos: la puerta a la derecha con la botella, el aderezo y la mostaza; los estantes con leche, huevos, un plato tapado, un filete envasado abajo del todo; una linterna que recorre el edificio; un signo de pregunta grande sobre una de las salsas. Acciones: con «Repartimos» cada cartel se enciende de arriba abajo; con «puerta» la luz se queda en la puerta y la mostaza se baja las gafas. Paso: barrido lateral hasta la puerta vista de lado.",
+   "inicio": 2.683,
+   "fin": 5.965
+  },
+  {
+   "tipo": "dato",
+   "voz": "Cada vez que abres, entra aire de la cocina.",
+   "muestra": "Lugar: la puerta vista de lado, a ras del suelo de la cocina, con el interior azul a un lado y la cocina naranja al otro. Elementos: la puerta grande en bisagra con tres repisas, botella de leche, salsa, mostaza; una mano que tira del asa; un termómetro de pared grande pegado a la puerta con mercurio rojo; ondas de aire naranja contra ondas azules que chocan en una línea vertical; una flecha curva de vaivén. Acciones: con «abres» la puerta oscila abierta y el aire naranja entra en bocanadas; con «aire» el mercurio sube y baja y la leche se marea; la puerta rebota cerrada. Paso: un portazo sacude la escena y corte a la repisa.",
+   "inicio": 5.965,
+   "fin": 8.222
+  },
+  {
+   "tipo": "giro",
+   "voz": "Algunos aguantan ese vaivén. Otros no. ¿Quiénes?",
+   "muestra": "Lugar: la repisa de la puerta, de frente, como un escenario con dos bandos: izquierda los valientes, derecha los frágiles. Elementos: aderezo, mostaza y salsa de tomate con gafas de sol y brazos cruzados; una botella de leche y una huevera con cara de miedo del otro lado; un letrero «¿quién aguanta?» que se balancea; ondas naranjas que golpean la puerta; una lupa grande. Acciones: con «aguantan» los botes de salsa se ponen firmes y flexionan; con «Otros no» la leche se pone pálida y la huevera se agita; con «Quiénes» la lupa se acerca a los botes. Paso: la lupa entra en un bote.",
+   "inicio": 8.222,
+   "fin": 11.367
+  },
+  {
+   "tipo": "dato",
+   "voz": "Aguantan salsas y aderezos: azúcar y acidez los protegen.",
+   "muestra": "Lugar: corte microscópico dentro de un bote de aderezo, líquido espeso rojo-ámbar, visto de cerca como un acuario. Elementos: el bote grande en el centro con sus gafas; granitos de azúcar como cristales dorados que forman un escudo; gotitas de vinagre con forma de rayos amarillos que ahuyentan a unas bacterias pequeñas y verdosas con cara de susto; un cartel «azúcar» y otro «ácido» con flechas; ondas naranjas de la puerta que rebotan en el escudo. Acciones: con «azúcar» los cristales dorados forman el escudo; con «acidez» los rayos amarillos echan a las bacterias; con «protegen» el bote levanta el pulgar. Paso: el escudo se aleja y vuelve la repisa.",
+   "inicio": 11.367,
+   "fin": 14.854
+  },
+  {
+   "tipo": "dato",
+   "voz": "Leche y huevos, dentro, donde el frío es estable.",
+   "muestra": "Lugar: el estante interior del refri, de frente, luz azul hielo y tranquila, copos de frío suaves. Elementos: la botella de leche en el centro, ya relajada, con una manta pequeña; una huevera con seis huevos que duermen con antifaz; un cartón de jugo; un queso; un yogur; un termómetro de pared quieto al fondo; copos de nieve diminutos. Acciones: con «Leche» una mano baja la botella de la puerta y la coloca en el estante; con «huevos» los huevos entran en fila y se acomodan; con «estable» el termómetro se queda quieto. Paso: la mano cierra la puerta con suavidad y la vista baja al estante de abajo.",
+   "inicio": 14.854,
+   "fin": 17.863
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero falta lo más delicado: la carne cruda.",
+   "muestra": "Lugar: los estantes de en medio, de frente, desde donde se ve el estante de abajo medio oscuro con un signo de pregunta. Elementos: un plato tapado de sobras con cara de preocupación; una ensalada lista en un bol; una bandeja de filete crudo envasado con ojos, sostenida por una mano con guante de cocina que duda entre estantes; flechas con interrogantes hacia tres estantes; una gota roja que cae del envase. Acciones: con «delicado» la ensalada y las sobras se pegan al fondo; con «cruda» la bandeja se asoma y gotea; la mano sube y baja la bandeja. Paso: la bandeja cae despacio hacia el estante de abajo.",
+   "inicio": 17.863,
+   "fin": 20.53
+  },
+  {
+   "tipo": "paso",
+   "voz": "¡Abajo del todo! Así, si gotea, no cae sobre nada listo.",
+   "muestra": "Lugar: corte lateral del refri a lo largo de los estantes, con el estante de abajo iluminado como un cajón fuerte. Elementos: la bandeja de filete envasado abajo del todo, con casco de obra y pulgar arriba; una gota roja que cae a un platito de seguridad; arriba, la ensalada y las sobras tapadas, con un paraguas pequeño cada una; flechas verticales que marcan la caída de la gota; un cartel «cruda: abajo». Acciones: con «Abajo» la bandeja se encaja en el estante inferior con un clac; con «gotea» una gota roja cae al platito y las comidas de arriba se secan la frente aliviadas; con «listo» un check verde sobre la ensalada. Paso: la cámara se mete dentro del refri.",
+   "inicio": 20.53,
+   "fin": 24.359
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y cuánto frío hace falta?",
+   "muestra": "Lugar: el interior del refri visto desde dentro, un pasillo azul de estantes con una pantalla digital apagada en el centro. Elementos: la leche, la huevera, las sobras y la carne cada una en su sitio mirando la pantalla; un copo de nieve grande; un signo de pregunta que flota; un pingüino de juguete con bufanda de mascota. Acciones: con «cuánto» el signo de pregunta crece; con «frío» los inquilinos tiritan; la pantalla parpadea lista para encenderse. Paso: la pantalla se enciende.",
+   "inicio": 24.359,
+   "fin": 25.931
+  },
+  {
+   "tipo": "dato",
+   "voz": "Por debajo de cinco grados, dice la OMS.",
+   "muestra": "Lugar: el mismo pasillo azul visto desde dentro, con el termómetro digital grande en el centro. Elementos: pantalla digital que marca menos de 5 °C en verde con un copo de nieve; la leche, la huevera, las sobras y la carne con el pulgar arriba; letras «por debajo de 5 °C» flotando; un cartel pequeño «fuente: OMS»; el pingüino aplaudiendo. Acciones: con «debajo» una flecha hacia abajo baja hasta el tope y la pantalla se pone verde; con «cinco» el 5 se ilumina; con «OMS» aparece el cartel de la fuente. Paso: la cámara sale del refri hacia atrás.",
+   "inicio": 25.931,
+   "fin": 28.598
+  },
+  {
+   "tipo": "dato",
+   "voz": "¡Y el rey de la puerta es el aderezo: aguanta cualquier portazo!",
+   "muestra": "Lugar: el refri entero de frente, ya ordenado como edificio con todos los vecinos en su piso. Elementos: el aderezo y la mostaza en la puerta, con corona de cartón y capa roja, sobre un pedestal de repisa; la leche, los huevos y la carne en sus pisos con carteles verdes; ondas naranjas del aire que rebotan inofensivas contra el bote; confeti pequeño; un portazo enorme dibujado como onda. Acciones: con «rey» el aderezo se corona y sube al pedestal; con «portazo» la puerta se cierra de golpe y todo el edificio tiembla menos el bote, que saluda; con «aguanta» el bote levanta el pulgar. Paso: la puerta se cierra del todo y la escena se oscurece a azul noche.",
+   "inicio": 28.598,
+   "fin": 32.119
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien guarda la leche en la puerta.",
+   "muestra": "Lugar: la cocina de noche, a ras de mesa, con el refri cerrado al fondo desenfocado. Elementos: un móvil grande en primer plano con una burbuja de mensaje que lleva un icono de botella de leche sonriente; un dedo pulgar a punto de pulsar «enviar»; un corazoncito; el refri con una nota adhesiva «mira esto». Acciones: con «Mándaselo» la burbuja sale volando del móvil hacia la derecha; con «leche» la botella de la burbuja saluda; con «puerta» una puerta pequeña se abre y se cierra tras ella. Paso: el móvil se desliza hacia abajo.",
+   "inicio": 32.119,
+   "fin": 34.102
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy: leche dentro, carne abajo, salsas en la puerta.",
+   "muestra": "Lugar: el refri abierto de frente, ya ordenado, iluminado en azul, con tres etiquetas grandes que se señalan con un dedo. Elementos: botella de leche en un estante de dentro con una flecha «dentro»; bandeja de carne abajo con flecha «abajo»; salsas y aderezos en la puerta con flecha «puerta»; tres checks verdes grandes; una mano que reparte. Acciones: con «leche» la botella entra y aparece el primer check; con «carne» la bandeja baja y el segundo check; con «salsas» los botes se acomodan en la puerta y el tercer check. Paso: los tres checks se hacen pequeños y suben a una esquina.",
+   "inicio": 34.102,
+   "fin": 37.487
+  },
+  {
+   "tipo": "problema",
+   "voz": "Abres el refri, huele raro y tiras otra bolsa de comida.",
+   "muestra": "Lugar: la cocina de noche, luz fría del refri abierto sobre una persona cansada de dibujo estilizado (con cara, ceño fruncido, pijama) de pie delante. Elementos: la persona con la nariz arrugada y una mano en la nariz; una nube verde de olor que sale de un cajón; una bolsa de basura abierta en el suelo, medio llena de verduras blandas y un envase de yogur; un recibo del súper largo colgando de la puerta; estantes medio llenos. Acciones: con «huele» la nube verde sube y la persona retrocede; con «tiras» su mano deja caer una bolsa de comida en el cubo; con «otra» el recibo se alarga hasta el suelo. Paso: la persona suspira, la luz fría se vuelve cálida y se funde a la siguiente.",
+   "inicio": 37.487,
+   "fin": 40.632
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru la lista sale sola: compras lo justo y respiras.",
+   "muestra": "Lugar: la misma cocina, ahora cálida y luminosa, con la misma persona estilizada, ya sonriente y relajada, con el móvil grande en la mano. Elementos: el móvil grande mostrando una lista de la compra ordenada con casillas marcadas y el logo de brote verde de Caluru; el refri abierto al fondo, ordenado y con lo justo dentro; una bolsa del súper pequeña sobre la encimera; el cubo de basura vacío; un suspiro dibujado como nubecita de alivio. Acciones: con «Caluru» el logo aparece en la pantalla y brilla; con «sola» las casillas de la lista se marcan una a una; con «respiras» la persona suelta el aire y los hombros bajan. Paso: el móvil se acerca hasta ocupar la pantalla.",
+   "inicio": 40.632,
+   "fin": 44.188
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Lugar: fondo liso verde Caluru con textura suave, el móvil grande centrado con el logo de brote verde en pantalla. Elementos: texto «Si tienes iPhone, comenta APP y te envío Caluru.»; un globo de comentario con la palabra APP; una flecha curva del globo al móvil; el brote del logo con carita sonriente; hojitas flotando; el pequeño refri del plano inicial en una esquina con el pulgar arriba. Acciones: con «comenta» el globo APP aparece y rebota; con «envío» una flecha lleva el móvil hacia la derecha; con «Caluru» el brote se abre con un brillo. Paso: fundido final.",
+   "inicio": 44.188,
+   "fin": 47.94
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Dónde",
+   "inicio": 0.0,
+   "fin": 0.25
+  },
+  {
+   "palabra": "guardas",
+   "inicio": 0.274,
+   "fin": 0.513
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.547,
+   "fin": 0.632
+  },
+  {
+   "palabra": "leche?",
+   "inicio": 0.65,
+   "fin": 0.957
+  },
+  {
+   "palabra": "¿En",
+   "inicio": 1.231,
+   "fin": 1.299
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.333,
+   "fin": 1.368
+  },
+  {
+   "palabra": "puerta?",
+   "inicio": 1.436,
+   "fin": 1.778
+  },
+  {
+   "palabra": "Cuidado.",
+   "inicio": 2.051,
+   "fin": 2.667
+  },
+  {
+   "palabra": "Repartimos",
+   "inicio": 2.803,
+   "fin": 3.282
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.35,
+   "fin": 3.385
+  },
+  {
+   "palabra": "refri;",
+   "inicio": 3.419,
+   "fin": 3.966
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.0,
+   "fin": 4.034
+  },
+  {
+   "palabra": "inquilino",
+   "inicio": 4.103,
+   "fin": 4.444
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.479,
+   "fin": 4.513
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.581,
+   "fin": 4.65
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 4.718,
+   "fin": 4.923
+  },
+  {
+   "palabra": "te",
+   "inicio": 4.991,
+   "fin": 5.128
+  },
+  {
+   "palabra": "sorprenderá.",
+   "inicio": 5.197,
+   "fin": 5.812
+  },
+  {
+   "palabra": "Cada",
+   "inicio": 6.085,
+   "fin": 6.222
+  },
+  {
+   "palabra": "vez",
+   "inicio": 6.291,
+   "fin": 6.427
+  },
+  {
+   "palabra": "que",
+   "inicio": 6.496,
+   "fin": 6.564
+  },
+  {
+   "palabra": "abres,",
+   "inicio": 6.632,
+   "fin": 6.974
+  },
+  {
+   "palabra": "entra",
+   "inicio": 7.043,
+   "fin": 7.248
+  },
+  {
+   "palabra": "aire",
+   "inicio": 7.316,
+   "fin": 7.521
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.556,
+   "fin": 7.59
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.624,
+   "fin": 7.658
+  },
+  {
+   "palabra": "cocina.",
+   "inicio": 7.726,
+   "fin": 8.205
+  },
+  {
+   "palabra": "Algunos",
+   "inicio": 8.342,
+   "fin": 8.684
+  },
+  {
+   "palabra": "aguantan",
+   "inicio": 8.752,
+   "fin": 9.094
+  },
+  {
+   "palabra": "ese",
+   "inicio": 9.197,
+   "fin": 9.299
+  },
+  {
+   "palabra": "vaivén.",
+   "inicio": 9.368,
+   "fin": 9.846
+  },
+  {
+   "palabra": "Otros",
+   "inicio": 9.983,
+   "fin": 10.325
+  },
+  {
+   "palabra": "no.",
+   "inicio": 10.393,
+   "fin": 10.667
+  },
+  {
+   "palabra": "¿Quiénes?",
+   "inicio": 10.803,
+   "fin": 11.35
+  },
+  {
+   "palabra": "Aguantan",
+   "inicio": 11.487,
+   "fin": 11.897
+  },
+  {
+   "palabra": "salsas",
+   "inicio": 11.966,
+   "fin": 12.308
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.376,
+   "fin": 12.421
+  },
+  {
+   "palabra": "aderezos:",
+   "inicio": 12.468,
+   "fin": 13.06
+  },
+  {
+   "palabra": "azúcar",
+   "inicio": 13.128,
+   "fin": 13.538
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.562,
+   "fin": 13.584
+  },
+  {
+   "palabra": "acidez",
+   "inicio": 13.607,
+   "fin": 14.017
+  },
+  {
+   "palabra": "los",
+   "inicio": 14.085,
+   "fin": 14.154
+  },
+  {
+   "palabra": "protegen.",
+   "inicio": 14.222,
+   "fin": 14.838
+  },
+  {
+   "palabra": "Leche",
+   "inicio": 14.974,
+   "fin": 15.316
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.385,
+   "fin": 15.453
+  },
+  {
+   "palabra": "huevos,",
+   "inicio": 15.521,
+   "fin": 15.966
+  },
+  {
+   "palabra": "dentro,",
+   "inicio": 16.068,
+   "fin": 16.547
+  },
+  {
+   "palabra": "donde",
+   "inicio": 16.615,
+   "fin": 16.786
+  },
+  {
+   "palabra": "el",
+   "inicio": 16.821,
+   "fin": 16.889
+  },
+  {
+   "palabra": "frío",
+   "inicio": 16.957,
+   "fin": 17.162
+  },
+  {
+   "palabra": "es",
+   "inicio": 17.231,
+   "fin": 17.299
+  },
+  {
+   "palabra": "estable.",
+   "inicio": 17.402,
+   "fin": 17.846
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 17.983,
+   "fin": 18.12
+  },
+  {
+   "palabra": "falta",
+   "inicio": 18.188,
+   "fin": 18.393
+  },
+  {
+   "palabra": "lo",
+   "inicio": 18.462,
+   "fin": 18.53
+  },
+  {
+   "palabra": "más",
+   "inicio": 18.598,
+   "fin": 18.735
+  },
+  {
+   "palabra": "delicado:",
+   "inicio": 18.803,
+   "fin": 19.487
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.556,
+   "fin": 19.624
+  },
+  {
+   "palabra": "carne",
+   "inicio": 19.761,
+   "fin": 20.034
+  },
+  {
+   "palabra": "cruda.",
+   "inicio": 20.103,
+   "fin": 20.513
+  },
+  {
+   "palabra": "¡Abajo",
+   "inicio": 20.65,
+   "fin": 21.06
+  },
+  {
+   "palabra": "del",
+   "inicio": 21.128,
+   "fin": 21.197
+  },
+  {
+   "palabra": "todo!",
+   "inicio": 21.333,
+   "fin": 21.675
+  },
+  {
+   "palabra": "Así,",
+   "inicio": 21.88,
+   "fin": 22.291
+  },
+  {
+   "palabra": "si",
+   "inicio": 22.359,
+   "fin": 22.427
+  },
+  {
+   "palabra": "gotea,",
+   "inicio": 22.462,
+   "fin": 22.974
+  },
+  {
+   "palabra": "no",
+   "inicio": 23.043,
+   "fin": 23.111
+  },
+  {
+   "palabra": "cae",
+   "inicio": 23.179,
+   "fin": 23.385
+  },
+  {
+   "palabra": "sobre",
+   "inicio": 23.419,
+   "fin": 23.59
+  },
+  {
+   "palabra": "nada",
+   "inicio": 23.658,
+   "fin": 23.863
+  },
+  {
+   "palabra": "listo.",
+   "inicio": 23.932,
+   "fin": 24.342
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 24.479,
+   "fin": 24.684
+  },
+  {
+   "palabra": "cuánto",
+   "inicio": 24.752,
+   "fin": 24.991
+  },
+  {
+   "palabra": "frío",
+   "inicio": 25.026,
+   "fin": 25.231
+  },
+  {
+   "palabra": "hace",
+   "inicio": 25.265,
+   "fin": 25.436
+  },
+  {
+   "palabra": "falta?",
+   "inicio": 25.504,
+   "fin": 25.983
+  },
+  {
+   "palabra": "Por",
+   "inicio": 26.051,
+   "fin": 26.12
+  },
+  {
+   "palabra": "debajo",
+   "inicio": 26.188,
+   "fin": 26.462
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.53,
+   "fin": 26.598
+  },
+  {
+   "palabra": "cinco",
+   "inicio": 26.667,
+   "fin": 26.872
+  },
+  {
+   "palabra": "grados,",
+   "inicio": 27.009,
+   "fin": 27.419
+  },
+  {
+   "palabra": "dice",
+   "inicio": 27.521,
+   "fin": 27.624
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.692,
+   "fin": 27.761
+  },
+  {
+   "palabra": "OMS.",
+   "inicio": 27.897,
+   "fin": 28.615
+  },
+  {
+   "palabra": "¡Y",
+   "inicio": 28.718,
+   "fin": 28.786
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.855,
+   "fin": 28.923
+  },
+  {
+   "palabra": "rey",
+   "inicio": 28.991,
+   "fin": 29.06
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.128,
+   "fin": 29.197
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.231,
+   "fin": 29.265
+  },
+  {
+   "palabra": "puerta",
+   "inicio": 29.333,
+   "fin": 29.607
+  },
+  {
+   "palabra": "es",
+   "inicio": 29.675,
+   "fin": 29.744
+  },
+  {
+   "palabra": "el",
+   "inicio": 29.778,
+   "fin": 29.812
+  },
+  {
+   "palabra": "aderezo:",
+   "inicio": 29.88,
+   "fin": 30.427
+  },
+  {
+   "palabra": "aguanta",
+   "inicio": 30.53,
+   "fin": 30.906
+  },
+  {
+   "palabra": "cualquier",
+   "inicio": 30.974,
+   "fin": 31.385
+  },
+  {
+   "palabra": "portazo!",
+   "inicio": 31.453,
+   "fin": 32.205
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 32.239,
+   "fin": 32.615
+  },
+  {
+   "palabra": "a",
+   "inicio": 32.65,
+   "fin": 32.684
+  },
+  {
+   "palabra": "quien",
+   "inicio": 32.718,
+   "fin": 32.821
+  },
+  {
+   "palabra": "guarda",
+   "inicio": 32.889,
+   "fin": 33.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.094,
+   "fin": 33.162
+  },
+  {
+   "palabra": "leche",
+   "inicio": 33.231,
+   "fin": 33.368
+  },
+  {
+   "palabra": "en",
+   "inicio": 33.436,
+   "fin": 33.504
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.538,
+   "fin": 33.573
+  },
+  {
+   "palabra": "puerta.",
+   "inicio": 33.641,
+   "fin": 34.188
+  },
+  {
+   "palabra": "Hoy:",
+   "inicio": 34.222,
+   "fin": 34.598
+  },
+  {
+   "palabra": "leche",
+   "inicio": 34.701,
+   "fin": 34.872
+  },
+  {
+   "palabra": "dentro,",
+   "inicio": 34.94,
+   "fin": 35.419
+  },
+  {
+   "palabra": "carne",
+   "inicio": 35.521,
+   "fin": 35.692
+  },
+  {
+   "palabra": "abajo,",
+   "inicio": 35.863,
+   "fin": 36.239
+  },
+  {
+   "palabra": "salsas",
+   "inicio": 36.308,
+   "fin": 36.718
+  },
+  {
+   "palabra": "en",
+   "inicio": 36.786,
+   "fin": 36.855
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.889,
+   "fin": 36.923
+  },
+  {
+   "palabra": "puerta.",
+   "inicio": 36.991,
+   "fin": 37.538
+  },
+  {
+   "palabra": "Abres",
+   "inicio": 37.607,
+   "fin": 37.812
+  },
+  {
+   "palabra": "el",
+   "inicio": 37.846,
+   "fin": 37.88
+  },
+  {
+   "palabra": "refri,",
+   "inicio": 37.949,
+   "fin": 38.427
+  },
+  {
+   "palabra": "huele",
+   "inicio": 38.462,
+   "fin": 38.701
+  },
+  {
+   "palabra": "raro",
+   "inicio": 38.769,
+   "fin": 39.111
+  },
+  {
+   "palabra": "y",
+   "inicio": 39.145,
+   "fin": 39.179
+  },
+  {
+   "palabra": "tiras",
+   "inicio": 39.248,
+   "fin": 39.521
+  },
+  {
+   "palabra": "otra",
+   "inicio": 39.59,
+   "fin": 39.726
+  },
+  {
+   "palabra": "bolsa",
+   "inicio": 39.795,
+   "fin": 40.0
+  },
+  {
+   "palabra": "de",
+   "inicio": 40.068,
+   "fin": 40.137
+  },
+  {
+   "palabra": "comida.",
+   "inicio": 40.239,
+   "fin": 40.684
+  },
+  {
+   "palabra": "Con",
+   "inicio": 40.752,
+   "fin": 40.821
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 40.923,
+   "fin": 41.162
+  },
+  {
+   "palabra": "la",
+   "inicio": 41.231,
+   "fin": 41.299
+  },
+  {
+   "palabra": "lista",
+   "inicio": 41.436,
+   "fin": 41.573
+  },
+  {
+   "palabra": "sale",
+   "inicio": 41.641,
+   "fin": 41.846
+  },
+  {
+   "palabra": "sola:",
+   "inicio": 41.915,
+   "fin": 42.393
+  },
+  {
+   "palabra": "compras",
+   "inicio": 42.462,
+   "fin": 42.735
+  },
+  {
+   "palabra": "lo",
+   "inicio": 42.769,
+   "fin": 42.803
+  },
+  {
+   "palabra": "justo",
+   "inicio": 42.872,
+   "fin": 43.35
+  },
+  {
+   "palabra": "y",
+   "inicio": 43.385,
+   "fin": 43.419
+  },
+  {
+   "palabra": "respiras.",
+   "inicio": 43.487,
+   "fin": 44.239
+  },
+  {
+   "palabra": "Si",
+   "inicio": 44.308,
+   "fin": 44.376
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 44.444,
+   "fin": 44.65
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 44.718,
+   "fin": 45.06
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 45.128,
+   "fin": 45.538
+  },
+  {
+   "palabra": "APP",
+   "inicio": 45.709,
+   "fin": 45.88
+  },
+  {
+   "palabra": "y",
+   "inicio": 45.915,
+   "fin": 45.949
+  },
+  {
+   "palabra": "te",
+   "inicio": 46.017,
+   "fin": 46.085
+  },
+  {
+   "palabra": "envío",
+   "inicio": 46.188,
+   "fin": 46.427
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 46.496,
+   "fin": 47.043
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "salto"
+ }
+}
