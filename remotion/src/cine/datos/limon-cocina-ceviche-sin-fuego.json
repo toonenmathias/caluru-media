@@ -1,0 +1,844 @@
+{
+ "id": "limon-cocina-ceviche-sin-fuego",
+ "fondo": "crema",
+ "audio": "audio/limon-cocina-ceviche-sin-fuego.mp3",
+ "duracion": 47.87,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Cómo cocina un limón un pescado sin llama?",
+   "muestra": "Cenital sobre la mesa de madera de una cevichería de playa al atardecer: cuenco turquesa grande en el centro con seis cubos de pescado translúcidos con carita; alrededor, cebolla morada, ramitas de cilantro, un salero, una vela y un farolillo. En 'limón' una media lima gigante cae desde arriba exprimiéndose; en 'llama' la vela parpadea y uno de los cubos la apaga de un soplido y se encoge de hombros. Pasa al siguiente con un zoom dentro del cuenco hacia un cubo.",
+   "inicio": 0.0,
+   "fin": 2.547
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Entra al cubo de pescado; al final, un aviso importante.",
+   "muestra": "A ras de mesa: un cubo de pescado enorme, translúcido y rosado, ocupa el centro con carita curiosa; el cuenco, el limón y la cebolla desenfocados detrás, sol bajo y olas al fondo. En 'Entra' una lupa (círculo con lente) se desliza hasta su superficie y el cubo guiña. En 'aviso' un cartel amarillo de exclamación asoma tímido en una esquina y se esconde. Transición: la lupa se traga la pantalla y entramos al interior.",
+   "inicio": 2.547,
+   "fin": 6.034
+  },
+  {
+   "tipo": "dato",
+   "voz": "Entra transparente. Sale blanco y firme, como hervido.",
+   "muestra": "Pantalla dividida arriba/abajo sobre la mesa: arriba 'ANTES', cubo transparente de gelatina rosada con luz que lo atraviesa, carita relajada; abajo 'DESPUÉS', cubo blanco opaco, firme, con carita ufana y gorrito de cocinero. En 'transparente' el cubo de arriba deja pasar rayos de luz amarilla; en 'blanco y firme' el de abajo hace un rebote duro. En 'hervido' aparece una olla humeante tachada y un termómetro marcando cero llama. Transición: el panel de arriba crece y se abre por dentro.",
+   "inicio": 6.034,
+   "fin": 9.589
+  },
+  {
+   "tipo": "paso",
+   "voz": "Su carne es proteína: hilitos enrollados como resortes.",
+   "muestra": "Corte por dentro del cubo, fondo rosa translúcido con luz que entra desde arriba: ocho resortes de proteína de colores (coral, amarillo, turquesa, violeta) flotan enrollados, de 3 tamaños, cada uno con ojitos y sonrisa, entre burbujitas de agua. En 'hilitos' uno se estira como chicle; en 'resortes' todos hacen boing sincronizados. Etiqueta 'PROTEÍNA' con flecha a un resorte. Transición: un chorro verde cae desde arriba.",
+   "inicio": 9.589,
+   "fin": 13.145
+  },
+  {
+   "tipo": "giro",
+   "voz": "Cae el limón. ¿Qué les hace a esos resortes?",
+   "muestra": "Mismo interior, los resortes mirando hacia arriba preocupados. En 'Cae' una gota verde enorme desciende lenta desde la superficie con cara traviesa. En 'hace' los resortes se encogen, ojos grandes y signos de interrogación pequeños aparecen sobre ellos. Transición: la gota golpea y un splash verde llena el cuadro.",
+   "inicio": 13.145,
+   "fin": 15.88
+  },
+  {
+   "tipo": "dato",
+   "voz": "El limón es muy ácido: su pH ronda el 2.",
+   "muestra": "Plano de estudio sobre la mesa: una media lima gigante en primer plano con carita seria, y detrás una regla de pH vertical de colores (rojo abajo, verde, azul arriba) con una flecha que baja desde 7 hasta marcar cerca del 2 en 'ácido'; en 'pH ronda el 2' un número grande '2' pulsa. Al lado, un vaso de agua con carita (pH 7) mira asustado y se aparta. Transición: una gota de la lima se mete en la carne.",
+   "inicio": 15.88,
+   "fin": 19.025
+  },
+  {
+   "tipo": "paso",
+   "voz": "¡Zas! El ácido desenrolla los resortes.",
+   "muestra": "Dentro de la carne, primer plano: cinco gotas verdes con carita de héroe y gorrito aterrizan junto a los resortes. En '¡Zas!' un destello blanco y una onda; en 'desenrolla' cada gota agarra la punta de un resorte y tira, convirtiéndolo en una cuerda larga y recta, cara de sorpresa y chispas. Transición: las cuerdas largas se agitan hacia la izquierda del cuadro.",
+   "inicio": 19.025,
+   "fin": 21.555
+  },
+  {
+   "tipo": "giro",
+   "voz": "¡Pero ahí viene lo raro!",
+   "muestra": "Plano amplio por dentro: las cuerdas largas de colores flotan sueltas, balanceándose, miradas nerviosas entre ellas, gotas verdes espectadoras al fondo. En 'quietos' una cuerda se mueve sola hacia otra; en 'raro' aparece un signo de exclamación rojo y las cuerdas se acercan. Transición: se acercan hasta tocarse y se anudan.",
+   "inicio": 21.555,
+   "fin": 22.854
+  },
+  {
+   "tipo": "paso",
+   "voz": "Se enredan en una malla que tapa la luz: blanco y opaco.",
+   "muestra": "Dentro de la carne, desde un ángulo más lejano: las cuerdas se anudan y tejen una malla apretada de colores que ocupa el centro; desde arriba bajan rayos de luz amarilla. En 'malla' la red se cierra con un clac; en 'tapa la luz' los rayos chocan y rebotan sin pasar, con una sombra debajo; en 'blanco y opaco' el fondo rosa translúcido se vuelve blanco lechoso con un barrido de izquierda a derecha. Transición: el cuadro se aleja y la malla blanca vuelve a ser el cubo.",
+   "inicio": 22.854,
+   "fin": 26.205
+  },
+  {
+   "tipo": "giro",
+   "voz": "Y el aviso: cambiar la textura no mata a todos los microbios.",
+   "muestra": "Corte dentro del cubo ya blanco: la malla de proteínas con huecos pequeños; cuatro microbios verdes de carita pícara con gafas oscuras se cuelan por los huecos, uno saluda con la mano, otro hace gesto de silencio. Las gotas verdes miran derrotadas desde fuera de la malla. En 'aviso' un cartel amarillo de exclamación entra con un golpe; en 'no mata a todos' una gota hace una X con los brazos y un microbio le saca la lengua. Transición: el cartel crece y llena la pantalla con un parpadeo.",
+   "inicio": 26.205,
+   "fin": 29.555
+  },
+  {
+   "tipo": "dato",
+   "voz": "Por eso el pescado tiene que estar fresquísimo.",
+   "muestra": "Mostrador de pescadería con hielo picado visto de frente: un pescado entero brillante sobre el hielo, ojos claros y sonrisa, cartel 'HOY' en la esquina, bandeja con dos filetes y un termómetro marcando frío (azul), copos de hielo cayendo. En 'fresquísimo' el pescado brilla con destello y aparece un sello verde de visto bueno; un cubo marchito de carita triste al fondo es descartado por una mano. Transición: la mano levanta el pescado bueno y lo mete en una bolsa.",
+   "inicio": 29.555,
+   "fin": 31.948
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien exprime limón y se queda tranquilo.",
+   "muestra": "Mesa de cevichería al atardecer, plano medio: persona ilustrada de espaldas con delantal, exprimiendo una lima sobre el cuenco con gesto de satisfacción; sobre su cabeza una burbuja '¡Ya está cocinado!'. En 'exprime' salen gotas; en 'tranquilo' un cubo de pescado le muestra un cartel amarillo '¿seguro?'. Un móvil dibujado lanza una flecha-mensaje hacia ella. Transición: la burbuja se desinfla y se funde a la cocina.",
+   "inicio": 31.948,
+   "fin": 34.444
+  },
+  {
+   "tipo": "regla",
+   "voz": "Cómpralo hoy, guárdalo frío y úsalo pronto.",
+   "muestra": "Cocina de casa de día, vista frontal: sobre la encimera, bolsa de pescadería con pescado fresco; a la derecha una nevera abierta con luz azul y un termómetro con copo; arriba un calendario con la casilla 'hoy' marcada. En 'mismo día' el círculo verde del calendario se dibuja; en 'bien frío' el pescado entra en la nevera y sale vaho azul; en 'pronto' un reloj de arena gira. Transición: la puerta de la nevera se cierra.",
+   "inicio": 34.444,
+   "fin": 37.077
+  },
+  {
+   "tipo": "problema",
+   "voz": "Compras pescado fresquísimo y, tres días después, lo tiras.",
+   "muestra": "Cocina de noche, la persona ilustrada de frente con ojeras y gesto de culpa delante de la nevera abierta con luz fría; en la mano un paquete de pescado grisáceo con carita triste y moscas dibujadas; a su lado el cubo de basura abierto. En 'compras' el calendario muestra un día 1 con bolsa nueva; en 'tres días después' las hojas pasan hasta el 3 y el pescado pierde color; en 'tiras' el paquete cae al cubo con un plop. Transición: la nevera se cierra y la luz de la cocina se apaga.",
+   "inicio": 37.077,
+   "fin": 40.427
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru la lista sale sola: compras lo justo y nada se pierde.",
+   "muestra": "Misma cocina, ahora cálida de día: la persona ilustrada sonriente y relajada sujeta un móvil enorme con la lista de la compra de Caluru ya hecha (casillas con pescado, limón, cebolla y cilantro marcadas, logo del brote verde); en la encimera, una bolsa con justo esos productos. En 'lista sale sola' los productos se marcan uno a uno con ding; en 'nada se pierde' la nevera abierta aparece ordenada y sin sobras, con una carita contenta. Transición: el móvil crece hasta llenar la pantalla para el cierre.",
+   "inicio": 40.427,
+   "fin": 44.154
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Fondo verde Caluru liso con luz suave de atardecer: logo del brote verde con cabeza redonda grande en el centro, un iPhone ilustrado debajo con un globito de comentario que escribe 'APP' letra a letra, un cuenco pequeño de ceviche y una lima al fondo como guiño; en 'comenta APP' el globito rebota; en 'Caluru' el brote crece y brilla. Cierre con un guiño del cubo de pescado.",
+   "inicio": 44.154,
+   "fin": 47.87
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Cómo",
+   "inicio": 0.0,
+   "fin": 0.205
+  },
+  {
+   "palabra": "cocina",
+   "inicio": 0.274,
+   "fin": 0.547
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.615,
+   "fin": 0.684
+  },
+  {
+   "palabra": "limón",
+   "inicio": 0.786,
+   "fin": 1.094
+  },
+  {
+   "palabra": "un",
+   "inicio": 1.128,
+   "fin": 1.162
+  },
+  {
+   "palabra": "pescado",
+   "inicio": 1.231,
+   "fin": 1.641
+  },
+  {
+   "palabra": "sin",
+   "inicio": 1.709,
+   "fin": 1.846
+  },
+  {
+   "palabra": "llama?",
+   "inicio": 1.915,
+   "fin": 2.427
+  },
+  {
+   "palabra": "Entra",
+   "inicio": 2.667,
+   "fin": 2.94
+  },
+  {
+   "palabra": "al",
+   "inicio": 2.974,
+   "fin": 3.009
+  },
+  {
+   "palabra": "cubo",
+   "inicio": 3.077,
+   "fin": 3.282
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.35,
+   "fin": 3.385
+  },
+  {
+   "palabra": "pescado;",
+   "inicio": 3.419,
+   "fin": 4.103
+  },
+  {
+   "palabra": "al",
+   "inicio": 4.171,
+   "fin": 4.239
+  },
+  {
+   "palabra": "final,",
+   "inicio": 4.376,
+   "fin": 4.718
+  },
+  {
+   "palabra": "un",
+   "inicio": 4.786,
+   "fin": 4.855
+  },
+  {
+   "palabra": "aviso",
+   "inicio": 4.923,
+   "fin": 5.128
+  },
+  {
+   "palabra": "importante.",
+   "inicio": 5.197,
+   "fin": 5.812
+  },
+  {
+   "palabra": "Entra",
+   "inicio": 6.154,
+   "fin": 6.427
+  },
+  {
+   "palabra": "transparente.",
+   "inicio": 6.496,
+   "fin": 7.179
+  },
+  {
+   "palabra": "Sale",
+   "inicio": 7.521,
+   "fin": 7.726
+  },
+  {
+   "palabra": "blanco",
+   "inicio": 7.795,
+   "fin": 8.137
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.205,
+   "fin": 8.274
+  },
+  {
+   "palabra": "firme,",
+   "inicio": 8.342,
+   "fin": 8.752
+  },
+  {
+   "palabra": "como",
+   "inicio": 8.821,
+   "fin": 8.957
+  },
+  {
+   "palabra": "hervido.",
+   "inicio": 8.991,
+   "fin": 9.538
+  },
+  {
+   "palabra": "Su",
+   "inicio": 9.709,
+   "fin": 9.846
+  },
+  {
+   "palabra": "carne",
+   "inicio": 9.915,
+   "fin": 10.188
+  },
+  {
+   "palabra": "es",
+   "inicio": 10.256,
+   "fin": 10.393
+  },
+  {
+   "palabra": "proteína:",
+   "inicio": 10.496,
+   "fin": 11.145
+  },
+  {
+   "palabra": "hilitos",
+   "inicio": 11.179,
+   "fin": 11.556
+  },
+  {
+   "palabra": "enrollados",
+   "inicio": 11.624,
+   "fin": 12.103
+  },
+  {
+   "palabra": "como",
+   "inicio": 12.171,
+   "fin": 12.308
+  },
+  {
+   "palabra": "resortes.",
+   "inicio": 12.376,
+   "fin": 13.06
+  },
+  {
+   "palabra": "Cae",
+   "inicio": 13.265,
+   "fin": 13.538
+  },
+  {
+   "palabra": "el",
+   "inicio": 13.607,
+   "fin": 13.675
+  },
+  {
+   "palabra": "limón.",
+   "inicio": 13.744,
+   "fin": 14.222
+  },
+  {
+   "palabra": "¿Qué",
+   "inicio": 14.359,
+   "fin": 14.427
+  },
+  {
+   "palabra": "les",
+   "inicio": 14.496,
+   "fin": 14.632
+  },
+  {
+   "palabra": "hace",
+   "inicio": 14.701,
+   "fin": 14.838
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.906,
+   "fin": 14.951
+  },
+  {
+   "palabra": "esos",
+   "inicio": 14.997,
+   "fin": 15.111
+  },
+  {
+   "palabra": "resortes?",
+   "inicio": 15.179,
+   "fin": 15.829
+  },
+  {
+   "palabra": "El",
+   "inicio": 16.0,
+   "fin": 16.068
+  },
+  {
+   "palabra": "limón",
+   "inicio": 16.137,
+   "fin": 16.342
+  },
+  {
+   "palabra": "es",
+   "inicio": 16.41,
+   "fin": 16.479
+  },
+  {
+   "palabra": "muy",
+   "inicio": 16.615,
+   "fin": 16.752
+  },
+  {
+   "palabra": "ácido:",
+   "inicio": 16.821,
+   "fin": 17.368
+  },
+  {
+   "palabra": "su",
+   "inicio": 17.436,
+   "fin": 17.504
+  },
+  {
+   "palabra": "pH",
+   "inicio": 17.573,
+   "fin": 17.709
+  },
+  {
+   "palabra": "ronda",
+   "inicio": 17.801,
+   "fin": 18.393
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.462,
+   "fin": 18.53
+  },
+  {
+   "palabra": "2.",
+   "inicio": 18.598,
+   "fin": 18.974
+  },
+  {
+   "palabra": "¡Zas!",
+   "inicio": 19.145,
+   "fin": 19.556
+  },
+  {
+   "palabra": "El",
+   "inicio": 19.761,
+   "fin": 19.897
+  },
+  {
+   "palabra": "ácido",
+   "inicio": 19.966,
+   "fin": 20.171
+  },
+  {
+   "palabra": "desenrolla",
+   "inicio": 20.239,
+   "fin": 20.786
+  },
+  {
+   "palabra": "los",
+   "inicio": 20.855,
+   "fin": 20.923
+  },
+  {
+   "palabra": "resortes.",
+   "inicio": 21.026,
+   "fin": 21.47
+  },
+  {
+   "palabra": "¡Pero",
+   "inicio": 21.675,
+   "fin": 21.88
+  },
+  {
+   "palabra": "ahí",
+   "inicio": 21.949,
+   "fin": 22.051
+  },
+  {
+   "palabra": "viene",
+   "inicio": 22.085,
+   "fin": 22.291
+  },
+  {
+   "palabra": "lo",
+   "inicio": 22.325,
+   "fin": 22.359
+  },
+  {
+   "palabra": "raro!",
+   "inicio": 22.427,
+   "fin": 22.838
+  },
+  {
+   "palabra": "Se",
+   "inicio": 22.974,
+   "fin": 23.043
+  },
+  {
+   "palabra": "enredan",
+   "inicio": 23.111,
+   "fin": 23.453
+  },
+  {
+   "palabra": "en",
+   "inicio": 23.487,
+   "fin": 23.521
+  },
+  {
+   "palabra": "una",
+   "inicio": 23.59,
+   "fin": 23.726
+  },
+  {
+   "palabra": "malla",
+   "inicio": 23.761,
+   "fin": 24.0
+  },
+  {
+   "palabra": "que",
+   "inicio": 24.068,
+   "fin": 24.137
+  },
+  {
+   "palabra": "tapa",
+   "inicio": 24.205,
+   "fin": 24.41
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.479,
+   "fin": 24.547
+  },
+  {
+   "palabra": "luz:",
+   "inicio": 24.581,
+   "fin": 25.026
+  },
+  {
+   "palabra": "blanco",
+   "inicio": 25.094,
+   "fin": 25.436
+  },
+  {
+   "palabra": "y",
+   "inicio": 25.573,
+   "fin": 25.607
+  },
+  {
+   "palabra": "opaco.",
+   "inicio": 25.641,
+   "fin": 26.188
+  },
+  {
+   "palabra": "Y",
+   "inicio": 26.325,
+   "fin": 26.393
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.462,
+   "fin": 26.53
+  },
+  {
+   "palabra": "aviso:",
+   "inicio": 26.598,
+   "fin": 27.077
+  },
+  {
+   "palabra": "cambiar",
+   "inicio": 27.111,
+   "fin": 27.419
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.453,
+   "fin": 27.487
+  },
+  {
+   "palabra": "textura",
+   "inicio": 27.556,
+   "fin": 27.897
+  },
+  {
+   "palabra": "no",
+   "inicio": 28.034,
+   "fin": 28.103
+  },
+  {
+   "palabra": "mata",
+   "inicio": 28.171,
+   "fin": 28.444
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.49,
+   "fin": 28.536
+  },
+  {
+   "palabra": "todos",
+   "inicio": 28.581,
+   "fin": 28.786
+  },
+  {
+   "palabra": "los",
+   "inicio": 28.855,
+   "fin": 28.923
+  },
+  {
+   "palabra": "microbios.",
+   "inicio": 28.991,
+   "fin": 29.607
+  },
+  {
+   "palabra": "Por",
+   "inicio": 29.675,
+   "fin": 29.744
+  },
+  {
+   "palabra": "eso",
+   "inicio": 29.812,
+   "fin": 29.88
+  },
+  {
+   "palabra": "el",
+   "inicio": 29.915,
+   "fin": 29.949
+  },
+  {
+   "palabra": "pescado",
+   "inicio": 30.017,
+   "fin": 30.359
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 30.427,
+   "fin": 30.564
+  },
+  {
+   "palabra": "que",
+   "inicio": 30.632,
+   "fin": 30.701
+  },
+  {
+   "palabra": "estar",
+   "inicio": 30.838,
+   "fin": 30.974
+  },
+  {
+   "palabra": "fresquísimo.",
+   "inicio": 31.043,
+   "fin": 31.897
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 32.068,
+   "fin": 32.479
+  },
+  {
+   "palabra": "a",
+   "inicio": 32.502,
+   "fin": 32.524
+  },
+  {
+   "palabra": "quien",
+   "inicio": 32.547,
+   "fin": 32.684
+  },
+  {
+   "palabra": "exprime",
+   "inicio": 32.786,
+   "fin": 33.026
+  },
+  {
+   "palabra": "limón",
+   "inicio": 33.128,
+   "fin": 33.368
+  },
+  {
+   "palabra": "y",
+   "inicio": 33.402,
+   "fin": 33.436
+  },
+  {
+   "palabra": "se",
+   "inicio": 33.504,
+   "fin": 33.573
+  },
+  {
+   "palabra": "queda",
+   "inicio": 33.641,
+   "fin": 33.846
+  },
+  {
+   "palabra": "tranquilo.",
+   "inicio": 33.949,
+   "fin": 34.53
+  },
+  {
+   "palabra": "Cómpralo",
+   "inicio": 34.564,
+   "fin": 34.94
+  },
+  {
+   "palabra": "hoy,",
+   "inicio": 34.974,
+   "fin": 35.35
+  },
+  {
+   "palabra": "guárdalo",
+   "inicio": 35.385,
+   "fin": 35.692
+  },
+  {
+   "palabra": "frío",
+   "inicio": 35.761,
+   "fin": 36.034
+  },
+  {
+   "palabra": "y",
+   "inicio": 36.103,
+   "fin": 36.171
+  },
+  {
+   "palabra": "úsalo",
+   "inicio": 36.239,
+   "fin": 36.513
+  },
+  {
+   "palabra": "pronto.",
+   "inicio": 36.581,
+   "fin": 37.128
+  },
+  {
+   "palabra": "Compras",
+   "inicio": 37.197,
+   "fin": 37.402
+  },
+  {
+   "palabra": "pescado",
+   "inicio": 37.47,
+   "fin": 37.744
+  },
+  {
+   "palabra": "fresquísimo",
+   "inicio": 37.812,
+   "fin": 38.496
+  },
+  {
+   "palabra": "y,",
+   "inicio": 38.598,
+   "fin": 38.838
+  },
+  {
+   "palabra": "tres",
+   "inicio": 38.906,
+   "fin": 38.974
+  },
+  {
+   "palabra": "días",
+   "inicio": 39.043,
+   "fin": 39.179
+  },
+  {
+   "palabra": "después,",
+   "inicio": 39.248,
+   "fin": 39.726
+  },
+  {
+   "palabra": "lo",
+   "inicio": 39.795,
+   "fin": 39.863
+  },
+  {
+   "palabra": "tiras.",
+   "inicio": 39.932,
+   "fin": 40.479
+  },
+  {
+   "palabra": "Con",
+   "inicio": 40.547,
+   "fin": 40.615
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 40.684,
+   "fin": 40.957
+  },
+  {
+   "palabra": "la",
+   "inicio": 40.991,
+   "fin": 41.026
+  },
+  {
+   "palabra": "lista",
+   "inicio": 41.094,
+   "fin": 41.368
+  },
+  {
+   "palabra": "sale",
+   "inicio": 41.436,
+   "fin": 41.641
+  },
+  {
+   "palabra": "sola:",
+   "inicio": 41.709,
+   "fin": 42.188
+  },
+  {
+   "palabra": "compras",
+   "inicio": 42.291,
+   "fin": 42.53
+  },
+  {
+   "palabra": "lo",
+   "inicio": 42.564,
+   "fin": 42.598
+  },
+  {
+   "palabra": "justo",
+   "inicio": 42.667,
+   "fin": 43.077
+  },
+  {
+   "palabra": "y",
+   "inicio": 43.111,
+   "fin": 43.145
+  },
+  {
+   "palabra": "nada",
+   "inicio": 43.282,
+   "fin": 43.487
+  },
+  {
+   "palabra": "se",
+   "inicio": 43.556,
+   "fin": 43.624
+  },
+  {
+   "palabra": "pierde.",
+   "inicio": 43.692,
+   "fin": 44.239
+  },
+  {
+   "palabra": "Si",
+   "inicio": 44.274,
+   "fin": 44.308
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 44.444,
+   "fin": 44.65
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 44.718,
+   "fin": 45.128
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 45.197,
+   "fin": 45.538
+  },
+  {
+   "palabra": "APP",
+   "inicio": 45.675,
+   "fin": 45.812
+  },
+  {
+   "palabra": "y",
+   "inicio": 45.88,
+   "fin": 45.915
+  },
+  {
+   "palabra": "te",
+   "inicio": 45.949,
+   "fin": 46.017
+  },
+  {
+   "palabra": "envío",
+   "inicio": 46.085,
+   "fin": 46.359
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 46.462,
+   "fin": 46.974
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "salto"
+ }
+}
