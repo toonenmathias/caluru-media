@@ -1,0 +1,788 @@
+{
+ "id": "verduras-doradas-una-sola-capa",
+ "fondo": "crema",
+ "audio": "audio/verduras-doradas-una-sola-capa.mp3",
+ "duracion": 40.9,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Por qué tus verduras salen aguadas y en el restaurante, doradas?",
+   "muestra": "Sartén vista desde arriba, de noche, con luz cálida de fogón. Centro: montón de rodajas de calabacín con carita, apretadas hasta el borde, pálidas y brillantes de agua; alrededor: asa de la sartén a la derecha, aceite que brilla, llama azul asomando por abajo, tapa de cobre colgada al fondo. Un charco de gotas azules con ojos se junta en el borde. Con «aguadas» las gotas tiemblan y las rodajas ponen cara de decepción; con «doradas» un cartel en la esquina izquierda enseña una sartén de restaurante con rodajas doradas brillando. Corte rápido con zoom hacia el aceite.",
+   "inicio": 0.0,
+   "fin": 3.162
+  },
+  {
+   "tipo": "golpe",
+   "voz": "No es la sartén. Mira el vapor por dentro.",
+   "muestra": "Zoom al borde de la sartén: la sartén cara de cobre brillante a un lado, con etiqueta de precio tachada, y la sartén barata de aluminio al otro, las dos con el mismo montón de rodajas. Corona de cinco elementos: sartén cara, sartén barata, tachado rojo, lupa grande en el centro, flecha de vapor blanco que sube. Con «No es la sartén» el tachado cae sobre el precio; con «vapor» la lupa se desliza al centro y el vapor sube en espiral. Se pasa con un barrido de lupa hacia el interior de una rodaja.",
+   "inicio": 3.162,
+   "fin": 5.76
+  },
+  {
+   "tipo": "dato",
+   "voz": "Un calabacín es casi todo agua, y el calor la suelta.",
+   "muestra": "Corte microscópico dentro de una rodaja de calabacín: paredes verdes de células como bolsitas redondas, cada una llena de agua azul con una gotita con ojos dentro. Seis a ocho células en rejilla, la célula central grande con una gotita protagonista saludando. Un cartel «casi todo es agua» con una barra azul llena al 95 % sobre la rodaja entera, esquina superior. Con «calor» una llama pequeña aparece abajo y las gotitas se ponen a sudar; con «soltando» las gotitas atraviesan las paredes y salen al exterior. Se pasa con las gotas cayendo hacia abajo, fuera del plano.",
+   "inicio": 5.76,
+   "fin": 8.906
+  },
+  {
+   "tipo": "paso",
+   "voz": "Con espacio, el agua se escapa en vapor y se dora.",
+   "muestra": "Sartén vista desde arriba con solo siete rodajas de calabacín bien separadas, cada una con carita relajada y un tono dorado que va ganando; entre ellas, huecos oscuros de la sartén. De cada rodaja salen nubecitas de vapor blanco que suben y se pierden por el extractor al fondo, que gira. Gotitas azules con alas de vapor, felices, se van volando. Con «espacio» aparecen líneas punteadas de hueco entre las rodajas; con «dora» las rodajas pasan de verde pálido a dorado con un destello. Se pasa girando la cámara hasta ponerla a ras de aceite.",
+   "inicio": 8.906,
+   "fin": 11.572
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero amontónalas, y el vapor se queda atrapado.",
+   "muestra": "Misma sartén desde arriba pero llena: dieciséis rodajas apiladas en dos capas, aplastadas con caras agobiadas, sin huecos. Las nubecitas de vapor chocan contra la rodaja de arriba y rebotan hacia abajo con cara de susto. Una gotita grande en el centro mira angustiada hacia arriba como si buscara la salida. Con «amontónalas» las rodajas caen desde arriba y llenan la sartén con un golpe de cámara; con «atrapada» una reja de rayas aparece sobre el vapor. Se pasa con un tajo de corte lateral que parte la sartén en dos.",
+   "inicio": 11.572,
+   "fin": 14.102
+  },
+  {
+   "tipo": "paso",
+   "voz": "Cae al fondo. Ya no doras: hierves en su propio jugo.",
+   "muestra": "Corte lateral de la sartén a ras del aceite: el fondo es una piscina azul de agua con burbujas pequeñas que suben. Las rodajas de calabacín flotan y se bañan en ella, sudorosas, una con gafas de bucear y otra con flotador. Encima, una segunda capa aplastada. En la pared derecha, un termómetro grande con carita; abajo, un fuego naranja. Con «fondo» el agua sube de nivel; con «hierves» las burbujas se multiplican y se ve el hervor; con «jugo» una rodaja saca el pulgar sudado. Se pasa subiendo hacia el termómetro.",
+   "inicio": 14.102,
+   "fin": 17.521
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y el dorado? El agua hierve a cien grados y ahí te quedas.",
+   "muestra": "Primer plano del termómetro atascado en 100 con una gran etiqueta '100 °C' y una gota con casco que lo sujeta hacia abajo como un freno. Dos barras comparadas en el centro: una barra azul 'agua líquida' que detiene la temperatura en 100 y otra dorada 'dorado' más arriba, inalcanzable. Burbujas con cara que explotan alrededor y la sartén al fondo con la piscina. Con «cien grados» el número 100 parpadea con un destello; con «ahí te quedas» el termómetro choca contra el techo y se oye el golpe. Se pasa con un corte a la mano que baja la llama.",
+   "inicio": 17.521,
+   "fin": 20.803
+  },
+  {
+   "tipo": "giro",
+   "voz": "No te faltaba una sartén mejor: te sobraba verdura.",
+   "muestra": "Mesa de bistró a ras de mesa: a la izquierda la sartén cara con un lazo, a la derecha un cuenco enorme de rodajas de calabacín que desborda. La sartén cara con cara de ofendida mira la montaña de rodajas con cara de culpa; el cuenco tiene un cartel 'demasiada'. Una balanza al centro inclina el platillo del calabacín hacia abajo y sube el de la sartén. Con «No te faltaba» la sartén cara se quita el lazo; con «te sobraba» la montaña de verdura se pone una etiqueta roja 'de más'. Se pasa con las rodajas dorándose en el plato final, listo, brillante.",
+   "inicio": 20.803,
+   "fin": 23.675
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a ese amigo que lo echa todo junto.",
+   "muestra": "Cocina de noche con un amigo de dibujos animados (muñeco estilizado, sin cara realista, con gorro torcido) que vacía una bolsa enorme de verduras de golpe en una sartén ya desbordada, rodajas volando. Al fondo, un móvil sobre la encimera con un botón 'enviar' y un avión de papel saliendo. Los calabacines con carita lo miran con cara de pánico. Con «Mándaselo» el avión de papel despega de la pantalla; con «de una vez» la bolsa se vuelca. Se pasa con el avión saliendo del cuadro.",
+   "inicio": 23.675,
+   "fin": 25.931
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy: sartén bien caliente, una capa, y dos tandas si sobra.",
+   "muestra": "Sartén vista desde arriba, humeante y bien caliente, con diez rodajas de calabacín en una sola capa, separadas, doradas. Tres tarjetas con iconos grandes arriba: llama (caliente), cuadrícula con huecos (espacio), reloj de arena (paciencia). La mano con espátula da la vuelta a una rodaja y se ve la cara dorada brillante. Con «caliente» la tarjeta de la llama se ilumina; con «una capa» la de cuadrícula; con «dos tandas» el reloj de arena gira y un plato con rodajas en espera se acerca a la sartén. Se pasa con un cierre de zoom a la cara dorada del calabacín sonriendo.",
+   "inicio": 25.931,
+   "fin": 29.76
+  },
+  {
+   "tipo": "problema",
+   "voz": "Son las nueve, abres la nevera y otra vez no sabes qué cenar.",
+   "muestra": "Cocina de noche, a ras de suelo frente a la nevera abierta: una persona de dibujos animados estilizada (cara sencilla, ojeras, pijama, ceño fruncido, mano en la cadera) con la luz fría de la nevera sobre su cara. Dentro de la nevera: calabacín solitario, medio limón, un yogur, dos huevos, un frasco sin etiqueta y una cebolla. Sobre la puerta, un reloj de pared marca las 21:00. Una bocadilla con interrogación sale de su cabeza. Con «nueve» el reloj hace tic y parpadea; con «nevera» la luz fría se enciende; con «no sabes» tres interrogaciones suben de su cabeza. Se pasa con un fundido a la misma cocina más cálida.",
+   "inicio": 29.76,
+   "fin": 33.042
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru la semana ya está decidida: abres, cocinas y respiras.",
+   "muestra": "La misma cocina, ahora cálida, ya resuelta: la persona de dibujos animados sonriente y relajada sostiene un móvil grande, con la pantalla mostrando un plan semanal con los siete días y una receta de calabacín marcada para hoy. Sobre la encimera, el calabacín cortado en rodajas junto a la sartén caliente, y una nubecita de vapor dorada. Alrededor: reloj que ya no importa, nevera cerrada con una nota, una taza humeante, luz de lámpara cálida. Con «decidida» las casillas del plan se marcan una a una con visto verde; con «respiras» la persona suelta un suspiro de alivio y los hombros bajan. Se pasa con un zoom a la pantalla del móvil.",
+   "inicio": 33.042,
+   "fin": 37.213
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Fondo verde Caluru liso con textura suave de hojas; el móvil grande en el centro con el logo del brote verde y la pantalla del plan semanal; a su lado, una burbuja de comentario con la palabra APP escribiéndose letra a letra y un dedo estilizado que pulsa enviar. Alrededor, rodajas de calabacín doradas con carita saludando como confeti. Con «comenta APP» la burbuja aparece y escribe APP; con «te envío» una flecha lleva el logo desde la burbuja al móvil. Se acaba con un destello en el logo.",
+   "inicio": 37.213,
+   "fin": 40.9
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Por",
+   "inicio": 0.0,
+   "fin": 0.137
+  },
+  {
+   "palabra": "qué",
+   "inicio": 0.171,
+   "fin": 0.205
+  },
+  {
+   "palabra": "tus",
+   "inicio": 0.274,
+   "fin": 0.342
+  },
+  {
+   "palabra": "verduras",
+   "inicio": 0.41,
+   "fin": 0.752
+  },
+  {
+   "palabra": "salen",
+   "inicio": 0.821,
+   "fin": 0.957
+  },
+  {
+   "palabra": "aguadas",
+   "inicio": 1.06,
+   "fin": 1.436
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.504,
+   "fin": 1.538
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.573,
+   "fin": 1.641
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.675,
+   "fin": 1.709
+  },
+  {
+   "palabra": "restaurante,",
+   "inicio": 1.812,
+   "fin": 2.393
+  },
+  {
+   "palabra": "doradas?",
+   "inicio": 2.427,
+   "fin": 3.077
+  },
+  {
+   "palabra": "No",
+   "inicio": 3.282,
+   "fin": 3.419
+  },
+  {
+   "palabra": "es",
+   "inicio": 3.487,
+   "fin": 3.624
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.658,
+   "fin": 3.692
+  },
+  {
+   "palabra": "sartén.",
+   "inicio": 3.761,
+   "fin": 4.274
+  },
+  {
+   "palabra": "Mira",
+   "inicio": 4.444,
+   "fin": 4.65
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.684,
+   "fin": 4.718
+  },
+  {
+   "palabra": "vapor",
+   "inicio": 4.809,
+   "fin": 4.991
+  },
+  {
+   "palabra": "por",
+   "inicio": 5.06,
+   "fin": 5.197
+  },
+  {
+   "palabra": "dentro.",
+   "inicio": 5.299,
+   "fin": 5.709
+  },
+  {
+   "palabra": "Un",
+   "inicio": 5.88,
+   "fin": 5.949
+  },
+  {
+   "palabra": "calabacín",
+   "inicio": 6.017,
+   "fin": 6.496
+  },
+  {
+   "palabra": "es",
+   "inicio": 6.564,
+   "fin": 6.701
+  },
+  {
+   "palabra": "casi",
+   "inicio": 6.735,
+   "fin": 6.974
+  },
+  {
+   "palabra": "todo",
+   "inicio": 7.043,
+   "fin": 7.248
+  },
+  {
+   "palabra": "agua,",
+   "inicio": 7.316,
+   "fin": 7.795
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.829,
+   "fin": 7.863
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.932,
+   "fin": 8.0
+  },
+  {
+   "palabra": "calor",
+   "inicio": 8.068,
+   "fin": 8.274
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.342,
+   "fin": 8.41
+  },
+  {
+   "palabra": "suelta.",
+   "inicio": 8.444,
+   "fin": 8.889
+  },
+  {
+   "palabra": "Con",
+   "inicio": 9.026,
+   "fin": 9.162
+  },
+  {
+   "palabra": "espacio,",
+   "inicio": 9.265,
+   "fin": 9.709
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.778,
+   "fin": 9.846
+  },
+  {
+   "palabra": "agua",
+   "inicio": 9.949,
+   "fin": 10.051
+  },
+  {
+   "palabra": "se",
+   "inicio": 10.085,
+   "fin": 10.12
+  },
+  {
+   "palabra": "escapa",
+   "inicio": 10.188,
+   "fin": 10.462
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.496,
+   "fin": 10.53
+  },
+  {
+   "palabra": "vapor",
+   "inicio": 10.598,
+   "fin": 10.872
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.009,
+   "fin": 11.043
+  },
+  {
+   "palabra": "se",
+   "inicio": 11.077,
+   "fin": 11.214
+  },
+  {
+   "palabra": "dora.",
+   "inicio": 11.248,
+   "fin": 11.59
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 11.692,
+   "fin": 11.897
+  },
+  {
+   "palabra": "amontónalas,",
+   "inicio": 11.966,
+   "fin": 12.65
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.684,
+   "fin": 12.718
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.752,
+   "fin": 12.786
+  },
+  {
+   "palabra": "vapor",
+   "inicio": 12.821,
+   "fin": 13.06
+  },
+  {
+   "palabra": "se",
+   "inicio": 13.128,
+   "fin": 13.197
+  },
+  {
+   "palabra": "queda",
+   "inicio": 13.265,
+   "fin": 13.47
+  },
+  {
+   "palabra": "atrapado.",
+   "inicio": 13.504,
+   "fin": 14.085
+  },
+  {
+   "palabra": "Cae",
+   "inicio": 14.222,
+   "fin": 14.427
+  },
+  {
+   "palabra": "al",
+   "inicio": 14.496,
+   "fin": 14.564
+  },
+  {
+   "palabra": "fondo.",
+   "inicio": 14.632,
+   "fin": 15.043
+  },
+  {
+   "palabra": "Ya",
+   "inicio": 15.179,
+   "fin": 15.316
+  },
+  {
+   "palabra": "no",
+   "inicio": 15.35,
+   "fin": 15.385
+  },
+  {
+   "palabra": "doras:",
+   "inicio": 15.453,
+   "fin": 15.932
+  },
+  {
+   "palabra": "hierves",
+   "inicio": 16.0,
+   "fin": 16.41
+  },
+  {
+   "palabra": "en",
+   "inicio": 16.444,
+   "fin": 16.479
+  },
+  {
+   "palabra": "su",
+   "inicio": 16.547,
+   "fin": 16.615
+  },
+  {
+   "palabra": "propio",
+   "inicio": 16.684,
+   "fin": 16.957
+  },
+  {
+   "palabra": "jugo.",
+   "inicio": 17.026,
+   "fin": 17.47
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 17.641,
+   "fin": 17.709
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.744,
+   "fin": 17.778
+  },
+  {
+   "palabra": "dorado?",
+   "inicio": 17.846,
+   "fin": 18.188
+  },
+  {
+   "palabra": "El",
+   "inicio": 18.462,
+   "fin": 18.53
+  },
+  {
+   "palabra": "agua",
+   "inicio": 18.598,
+   "fin": 18.735
+  },
+  {
+   "palabra": "hierve",
+   "inicio": 18.803,
+   "fin": 19.077
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.111,
+   "fin": 19.145
+  },
+  {
+   "palabra": "cien",
+   "inicio": 19.214,
+   "fin": 19.35
+  },
+  {
+   "palabra": "grados",
+   "inicio": 19.419,
+   "fin": 19.761
+  },
+  {
+   "palabra": "y",
+   "inicio": 19.829,
+   "fin": 19.897
+  },
+  {
+   "palabra": "ahí",
+   "inicio": 19.966,
+   "fin": 20.103
+  },
+  {
+   "palabra": "te",
+   "inicio": 20.171,
+   "fin": 20.239
+  },
+  {
+   "palabra": "quedas.",
+   "inicio": 20.308,
+   "fin": 20.752
+  },
+  {
+   "palabra": "No",
+   "inicio": 20.923,
+   "fin": 20.991
+  },
+  {
+   "palabra": "te",
+   "inicio": 21.06,
+   "fin": 21.128
+  },
+  {
+   "palabra": "faltaba",
+   "inicio": 21.162,
+   "fin": 21.47
+  },
+  {
+   "palabra": "una",
+   "inicio": 21.538,
+   "fin": 21.607
+  },
+  {
+   "palabra": "sartén",
+   "inicio": 21.675,
+   "fin": 21.949
+  },
+  {
+   "palabra": "mejor:",
+   "inicio": 22.017,
+   "fin": 22.496
+  },
+  {
+   "palabra": "te",
+   "inicio": 22.53,
+   "fin": 22.564
+  },
+  {
+   "palabra": "sobraba",
+   "inicio": 22.632,
+   "fin": 22.974
+  },
+  {
+   "palabra": "verdura.",
+   "inicio": 23.043,
+   "fin": 23.624
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 23.795,
+   "fin": 24.205
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.228,
+   "fin": 24.25
+  },
+  {
+   "palabra": "ese",
+   "inicio": 24.274,
+   "fin": 24.342
+  },
+  {
+   "palabra": "amigo",
+   "inicio": 24.41,
+   "fin": 24.615
+  },
+  {
+   "palabra": "que",
+   "inicio": 24.684,
+   "fin": 24.752
+  },
+  {
+   "palabra": "lo",
+   "inicio": 24.786,
+   "fin": 24.821
+  },
+  {
+   "palabra": "echa",
+   "inicio": 24.923,
+   "fin": 25.026
+  },
+  {
+   "palabra": "todo",
+   "inicio": 25.162,
+   "fin": 25.368
+  },
+  {
+   "palabra": "junto.",
+   "inicio": 25.436,
+   "fin": 25.88
+  },
+  {
+   "palabra": "Hoy:",
+   "inicio": 26.051,
+   "fin": 26.462
+  },
+  {
+   "palabra": "sartén",
+   "inicio": 26.53,
+   "fin": 26.872
+  },
+  {
+   "palabra": "bien",
+   "inicio": 26.94,
+   "fin": 27.077
+  },
+  {
+   "palabra": "caliente,",
+   "inicio": 27.145,
+   "fin": 27.761
+  },
+  {
+   "palabra": "una",
+   "inicio": 27.829,
+   "fin": 27.897
+  },
+  {
+   "palabra": "capa,",
+   "inicio": 27.966,
+   "fin": 28.376
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.41,
+   "fin": 28.444
+  },
+  {
+   "palabra": "dos",
+   "inicio": 28.513,
+   "fin": 28.718
+  },
+  {
+   "palabra": "tandas",
+   "inicio": 28.752,
+   "fin": 29.06
+  },
+  {
+   "palabra": "si",
+   "inicio": 29.094,
+   "fin": 29.128
+  },
+  {
+   "palabra": "sobra.",
+   "inicio": 29.197,
+   "fin": 29.675
+  },
+  {
+   "palabra": "Son",
+   "inicio": 29.88,
+   "fin": 29.949
+  },
+  {
+   "palabra": "las",
+   "inicio": 30.017,
+   "fin": 30.154
+  },
+  {
+   "palabra": "nueve,",
+   "inicio": 30.222,
+   "fin": 30.632
+  },
+  {
+   "palabra": "abres",
+   "inicio": 30.701,
+   "fin": 30.906
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.94,
+   "fin": 30.974
+  },
+  {
+   "palabra": "nevera",
+   "inicio": 31.111,
+   "fin": 31.316
+  },
+  {
+   "palabra": "y",
+   "inicio": 31.453,
+   "fin": 31.487
+  },
+  {
+   "palabra": "otra",
+   "inicio": 31.521,
+   "fin": 31.726
+  },
+  {
+   "palabra": "vez",
+   "inicio": 31.795,
+   "fin": 31.932
+  },
+  {
+   "palabra": "no",
+   "inicio": 32.0,
+   "fin": 32.068
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 32.205,
+   "fin": 32.479
+  },
+  {
+   "palabra": "qué",
+   "inicio": 32.547,
+   "fin": 32.615
+  },
+  {
+   "palabra": "cenar.",
+   "inicio": 32.718,
+   "fin": 33.06
+  },
+  {
+   "palabra": "Con",
+   "inicio": 33.162,
+   "fin": 33.299
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 33.368,
+   "fin": 33.641
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.675,
+   "fin": 33.709
+  },
+  {
+   "palabra": "semana",
+   "inicio": 33.778,
+   "fin": 34.051
+  },
+  {
+   "palabra": "ya",
+   "inicio": 34.12,
+   "fin": 34.256
+  },
+  {
+   "palabra": "está",
+   "inicio": 34.359,
+   "fin": 34.53
+  },
+  {
+   "palabra": "decidida:",
+   "inicio": 34.598,
+   "fin": 35.214
+  },
+  {
+   "palabra": "abres,",
+   "inicio": 35.282,
+   "fin": 35.761
+  },
+  {
+   "palabra": "cocinas",
+   "inicio": 35.863,
+   "fin": 36.239
+  },
+  {
+   "palabra": "y",
+   "inicio": 36.376,
+   "fin": 36.41
+  },
+  {
+   "palabra": "respiras.",
+   "inicio": 36.444,
+   "fin": 37.265
+  },
+  {
+   "palabra": "Si",
+   "inicio": 37.333,
+   "fin": 37.402
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 37.47,
+   "fin": 37.675
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 37.744,
+   "fin": 38.085
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 38.154,
+   "fin": 38.496
+  },
+  {
+   "palabra": "APP",
+   "inicio": 38.632,
+   "fin": 38.769
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.838,
+   "fin": 38.872
+  },
+  {
+   "palabra": "te",
+   "inicio": 38.906,
+   "fin": 38.974
+  },
+  {
+   "palabra": "envío",
+   "inicio": 39.043,
+   "fin": 39.316
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 39.385,
+   "fin": 40.0
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "salto"
+ }
+}
