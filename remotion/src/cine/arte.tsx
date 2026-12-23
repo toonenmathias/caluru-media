@@ -1,3 +1,4 @@
+import {loadFont as fFigtree} from '@remotion/google-fonts/Figtree';
 import React from 'react';
 import {useCurrentFrame, useVideoConfig} from 'remotion';
 import {loadFont as fAnton} from '@remotion/google-fonts/Anton';
@@ -34,7 +35,7 @@ export const FUENTES: Record<string, {fuente: string; peso?: number}> = {
 };
 // Contorno oscuro macizo para las palabras blancas del subtítulo clásico: se leen igual sobre fondo claro que oscuro.
 const BORDE_SUB = [[5,0],[-5,0],[0,5],[0,-5],[4,4],[-4,4],[4,-4],[-4,-4],[5,2],[-5,2],[5,-2],[-5,-2],[2,5],[-2,5],[2,-5],[-2,-5]].map(([x, y]) => `${x}px ${y}px 0 #16211B`).join(', ') + ', 0 9px 0 rgba(22,33,27,0.35)';
-export const SUBS = ['pastilla', 'recorte', 'rotulador', 'golpe', 'dymo', 'comic'];
+export const SUBS = ['mathias', 'pastilla', 'recorte', 'rotulador', 'golpe', 'dymo', 'comic'];
 export const ACABADOS = ['limpio', 'papel', 'riso', 'grano'];
 export const TRANSICIONES = ['flash', 'cortina', 'salto', 'ninguna'];
 
@@ -44,6 +45,7 @@ export const ctxDe = (a?: Arte) => {
 };
 export {ArteCtx};
 
+const figtree = fFigtree('normal', {weights: ['500', '800'], subsets: ['latin', 'latin-ext']}).fontFamily;
 // ───────── Subtítulos ─────────
 const INK = '#141414';
 const sinPunto = (s: string) => s.replace(/[.,;:]+$/, '');
@@ -69,7 +71,7 @@ export const Subs: React.FC<{palabras: Palabra[]; arte?: Arte}> = ({palabras, ar
   const t = frame / fps;
   const estilo = SUBS.includes(arte?.subs ?? '') ? (arte?.subs as string) : 'pastilla';
   const acento = arte?.acento || '#F2B544';
-  const grupos = React.useMemo(() => agrupa(palabras, estilo === 'golpe' ? 1 : 3, estilo === 'dymo' ? 15 : estilo === 'rotulador' ? 15 : estilo === 'recorte' ? 17 : 19), [palabras, estilo]);
+  const grupos = React.useMemo(() => agrupa(palabras, estilo === 'mathias' ? 4 : estilo === 'golpe' ? 1 : 3, estilo === 'mathias' ? 20 : estilo === 'dymo' ? 15 : estilo === 'rotulador' ? 15 : estilo === 'recorte' ? 17 : 19), [palabras, estilo]);
   const gi = grupos.findIndex((g, i) => t >= g[0].inicio - 0.05 && t < (grupos[i + 1]?.[0].inicio ?? g[g.length - 1].fin + 0.6) - 0.05);
   if (gi < 0) return null;
   const g = grupos[gi];
@@ -78,6 +80,18 @@ export const Subs: React.FC<{palabras: Palabra[]; arte?: Arte}> = ({palabras, ar
   const activa = (i: number) => t >= g[i].inicio - 0.03 && t < (g[i + 1]?.inicio ?? g[i].fin + 0.3);
   const pop = (p: Palabra, k = 0.14, dur = 0.16) => 1 + k * Math.max(0, 1 - (t - p.inicio) / dur);
 
+  if (estilo === 'mathias') {
+    // Estilo fijo desde el 22-dic: arriba a la izquierda, sin caja ni borde; la palabra que suena en blanco y negrita, las ya dichas en gris
+    return (
+      <div style={{position: 'absolute', left: 58, top: 268, width: 1000, display: 'flex', gap: 25, alignItems: 'baseline', fontFamily: figtree, fontSize: 98, lineHeight: 1.15, letterSpacing: -1, whiteSpace: 'nowrap'}}>
+        {g.map((p, i) => {
+          if (t < p.inicio - 0.05) return null;
+          const a = i === g.length - 1 || t < g[i + 1].inicio - 0.05, k = Math.min(1, (t - p.inicio + 0.05) / 0.12);
+          return <span key={i} style={{fontWeight: a ? 800 : 500, color: a ? '#FFFFFF' : 'rgba(236,226,218,0.62)', opacity: 0.3 + 0.7 * k, transform: `translateY(${(1 - k) * 14}px)`, display: 'inline-block'}}>{p.palabra.replace(/[.,;:]+$/, '')}</span>;
+        })}
+      </div>
+    );
+  }
   if (estilo === 'golpe') {
     // Una palabra cada vez, enorme: tipografía cinética
     const p = g[0], txt = sinPunto(p.palabra).toUpperCase();

@@ -41,6 +41,7 @@ export const Cine: React.FC<Viaje> = (v) => {
           <Transicion tipo={trans} desde={t} hasta={i === TRAMOS.length - 1 ? 9 : fin - T} acento={ctx.acento} primera={i === 0} />
         </svg>
       </ArteCtx.Provider>
+      {v.arte?.subs === 'mathias' ? <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 500, background: 'linear-gradient(180deg, rgba(38,16,8,0.86) 0%, rgba(38,16,8,0.8) 45%, rgba(38,16,8,0.62) 68%, rgba(38,16,8,0.22) 88%, rgba(38,16,8,0) 100%)'}} /> : null}
       <Subs palabras={v.palabras} arte={v.arte} />
       {v.audio ? <Audio src={staticFile(v.audio)} /> : null}
     </AbsoluteFill>
