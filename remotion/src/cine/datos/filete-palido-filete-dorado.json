@@ -1,0 +1,840 @@
+{
+ "id": "filete-palido-filete-dorado",
+ "fondo": "crema",
+ "audio": "audio/filete-palido-filete-dorado.mp3",
+ "duracion": 45.62,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Dos filetes iguales, el mismo fuego. ¿Por qué uno sale pálido?",
+   "muestra": "Lugar: asador de calle de noche, encuadre a ras de la plancha, pantalla partida en dos sartenes humeantes. Elementos: filete A (izquierda, grande, brillante, carita nerviosa), filete B (derecha, igual de grande, mate, carita tranquila), dos sartenes negras, humo rojizo, letrero de neón «ASADOR» al fondo, chispas de carbón, cartel «=» entre los dos. Acciones: en 'iguales' aparece el signo = entre ellos y parpadea; en 'pálido' el filete A palidece de golpe a gris-rosa y le sale un signo ¿? sobre la cabeza. Paso al siguiente: zoom rápido sobre el filete A.",
+   "inicio": 0.0,
+   "fin": 3.606
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Y lo que lo arregla cuesta diez segundos.",
+   "muestra": "Lugar: el mismo asador, plano de cronómetro grande de pared en neón. Elementos: un cronómetro rojo enorme en el centro, tras él los dos filetes pequeños, un rollo de papel de cocina asomando por un lado cubierto de interrogaciones, humo, el letrero ASADOR. Acciones: en 'diez' el cronómetro cuenta 10-9-8 como un pase rápido; en 'segundos' el papel de cocina se enciende un instante con una chispa de luz y se esconde. Paso: la cámara cae sobre el filete A.",
+   "inicio": 3.606,
+   "fin": 5.829
+  },
+  {
+   "tipo": "paso",
+   "voz": "El filete A llega mojado: su superficie brilla de agua.",
+   "muestra": "Lugar: primer plano del filete A sobre la tabla de madera, visto desde arriba en diagonal, con la sartén al fondo. Elementos: filete A grande en el centro, brillo blanco corriendo por su superficie, ocho gotitas con cara y ojos grandes pegadas en la carne, una gotita que resbala por el borde, tabla, sartén humeando y el cartel 'A' en rojo. Acciones: en 'mojado' las gotitas aparecen una a una con un plop; en 'brilla' un destello cruza la superficie. Paso: una gotita salta hacia la sartén y la cámara baja a ras.",
+   "inicio": 5.829,
+   "fin": 9.042
+  },
+  {
+   "tipo": "dato",
+   "voz": "Casi tres cuartas partes de un filete crudo es agua.",
+   "muestra": "Lugar: corte transversal del filete A, como un vaso de acuario con la sartén abajo. Elementos: bloque de carne rojo en sección con fibras, relleno azul ocupando casi tres cuartas partes (marcado por una línea y un letrero '3/4 AGUA'), gotitas con cara nadando dentro de las fibras, una pequeña fuente 'USDA' en una esquina, el filete B al fondo difuminado. Acciones: en 'agua' el azul sube desde abajo y llena el bloque hasta casi arriba; en 'tres cuartas' una llave marca el nivel. Paso: una gotita asoma por la superficie del bloque y se asoma a la sartén.",
+   "inicio": 9.042,
+   "fin": 11.846
+  },
+  {
+   "tipo": "giro",
+   "voz": "Esa agua hierve en la sartén. ¡Ssss! Y empieza el problema.",
+   "muestra": "Lugar: a ras del aceite de la sartén, corte lateral que muestra el filete A apoyado y el aceite caliente debajo. Elementos: filete A grande, capa de gotitas con carita entre la carne y el aceite, burbujas de vapor subiendo, aceite dorado brillante, fuego naranja bajo la sartén, nubes de vapor con letras 'SSS'. Acciones: en 'hierve' las gotitas se asustan y empiezan a burbujear; en 'Ssss' sale una nube de vapor del tamaño de media pantalla; en 'problema' un nubarrón rojo cruza el cielo del plano. Paso: el termómetro entra deslizándose por la derecha.",
+   "inicio": 11.846,
+   "fin": 15.743
+  },
+  {
+   "tipo": "giro",
+   "voz": "Mientras hierve, no pasa de cien grados. El dorado pide más.",
+   "muestra": "Lugar: junto a la sartén con el filete A, plano grande de un termómetro con cara a la derecha, el marcador del duelo. Elementos: termómetro vertical gigante con escala 0 a 200 en rojo neón, una línea gruesa en 100 con un techo de vapor sobre ella, un cartel 'DORADO' arriba a la altura de 150 con un letrero que dice 'aquí arriba', el filete A pálido debajo en la sartén, burbujas. Acciones: en 'cien' el mercurio sube y se atasca contra el techo de vapor con un golpe; en 'pide más' el cartel DORADO se ilumina arriba y el termómetro lo mira, frustrado. Paso: el cartel DORADO se apaga y se cae a la sartén.",
+   "inicio": 15.743,
+   "fin": 19.299
+  },
+  {
+   "tipo": "giro",
+   "voz": "Gana el agua: A se cuece y sale pálido. ¿Y el B?",
+   "muestra": "Lugar: la sartén de A desde arriba, el filete visto casi cenital. Elementos: filete A en el centro, ahora gris-rosa, un charco de jugo alrededor con burbujas, vapor, tres gotitas con carita derrotada, el cartel 'A' tachado en rojo, una bandera blanca que ondea desde el borde de la sartén. Acciones: en 'se cuece' el color del filete se apaga de rojo a gris; en 'suelta jugo' el charco crece alrededor; en 'pálido' aparece sobre él una cara triste grande. Paso: pasa a la derecha con un barrido hacia la sartén B.",
+   "inicio": 19.299,
+   "fin": 22.581
+  },
+  {
+   "tipo": "paso",
+   "voz": "Pasó por un papel: sin agua, sube de cien grados. ¡Dorado!",
+   "muestra": "Lugar: dos tiempos, primero la tabla vista desde arriba y luego la sartén de B a ras. Elementos: filete B, rollo de papel de cocina, hoja de papel con las gotitas pegadas como pegatinas, termómetro con cara, sartén B con aceite brillante, costra marrón, chispas ámbar, pequeño letrero 'B'. Acciones: en 'papel' la hoja de papel cae sobre el filete B y se lleva las gotitas; en 'sin agua' la sartén queda limpia y el termómetro respira aliviado; en 'sube de cien grados' el marcador atraviesa la línea de los 100 y se va a 150 con un ding; en 'Dorado' el filete se vuelve ámbar con una costra crujiente y sale una estrella de brillo. Paso: corte seco a la mesa.",
+   "inicio": 22.581,
+   "fin": 26.205
+  },
+  {
+   "tipo": "paso",
+   "voz": "Un papel, diez segundos, y el filete dora de verdad.",
+   "muestra": "Lugar: mesa del asador, plano de comparación a ras con los dos filetes servidos en platos y el letrero ASADOR encendido por completo. Elementos: plato de A (gris, triste, con jugo), plato de B (dorado, presumido, con una corona de vapor), rollo de papel de cocina en medio con un foco de luz sobre él, cronómetro '10 s', cuchillo y tenedor, chispas. Acciones: en 'Un papel' el rollo sube al centro y brilla; en 'diez segundos' el cronómetro cuenta; en 'dora de verdad' el filete B gira hacia la cámara con un destello y A baja la cabeza. Paso: el rollo de papel se aparta y cae el letrero ASADOR.",
+   "inicio": 26.205,
+   "fin": 29.213
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien cocina el filete recién sacado del paquete.",
+   "muestra": "Lugar: cocina doméstica de noche, plano medio con una persona de cara animada (gesto distraído, sin camisa de marca) sacando un filete del paquete directo a una sartén humeante. Elementos: persona grande a la izquierda, filete mojado en el paquete de plástico, sartén, móvil en la mano libre con el icono de enviar, ventana oscura, rollo de papel sin usar en la encimera. Acciones: en 'Mándaselo' el móvil se levanta y sale una flecha de envío; en 'paquete' el filete cae a la sartén con un plop mojado. Paso: desliza hacia la mano con papel.",
+   "inicio": 29.213,
+   "fin": 32.017
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy: sécalo con papel y sartén bien caliente.",
+   "muestra": "Lugar: encimera vista desde arriba, plano de manos. Elementos: manos grandes con papel de cocina que presionan el filete, tres gotitas pegadas al papel, sartén al fondo con humo fino, check verde en una esquina y un termómetro pequeño marcando 'caliente'. Acciones: en 'sécalo' las manos aprietan el filete y las gotitas se pegan al papel; en 'caliente' la sartén echa un hilo de humo y el check se enciende. Paso: el filete resbala hacia la sartén y la cámara sube a la nevera.",
+   "inicio": 32.017,
+   "fin": 34.82
+  },
+  {
+   "tipo": "problema",
+   "voz": "Compraste un buen corte, salió gris y acabó en la basura.",
+   "muestra": "Lugar: cocina de noche, plano medio a la altura de la encimera. Elementos: persona con cara de cansancio y pena (hombros caídos) sosteniendo un plato con un filete gris a medio comer, cubo de basura abierto al lado, bandeja de carne vacía, nevera semiabierta con la luz encendida, reloj de pared a las diez. Acciones: en 'salió gris' el filete del plato pierde el color; en 'basura' la persona raspa el plato sobre el cubo y cae el filete con un golpe sordo; en 'acabó' un billete pequeño con alitas se escapa volando. Paso: se cierra la tapa del cubo y la escena se aclara.",
+   "inicio": 34.82,
+   "fin": 37.965
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru la lista del súper sale sola: compras lo justo y respiras.",
+   "muestra": "Lugar: la misma cocina, ya con luz cálida, la persona sentada en la encimera con el móvil enorme en la mano. Elementos: móvil grande con la lista de la compra de Caluru en pantalla (casillas marcadas, nombres sencillos de ingredientes: filete, limón, ajo), cara de alivio con sonrisa, nevera ordenada al fondo, bolsa de tela con compra justa, brote verde del logo. Acciones: en 'lista' las casillas se marcan una a una con ticks; en 'sola' aparece un destello en el móvil; en 'respiras' la persona suelta el aire y los hombros bajan, el cubo de basura se queda vacío. Paso: el móvil se acerca a cámara para el CTA.",
+   "inicio": 37.965,
+   "fin": 41.965
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Lugar: fondo de color liso hueso con el letrero ASADOR de neón al fondo apagado y suave. Elementos: móvil iPhone grande en el centro con el logo de brote verde de Caluru, burbuja de comentario con la palabra 'APP' que sube, una flecha curva que va del comentario al móvil, el filete B dorado pequeño en una esquina guiñando. Acciones: en 'iPhone' el móvil se enciende; en 'APP' la burbuja de comentario sube con un plop; en 'Caluru' el logo late una vez. Final: cierre estable con el CTA legible.",
+   "inicio": 41.965,
+   "fin": 45.62
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Dos",
+   "inicio": 0.0,
+   "fin": 0.171
+  },
+  {
+   "palabra": "filetes",
+   "inicio": 0.205,
+   "fin": 0.502
+  },
+  {
+   "palabra": "iguales,",
+   "inicio": 0.547,
+   "fin": 1.026
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.368,
+   "fin": 1.436
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 1.504,
+   "fin": 1.778
+  },
+  {
+   "palabra": "fuego.",
+   "inicio": 1.846,
+   "fin": 2.188
+  },
+  {
+   "palabra": "¿Por",
+   "inicio": 2.393,
+   "fin": 2.53
+  },
+  {
+   "palabra": "qué",
+   "inicio": 2.598,
+   "fin": 2.667
+  },
+  {
+   "palabra": "uno",
+   "inicio": 2.735,
+   "fin": 2.872
+  },
+  {
+   "palabra": "sale",
+   "inicio": 2.974,
+   "fin": 3.077
+  },
+  {
+   "palabra": "pálido?",
+   "inicio": 3.145,
+   "fin": 3.692
+  },
+  {
+   "palabra": "Y",
+   "inicio": 3.726,
+   "fin": 3.761
+  },
+  {
+   "palabra": "lo",
+   "inicio": 3.829,
+   "fin": 3.863
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.897,
+   "fin": 3.966
+  },
+  {
+   "palabra": "lo",
+   "inicio": 4.0,
+   "fin": 4.034
+  },
+  {
+   "palabra": "arregla",
+   "inicio": 4.103,
+   "fin": 4.444
+  },
+  {
+   "palabra": "cuesta",
+   "inicio": 4.513,
+   "fin": 4.786
+  },
+  {
+   "palabra": "diez",
+   "inicio": 4.855,
+   "fin": 5.026
+  },
+  {
+   "palabra": "segundos.",
+   "inicio": 5.06,
+   "fin": 5.744
+  },
+  {
+   "palabra": "El",
+   "inicio": 5.949,
+   "fin": 6.017
+  },
+  {
+   "palabra": "filete",
+   "inicio": 6.085,
+   "fin": 6.359
+  },
+  {
+   "palabra": "A",
+   "inicio": 6.427,
+   "fin": 6.564
+  },
+  {
+   "palabra": "llega",
+   "inicio": 6.632,
+   "fin": 6.838
+  },
+  {
+   "palabra": "mojado:",
+   "inicio": 6.906,
+   "fin": 7.521
+  },
+  {
+   "palabra": "su",
+   "inicio": 7.556,
+   "fin": 7.59
+  },
+  {
+   "palabra": "superficie",
+   "inicio": 7.726,
+   "fin": 8.137
+  },
+  {
+   "palabra": "brilla",
+   "inicio": 8.205,
+   "fin": 8.547
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.581,
+   "fin": 8.615
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 8.684,
+   "fin": 9.06
+  },
+  {
+   "palabra": "Casi",
+   "inicio": 9.162,
+   "fin": 9.436
+  },
+  {
+   "palabra": "tres",
+   "inicio": 9.504,
+   "fin": 9.641
+  },
+  {
+   "palabra": "cuartas",
+   "inicio": 9.709,
+   "fin": 9.983
+  },
+  {
+   "palabra": "partes",
+   "inicio": 10.051,
+   "fin": 10.325
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.359,
+   "fin": 10.393
+  },
+  {
+   "palabra": "un",
+   "inicio": 10.462,
+   "fin": 10.53
+  },
+  {
+   "palabra": "filete",
+   "inicio": 10.598,
+   "fin": 10.803
+  },
+  {
+   "palabra": "crudo",
+   "inicio": 10.872,
+   "fin": 11.214
+  },
+  {
+   "palabra": "es",
+   "inicio": 11.282,
+   "fin": 11.419
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 11.487,
+   "fin": 11.761
+  },
+  {
+   "palabra": "Esa",
+   "inicio": 11.966,
+   "fin": 12.171
+  },
+  {
+   "palabra": "agua",
+   "inicio": 12.239,
+   "fin": 12.444
+  },
+  {
+   "palabra": "hierve",
+   "inicio": 12.513,
+   "fin": 12.786
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.821,
+   "fin": 12.855
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.923,
+   "fin": 12.957
+  },
+  {
+   "palabra": "sartén.",
+   "inicio": 12.991,
+   "fin": 13.402
+  },
+  {
+   "palabra": "¡Ssss!",
+   "inicio": 13.607,
+   "fin": 14.291
+  },
+  {
+   "palabra": "Y",
+   "inicio": 14.564,
+   "fin": 14.632
+  },
+  {
+   "palabra": "empieza",
+   "inicio": 14.701,
+   "fin": 15.111
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.145,
+   "fin": 15.179
+  },
+  {
+   "palabra": "problema.",
+   "inicio": 15.248,
+   "fin": 15.726
+  },
+  {
+   "palabra": "Mientras",
+   "inicio": 15.863,
+   "fin": 16.137
+  },
+  {
+   "palabra": "hierve,",
+   "inicio": 16.205,
+   "fin": 16.615
+  },
+  {
+   "palabra": "no",
+   "inicio": 16.65,
+   "fin": 16.684
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 16.821,
+   "fin": 16.957
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.026,
+   "fin": 17.094
+  },
+  {
+   "palabra": "cien",
+   "inicio": 17.231,
+   "fin": 17.368
+  },
+  {
+   "palabra": "grados.",
+   "inicio": 17.436,
+   "fin": 17.88
+  },
+  {
+   "palabra": "El",
+   "inicio": 17.983,
+   "fin": 18.12
+  },
+  {
+   "palabra": "dorado",
+   "inicio": 18.154,
+   "fin": 18.462
+  },
+  {
+   "palabra": "pide",
+   "inicio": 18.598,
+   "fin": 18.803
+  },
+  {
+   "palabra": "más.",
+   "inicio": 18.872,
+   "fin": 19.145
+  },
+  {
+   "palabra": "Gana",
+   "inicio": 19.419,
+   "fin": 19.624
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.692,
+   "fin": 19.761
+  },
+  {
+   "palabra": "agua:",
+   "inicio": 19.829,
+   "fin": 20.239
+  },
+  {
+   "palabra": "A",
+   "inicio": 20.308,
+   "fin": 20.376
+  },
+  {
+   "palabra": "se",
+   "inicio": 20.444,
+   "fin": 20.581
+  },
+  {
+   "palabra": "cuece",
+   "inicio": 20.684,
+   "fin": 20.923
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.991,
+   "fin": 21.06
+  },
+  {
+   "palabra": "sale",
+   "inicio": 21.128,
+   "fin": 21.333
+  },
+  {
+   "palabra": "pálido.",
+   "inicio": 21.402,
+   "fin": 21.812
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 22.017,
+   "fin": 22.085
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.154,
+   "fin": 22.222
+  },
+  {
+   "palabra": "B?",
+   "inicio": 22.291,
+   "fin": 22.427
+  },
+  {
+   "palabra": "Pasó",
+   "inicio": 22.701,
+   "fin": 22.906
+  },
+  {
+   "palabra": "por",
+   "inicio": 22.974,
+   "fin": 23.043
+  },
+  {
+   "palabra": "un",
+   "inicio": 23.111,
+   "fin": 23.145
+  },
+  {
+   "palabra": "papel:",
+   "inicio": 23.179,
+   "fin": 23.726
+  },
+  {
+   "palabra": "sin",
+   "inicio": 23.795,
+   "fin": 23.932
+  },
+  {
+   "palabra": "agua,",
+   "inicio": 24.0,
+   "fin": 24.342
+  },
+  {
+   "palabra": "sube",
+   "inicio": 24.444,
+   "fin": 24.581
+  },
+  {
+   "palabra": "de",
+   "inicio": 24.615,
+   "fin": 24.684
+  },
+  {
+   "palabra": "cien",
+   "inicio": 24.752,
+   "fin": 24.957
+  },
+  {
+   "palabra": "grados.",
+   "inicio": 25.026,
+   "fin": 25.504
+  },
+  {
+   "palabra": "¡Dorado!",
+   "inicio": 25.641,
+   "fin": 26.188
+  },
+  {
+   "palabra": "Un",
+   "inicio": 26.325,
+   "fin": 26.393
+  },
+  {
+   "palabra": "papel,",
+   "inicio": 26.462,
+   "fin": 26.94
+  },
+  {
+   "palabra": "diez",
+   "inicio": 27.009,
+   "fin": 27.111
+  },
+  {
+   "palabra": "segundos,",
+   "inicio": 27.145,
+   "fin": 27.692
+  },
+  {
+   "palabra": "y",
+   "inicio": 27.726,
+   "fin": 27.761
+  },
+  {
+   "palabra": "el",
+   "inicio": 27.795,
+   "fin": 27.829
+  },
+  {
+   "palabra": "filete",
+   "inicio": 27.897,
+   "fin": 28.239
+  },
+  {
+   "palabra": "dora",
+   "inicio": 28.308,
+   "fin": 28.581
+  },
+  {
+   "palabra": "de",
+   "inicio": 28.615,
+   "fin": 28.65
+  },
+  {
+   "palabra": "verdad.",
+   "inicio": 28.718,
+   "fin": 29.197
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 29.333,
+   "fin": 29.675
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.709,
+   "fin": 29.744
+  },
+  {
+   "palabra": "quien",
+   "inicio": 29.778,
+   "fin": 29.88
+  },
+  {
+   "palabra": "cocina",
+   "inicio": 29.983,
+   "fin": 30.154
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.188,
+   "fin": 30.222
+  },
+  {
+   "palabra": "filete",
+   "inicio": 30.291,
+   "fin": 30.564
+  },
+  {
+   "palabra": "recién",
+   "inicio": 30.632,
+   "fin": 30.906
+  },
+  {
+   "palabra": "sacado",
+   "inicio": 30.974,
+   "fin": 31.316
+  },
+  {
+   "palabra": "del",
+   "inicio": 31.385,
+   "fin": 31.453
+  },
+  {
+   "palabra": "paquete.",
+   "inicio": 31.521,
+   "fin": 31.863
+  },
+  {
+   "palabra": "Hoy:",
+   "inicio": 32.137,
+   "fin": 32.615
+  },
+  {
+   "palabra": "sécalo",
+   "inicio": 32.65,
+   "fin": 32.923
+  },
+  {
+   "palabra": "con",
+   "inicio": 32.957,
+   "fin": 33.026
+  },
+  {
+   "palabra": "papel",
+   "inicio": 33.094,
+   "fin": 33.436
+  },
+  {
+   "palabra": "y",
+   "inicio": 33.47,
+   "fin": 33.504
+  },
+  {
+   "palabra": "sartén",
+   "inicio": 33.573,
+   "fin": 33.915
+  },
+  {
+   "palabra": "bien",
+   "inicio": 33.983,
+   "fin": 34.188
+  },
+  {
+   "palabra": "caliente.",
+   "inicio": 34.256,
+   "fin": 34.803
+  },
+  {
+   "palabra": "Compraste",
+   "inicio": 34.94,
+   "fin": 35.282
+  },
+  {
+   "palabra": "un",
+   "inicio": 35.35,
+   "fin": 35.419
+  },
+  {
+   "palabra": "buen",
+   "inicio": 35.487,
+   "fin": 35.624
+  },
+  {
+   "palabra": "corte,",
+   "inicio": 35.692,
+   "fin": 36.171
+  },
+  {
+   "palabra": "salió",
+   "inicio": 36.205,
+   "fin": 36.444
+  },
+  {
+   "palabra": "gris",
+   "inicio": 36.479,
+   "fin": 36.718
+  },
+  {
+   "palabra": "y",
+   "inicio": 36.855,
+   "fin": 36.889
+  },
+  {
+   "palabra": "acabó",
+   "inicio": 36.923,
+   "fin": 37.265
+  },
+  {
+   "palabra": "en",
+   "inicio": 37.299,
+   "fin": 37.333
+  },
+  {
+   "palabra": "la",
+   "inicio": 37.368,
+   "fin": 37.402
+  },
+  {
+   "palabra": "basura.",
+   "inicio": 37.47,
+   "fin": 37.949
+  },
+  {
+   "palabra": "Con",
+   "inicio": 38.085,
+   "fin": 38.222
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 38.291,
+   "fin": 38.632
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.667,
+   "fin": 38.701
+  },
+  {
+   "palabra": "lista",
+   "inicio": 38.769,
+   "fin": 38.974
+  },
+  {
+   "palabra": "del",
+   "inicio": 39.043,
+   "fin": 39.111
+  },
+  {
+   "palabra": "súper",
+   "inicio": 39.179,
+   "fin": 39.453
+  },
+  {
+   "palabra": "sale",
+   "inicio": 39.59,
+   "fin": 39.726
+  },
+  {
+   "palabra": "sola:",
+   "inicio": 39.795,
+   "fin": 40.205
+  },
+  {
+   "palabra": "compras",
+   "inicio": 40.308,
+   "fin": 40.547
+  },
+  {
+   "palabra": "lo",
+   "inicio": 40.581,
+   "fin": 40.615
+  },
+  {
+   "palabra": "justo",
+   "inicio": 40.684,
+   "fin": 41.026
+  },
+  {
+   "palabra": "y",
+   "inicio": 41.162,
+   "fin": 41.197
+  },
+  {
+   "palabra": "respiras.",
+   "inicio": 41.231,
+   "fin": 42.051
+  },
+  {
+   "palabra": "Si",
+   "inicio": 42.085,
+   "fin": 42.12
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 42.188,
+   "fin": 42.393
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 42.462,
+   "fin": 42.803
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 42.872,
+   "fin": 43.214
+  },
+  {
+   "palabra": "APP",
+   "inicio": 43.316,
+   "fin": 43.419
+  },
+  {
+   "palabra": "y",
+   "inicio": 43.556,
+   "fin": 43.59
+  },
+  {
+   "palabra": "te",
+   "inicio": 43.624,
+   "fin": 43.692
+  },
+  {
+   "palabra": "envío",
+   "inicio": 43.761,
+   "fin": 44.034
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 44.103,
+   "fin": 44.718
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "salto"
+ }
+}
