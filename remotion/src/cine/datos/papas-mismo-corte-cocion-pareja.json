@@ -1,0 +1,825 @@
+{
+ "id": "papas-mismo-corte-cocion-pareja",
+ "fondo": "crema",
+ "audio": "audio/papas-mismo-corte-cocion-pareja.mp3",
+ "duracion": 42.34,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Misma olla, misma papa: ¡una se deshace y otra sigue dura!",
+   "muestra": "Lugar: cocina de mercado de mañana, vista cenital sobre una olla roja de esmalte con agua hirviendo; el borde de la olla ocupa el marco como un anillo rojo, fondo de azulejos turquesa y mesa de madera clara en las esquinas. Elementos: a la izquierda una rodaja fina de papa (mediana, cara nerviosa, gota de sudor) con grietas que se abren; a la derecha un cubo grueso de papa (grande, ceja alta, cara tranquila); entre ambos un cartelito de madera «MISMA OLLA», burbujas subiendo, nubes de vapor curvas por arriba y un reloj de cocina amarillo en una esquina con la aguja girando. Acciones: desde el primer frame las burbujas empujan las piezas y el reloj corre; con «deshace» la rodaja fina se agrieta y suelta migas blandas; con «dura» el cubo toca duro (golpecito, 'tok') y su ceja sube. Paso al siguiente plano: la cámara se mete al agua con un zoom rápido hacia la rodaja y el cubo.",
+   "inicio": 0.0,
+   "fin": 3.846
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Y no es el fuego. Míralo por dentro.",
+   "muestra": "Lugar: misma olla, ahora a ras del agua, vista lateral con la línea del agua cruzando el marco y el fondo rojo oscuro de la olla abajo, llamas azules bajo la olla asomando por abajo. Elementos: el cubo grueso a la derecha (grande), la rodaja fina a la izquierda (mediana), una llama sonriente pequeña abajo que levanta las manos como 'yo no fui', un cartel «¿QUIÉN FUE?» y una lupa dorada grande entrando desde la derecha. Acciones: con «fuego» la llama pone cara de inocente y niega con la cabeza; con «por dentro» la lupa se posa sobre el cubo y este se abre como corte transversal, mostrando la pulpa crema con puntitos. Paso: el corte se agranda hasta llenar la pantalla (zoom de la lupa).",
+   "inicio": 3.846,
+   "fin": 5.965
+  },
+  {
+   "tipo": "paso",
+   "voz": "El calor entra por fuera y avanza hacia el centro.",
+   "muestra": "Lugar: corte transversal gigante de una papa, a pantalla completa; piel marrón gruesa en el borde y pulpa crema por dentro con textura de células, fondo azul agua turbio afuera. Elementos: 6 bolitas naranjas pequeñas con carita (los calorcitos) que llegan desde el agua por todos los lados del borde; un cartel «PIEL» con flecha en la orilla y otro «CENTRO» con diana en el medio; ondas naranjas tenues que se expanden como un mapa de calor; una papa gruesa miniatura sudando en una esquina. Acciones: con «entra por fuera» las bolitas cruzan la piel una a una con un saltito; con «avanza hacia el centro» caminan hacia el medio y tras ellas la pulpa se tiñe de naranja desde fuera hacia dentro como un anillo que va cerrándose, el centro queda crema todavía. Paso: el anillo se detiene y la imagen se hace pequeña, quedando en el tablero de un lado de una tabla.",
+   "inicio": 5.965,
+   "fin": 8.427
+  },
+  {
+   "tipo": "dato",
+   "voz": "Más de tres cuartas partes de una papa son agua.",
+   "muestra": "Lugar: dentro de la pulpa, vista microscópica muy ampliada en tono azul-turquesa con paredes de células redondas amarillas como bolsitas pegadas. Elementos: 5 celdas grandes y redondas (con dibujos de gotas azules con ojitos dentro de cada una), una balanza de cocina estilo 'frasco' a la derecha en forma de vaso con el 'agua' llenando tres cuartas partes de alto y una cuarta parte crema ('lo demás'), un cartel «MÁS DE 3/4 ES AGUA». Acciones: con «tres cuartas partes» el vaso se llena de azul hasta tres de cuatro marcas, con las gotas de las celdas saltando al vaso; con «agua» las gotitas se asoman por la pared de cada celda y guiñan. Paso: las gotas se evaporan en vapor hacia arriba y se dibuja una tabla de madera al fondo.",
+   "inicio": 8.427,
+   "fin": 11.094
+  },
+  {
+   "tipo": "giro",
+   "voz": "Corta dos piezas: una fina, otra gruesa. ¿Cuál termina antes?",
+   "muestra": "Lugar: a ras de una tabla de madera clara con una ventana luminosa al fondo y azulejos turquesa; vista frontal baja. Elementos: la mano de un cocinero (sin cara) con un cuchillo grande entrando por la izquierda; una papa entera al centro; al lado una rodaja fina muy delgada (pequeña) y un cubo grueso (grande), ambos con carita; un signo de pregunta enorme dorado flotando arriba; un cronómetro que aparece con dos rayitas 'META' al fondo. Acciones: con «corta» el cuchillo baja y la papa se parte en dos piezas con un 'toc'; con «fina» la rodaja se pone de pie, nerviosa; con «gruesa» el cubo se infla de orgullo; con «¿Cuál termina antes?» ambas giran la cara hacia el cronómetro y el signo de pregunta rebota. Paso: ambas piezas saltan a la olla con un chapuzón.",
+   "inicio": 11.094,
+   "fin": 14.786
+  },
+  {
+   "tipo": "paso",
+   "voz": "La fina tiene el centro cerquita; la gruesa, un camino larguísimo.",
+   "muestra": "Lugar: a ras de mesa, dos cortes lado a lado con una regla de madera grande abajo de cada uno, fondo de azulejos turquesa; dos planos. Elementos: a la izquierda el corte de la rodaja fina (ancho corto, centro marcado con una diana roja), a la derecha el corte del cubo grueso (ancho grande, diana roja lejos); bolitas naranjas de calor con carita en el borde de cada una; una hormiguita calor con casco que camina; cartelitos «CAMINO CORTO» y «CAMINO LARGO». Acciones: plano 1, con «fina» las bolitas llegan en un salto a la diana y el centro se pinta naranja casi de inmediato, la rodaja sonríe; plano 2, con «gruesa» las bolitas empiezan a caminar por la regla (se ve su recorrido con huellas) y se hacen pequeñas bajo el largo camino, una se sienta a descansar y se echa aire con la mano. Paso: la regla se enrolla y desaparece y la cámara sube a la olla.",
+   "inicio": 14.786,
+   "fin": 18.41
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero mientras esperas, ¡la fina se está rindiendo!",
+   "muestra": "Lugar: dentro de la olla, vista lateral a ras del agua con burbujas, el reloj de cocina amarillo flotando fuera de plano en una esquina, las llamas azules debajo. Elementos: a la izquierda la rodaja fina (mediana) con grietas crecientes y gotas de sudor, llorando; a la derecha el cubo grueso (grande) con el centro aún crema y cara serena; una bandera blanca de rendición en un palito que sale de la rodaja; un cartel «¡PERO FALTA!»; vapor en forma de espiral. Acciones: con «mientras esperas» la aguja del reloj da vueltas y el cubo mira el reloj bostezando; con «rindiendo» la rodaja saca la bandera blanca y se le cae un trocito a la olla. Paso: un 'plop' y el agua se agita; corte rápido hacia la fina que se parte.",
+   "inicio": 18.41,
+   "fin": 20.94
+  },
+  {
+   "tipo": "giro",
+   "voz": "Cuando la gruesa por fin está lista, la fina ya se deshizo.",
+   "muestra": "Lugar: la olla vista desde arriba, ahora con el agua turbia y espesa, más vapor y fondo de azulejos turquesa en el borde; mesa de madera clara. Elementos: el cubo grueso grande y entero, de color dorado, con una mirada triunfal y una campanita 'listo'; alrededor, un mar de migas y puré amarillo que antes era la rodaja fina con una carita pequeña asomando entre la pasta; un tenedor que entra desde arriba a pinchar el cubo; un cartel «LISTA» sobre el cubo y otro «¿Y LA FINA?» con una flecha a las migas. Acciones: con «por fin» suena la campanita y el cubo brilla; con «deshizo» la carita de la fina se hunde en las migas dejando solo un ojo y una burbuja. Paso: la cámara se aleja y el vapor sube formando una nube blanca.",
+   "inicio": 20.94,
+   "fin": 24.154
+  },
+  {
+   "tipo": "paso",
+   "voz": "El problema no es la olla ni tu suerte: es el cuchillo.",
+   "muestra": "Lugar: la cocina de mercado de mañana entera, vista frontal con la olla roja sobre el fuego a un lado y la tabla de madera con un cuchillo grande en primer plano; ventana luminosa de fondo. Elementos: la olla (grande, a la izquierda) con cara inocente y una corona de 'inocente', un trébol de cuatro hojas tachado con una cruz roja, y el cuchillo (grande, al centro) con un foco de luz amarilla sobre él y una cara pícara con sombra; tres cartelitos «OLLA», «SUERTE», «CUCHILLO» con marcas ✗ ✗ ✓. Acciones: con «olla» se marca la ✗ y la olla suspira aliviada; con «suerte» el trébol se parte con una cruz; con «cuchillo» el foco ilumina el cuchillo, la ✓ aparece con un 'ding' y el cuchillo se encoge de hombros con sonrisa. Paso: el cuchillo corta una papa en la tabla y las piezas caen iguales.",
+   "inicio": 24.154,
+   "fin": 27.23
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien jura que las papas le salen raras.",
+   "muestra": "Lugar: un salón-cocina de mañana con la ventana luminosa, vista frontal a una mesa de madera. Elementos: un muñeco-cocinero estilizado sin cara realista (delantal verde, cara de caricatura simple, ceja alzada) a la izquierda, mirando un plato de papas desparejas (unas muy deshechas, otras duras) con una nube de duda sobre su cabeza; un móvil crema grande a la derecha mostrando un botón de enviar naranja y un sobre volando; la papa gruesa y la fina asomando del plato guiñando. Acciones: con «Mándaselo» el sobre sale del móvil volando hacia la derecha con un trazo de estrellitas; con «jura» el cocinero levanta la mano en juramento con cara de seguro; con «raras» las papas desparejas giran con signos de interrogación. Paso: el sobre cruza y se abre en la cocina siguiente.",
+   "inicio": 27.23,
+   "fin": 29.624
+  },
+  {
+   "tipo": "regla",
+   "voz": "Corta todo igual y la cocción sale pareja.",
+   "muestra": "Lugar: sobre la tabla de madera vista desde arriba (cenital), con la olla roja a un lado del marco y el azulejo turquesa en el borde. Elementos: seis cubos de papa idénticos alineados en dos filas de tres (cada uno mediano, con carita sonriente); una mano con un cuchillo que acaba de cortarlos; una regla de madera con marcas; en la olla seis cubos iguales saliendo del agua; un reloj de cocina amarillo con la aguja a mitad; cartel «TODO IGUAL». Acciones: con «Corta todo igual» el cuchillo golpea y los cubos aparecen uno a uno alineados con 'toc' y todos tienen el mismo tamaño en la regla; con «cocción pareja» los seis cubos saltan a la olla y salen a la vez, todos dorados y completos, con el reloj marcando su campanita y una paloma ✓ sobre la olla. Paso: la tabla se desliza hacia la izquierda y entra la mesa de la cena.",
+   "inicio": 29.624,
+   "fin": 32.017
+  },
+  {
+   "tipo": "problema",
+   "voz": "Sigues la receta y aun así te sale crudo y pasado.",
+   "muestra": "Lugar: una cocina de casa de noche, luz amarilla cálida de lámpara sobre la encimera, azulejos turquesa oscuros, vista de frente a la mesa. Elementos: una persona estilizada de caricatura (pelo corto, camiseta amarilla, sin rasgos realistas) a la izquierda, de pie con las manos en la cabeza y cara de agobio, un libro de recetas abierto sobre la mesa (grande); un plato con papas: unas deshechas en papilla y otras duras con un crudo evidente; una olla humeante al fondo con un temporizador en 00:00; ojeras y gotas de sudor; una nube de pensamiento gris con «¿Qué hago mal?». Acciones: con «Sigues la receta» la persona pasa el dedo por el libro y asiente; con «crudo» el tenedor pincha una papa dura y rebota con un 'tok'; con «pasado» el otro lado del plato se deshace en puré y la persona suspira con los hombros caídos. Paso: la persona deja caer los brazos y entra un móvil luminoso desde la derecha.",
+   "inicio": 32.017,
+   "fin": 34.854
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru sigues un paso, luego otro, y cocinar da menos miedo.",
+   "muestra": "Lugar: la misma cocina de la escena anterior pero con luz más cálida y clara, la ventana ahora con amanecer dorado; vista frontal a la encimera. Elementos: la misma persona estilizada, ahora sonriendo con alivio y hombros relajados, a la izquierda con un delantal; un móvil grande al centro-derecha mostrando una pantalla de Caluru con el modo cocina: un paso numerado «1», el botón verde «Siguiente» y un temporizador; la olla humeante con seis cubos de papa iguales que salen del agua; un plato servido con papas parejas, doradas, en el primer plano; destellos y un brote verde (el logo) sobre el móvil. Acciones: con «un paso» el número 1 del móvil se ilumina; con «luego otro» el 1 cambia al 2 con un deslizamiento; con «menos miedo» la persona exhala, sonríe y los destellos suben. Paso: el móvil se acerca hasta llenar el marco y deja el texto del siguiente plano.",
+   "inicio": 34.854,
+   "fin": 38.683
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Lugar: fondo liso crema cálido con un patrón suave de siluetas de papas y burbujas, vista frontal con una pantalla de móvil estilizada ocupando el centro. Elementos: un iPhone grande al centro con la pantalla de Caluru (el brote verde-logo con 'cabeza' redonda, el nombre «Caluru»); un globo de comentario enorme a la izquierda con «APP» escrito; un sobre/enlace volando hacia el móvil; la papa gruesa (ceja alzada, sonrisa) y la papa fina (sonrisa de alivio) a cada lado, saludando; estrellitas y pequeñas burbujas. Acciones: con «comenta APP» el globo salta con «APP» tecleándose letra a letra; con «te envío» el sobre vuela hacia el móvil con trazos de estrellitas; con «Caluru» el logo late una vez y las dos papas saludan con la mano. Cierre: el móvil se mantiene un segundo y la imagen se funde a crema.",
+   "inicio": 38.683,
+   "fin": 42.34
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Misma",
+   "inicio": 0.0,
+   "fin": 0.274
+  },
+  {
+   "palabra": "olla,",
+   "inicio": 0.342,
+   "fin": 0.752
+  },
+  {
+   "palabra": "misma",
+   "inicio": 0.821,
+   "fin": 1.094
+  },
+  {
+   "palabra": "papa:",
+   "inicio": 1.162,
+   "fin": 1.778
+  },
+  {
+   "palabra": "¡una",
+   "inicio": 1.846,
+   "fin": 1.983
+  },
+  {
+   "palabra": "se",
+   "inicio": 2.017,
+   "fin": 2.051
+  },
+  {
+   "palabra": "deshace",
+   "inicio": 2.085,
+   "fin": 2.53
+  },
+  {
+   "palabra": "y",
+   "inicio": 2.598,
+   "fin": 2.667
+  },
+  {
+   "palabra": "otra",
+   "inicio": 2.735,
+   "fin": 2.94
+  },
+  {
+   "palabra": "sigue",
+   "inicio": 3.077,
+   "fin": 3.35
+  },
+  {
+   "palabra": "dura!",
+   "inicio": 3.385,
+   "fin": 3.692
+  },
+  {
+   "palabra": "Y",
+   "inicio": 3.966,
+   "fin": 4.034
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.103,
+   "fin": 4.239
+  },
+  {
+   "palabra": "es",
+   "inicio": 4.308,
+   "fin": 4.376
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.444,
+   "fin": 4.513
+  },
+  {
+   "palabra": "fuego.",
+   "inicio": 4.547,
+   "fin": 4.855
+  },
+  {
+   "palabra": "Míralo",
+   "inicio": 5.128,
+   "fin": 5.402
+  },
+  {
+   "palabra": "por",
+   "inicio": 5.47,
+   "fin": 5.538
+  },
+  {
+   "palabra": "dentro.",
+   "inicio": 5.641,
+   "fin": 5.88
+  },
+  {
+   "palabra": "El",
+   "inicio": 6.085,
+   "fin": 6.222
+  },
+  {
+   "palabra": "calor",
+   "inicio": 6.291,
+   "fin": 6.427
+  },
+  {
+   "palabra": "entra",
+   "inicio": 6.496,
+   "fin": 6.701
+  },
+  {
+   "palabra": "por",
+   "inicio": 6.769,
+   "fin": 6.838
+  },
+  {
+   "palabra": "fuera",
+   "inicio": 6.906,
+   "fin": 7.111
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.179,
+   "fin": 7.248
+  },
+  {
+   "palabra": "avanza",
+   "inicio": 7.316,
+   "fin": 7.658
+  },
+  {
+   "palabra": "hacia",
+   "inicio": 7.703,
+   "fin": 7.795
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.863,
+   "fin": 7.897
+  },
+  {
+   "palabra": "centro.",
+   "inicio": 7.932,
+   "fin": 8.274
+  },
+  {
+   "palabra": "Más",
+   "inicio": 8.547,
+   "fin": 8.684
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.718,
+   "fin": 8.752
+  },
+  {
+   "palabra": "tres",
+   "inicio": 8.889,
+   "fin": 9.026
+  },
+  {
+   "palabra": "cuartas",
+   "inicio": 9.094,
+   "fin": 9.368
+  },
+  {
+   "palabra": "partes",
+   "inicio": 9.436,
+   "fin": 9.709
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.744,
+   "fin": 9.778
+  },
+  {
+   "palabra": "una",
+   "inicio": 9.846,
+   "fin": 9.983
+  },
+  {
+   "palabra": "papa",
+   "inicio": 10.051,
+   "fin": 10.256
+  },
+  {
+   "palabra": "son",
+   "inicio": 10.393,
+   "fin": 10.53
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 10.598,
+   "fin": 11.043
+  },
+  {
+   "palabra": "Corta",
+   "inicio": 11.214,
+   "fin": 11.487
+  },
+  {
+   "palabra": "dos",
+   "inicio": 11.556,
+   "fin": 11.692
+  },
+  {
+   "palabra": "piezas:",
+   "inicio": 11.761,
+   "fin": 12.308
+  },
+  {
+   "palabra": "una",
+   "inicio": 12.376,
+   "fin": 12.444
+  },
+  {
+   "palabra": "fina,",
+   "inicio": 12.513,
+   "fin": 12.923
+  },
+  {
+   "palabra": "otra",
+   "inicio": 12.991,
+   "fin": 13.128
+  },
+  {
+   "palabra": "gruesa.",
+   "inicio": 13.197,
+   "fin": 13.538
+  },
+  {
+   "palabra": "¿Cuál",
+   "inicio": 13.744,
+   "fin": 13.88
+  },
+  {
+   "palabra": "termina",
+   "inicio": 13.949,
+   "fin": 14.222
+  },
+  {
+   "palabra": "antes?",
+   "inicio": 14.291,
+   "fin": 14.632
+  },
+  {
+   "palabra": "La",
+   "inicio": 14.906,
+   "fin": 14.974
+  },
+  {
+   "palabra": "fina",
+   "inicio": 15.043,
+   "fin": 15.248
+  },
+  {
+   "palabra": "tiene",
+   "inicio": 15.316,
+   "fin": 15.453
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.487,
+   "fin": 15.521
+  },
+  {
+   "palabra": "centro",
+   "inicio": 15.59,
+   "fin": 15.863
+  },
+  {
+   "palabra": "cerquita;",
+   "inicio": 15.966,
+   "fin": 16.547
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.615,
+   "fin": 16.684
+  },
+  {
+   "palabra": "gruesa,",
+   "inicio": 16.752,
+   "fin": 17.162
+  },
+  {
+   "palabra": "un",
+   "inicio": 17.197,
+   "fin": 17.231
+  },
+  {
+   "palabra": "camino",
+   "inicio": 17.299,
+   "fin": 17.641
+  },
+  {
+   "palabra": "larguísimo.",
+   "inicio": 17.709,
+   "fin": 18.427
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 18.53,
+   "fin": 18.667
+  },
+  {
+   "palabra": "mientras",
+   "inicio": 18.735,
+   "fin": 19.009
+  },
+  {
+   "palabra": "esperas,",
+   "inicio": 19.145,
+   "fin": 19.556
+  },
+  {
+   "palabra": "¡la",
+   "inicio": 19.59,
+   "fin": 19.692
+  },
+  {
+   "palabra": "fina",
+   "inicio": 19.761,
+   "fin": 19.966
+  },
+  {
+   "palabra": "se",
+   "inicio": 20.034,
+   "fin": 20.103
+  },
+  {
+   "palabra": "está",
+   "inicio": 20.171,
+   "fin": 20.274
+  },
+  {
+   "palabra": "rindiendo!",
+   "inicio": 20.308,
+   "fin": 20.855
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 21.06,
+   "fin": 21.265
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.299,
+   "fin": 21.333
+  },
+  {
+   "palabra": "gruesa",
+   "inicio": 21.402,
+   "fin": 21.675
+  },
+  {
+   "palabra": "por",
+   "inicio": 21.744,
+   "fin": 21.88
+  },
+  {
+   "palabra": "fin",
+   "inicio": 21.949,
+   "fin": 22.085
+  },
+  {
+   "palabra": "está",
+   "inicio": 22.154,
+   "fin": 22.291
+  },
+  {
+   "palabra": "lista,",
+   "inicio": 22.359,
+   "fin": 22.769
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.803,
+   "fin": 22.838
+  },
+  {
+   "palabra": "fina",
+   "inicio": 22.974,
+   "fin": 23.179
+  },
+  {
+   "palabra": "ya",
+   "inicio": 23.248,
+   "fin": 23.385
+  },
+  {
+   "palabra": "se",
+   "inicio": 23.453,
+   "fin": 23.521
+  },
+  {
+   "palabra": "deshizo.",
+   "inicio": 23.556,
+   "fin": 24.103
+  },
+  {
+   "palabra": "El",
+   "inicio": 24.274,
+   "fin": 24.342
+  },
+  {
+   "palabra": "problema",
+   "inicio": 24.41,
+   "fin": 24.752
+  },
+  {
+   "palabra": "no",
+   "inicio": 24.821,
+   "fin": 24.889
+  },
+  {
+   "palabra": "es",
+   "inicio": 24.957,
+   "fin": 25.026
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.06,
+   "fin": 25.094
+  },
+  {
+   "palabra": "olla",
+   "inicio": 25.162,
+   "fin": 25.436
+  },
+  {
+   "palabra": "ni",
+   "inicio": 25.47,
+   "fin": 25.504
+  },
+  {
+   "palabra": "tu",
+   "inicio": 25.573,
+   "fin": 25.641
+  },
+  {
+   "palabra": "suerte:",
+   "inicio": 25.709,
+   "fin": 26.325
+  },
+  {
+   "palabra": "es",
+   "inicio": 26.393,
+   "fin": 26.462
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.496,
+   "fin": 26.53
+  },
+  {
+   "palabra": "cuchillo.",
+   "inicio": 26.598,
+   "fin": 27.077
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 27.35,
+   "fin": 27.692
+  },
+  {
+   "palabra": "a",
+   "inicio": 27.726,
+   "fin": 27.761
+  },
+  {
+   "palabra": "quien",
+   "inicio": 27.795,
+   "fin": 27.897
+  },
+  {
+   "palabra": "jura",
+   "inicio": 27.966,
+   "fin": 28.171
+  },
+  {
+   "palabra": "que",
+   "inicio": 28.239,
+   "fin": 28.308
+  },
+  {
+   "palabra": "las",
+   "inicio": 28.376,
+   "fin": 28.444
+  },
+  {
+   "palabra": "papas",
+   "inicio": 28.513,
+   "fin": 28.718
+  },
+  {
+   "palabra": "le",
+   "inicio": 28.786,
+   "fin": 28.855
+  },
+  {
+   "palabra": "salen",
+   "inicio": 28.923,
+   "fin": 29.128
+  },
+  {
+   "palabra": "raras.",
+   "inicio": 29.231,
+   "fin": 29.607
+  },
+  {
+   "palabra": "Corta",
+   "inicio": 29.744,
+   "fin": 30.017
+  },
+  {
+   "palabra": "todo",
+   "inicio": 30.085,
+   "fin": 30.291
+  },
+  {
+   "palabra": "igual",
+   "inicio": 30.359,
+   "fin": 30.632
+  },
+  {
+   "palabra": "y",
+   "inicio": 30.701,
+   "fin": 30.735
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.769,
+   "fin": 30.838
+  },
+  {
+   "palabra": "cocción",
+   "inicio": 30.906,
+   "fin": 31.179
+  },
+  {
+   "palabra": "sale",
+   "inicio": 31.248,
+   "fin": 31.453
+  },
+  {
+   "palabra": "pareja.",
+   "inicio": 31.521,
+   "fin": 32.068
+  },
+  {
+   "palabra": "Sigues",
+   "inicio": 32.137,
+   "fin": 32.342
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.376,
+   "fin": 32.41
+  },
+  {
+   "palabra": "receta",
+   "inicio": 32.479,
+   "fin": 32.821
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.957,
+   "fin": 33.026
+  },
+  {
+   "palabra": "aun",
+   "inicio": 33.06,
+   "fin": 33.231
+  },
+  {
+   "palabra": "así",
+   "inicio": 33.299,
+   "fin": 33.436
+  },
+  {
+   "palabra": "te",
+   "inicio": 33.504,
+   "fin": 33.573
+  },
+  {
+   "palabra": "sale",
+   "inicio": 33.641,
+   "fin": 33.778
+  },
+  {
+   "palabra": "crudo",
+   "inicio": 33.915,
+   "fin": 34.188
+  },
+  {
+   "palabra": "y",
+   "inicio": 34.222,
+   "fin": 34.256
+  },
+  {
+   "palabra": "pasado.",
+   "inicio": 34.325,
+   "fin": 34.94
+  },
+  {
+   "palabra": "Con",
+   "inicio": 34.974,
+   "fin": 35.009
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 35.077,
+   "fin": 35.419
+  },
+  {
+   "palabra": "sigues",
+   "inicio": 35.487,
+   "fin": 35.761
+  },
+  {
+   "palabra": "un",
+   "inicio": 35.829,
+   "fin": 35.897
+  },
+  {
+   "palabra": "paso,",
+   "inicio": 35.932,
+   "fin": 36.376
+  },
+  {
+   "palabra": "luego",
+   "inicio": 36.41,
+   "fin": 36.65
+  },
+  {
+   "palabra": "otro,",
+   "inicio": 36.752,
+   "fin": 37.06
+  },
+  {
+   "palabra": "y",
+   "inicio": 37.094,
+   "fin": 37.128
+  },
+  {
+   "palabra": "cocinar",
+   "inicio": 37.197,
+   "fin": 37.607
+  },
+  {
+   "palabra": "da",
+   "inicio": 37.675,
+   "fin": 37.812
+  },
+  {
+   "palabra": "menos",
+   "inicio": 37.88,
+   "fin": 38.154
+  },
+  {
+   "palabra": "miedo.",
+   "inicio": 38.222,
+   "fin": 38.769
+  },
+  {
+   "palabra": "Si",
+   "inicio": 38.803,
+   "fin": 38.838
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 38.906,
+   "fin": 39.111
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 39.179,
+   "fin": 39.59
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 39.658,
+   "fin": 39.932
+  },
+  {
+   "palabra": "APP",
+   "inicio": 40.0,
+   "fin": 40.205
+  },
+  {
+   "palabra": "y",
+   "inicio": 40.274,
+   "fin": 40.342
+  },
+  {
+   "palabra": "te",
+   "inicio": 40.41,
+   "fin": 40.444
+  },
+  {
+   "palabra": "envío",
+   "inicio": 40.479,
+   "fin": 40.752
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 40.821,
+   "fin": 41.436
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "salto"
+ }
+}
