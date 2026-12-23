@@ -1,0 +1,832 @@
+{
+ "id": "papas-crujientes-capa-de-pure",
+ "fondo": "crema",
+ "audio": "audio/papas-crujientes-capa-de-pure.mp3",
+ "duracion": 45.69,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¡Mismas papas, mismo horno… unas blandas, otras crujientes!",
+   "muestra": "Cocina navideña de noche, a ras de mesa, con guirnalda de luces ámbar y un árbol pequeño desenfocado al fondo. En el centro, dos charolas del mismo tamaño dentro de un mismo horno abierto con luz naranja: la izquierda con 6 papas pálidas y arrugaditas con carita triste (de lado, gotitas de sudor), la derecha con 6 papas doradas con carita presumida y destellos. Entre ambas una raya en zigzag. Vapor sube de las dos. En «blandas» las papas de la izquierda se desinflan un poquito y suspiran; en «crujientes» las de la derecha hacen brillo y crujido. Termina con un zoom hacia la charola derecha, que se vuelve borrosa y pasa por un destello al siguiente plano.",
+   "inicio": 0.0,
+   "fin": 3.709
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Te enseño la capa invisible que lo decide.",
+   "muestra": "Primer plano de una sola papa Russet con carita, gorro de Navidad y bigote de vapor, grande en el centro sobre la tabla de madera. Una lupa dorada entra desde la derecha y se coloca sobre su piel; alrededor, 4 papas pequeñas curiosas se asoman por los bordes de la tabla, y un cuchillo y un tazón de sal están detrás. En «invisible» la piel de la papa se vuelve semitransparente y se ve una capa finísima brillante bajo la lupa que parpadea. Corte con zoom hacia la lupa para entrar al microscopio.",
+   "inicio": 3.709,
+   "fin": 5.965
+  },
+  {
+   "tipo": "paso",
+   "voz": "Hierve las papas con sal y una pizca de bicarbonato.",
+   "muestra": "Vista desde arriba, dentro de una olla grande de acero con agua burbujeando: 5 trozos grandes de papa con carita flotan y se mecen, vapor sube en espirales, burbujas grandes alrededor. Una mano con cuchara dosificadora deja caer la sal (cristalitos blancos) en «sal»; en «bicarbonato» cae una pizca de polvito azul y un pequeño bicarbonato con gafas aparece sobre el agua y saluda. El agua cambia a un tono ligeramente turquesa. Termina con el polvito hundiéndose en el agua y arrastrando la cámara hacia el interior de una papa.",
+   "inicio": 5.965,
+   "fin": 8.701
+  },
+  {
+   "tipo": "giro",
+   "voz": "Ese bicarbonato deshace la superficie. ¿Para qué querrías eso?",
+   "muestra": "Corte microscópico de la superficie de una papa: una pared de células redondas como bolsitas beige, pegadas entre sí por cuerdas de pectina amarillas. Llegan 5 motas de bicarbonato azules con gafas y cortan las cuerdas con tijeras diminutas en «deshace»: las bolsitas de la capa de arriba se aflojan y se separan, soltando granitos de almidón (bolitas blancas con carita asustada y luego curiosa) que flotan afuera. En «¿Para qué?» una de las bolitas encoge los hombros y el fondo se llena de signos de interrogación. Termina con un cuchillo que entra en el borde y una cuchara que saca la papa del agua.",
+   "inicio": 8.701,
+   "fin": 12.085
+  },
+  {
+   "tipo": "giro",
+   "voz": "Escúrrelas y déjalas humear. Pero falta lo raro: ¡sacúdelas fuerte!",
+   "muestra": "Cocina a ras de mesa: un escurridor metálico sobre el fregadero con las papas humeantes; en «humear» sube una nube de vapor con una papa que se abanica con un abanico diminuto y un reloj de 30 segundos marca encima. Plano 2 (corte en «sacúdelas»): las papas pasan a un tazón grande de acero y dos manos (sin cara) lo cogen y lo agitan con fuerza; las papas chocan entre sí con ondas amarillas, la tapa traquetea y las caritas gritan «¡ay!» en bocadillos. Termina con la cámara entrando en el tazón.",
+   "inicio": 12.085,
+   "fin": 16.154
+  },
+  {
+   "tipo": "dato",
+   "voz": "Al chocar, se forma una capita de puré pegajoso.",
+   "muestra": "Primer plano dentro del tazón: una papa grande con carita se frota contra otra y de su superficie se desprende una pasta cremosa blanquecina que la va cubriendo como una capa de crema, con hilillos pegajosos entre ambas. Alrededor, pequeños granitos de almidón con carita se pegan unos a otros formando una especie de piel suave y brillante. En «puré» una papa se mira en un espejito y exclama «¡Me vistieron de crema!». Superficie rugosa con valles y crestas visibles. Termina con la papa vestida de capa cremosa saltando del tazón hacia la siguiente escena.",
+   "inicio": 16.154,
+   "fin": 18.889
+  },
+  {
+   "tipo": "paso",
+   "voz": "Báñalas en aceite de oliva con ajo y romero.",
+   "muestra": "Vista desde arriba, sartén pequeña con aceite dorado, un diente de ajo picado con carita, una rama de romero con carita y granos de pimienta; todo burbujea suave. Una mano vierte el aceite colado sobre las papas del tazón: un chorro dorado largo. En «ajo» y «romero» cada uno hace una reverencia y salta al aceite. Las papas brillan, cada una cubierta de aceite y de la capita de puré, y se acomodan unas encima de otras. Termina con las papas siendo volcadas sobre una charola metálica.",
+   "inicio": 18.889,
+   "fin": 21.213
+  },
+  {
+   "tipo": "paso",
+   "voz": "Charola con espacio, horno fuerte y espera.",
+   "muestra": "Interior del horno visto de frente, resplandor naranja con las resistencias rojas arriba y abajo. Una charola grande con 8 papas bien separadas, cada una con un cartelito de «mi espacio» y cara tranquila, tiene un termómetro de horno colgando a un lado. Plano 2 en «espera»: un reloj de pared gira rápido y una papa se pone un gorro de dormir; el vapor sube. Termina con la cámara acercándose a la superficie de una papa.",
+   "inicio": 21.213,
+   "fin": 23.812
+  },
+  {
+   "tipo": "dato",
+   "voz": "Casi tres cuartas partes de la papa son agua: la capita la suelta.",
+   "muestra": "Corte microscópico de la capita de puré sobre la papa, calentada por el resplandor naranja que baja desde arriba: pequeñas gotas de agua con carita (azul celeste) suben como globitos y salen por arriba de la capita, dejando huecos secos; los granitos de almidón blancos se quedan apretaditos y empiezan a ponerse beige. En «se evapora» las gotitas dicen «¡adiós!» con la mano y se desvanecen en vapor. Fondo cálido y oscuro. Termina con el color de los granitos virando de beige a ámbar y un destello de zoom out.",
+   "inicio": 23.812,
+   "fin": 27.185
+  },
+  {
+   "tipo": "giro",
+   "voz": "Y el almidón que queda se dora y cruje como costra.",
+   "muestra": "Charola vista de lado dentro del horno, ahora sí: las papas están doradas y brillan, con una costra irregular de picos y grietas, la carita satisfecha de la papa Russet con gorro de Navidad al centro, que presume con un bigote de vapor. En «cruje» una cuchara golpea una papa y salen ondas de sonido, migajas doradas saltan y las papas de la charola aplauden con sus manitas. Alrededor, copos de nieve en la ventana del horno y luces de Navidad al fondo. Termina con la papa Russet guiñando un ojo al espectador.",
+   "inicio": 27.185,
+   "fin": 29.897
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien siempre saca las papas blandas.",
+   "muestra": "Cocina navideña a ras de mesa, con la mesa puesta: una fuente con papas pálidas con carita avergonzada en el centro, un platito de cranberry, velas y árbol. Un móvil grande con la flecha de «enviar» desde una papa dorada hacia la papa pálida en la fuente, con un corazoncito. En «mándaselo» la flecha viaja y la papa pálida recibe el mensaje y se sonroja. Termina con un barrido a la derecha.",
+   "inicio": 29.897,
+   "fin": 32.29
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy: sacúdelas fuerte y no las amontones.",
+   "muestra": "Encimera de cocina vista desde arriba, la charola en el centro con papas separadas con regla dibujada entre ellas y un tazón de acero con tapa a un lado. Dos manos (sin cara) agitan el tazón con flechas de movimiento. En «fuerte» el tazón vibra y aparecen líneas de impacto; en «no las amontones» una cruz roja cae sobre una montaña de papas apiladas y un visto verde sobre las separadas. Alrededor ajo, romero, bicarbonato (frasco azul) y reloj. Termina con una transición hacia la nevera.",
+   "inicio": 32.29,
+   "fin": 34.82
+  },
+  {
+   "tipo": "problema",
+   "voz": "Sigues la receta y un paso se te escapa: sale blanda.",
+   "muestra": "Cocina doméstica de noche, plano medio: una mujer con cara cansada y gorro de cocinero ladeado, con delantal con manchas, mira con ojos caídos la charola de papas pálidas y blandas recién sacadas del horno; en la mano un papel de receta arrugado con pasos tachados y manchas de aceite. A la espalda, una olla humeante, un reloj de pared que marca tarde y una guirnalda de luces apagándose. Un bocadillo con «¿me salté el paso?». En «se escapa» el paso tachado del papel se despega del papel y se va volando. Termina con la mujer suspirando.",
+   "inicio": 34.82,
+   "fin": 37.965
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru sigues un paso, luego otro, y cocinar deja de darte miedo.",
+   "muestra": "La misma cocina, ahora cálida y llena de luz, con la misma mujer sonriendo aliviada y los hombros relajados, con el móvil enorme apoyado en un atril sobre la encimera mostrando el modo cocina de Caluru: un paso grande con casilla de visto y un temporizador. A su lado la charola con papas doradas brillando, con caritas contentas. En «un paso, luego otro» un visto verde salta de un paso al siguiente en la pantalla. En «miedo» un monstruito de sombra bajo la mesa se encoge y se va. Termina con el logo del brote de Caluru sobre la pantalla.",
+   "inicio": 37.965,
+   "fin": 41.965
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Plano final: un iPhone grande centrado sobre fondo verde pino con luces cálidas desenfocadas de Navidad y copos suaves; en pantalla el brote verde de Caluru y debajo una burbuja de comentario con «APP» que se escribe letra a letra. A los lados, dos papas doradas con carita presumida y gorro de Navidad que señalan el móvil. En «APP» la burbuja se ilumina y una flecha de envío sale volando del móvil. Termina con un destello suave sobre el logo.",
+   "inicio": 41.965,
+   "fin": 45.69
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¡Mismas",
+   "inicio": 0.0,
+   "fin": 0.308
+  },
+  {
+   "palabra": "papas,",
+   "inicio": 0.342,
+   "fin": 0.957
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 0.991,
+   "fin": 1.299
+  },
+  {
+   "palabra": "horno…",
+   "inicio": 1.333,
+   "fin": 1.846
+  },
+  {
+   "palabra": "unas",
+   "inicio": 1.915,
+   "fin": 2.12
+  },
+  {
+   "palabra": "blandas,",
+   "inicio": 2.154,
+   "fin": 2.667
+  },
+  {
+   "palabra": "otras",
+   "inicio": 2.769,
+   "fin": 3.009
+  },
+  {
+   "palabra": "crujientes!",
+   "inicio": 3.043,
+   "fin": 3.692
+  },
+  {
+   "palabra": "Te",
+   "inicio": 3.829,
+   "fin": 3.897
+  },
+  {
+   "palabra": "enseño",
+   "inicio": 4.0,
+   "fin": 4.239
+  },
+  {
+   "palabra": "la",
+   "inicio": 4.274,
+   "fin": 4.308
+  },
+  {
+   "palabra": "capa",
+   "inicio": 4.376,
+   "fin": 4.581
+  },
+  {
+   "palabra": "invisible",
+   "inicio": 4.855,
+   "fin": 5.128
+  },
+  {
+   "palabra": "que",
+   "inicio": 5.162,
+   "fin": 5.197
+  },
+  {
+   "palabra": "lo",
+   "inicio": 5.265,
+   "fin": 5.333
+  },
+  {
+   "palabra": "decide.",
+   "inicio": 5.402,
+   "fin": 5.744
+  },
+  {
+   "palabra": "Hierve",
+   "inicio": 6.085,
+   "fin": 6.359
+  },
+  {
+   "palabra": "las",
+   "inicio": 6.427,
+   "fin": 6.496
+  },
+  {
+   "palabra": "papas",
+   "inicio": 6.564,
+   "fin": 6.838
+  },
+  {
+   "palabra": "con",
+   "inicio": 6.906,
+   "fin": 6.974
+  },
+  {
+   "palabra": "sal",
+   "inicio": 7.043,
+   "fin": 7.248
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.282,
+   "fin": 7.316
+  },
+  {
+   "palabra": "una",
+   "inicio": 7.385,
+   "fin": 7.521
+  },
+  {
+   "palabra": "pizca",
+   "inicio": 7.59,
+   "fin": 7.863
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.932,
+   "fin": 7.966
+  },
+  {
+   "palabra": "bicarbonato.",
+   "inicio": 8.0,
+   "fin": 8.615
+  },
+  {
+   "palabra": "Ese",
+   "inicio": 8.821,
+   "fin": 9.026
+  },
+  {
+   "palabra": "bicarbonato",
+   "inicio": 9.094,
+   "fin": 9.573
+  },
+  {
+   "palabra": "deshace",
+   "inicio": 9.641,
+   "fin": 10.051
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.085,
+   "fin": 10.12
+  },
+  {
+   "palabra": "superficie.",
+   "inicio": 10.256,
+   "fin": 10.803
+  },
+  {
+   "palabra": "¿Para",
+   "inicio": 10.94,
+   "fin": 11.077
+  },
+  {
+   "palabra": "qué",
+   "inicio": 11.145,
+   "fin": 11.214
+  },
+  {
+   "palabra": "querrías",
+   "inicio": 11.282,
+   "fin": 11.624
+  },
+  {
+   "palabra": "eso?",
+   "inicio": 11.726,
+   "fin": 12.103
+  },
+  {
+   "palabra": "Escúrrelas",
+   "inicio": 12.205,
+   "fin": 12.718
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.786,
+   "fin": 12.821
+  },
+  {
+   "palabra": "déjalas",
+   "inicio": 12.855,
+   "fin": 13.265
+  },
+  {
+   "palabra": "humear.",
+   "inicio": 13.333,
+   "fin": 13.812
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 13.846,
+   "fin": 14.017
+  },
+  {
+   "palabra": "falta",
+   "inicio": 14.051,
+   "fin": 14.291
+  },
+  {
+   "palabra": "lo",
+   "inicio": 14.359,
+   "fin": 14.427
+  },
+  {
+   "palabra": "raro:",
+   "inicio": 14.462,
+   "fin": 14.906
+  },
+  {
+   "palabra": "¡sacúdelas",
+   "inicio": 14.974,
+   "fin": 15.59
+  },
+  {
+   "palabra": "fuerte!",
+   "inicio": 15.658,
+   "fin": 16.068
+  },
+  {
+   "palabra": "Al",
+   "inicio": 16.274,
+   "fin": 16.41
+  },
+  {
+   "palabra": "chocar,",
+   "inicio": 16.444,
+   "fin": 16.786
+  },
+  {
+   "palabra": "se",
+   "inicio": 16.821,
+   "fin": 16.957
+  },
+  {
+   "palabra": "forma",
+   "inicio": 17.06,
+   "fin": 17.162
+  },
+  {
+   "palabra": "una",
+   "inicio": 17.231,
+   "fin": 17.299
+  },
+  {
+   "palabra": "capita",
+   "inicio": 17.368,
+   "fin": 17.778
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.812,
+   "fin": 17.846
+  },
+  {
+   "palabra": "puré",
+   "inicio": 17.915,
+   "fin": 18.12
+  },
+  {
+   "palabra": "pegajoso.",
+   "inicio": 18.188,
+   "fin": 18.838
+  },
+  {
+   "palabra": "Báñalas",
+   "inicio": 19.009,
+   "fin": 19.282
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.35,
+   "fin": 19.419
+  },
+  {
+   "palabra": "aceite",
+   "inicio": 19.487,
+   "fin": 19.692
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.761,
+   "fin": 19.795
+  },
+  {
+   "palabra": "oliva",
+   "inicio": 19.829,
+   "fin": 20.103
+  },
+  {
+   "palabra": "con",
+   "inicio": 20.171,
+   "fin": 20.308
+  },
+  {
+   "palabra": "ajo",
+   "inicio": 20.376,
+   "fin": 20.581
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.615,
+   "fin": 20.65
+  },
+  {
+   "palabra": "romero.",
+   "inicio": 20.752,
+   "fin": 21.265
+  },
+  {
+   "palabra": "Charola",
+   "inicio": 21.333,
+   "fin": 21.538
+  },
+  {
+   "palabra": "con",
+   "inicio": 21.607,
+   "fin": 21.675
+  },
+  {
+   "palabra": "espacio,",
+   "inicio": 21.744,
+   "fin": 22.291
+  },
+  {
+   "palabra": "horno",
+   "inicio": 22.359,
+   "fin": 22.564
+  },
+  {
+   "palabra": "fuerte",
+   "inicio": 22.701,
+   "fin": 23.043
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.179,
+   "fin": 23.214
+  },
+  {
+   "palabra": "espera.",
+   "inicio": 23.248,
+   "fin": 23.726
+  },
+  {
+   "palabra": "Casi",
+   "inicio": 23.932,
+   "fin": 24.137
+  },
+  {
+   "palabra": "tres",
+   "inicio": 24.205,
+   "fin": 24.342
+  },
+  {
+   "palabra": "cuartas",
+   "inicio": 24.41,
+   "fin": 24.684
+  },
+  {
+   "palabra": "partes",
+   "inicio": 24.752,
+   "fin": 24.991
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.026,
+   "fin": 25.06
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.094,
+   "fin": 25.162
+  },
+  {
+   "palabra": "papa",
+   "inicio": 25.231,
+   "fin": 25.436
+  },
+  {
+   "palabra": "son",
+   "inicio": 25.504,
+   "fin": 25.641
+  },
+  {
+   "palabra": "agua:",
+   "inicio": 25.709,
+   "fin": 26.12
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.188,
+   "fin": 26.256
+  },
+  {
+   "palabra": "capita",
+   "inicio": 26.325,
+   "fin": 26.667
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.701,
+   "fin": 26.735
+  },
+  {
+   "palabra": "suelta.",
+   "inicio": 26.803,
+   "fin": 27.282
+  },
+  {
+   "palabra": "Y",
+   "inicio": 27.305,
+   "fin": 27.327
+  },
+  {
+   "palabra": "el",
+   "inicio": 27.35,
+   "fin": 27.419
+  },
+  {
+   "palabra": "almidón",
+   "inicio": 27.487,
+   "fin": 27.761
+  },
+  {
+   "palabra": "que",
+   "inicio": 27.795,
+   "fin": 27.829
+  },
+  {
+   "palabra": "queda",
+   "inicio": 27.966,
+   "fin": 28.171
+  },
+  {
+   "palabra": "se",
+   "inicio": 28.239,
+   "fin": 28.308
+  },
+  {
+   "palabra": "dora",
+   "inicio": 28.376,
+   "fin": 28.581
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.718,
+   "fin": 28.786
+  },
+  {
+   "palabra": "cruje",
+   "inicio": 28.855,
+   "fin": 29.128
+  },
+  {
+   "palabra": "como",
+   "inicio": 29.197,
+   "fin": 29.333
+  },
+  {
+   "palabra": "costra.",
+   "inicio": 29.402,
+   "fin": 29.88
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 30.017,
+   "fin": 30.427
+  },
+  {
+   "palabra": "a",
+   "inicio": 30.462,
+   "fin": 30.496
+  },
+  {
+   "palabra": "quien",
+   "inicio": 30.53,
+   "fin": 30.632
+  },
+  {
+   "palabra": "siempre",
+   "inicio": 30.701,
+   "fin": 31.043
+  },
+  {
+   "palabra": "saca",
+   "inicio": 31.077,
+   "fin": 31.248
+  },
+  {
+   "palabra": "las",
+   "inicio": 31.316,
+   "fin": 31.385
+  },
+  {
+   "palabra": "papas",
+   "inicio": 31.453,
+   "fin": 31.658
+  },
+  {
+   "palabra": "blandas.",
+   "inicio": 31.726,
+   "fin": 32.342
+  },
+  {
+   "palabra": "Hoy:",
+   "inicio": 32.41,
+   "fin": 32.821
+  },
+  {
+   "palabra": "sacúdelas",
+   "inicio": 32.855,
+   "fin": 33.299
+  },
+  {
+   "palabra": "fuerte",
+   "inicio": 33.368,
+   "fin": 33.641
+  },
+  {
+   "palabra": "y",
+   "inicio": 33.709,
+   "fin": 33.778
+  },
+  {
+   "palabra": "no",
+   "inicio": 33.915,
+   "fin": 33.983
+  },
+  {
+   "palabra": "las",
+   "inicio": 34.051,
+   "fin": 34.12
+  },
+  {
+   "palabra": "amontones.",
+   "inicio": 34.188,
+   "fin": 34.872
+  },
+  {
+   "palabra": "Sigues",
+   "inicio": 34.94,
+   "fin": 35.145
+  },
+  {
+   "palabra": "la",
+   "inicio": 35.214,
+   "fin": 35.248
+  },
+  {
+   "palabra": "receta",
+   "inicio": 35.282,
+   "fin": 35.692
+  },
+  {
+   "palabra": "y",
+   "inicio": 35.761,
+   "fin": 35.829
+  },
+  {
+   "palabra": "un",
+   "inicio": 35.897,
+   "fin": 36.034
+  },
+  {
+   "palabra": "paso",
+   "inicio": 36.103,
+   "fin": 36.239
+  },
+  {
+   "palabra": "se",
+   "inicio": 36.274,
+   "fin": 36.308
+  },
+  {
+   "palabra": "te",
+   "inicio": 36.376,
+   "fin": 36.444
+  },
+  {
+   "palabra": "escapa:",
+   "inicio": 36.513,
+   "fin": 37.06
+  },
+  {
+   "palabra": "sale",
+   "inicio": 37.197,
+   "fin": 37.333
+  },
+  {
+   "palabra": "blanda.",
+   "inicio": 37.402,
+   "fin": 38.017
+  },
+  {
+   "palabra": "Con",
+   "inicio": 38.085,
+   "fin": 38.154
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 38.222,
+   "fin": 38.496
+  },
+  {
+   "palabra": "sigues",
+   "inicio": 38.564,
+   "fin": 38.838
+  },
+  {
+   "palabra": "un",
+   "inicio": 38.906,
+   "fin": 38.974
+  },
+  {
+   "palabra": "paso,",
+   "inicio": 39.009,
+   "fin": 39.453
+  },
+  {
+   "palabra": "luego",
+   "inicio": 39.487,
+   "fin": 39.726
+  },
+  {
+   "palabra": "otro,",
+   "inicio": 39.829,
+   "fin": 40.205
+  },
+  {
+   "palabra": "y",
+   "inicio": 40.239,
+   "fin": 40.274
+  },
+  {
+   "palabra": "cocinar",
+   "inicio": 40.342,
+   "fin": 40.684
+  },
+  {
+   "palabra": "deja",
+   "inicio": 40.821,
+   "fin": 41.094
+  },
+  {
+   "palabra": "de",
+   "inicio": 41.162,
+   "fin": 41.231
+  },
+  {
+   "palabra": "darte",
+   "inicio": 41.265,
+   "fin": 41.504
+  },
+  {
+   "palabra": "miedo.",
+   "inicio": 41.573,
+   "fin": 42.051
+  },
+  {
+   "palabra": "Si",
+   "inicio": 42.085,
+   "fin": 42.12
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 42.188,
+   "fin": 42.393
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 42.462,
+   "fin": 42.872
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 42.94,
+   "fin": 43.282
+  },
+  {
+   "palabra": "APP",
+   "inicio": 43.419,
+   "fin": 43.556
+  },
+  {
+   "palabra": "y",
+   "inicio": 43.624,
+   "fin": 43.692
+  },
+  {
+   "palabra": "te",
+   "inicio": 43.761,
+   "fin": 43.829
+  },
+  {
+   "palabra": "envío",
+   "inicio": 43.932,
+   "fin": 44.171
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 44.274,
+   "fin": 44.786
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "salto"
+ }
+}
