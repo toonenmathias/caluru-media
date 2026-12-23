@@ -1,0 +1,822 @@
+{
+ "id": "papa-cebolla-ajo-no-comparten-canasta",
+ "fondo": "crema",
+ "audio": "audio/papa-cebolla-ajo-no-comparten-canasta.mp3",
+ "duracion": 43.98,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Por qué la papa y la cebolla no pueden compartir canasta?",
+   "muestra": "Alacena de madera abierta vista de frente al atardecer, cortinita de cuadros y luz naranja. Tres estantes: arriba una papa grande con carita en el centro, en medio una canasta de mimbre con cebolla y ajo, abajo una manzana roja. La papa mira de reojo a la cebolla. Con la palabra «canasta» la papa y la cebolla se acercan, chocan con un «tic» y se separan con cara ofendida; en «compartir» aparece un signo de interrogación grande. Corte seco al siguiente plano.",
+   "inicio": 0.0,
+   "fin": 2.82
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Verás dónde duerme cada una, y quién se pone verde.",
+   "muestra": "Mismo lugar, la cámara se acerca y la alacena se divide en tres camas: un cajón oscuro con almohada, una canasta de mimbre aireada y una repisa lejana para la manzana. Con «duerme» cada verdura se acuesta con un «zzz» sobre su cama; con «verde» la papa pasa de dorada a verdosa de golpe y se tapa la cara. Barrido lateral hacia el cajón.",
+   "inicio": 2.82,
+   "fin": 5.897
+  },
+  {
+   "tipo": "dato",
+   "voz": "La papa pide oscuridad y fresco.",
+   "muestra": "Corte lateral del cajón de la papa, casi a oscuras con sombra azul tarde. Papa grande con carita dormilona en el centro, un termómetro de pared a la derecha cuyo mercurio baja y se detiene en la zona azul «fresco», una lunita arriba y una ventana tapada con tela a la izquierda. Con «oscuridad» baja una cortina sobre la ventana; con «fresco» el termómetro se enmarca. Transición: la cortina sube y revela una canasta.",
+   "inicio": 5.897,
+   "fin": 7.88
+  },
+  {
+   "tipo": "paso",
+   "voz": "La cebolla es casi agua pura: odia la humedad.",
+   "muestra": "Cebolla grande con carita contenta, a ras de mesa en una canasta de mimbre abierta, con ajos a su lado y una ventana soleada con brisa. Flechas curvas de aire entran por los huecos del mimbre y la mecen; con «aire» las flechas aparecen y con «sequedad» una gotita sale y se evapora con un siseo. Corte hacia el ajo.",
+   "inicio": 7.88,
+   "fin": 10.82
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero el ajo, ¿con quién se queda?",
+   "muestra": "Primer plano de la cabeza de ajo con carita dudosa, a ras de repisa, entre la papa (a la izquierda, en sombra) y la cebolla (a la derecha, a la luz). El ajo mira a un lado y al otro con globos de pensamiento que alternan las dos. Con «con quién» un signo de interrogación gira sobre su cabeza. Cierre con un cuadro de luz que se desliza a la derecha.",
+   "inicio": 10.82,
+   "fin": 12.598
+  },
+  {
+   "tipo": "paso",
+   "voz": "¡Con la cebolla! Los dos piden aire y sequedad.",
+   "muestra": "La canasta de mimbre abierta, cebolla y ajo juntos, con caritas felices chocando puños. Alrededor, flechas de aire y dos letreritos, «seco» y «aire», que se encienden. Con «¡Con la cebolla!» el ajo salta junto a ella con un «plop»; con «ventilado» las flechas de aire recorren toda la canasta. Corte al frente: llega la papa.",
+   "inicio": 12.598,
+   "fin": 15.538
+  },
+  {
+   "tipo": "giro",
+   "voz": "Juntas, la humedad de la papa hace brotar la cebolla.",
+   "muestra": "Canasta apretada con la papa metida entre cebolla y ajo, encuadre cercano. La papa suda gotitas de humedad que gotean sobre la cebolla; con «humedad» aparecen gotitas azules y con «brotar» a la cebolla le sale un brotecito verde en la cabeza que la sorprende. La cebolla frunce el ceño, el ajo se tapa la boca. Sacudida leve de pantalla, corte seco.",
+   "inicio": 15.538,
+   "fin": 18.273
+  },
+  {
+   "tipo": "dato",
+   "voz": "Con luz y humedad, la papa brota y se pone verde.",
+   "muestra": "Papa con carita, a ras de mesa bajo un rayo de luz de ventana, con un platito de agua al lado y gotas en el suelo. Con «luz» un foco de luz cae sobre ella y entrecierra los ojos; con «humedad» sube vapor; con «brota» le salen dos brotes torcidos y con «verde» su piel se tiñe de verde claro con cara de susto. Transición: la cámara baja y cae la sombra de una manzana.",
+   "inicio": 18.273,
+   "fin": 21.213
+  },
+  {
+   "tipo": "giro",
+   "voz": "Y hay un enemigo invisible: la manzana suelta gas.",
+   "muestra": "Repisa de la alacena desde arriba: la manzana roja con carita traviesa silba en una esquina y suelta nubecitas transparentes de gas que flotan hacia la papa, dormida en el cajón de abajo. Con «invisible» las nubes son solo contorno; con «gas» se llenan de color violeta suave y viajan hacia la papa, que abre un ojo. Corte con vaivén de nubecitas.",
+   "inicio": 21.213,
+   "fin": 24.359
+  },
+  {
+   "tipo": "paso",
+   "voz": "Papa a oscuras, sin manzana; cebolla y ajo, al aire.",
+   "muestra": "Alacena de frente ya ordenada al atardecer, tres estantes: cajón oscuro con la papa dormida y luna, canasta de mimbre abierta con cebolla y ajo y flechas de aire, manzana lejos en un frutero sobre la mesa. Con «a oscuras» el cajón se apaga y la papa ronca; con «lejos» la manzana se desliza al frutero; con «al aire» la canasta se mece. Todas con carita feliz y un destello verde final.",
+   "inicio": 24.359,
+   "fin": 27.846
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien lo guarda todo junto.",
+   "muestra": "Mesa de cocina a ras de mesa: una bolsa de red desbordada con papa, cebolla, ajo y manzana amontonadas, todas con cara de apretujadas. Un móvil entra con un botón de enviar que brilla; con «Mándaselo» la bolsa se infla y un sobre vuela hacia la derecha con un «ding». Corte con barrido.",
+   "inicio": 27.846,
+   "fin": 29.76
+  },
+  {
+   "tipo": "regla",
+   "voz": "Papa en cajón oscuro, cebolla y ajo en canasta abierta.",
+   "muestra": "Vista cenital de la alacena con dos manos moviendo cosas: una mete la papa en el cajón oscuro (con un «clic»), otra pone cebolla y ajo en una canasta de mimbre abierta sobre el estante. Palomitas de verificación aparecen una a una con las palabras «cajón» y «canasta». Arriba, la cortinita de cuadros. Transición: se apaga la luz y cae la noche.",
+   "inicio": 29.76,
+   "fin": 33.111
+  },
+  {
+   "tipo": "problema",
+   "voz": "Son las nueve, abres la alacena y no sabes qué cenar.",
+   "muestra": "Noche en la cocina, luz fría de la nevera abierta; una persona de espaldas y medio perfil, cansada, con la mochila aún puesta, mira dentro de la alacena una papa con brotes y una cebolla blanda. Cabeza ladeada, una mano en la frente y un globo con interrogación. Con «nueve» un reloj de pared marca las 9; con «ni idea» la interrogación se multiplica. Corte lento.",
+   "inicio": 33.111,
+   "fin": 36.119
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru la semana ya está decidida: abres, cocinas y respiras.",
+   "muestra": "La misma cocina, ahora con luz cálida; la persona sonríe aliviada sosteniendo un iPhone grande con el plan semanal de Caluru en pantalla, una cuadrícula de siete días con platos. Sobre la mesa la papa y la cebolla en sus sitios, con caritas felices; con «semana» la cuadrícula se llena casilla tras casilla y con «respiras» la persona suelta un suspiro y los hombros bajan.",
+   "inicio": 36.119,
+   "fin": 40.29
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Primer plano de un iPhone con el icono de Caluru en el centro sobre la mesa de la cocina, la alacena de fondo borrosa. Aparece un globo de comentario con «APP» que se escribe letra a letra con un «clic» y vuela hacia el icono, que da un salto con un destello verde. Al final queda en pantalla el texto del CTA exacto.",
+   "inicio": 40.29,
+   "fin": 43.98
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Por",
+   "inicio": 0.0,
+   "fin": 0.137
+  },
+  {
+   "palabra": "qué",
+   "inicio": 0.171,
+   "fin": 0.205
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.274,
+   "fin": 0.342
+  },
+  {
+   "palabra": "papa",
+   "inicio": 0.41,
+   "fin": 0.615
+  },
+  {
+   "palabra": "y",
+   "inicio": 0.638,
+   "fin": 0.661
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.684,
+   "fin": 0.752
+  },
+  {
+   "palabra": "cebolla",
+   "inicio": 0.855,
+   "fin": 1.162
+  },
+  {
+   "palabra": "no",
+   "inicio": 1.231,
+   "fin": 1.368
+  },
+  {
+   "palabra": "pueden",
+   "inicio": 1.436,
+   "fin": 1.641
+  },
+  {
+   "palabra": "compartir",
+   "inicio": 1.709,
+   "fin": 2.051
+  },
+  {
+   "palabra": "canasta?",
+   "inicio": 2.12,
+   "fin": 2.53
+  },
+  {
+   "palabra": "Verás",
+   "inicio": 2.94,
+   "fin": 3.214
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 3.248,
+   "fin": 3.419
+  },
+  {
+   "palabra": "duerme",
+   "inicio": 3.487,
+   "fin": 3.692
+  },
+  {
+   "palabra": "cada",
+   "inicio": 3.761,
+   "fin": 3.966
+  },
+  {
+   "palabra": "una,",
+   "inicio": 4.034,
+   "fin": 4.444
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.513,
+   "fin": 4.581
+  },
+  {
+   "palabra": "quién",
+   "inicio": 4.65,
+   "fin": 4.855
+  },
+  {
+   "palabra": "se",
+   "inicio": 4.923,
+   "fin": 4.991
+  },
+  {
+   "palabra": "pone",
+   "inicio": 5.06,
+   "fin": 5.197
+  },
+  {
+   "palabra": "verde.",
+   "inicio": 5.265,
+   "fin": 5.607
+  },
+  {
+   "palabra": "La",
+   "inicio": 6.017,
+   "fin": 6.085
+  },
+  {
+   "palabra": "papa",
+   "inicio": 6.154,
+   "fin": 6.359
+  },
+  {
+   "palabra": "pide",
+   "inicio": 6.427,
+   "fin": 6.564
+  },
+  {
+   "palabra": "oscuridad",
+   "inicio": 6.632,
+   "fin": 7.111
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.179,
+   "fin": 7.248
+  },
+  {
+   "palabra": "fresco.",
+   "inicio": 7.316,
+   "fin": 7.863
+  },
+  {
+   "palabra": "La",
+   "inicio": 8.0,
+   "fin": 8.068
+  },
+  {
+   "palabra": "cebolla",
+   "inicio": 8.137,
+   "fin": 8.547
+  },
+  {
+   "palabra": "es",
+   "inicio": 8.65,
+   "fin": 8.752
+  },
+  {
+   "palabra": "casi",
+   "inicio": 8.821,
+   "fin": 9.026
+  },
+  {
+   "palabra": "agua",
+   "inicio": 9.094,
+   "fin": 9.299
+  },
+  {
+   "palabra": "pura:",
+   "inicio": 9.368,
+   "fin": 9.846
+  },
+  {
+   "palabra": "odia",
+   "inicio": 9.915,
+   "fin": 10.188
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.222,
+   "fin": 10.256
+  },
+  {
+   "palabra": "humedad.",
+   "inicio": 10.325,
+   "fin": 10.803
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 10.94,
+   "fin": 11.145
+  },
+  {
+   "palabra": "el",
+   "inicio": 11.214,
+   "fin": 11.282
+  },
+  {
+   "palabra": "ajo,",
+   "inicio": 11.419,
+   "fin": 11.761
+  },
+  {
+   "palabra": "¿con",
+   "inicio": 11.806,
+   "fin": 11.897
+  },
+  {
+   "palabra": "quién",
+   "inicio": 11.932,
+   "fin": 12.034
+  },
+  {
+   "palabra": "se",
+   "inicio": 12.103,
+   "fin": 12.171
+  },
+  {
+   "palabra": "queda?",
+   "inicio": 12.239,
+   "fin": 12.581
+  },
+  {
+   "palabra": "¡Con",
+   "inicio": 12.718,
+   "fin": 12.855
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.923,
+   "fin": 12.991
+  },
+  {
+   "palabra": "cebolla!",
+   "inicio": 13.094,
+   "fin": 13.607
+  },
+  {
+   "palabra": "Los",
+   "inicio": 13.744,
+   "fin": 13.949
+  },
+  {
+   "palabra": "dos",
+   "inicio": 14.017,
+   "fin": 14.154
+  },
+  {
+   "palabra": "piden",
+   "inicio": 14.222,
+   "fin": 14.427
+  },
+  {
+   "palabra": "aire",
+   "inicio": 14.496,
+   "fin": 14.701
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.769,
+   "fin": 14.838
+  },
+  {
+   "palabra": "sequedad.",
+   "inicio": 14.94,
+   "fin": 15.487
+  },
+  {
+   "palabra": "Juntas,",
+   "inicio": 15.658,
+   "fin": 16.137
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.205,
+   "fin": 16.239
+  },
+  {
+   "palabra": "humedad",
+   "inicio": 16.274,
+   "fin": 16.547
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.581,
+   "fin": 16.615
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.65,
+   "fin": 16.684
+  },
+  {
+   "palabra": "papa",
+   "inicio": 16.752,
+   "fin": 17.026
+  },
+  {
+   "palabra": "hace",
+   "inicio": 17.06,
+   "fin": 17.231
+  },
+  {
+   "palabra": "brotar",
+   "inicio": 17.299,
+   "fin": 17.641
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.675,
+   "fin": 17.709
+  },
+  {
+   "palabra": "cebolla.",
+   "inicio": 17.778,
+   "fin": 18.256
+  },
+  {
+   "palabra": "Con",
+   "inicio": 18.393,
+   "fin": 18.53
+  },
+  {
+   "palabra": "luz",
+   "inicio": 18.598,
+   "fin": 18.803
+  },
+  {
+   "palabra": "y",
+   "inicio": 18.838,
+   "fin": 18.872
+  },
+  {
+   "palabra": "humedad,",
+   "inicio": 18.94,
+   "fin": 19.419
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.453,
+   "fin": 19.487
+  },
+  {
+   "palabra": "papa",
+   "inicio": 19.624,
+   "fin": 19.829
+  },
+  {
+   "palabra": "brota",
+   "inicio": 19.932,
+   "fin": 20.171
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.239,
+   "fin": 20.308
+  },
+  {
+   "palabra": "se",
+   "inicio": 20.376,
+   "fin": 20.444
+  },
+  {
+   "palabra": "pone",
+   "inicio": 20.513,
+   "fin": 20.718
+  },
+  {
+   "palabra": "verde.",
+   "inicio": 20.786,
+   "fin": 21.197
+  },
+  {
+   "palabra": "Y",
+   "inicio": 21.333,
+   "fin": 21.402
+  },
+  {
+   "palabra": "hay",
+   "inicio": 21.47,
+   "fin": 21.538
+  },
+  {
+   "palabra": "un",
+   "inicio": 21.573,
+   "fin": 21.607
+  },
+  {
+   "palabra": "enemigo",
+   "inicio": 21.675,
+   "fin": 22.017
+  },
+  {
+   "palabra": "invisible:",
+   "inicio": 22.085,
+   "fin": 22.838
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.906,
+   "fin": 22.974
+  },
+  {
+   "palabra": "manzana",
+   "inicio": 23.043,
+   "fin": 23.453
+  },
+  {
+   "palabra": "suelta",
+   "inicio": 23.521,
+   "fin": 23.863
+  },
+  {
+   "palabra": "gas.",
+   "inicio": 24.0,
+   "fin": 24.308
+  },
+  {
+   "palabra": "Papa",
+   "inicio": 24.479,
+   "fin": 24.752
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.821,
+   "fin": 24.889
+  },
+  {
+   "palabra": "oscuras,",
+   "inicio": 24.991,
+   "fin": 25.504
+  },
+  {
+   "palabra": "sin",
+   "inicio": 25.573,
+   "fin": 25.641
+  },
+  {
+   "palabra": "manzana;",
+   "inicio": 25.709,
+   "fin": 26.325
+  },
+  {
+   "palabra": "cebolla",
+   "inicio": 26.393,
+   "fin": 26.735
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.803,
+   "fin": 26.872
+  },
+  {
+   "palabra": "ajo,",
+   "inicio": 26.974,
+   "fin": 27.214
+  },
+  {
+   "palabra": "al",
+   "inicio": 27.282,
+   "fin": 27.35
+  },
+  {
+   "palabra": "aire.",
+   "inicio": 27.419,
+   "fin": 27.795
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 27.966,
+   "fin": 28.376
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.399,
+   "fin": 28.421
+  },
+  {
+   "palabra": "quien",
+   "inicio": 28.444,
+   "fin": 28.581
+  },
+  {
+   "palabra": "lo",
+   "inicio": 28.615,
+   "fin": 28.65
+  },
+  {
+   "palabra": "guarda",
+   "inicio": 28.718,
+   "fin": 28.991
+  },
+  {
+   "palabra": "todo",
+   "inicio": 29.06,
+   "fin": 29.265
+  },
+  {
+   "palabra": "junto.",
+   "inicio": 29.333,
+   "fin": 29.744
+  },
+  {
+   "palabra": "Papa",
+   "inicio": 29.88,
+   "fin": 30.085
+  },
+  {
+   "palabra": "en",
+   "inicio": 30.154,
+   "fin": 30.222
+  },
+  {
+   "palabra": "cajón",
+   "inicio": 30.291,
+   "fin": 30.496
+  },
+  {
+   "palabra": "oscuro,",
+   "inicio": 30.598,
+   "fin": 31.043
+  },
+  {
+   "palabra": "cebolla",
+   "inicio": 31.111,
+   "fin": 31.453
+  },
+  {
+   "palabra": "y",
+   "inicio": 31.521,
+   "fin": 31.556
+  },
+  {
+   "palabra": "ajo",
+   "inicio": 31.59,
+   "fin": 31.795
+  },
+  {
+   "palabra": "en",
+   "inicio": 31.863,
+   "fin": 31.932
+  },
+  {
+   "palabra": "canasta",
+   "inicio": 32.0,
+   "fin": 32.41
+  },
+  {
+   "palabra": "abierta.",
+   "inicio": 32.479,
+   "fin": 33.026
+  },
+  {
+   "palabra": "Son",
+   "inicio": 33.231,
+   "fin": 33.368
+  },
+  {
+   "palabra": "las",
+   "inicio": 33.436,
+   "fin": 33.504
+  },
+  {
+   "palabra": "nueve,",
+   "inicio": 33.573,
+   "fin": 34.051
+  },
+  {
+   "palabra": "abres",
+   "inicio": 34.12,
+   "fin": 34.325
+  },
+  {
+   "palabra": "la",
+   "inicio": 34.359,
+   "fin": 34.393
+  },
+  {
+   "palabra": "alacena",
+   "inicio": 34.462,
+   "fin": 34.872
+  },
+  {
+   "palabra": "y",
+   "inicio": 34.94,
+   "fin": 35.009
+  },
+  {
+   "palabra": "no",
+   "inicio": 35.145,
+   "fin": 35.214
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 35.282,
+   "fin": 35.556
+  },
+  {
+   "palabra": "qué",
+   "inicio": 35.624,
+   "fin": 35.692
+  },
+  {
+   "palabra": "cenar.",
+   "inicio": 35.795,
+   "fin": 36.137
+  },
+  {
+   "palabra": "Con",
+   "inicio": 36.239,
+   "fin": 36.376
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 36.444,
+   "fin": 36.718
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.752,
+   "fin": 36.786
+  },
+  {
+   "palabra": "semana",
+   "inicio": 36.855,
+   "fin": 37.128
+  },
+  {
+   "palabra": "ya",
+   "inicio": 37.197,
+   "fin": 37.333
+  },
+  {
+   "palabra": "está",
+   "inicio": 37.436,
+   "fin": 37.607
+  },
+  {
+   "palabra": "decidida:",
+   "inicio": 37.675,
+   "fin": 38.291
+  },
+  {
+   "palabra": "abres,",
+   "inicio": 38.359,
+   "fin": 38.838
+  },
+  {
+   "palabra": "cocinas",
+   "inicio": 38.94,
+   "fin": 39.316
+  },
+  {
+   "palabra": "y",
+   "inicio": 39.453,
+   "fin": 39.487
+  },
+  {
+   "palabra": "respiras.",
+   "inicio": 39.521,
+   "fin": 40.137
+  },
+  {
+   "palabra": "Si",
+   "inicio": 40.41,
+   "fin": 40.479
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 40.547,
+   "fin": 40.752
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 40.821,
+   "fin": 41.231
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 41.299,
+   "fin": 41.573
+  },
+  {
+   "palabra": "APP",
+   "inicio": 41.641,
+   "fin": 41.846
+  },
+  {
+   "palabra": "y",
+   "inicio": 41.915,
+   "fin": 41.983
+  },
+  {
+   "palabra": "te",
+   "inicio": 42.051,
+   "fin": 42.12
+  },
+  {
+   "palabra": "envío",
+   "inicio": 42.222,
+   "fin": 42.393
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 42.462,
+   "fin": 43.077
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "salto"
+ }
+}
