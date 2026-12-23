@@ -84,19 +84,19 @@ export const Vaho: React.FC<{t: number; x: number; y: number; w: number; n?: num
   <g>{Array.from({length: n}, (_, i) => { const q = (t * 0.42 + i / n) % 1; return <ellipse key={i} cx={x + (rnd(i, 3) - 0.5) * w + Math.sin(q * 5 + i) * 40} cy={y - q * alto} rx={50 + q * 90} ry={70 + q * 110} fill="url(#gVaho)" opacity={o * Math.sin(q * Math.PI)} />; })}</g>
 );
 export type Boca = 'feliz' | 'o' | 'triste' | 'risa';
-export const Cara: React.FC<{t: number; x?: number; y?: number; s?: number; mx?: number; my?: number; boca?: Boca; r?: number; sep?: number}> = ({t, x = 0, y = 0, s = 1, mx = 0, my = 0, boca = 'feliz', r = 0, sep = 62}) => {
+export const Cara: React.FC<{t: number; x?: number; y?: number; s?: number; mx?: number; my?: number; boca?: Boca; r?: number; sep?: number}> = ({t, x = 0, y = 0, s = 1, mx = 0, my = 0, boca = 'feliz', r = 0, sep = 76}) => {   // ojos de la referencia de Mathias (23-dic): separados, borde negro medio, pupila grande y UN brillo
   const q = (t + 0.9) % 2.3, p = q < 0.14 ? 1 - Math.sin((q / 0.14) * Math.PI) * 0.92 : 1, ab = boca === 'o' ? 1.1 : 1;
   return (
     <g transform={`translate(${x} ${y}) rotate(${r}) scale(${s})`}>
-      <circle cx={-sep - 44} cy={50} r={36} fill="url(#gMejilla)" /><circle cx={sep + 44} cy={50} r={36} fill="url(#gMejilla)" />
+      <circle cx={-sep - 50} cy={56} r={30} fill="url(#gMejilla)" /><circle cx={sep + 50} cy={56} r={30} fill="url(#gMejilla)" />
       {[-1, 1].map((d) => (
         <g key={d} transform={`translate(${d * sep} 0) scale(${ab} ${p * ab})`}>
-          <circle r={42} fill="#fff" stroke="#1C100B" strokeWidth={10} />
-          <circle cx={mx * 14} cy={my * 14} r={25} fill="#1C100B" /><circle cx={mx * 14 - 9} cy={my * 14 - 10} r={9.5} fill="#fff" /><circle cx={mx * 14 + 9} cy={my * 14 + 9} r={4.5} fill="#fff" opacity={0.9} />
+          <circle r={38} fill="#fff" stroke="#1C100B" strokeWidth={6.5} />
+          <circle cx={mx * 11} cy={my * 11} r={24} fill="#1C100B" /><circle cx={mx * 11 - 8} cy={my * 11 - 9} r={7.5} fill="#fff" />
         </g>
       ))}
-      {boca === 'feliz' ? <path d="M-24 58 Q0 84 24 58" stroke="#1C100B" strokeWidth={10} fill="none" strokeLinecap="round" /> : null}
-      {boca === 'triste' ? <path d="M-20 74 Q0 56 20 74" stroke="#1C100B" strokeWidth={10} fill="none" strokeLinecap="round" /> : null}
+      {boca === 'feliz' ? <path d="M-24 62 Q0 86 24 62" stroke="#1C100B" strokeWidth={7} fill="none" strokeLinecap="round" /> : null}
+      {boca === 'triste' ? <path d="M-20 78 Q0 60 20 78" stroke="#1C100B" strokeWidth={7} fill="none" strokeLinecap="round" /> : null}
       {boca === 'o' ? <ellipse cy={72} rx={15} ry={19} fill="#5A1A12" stroke="#1C100B" strokeWidth={8} /> : null}
       {boca === 'risa' ? <g><path d="M-32 54 Q0 60 32 54 Q28 98 0 98 Q-28 98 -32 54 Z" fill="#6B1C14" stroke="#1C100B" strokeWidth={8} strokeLinejoin="round" /><path d="M-15 88 Q0 72 15 88 Q0 98 -15 88Z" fill="#F0705A" /></g> : null}
     </g>
