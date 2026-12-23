@@ -1,0 +1,842 @@
+{
+ "id": "gimnasio-no-fallo-cocina-cuenta",
+ "fondo": "crema",
+ "audio": "audio/gimnasio-no-fallo-cocina-cuenta.mp3",
+ "duracion": 47.67,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Entrenas cada día y tu mayor rival es un bote de mayonesa.",
+   "muestra": "LUGAR: gimnasio de barrio con cocina pegada, visto de frente a la altura del pecho, con ambiente: espejo largo, banco, mancuernas, azulejo blanco, encimera de madera a la derecha y una cinta amarilla en el suelo que parte la imagen en dos. ELEMENTOS: a la izquierda, en grande, el muñeco de madera articulado levantando una pesa con gotas de sudor; a la derecha, sobre la encimera, un bote de mayonesa casi tan alto como el muñeco con carita burlona y una cuchara en alto; al fondo un marcador digital de pared que marca 0 kcal; foco azul sobre el muñeco y foco amarillo sobre el bote; un cartel de 'GYM' y otro de 'COCINA'; mancuernas pequeñas en el suelo. ACCIONES: al decir 'Entrenas cada día' el muñeco sube y baja la pesa con chorritos de sudor; al decir 'mayor rival' los dos focos se giran y el bote se hincha de orgullo y le guiña; al decir 'mayonesa' el bote hace una pose de boxeador. PASO: un barrido horizontal de cámara sobre la cinta amarilla hacia el marcador.",
+   "inicio": 0.0,
+   "fin": 3.481
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Tres cosas se cuelan sin contar; la última asombra.",
+   "muestra": "LUGAR: la pared del gimnasio de frente, plano medio del marcador digital grande sobre el espejo. ELEMENTOS: el marcador en el centro; debajo, tres huecos numerados en una repisa de madera (1, 2, 3) con siluetas tapadas por una tela: un bote, una lata y una bolsa; el muñeco de madera en una esquina inferior mirando de reojo con una mano en la barbilla; mancuernas y toalla; cinta amarilla. ACCIONES: al decir 'Tres cosas' los tres huecos se encienden uno tras otro con un ding; al decir 'se cuelan' las siluetas se mueven bajo la tela como si quisieran escaparse; al decir 'asombra' el tercer hueco tiembla y deja salir un destello. PASO: la tela del número 1 se levanta y por ese hueco se entra al plano siguiente.",
+   "inicio": 3.481,
+   "fin": 6.649
+  },
+  {
+   "tipo": "dato",
+   "voz": "Una cucharada de mayonesa trae unas noventa calorías.",
+   "muestra": "LUGAR: la encimera de madera a ras de mesa, ambiente de cocina con azulejo, báscula de cocina al fondo y un trapo. ELEMENTOS: el bote de mayonesa grande en el centro con carita relajada; delante, una cuchara de palo con una cucharada colmada y brillante; una etiqueta redonda con el número 94 que flota sobre la cuchara; el muñeco de madera pequeño al fondo contando con los dedos; un plato vacío, una tabla y un limón. ACCIONES: al decir 'Una cucharada' la cuchara sube y se detiene bajo un foco; al decir 'mayonesa' el bote guiña; al decir 'noventa calorías' aparece la etiqueta 94 kcal con un sello y el marcador de la pared del fondo sube a 94. PASO: la cuchara cae sobre el plato y la cámara baja con ella.",
+   "inicio": 6.649,
+   "fin": 9.487
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero nadie usa una sola. ¿Y tres cucharadas?",
+   "muestra": "LUGAR: la misma encimera vista desde arriba, plano cenital del plato y la tabla. ELEMENTOS: en el centro, un plato blanco con una hamburguesa-sándwich de pollo y papitas; alrededor, tres cucharadas de mayonesa en fila (una untada en el pan, otra sobre las papitas, otra en un bol aparte), el bote mirando desde una esquina con carita traviesa, la báscula, el muñeco de madera asomando una mano con una cuchara; un signo de pregunta grande sobre el plato. ACCIONES: al decir 'nadie usa una sola' aparecen las tres cucharadas una tras otra con un plop; al decir 'tres cucharadas' el bote se ríe y el marcador de la esquina empieza a girar con puntos suspensivos; al decir '¿Y tres?' el marcador parpadea sin cifra. PASO: un zoom a la báscula con un plato de arroz que entra desde un lado.",
+   "inicio": 9.487,
+   "fin": 12.051
+  },
+  {
+   "tipo": "dato",
+   "voz": "Casi trescientas: más que una taza entera de arroz.",
+   "muestra": "LUGAR: encimera a ras de mesa con una báscula de dos platos como si fuera un ring: a la izquierda tres cucharadas de mayonesa apiladas en un platillo, a la derecha una taza llena de arroz blanco con carita. ELEMENTOS: la báscula grande en el centro; el bote de mayonesa y el muñeco de madera animando desde atrás; etiquetas '282 kcal' sobre la mayonesa y '205 kcal' sobre el arroz; la taza con carita sorprendida; una pizarrita con la palabra 'CUENTA'; arroz esparcido y granos que saltan. ACCIONES: al decir 'Casi trescientas' el platillo de la mayonesa cae de golpe con un bum y sale la etiqueta 282; al decir 'más que' el platillo del arroz sube de un salto; al decir 'taza entera de arroz' el arroz se asusta y suelta granitos, con la etiqueta 205. PASO: la báscula se inclina hacia la derecha y deja caer una lata roja que entra rodando.",
+   "inicio": 12.051,
+   "fin": 15.128
+  },
+  {
+   "tipo": "dato",
+   "voz": "Ahora el vaso: una lata, ciento cuarenta calorías y diez cucharaditas de azúcar.",
+   "muestra": "LUGAR: barra del gimnasio a ras de mesa, con un botellero de neveras al fondo y el espejo; la lata está sobre un taburete alto como un púlpito. ELEMENTOS: una lata roja de refresco con carita, grande, en el centro; a su derecha un vaso transparente enorme con diez cucharaditas de azúcar que se van apilando; una etiqueta '140 kcal' encima de la lata; el muñeco de madera bebiendo agua de su botella y mirando de reojo; la báscula pequeña, burbujas que suben. ACCIONES: al decir 'una lata' la lata se abre con un siseo y salen burbujas; al decir 'ciento cuarenta calorías' la etiqueta 140 kcal se enciende y el marcador de la pared sube; al decir 'diez cucharaditas de azúcar' caen diez cucharaditas una a una al vaso con un tic cada una hasta llenarlo. PASO: el vaso de azúcar se desborda y los granos cubren el plano hacia el siguiente.",
+   "inicio": 15.128,
+   "fin": 19.641
+  },
+  {
+   "tipo": "giro",
+   "voz": "Falta el más difícil de ver: lo que viene en paquete.",
+   "muestra": "LUGAR: pasillo de supermercado visto desde arriba en picado, con un carrito, estantes laterales de colores y una luz fluorescente de techo. ELEMENTOS: un pasillo largo con estantes llenos de paquetes con cara: una bolsa de snacks, una caja de cereal, una barra de paquete, una galleta, un refresco, un yogur de sabores; un carrito en el centro con el muñeco de madera empujándolo; flechas amarillas de pasillo en el suelo; una lupa gigante que busca en un estante; un letrero 'FIT' de un solo lado. ACCIONES: al decir 'Falta' los paquetes se ocultan un instante tras los estantes; al decir 'más difícil de ver' la lupa gira y descubre una barra 'fit' disfrazada; al decir 'paquete' todos los paquetes se asoman y saludan. PASO: la lupa se acerca a la barra y se entra en ella.",
+   "inicio": 19.641,
+   "fin": 22.649
+  },
+  {
+   "tipo": "giro",
+   "voz": "Veinte adultos, dos semanas, menús ultraprocesados. ¿Qué pasó?",
+   "muestra": "LUGAR: un comedor de ensayo clínico, sala blanca y celeste con mesa larga vista desde arriba, ventana grande y calendario en la pared. ELEMENTOS: dos mesas lado a lado: la de la izquierda con bandejas de comida de paquete (nuggets, bolsa de snacks, barra, refresco), la de la derecha con comida sin procesar (verduras, huevos, fruta, pescado); veinte sillas con veinte muñecos de madera pequeños sentados, varios con cuchara; un calendario de dos semanas con casillas que se tachan; una cartela de 'Estudio controlado' con una lupa; el muñeco entrenador observando de pie con una libreta. ACCIONES: al decir 'Veinte adultos' los veinte muñecos se encienden de uno en uno; al decir 'dos semanas' se tachan casillas del calendario con un tic; al decir 'menús' los muñecos cogen cuchara y comen con carita feliz; al decir 'ultraprocesados' el foco se desplaza a la mesa de los paquetes; al decir '¿Qué pasó?' todos se quedan quietos y un signo de pregunta cae sobre la báscula. PASO: la mesa de los paquetes se reduce a una báscula que sube.",
+   "inicio": 22.649,
+   "fin": 26.547
+  },
+  {
+   "tipo": "dato",
+   "voz": "Comieron a gusto: quinientas calorías más al día y casi un kilo.",
+   "muestra": "LUGAR: báscula de baño enorme a ras de suelo con azulejo y alfombrilla, y a su lado la pared del gimnasio con el marcador. ELEMENTOS: la báscula grande con aguja analógica en el centro; a su izquierda una pila de bandejas de paquete con '+500' en rojo y el calendario tachado; a su derecha un muñeco de madera de pie sobre la báscula con cara de asombro; el marcador de pared al fondo con números subiendo; confeti pequeño de migas; el bote de mayonesa y la lata en una esquina riéndose. ACCIONES: al decir 'Comieron a gusto' los muñecos de la mesa se relamen; al decir 'quinientas calorías más al día' el '+500' golpea la báscula con un bum y cada día se apila una bandeja; al decir 'casi un kilo' la aguja sube a +0,9 kg con un tic y el muñeco mira hacia abajo asombrado y suda. PASO: la aguja da una vuelta completa y vuelve a 0 como si el marcador se reiniciara.",
+   "inicio": 26.547,
+   "fin": 30.342
+  },
+  {
+   "tipo": "dato",
+   "voz": "El gimnasio no falló: faltaba contar la cocina.",
+   "muestra": "LUGAR: de nuevo el gimnasio con cocina pegada, ahora plano general desde el fondo, con la cinta amarilla en el suelo. ELEMENTOS: a la izquierda el muñeco de madera con la pesa y un trofeo pequeño; a la derecha la cocina con el bote de mayonesa, la lata y la bolsa de snack, los tres con carita avergonzada alineados detrás de la encimera; el marcador de pared al fondo con las tres cifras sumadas; la cinta amarilla se despega del suelo y apunta al lado de la cocina; una libreta con un lápiz. ACCIONES: al decir 'El gimnasio no falló' el muñeco levanta la pesa y recibe un destello azul; al decir 'faltaba contar' la cinta amarilla se mueve hacia la cocina; al decir 'la cocina' los tres de la encimera se miran y el bote se esconde tras la lata. PASO: la cinta amarilla se enrolla y se convierte en una cinta métrica de cocina que sale de cuadro.",
+   "inicio": 30.342,
+   "fin": 33.384
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien entrena a diario y ama la mayonesa.",
+   "muestra": "LUGAR: la encimera con un chat de móvil grande en primer plano, visto desde el hombro de un muñeco de madera, con el gimnasio desenfocado detrás. ELEMENTOS: un móvil grande en el centro con una burbuja de mensaje que dice 'mira esto 😏' y un bote de mayonesa pequeño como adjunto; el bote de mayonesa de verdad con carita y un cartel de 'amigo' a su lado; un muñeco de madera más pequeño con una mancuerna en una mano y el otro mandando el mensaje; corazoncitos y un avioncito de papel. ACCIONES: al decir 'Mándaselo' el avioncito sale volando del móvil; al decir 'entrena a diario' el muñeco de la mancuerna hace una flexión; al decir 'ama la mayonesa' el bote se pone corazones en los ojos y abraza una cuchara. PASO: el avioncito atraviesa el plano y se posa sobre una cuchara de medir.",
+   "inicio": 33.384,
+   "fin": 35.948
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy mide la salsa con una cuchara.",
+   "muestra": "LUGAR: encimera de la cocina a la luz del día visto desde arriba en ángulo, con una tabla, un plato de arroz con pollo y verduras, el bote de salsa y cucharas medidoras de colores. ELEMENTOS: un plato en el centro; una cuchara medidora grande al ras sacando una sola cucharada de salsa; el bote de mayonesa con carita que mira atento; dos manos (las del muñeco de madera) que sostienen la cuchara; una etiqueta '1 cucharada' con un check verde; un trapo y un limón. ACCIONES: al decir 'Hoy mide' las cucharas medidoras se alinean por tamaño con un clic; al decir 'la salsa' la cuchara coge una sola cucharada y raspa el borde; al decir 'con una cuchara' la cucharada cae en el plato y aparece el check. PASO: el plato se desliza hacia la izquierda y entra el plano de la escena doméstica.",
+   "inicio": 35.948,
+   "fin": 37.795
+  },
+  {
+   "tipo": "problema",
+   "voz": "Entrenas, comes cuidado, y nada cambia sin saber por qué.",
+   "muestra": "LUGAR: la cocina de una casa por la noche, luz cálida de una lámpara sobre la mesa y la ventana azul oscuro de fondo, plano a la altura de la mesa. ELEMENTOS: una persona dibujada, con cara y gesto, sentada con la cabeza en la mano delante de un plato de ensalada a medio comer; a su lado la bolsa de deporte, una botella de agua y unas zapatillas; sobre la mesa el móvil con una calculadora y una libreta con números tachados; una cuchara de salsa y una lata a un lado, medio escondidas; el bote de mayonesa en segundo plano. ACCIONES: al decir 'Entrenas' la persona mira la bolsa de deporte y suspira; al decir 'comes cuidado' toca el plato con el tenedor; al decir 'nada cambia' tacha números de la libreta con un crujido y sale un signo de interrogación sobre su cabeza; al decir 'sin saber por qué' la lámpara parpadea una vez. PASO: el móvil de la mesa se ilumina y se agranda.",
+   "inicio": 37.795,
+   "fin": 41.042
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru las calorías vienen contadas y dejas de adivinar.",
+   "muestra": "LUGAR: la misma cocina de noche, ahora más luminosa y cálida, con la lámpara encendida y la ventana con las primeras luces del amanecer. ELEMENTOS: la misma persona ya sonriendo con la cara relajada, con el móvil grande en la mano mostrando una pantalla de Caluru con una comida del día, las calorías y la proteína ya escritas, y un check verde; el plato bien servido; la libreta cerrada a un lado; el bote de mayonesa con una cucharita medida a su lado, tranquilo; destellos pequeños de alivio y un brote verde de Caluru sobre el móvil. ACCIONES: al decir 'Con Caluru' el móvil se agranda y el brote verde se enciende; al decir 'calorías vienen contadas' los números aparecen ordenados en la pantalla con un ding; al decir 'dejas de adivinar' la persona suelta un suspiro de alivio, cierra la libreta y la ventana se aclara. PASO: el móvil se acerca a cámara hasta llenar la pantalla.",
+   "inicio": 41.042,
+   "fin": 43.983
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "LUGAR: fondo liso azul eléctrico con textura de azulejo del gimnasio y la cocina, y un marco de móvil grande. ELEMENTOS: un iPhone grande en el centro con el logo de Caluru (brote verde con cabeza redonda); una burbuja de comentario con la palabra APP escrita; el muñeco de madera a la izquierda con el pulgar arriba y el bote de mayonesa a la derecha con una cucharita medida y un guiño; un texto grande con la frase exacta del CTA; una flecha amarilla que apunta a la burbuja. ACCIONES: al decir 'Si tienes iPhone' el móvil entra con un rebote; al decir 'comenta APP' la burbuja se escribe letra a letra con un tic; al decir 'te envío Caluru' un avioncito de papel con el brote verde sale de la burbuja hacia cámara. PASO: cierre con un fundido a la última imagen del logo.",
+   "inicio": 43.983,
+   "fin": 47.67
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Entrenas",
+   "inicio": 0.0,
+   "fin": 0.376
+  },
+  {
+   "palabra": "cada",
+   "inicio": 0.479,
+   "fin": 0.718
+  },
+  {
+   "palabra": "día",
+   "inicio": 0.752,
+   "fin": 0.957
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.026,
+   "fin": 1.231
+  },
+  {
+   "palabra": "tu",
+   "inicio": 1.299,
+   "fin": 1.402
+  },
+  {
+   "palabra": "mayor",
+   "inicio": 1.436,
+   "fin": 1.607
+  },
+  {
+   "palabra": "rival",
+   "inicio": 1.641,
+   "fin": 2.009
+  },
+  {
+   "palabra": "es",
+   "inicio": 2.051,
+   "fin": 2.256
+  },
+  {
+   "palabra": "un",
+   "inicio": 2.291,
+   "fin": 2.325
+  },
+  {
+   "palabra": "bote",
+   "inicio": 2.393,
+   "fin": 2.667
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.701,
+   "fin": 2.735
+  },
+  {
+   "palabra": "mayonesa.",
+   "inicio": 2.803,
+   "fin": 3.556
+  },
+  {
+   "palabra": "Tres",
+   "inicio": 3.601,
+   "fin": 3.692
+  },
+  {
+   "palabra": "cosas",
+   "inicio": 3.829,
+   "fin": 4.034
+  },
+  {
+   "palabra": "se",
+   "inicio": 4.103,
+   "fin": 4.171
+  },
+  {
+   "palabra": "cuelan",
+   "inicio": 4.205,
+   "fin": 4.444
+  },
+  {
+   "palabra": "sin",
+   "inicio": 4.513,
+   "fin": 4.581
+  },
+  {
+   "palabra": "contar;",
+   "inicio": 4.65,
+   "fin": 5.265
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.333,
+   "fin": 5.402
+  },
+  {
+   "palabra": "última",
+   "inicio": 5.436,
+   "fin": 5.812
+  },
+  {
+   "palabra": "asombra.",
+   "inicio": 5.88,
+   "fin": 6.701
+  },
+  {
+   "palabra": "Una",
+   "inicio": 6.769,
+   "fin": 6.838
+  },
+  {
+   "palabra": "cucharada",
+   "inicio": 6.906,
+   "fin": 7.248
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.282,
+   "fin": 7.316
+  },
+  {
+   "palabra": "mayonesa",
+   "inicio": 7.385,
+   "fin": 7.795
+  },
+  {
+   "palabra": "trae",
+   "inicio": 7.863,
+   "fin": 8.068
+  },
+  {
+   "palabra": "unas",
+   "inicio": 8.171,
+   "fin": 8.274
+  },
+  {
+   "palabra": "noventa",
+   "inicio": 8.342,
+   "fin": 8.752
+  },
+  {
+   "palabra": "calorías.",
+   "inicio": 8.821,
+   "fin": 9.573
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 9.607,
+   "fin": 9.778
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 9.846,
+   "fin": 10.051
+  },
+  {
+   "palabra": "usa",
+   "inicio": 10.12,
+   "fin": 10.256
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.325,
+   "fin": 10.462
+  },
+  {
+   "palabra": "sola.",
+   "inicio": 10.53,
+   "fin": 10.872
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 11.009,
+   "fin": 11.145
+  },
+  {
+   "palabra": "tres",
+   "inicio": 11.214,
+   "fin": 11.35
+  },
+  {
+   "palabra": "cucharadas?",
+   "inicio": 11.419,
+   "fin": 12.034
+  },
+  {
+   "palabra": "Casi",
+   "inicio": 12.171,
+   "fin": 12.444
+  },
+  {
+   "palabra": "trescientas:",
+   "inicio": 12.513,
+   "fin": 13.402
+  },
+  {
+   "palabra": "más",
+   "inicio": 13.47,
+   "fin": 13.607
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.641,
+   "fin": 13.675
+  },
+  {
+   "palabra": "una",
+   "inicio": 13.744,
+   "fin": 13.812
+  },
+  {
+   "palabra": "taza",
+   "inicio": 13.949,
+   "fin": 14.085
+  },
+  {
+   "palabra": "entera",
+   "inicio": 14.154,
+   "fin": 14.496
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.53,
+   "fin": 14.564
+  },
+  {
+   "palabra": "arroz.",
+   "inicio": 14.632,
+   "fin": 15.179
+  },
+  {
+   "palabra": "Ahora",
+   "inicio": 15.248,
+   "fin": 15.453
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.487,
+   "fin": 15.521
+  },
+  {
+   "palabra": "vaso:",
+   "inicio": 15.59,
+   "fin": 16.068
+  },
+  {
+   "palabra": "una",
+   "inicio": 16.171,
+   "fin": 16.274
+  },
+  {
+   "palabra": "lata,",
+   "inicio": 16.342,
+   "fin": 16.752
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 16.821,
+   "fin": 17.026
+  },
+  {
+   "palabra": "cuarenta",
+   "inicio": 17.162,
+   "fin": 17.47
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 17.504,
+   "fin": 17.983
+  },
+  {
+   "palabra": "y",
+   "inicio": 18.051,
+   "fin": 18.12
+  },
+  {
+   "palabra": "diez",
+   "inicio": 18.188,
+   "fin": 18.359
+  },
+  {
+   "palabra": "cucharaditas",
+   "inicio": 18.393,
+   "fin": 18.94
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.009,
+   "fin": 19.043
+  },
+  {
+   "palabra": "azúcar.",
+   "inicio": 19.077,
+   "fin": 19.59
+  },
+  {
+   "palabra": "Falta",
+   "inicio": 19.761,
+   "fin": 20.034
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.068,
+   "fin": 20.103
+  },
+  {
+   "palabra": "más",
+   "inicio": 20.239,
+   "fin": 20.376
+  },
+  {
+   "palabra": "difícil",
+   "inicio": 20.479,
+   "fin": 20.855
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.889,
+   "fin": 20.923
+  },
+  {
+   "palabra": "ver:",
+   "inicio": 20.991,
+   "fin": 21.402
+  },
+  {
+   "palabra": "lo",
+   "inicio": 21.436,
+   "fin": 21.47
+  },
+  {
+   "palabra": "que",
+   "inicio": 21.538,
+   "fin": 21.607
+  },
+  {
+   "palabra": "viene",
+   "inicio": 21.675,
+   "fin": 21.88
+  },
+  {
+   "palabra": "en",
+   "inicio": 21.949,
+   "fin": 22.017
+  },
+  {
+   "palabra": "paquete.",
+   "inicio": 22.085,
+   "fin": 22.496
+  },
+  {
+   "palabra": "Veinte",
+   "inicio": 22.769,
+   "fin": 22.974
+  },
+  {
+   "palabra": "adultos,",
+   "inicio": 23.043,
+   "fin": 23.658
+  },
+  {
+   "palabra": "dos",
+   "inicio": 23.726,
+   "fin": 23.795
+  },
+  {
+   "palabra": "semanas,",
+   "inicio": 23.863,
+   "fin": 24.41
+  },
+  {
+   "palabra": "menús",
+   "inicio": 24.513,
+   "fin": 24.752
+  },
+  {
+   "palabra": "ultraprocesados.",
+   "inicio": 24.889,
+   "fin": 25.778
+  },
+  {
+   "palabra": "¿Qué",
+   "inicio": 25.983,
+   "fin": 26.051
+  },
+  {
+   "palabra": "pasó?",
+   "inicio": 26.12,
+   "fin": 26.462
+  },
+  {
+   "palabra": "Comieron",
+   "inicio": 26.667,
+   "fin": 27.009
+  },
+  {
+   "palabra": "a",
+   "inicio": 27.043,
+   "fin": 27.077
+  },
+  {
+   "palabra": "gusto:",
+   "inicio": 27.111,
+   "fin": 27.624
+  },
+  {
+   "palabra": "quinientas",
+   "inicio": 27.726,
+   "fin": 28.103
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 28.171,
+   "fin": 28.581
+  },
+  {
+   "palabra": "más",
+   "inicio": 28.65,
+   "fin": 28.786
+  },
+  {
+   "palabra": "al",
+   "inicio": 28.855,
+   "fin": 28.923
+  },
+  {
+   "palabra": "día",
+   "inicio": 28.991,
+   "fin": 29.197
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.265,
+   "fin": 29.333
+  },
+  {
+   "palabra": "casi",
+   "inicio": 29.402,
+   "fin": 29.675
+  },
+  {
+   "palabra": "un",
+   "inicio": 29.744,
+   "fin": 29.812
+  },
+  {
+   "palabra": "kilo.",
+   "inicio": 29.949,
+   "fin": 30.427
+  },
+  {
+   "palabra": "El",
+   "inicio": 30.462,
+   "fin": 30.496
+  },
+  {
+   "palabra": "gimnasio",
+   "inicio": 30.564,
+   "fin": 30.974
+  },
+  {
+   "palabra": "no",
+   "inicio": 31.043,
+   "fin": 31.179
+  },
+  {
+   "palabra": "falló:",
+   "inicio": 31.248,
+   "fin": 31.726
+  },
+  {
+   "palabra": "faltaba",
+   "inicio": 31.795,
+   "fin": 32.205
+  },
+  {
+   "palabra": "contar",
+   "inicio": 32.274,
+   "fin": 32.615
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.684,
+   "fin": 32.752
+  },
+  {
+   "palabra": "cocina.",
+   "inicio": 32.821,
+   "fin": 33.333
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 33.504,
+   "fin": 33.846
+  },
+  {
+   "palabra": "a",
+   "inicio": 33.915,
+   "fin": 33.949
+  },
+  {
+   "palabra": "quien",
+   "inicio": 33.983,
+   "fin": 34.12
+  },
+  {
+   "palabra": "entrena",
+   "inicio": 34.188,
+   "fin": 34.462
+  },
+  {
+   "palabra": "a",
+   "inicio": 34.485,
+   "fin": 34.507
+  },
+  {
+   "palabra": "diario",
+   "inicio": 34.53,
+   "fin": 34.872
+  },
+  {
+   "palabra": "y",
+   "inicio": 34.94,
+   "fin": 35.009
+  },
+  {
+   "palabra": "ama",
+   "inicio": 35.077,
+   "fin": 35.282
+  },
+  {
+   "palabra": "la",
+   "inicio": 35.316,
+   "fin": 35.35
+  },
+  {
+   "palabra": "mayonesa.",
+   "inicio": 35.419,
+   "fin": 36.034
+  },
+  {
+   "palabra": "Hoy",
+   "inicio": 36.068,
+   "fin": 36.239
+  },
+  {
+   "palabra": "mide",
+   "inicio": 36.308,
+   "fin": 36.444
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.513,
+   "fin": 36.581
+  },
+  {
+   "palabra": "salsa",
+   "inicio": 36.65,
+   "fin": 36.923
+  },
+  {
+   "palabra": "con",
+   "inicio": 36.991,
+   "fin": 37.06
+  },
+  {
+   "palabra": "una",
+   "inicio": 37.128,
+   "fin": 37.197
+  },
+  {
+   "palabra": "cuchara.",
+   "inicio": 37.265,
+   "fin": 37.812
+  },
+  {
+   "palabra": "Entrenas,",
+   "inicio": 37.915,
+   "fin": 38.564
+  },
+  {
+   "palabra": "comes",
+   "inicio": 38.701,
+   "fin": 38.838
+  },
+  {
+   "palabra": "cuidado,",
+   "inicio": 38.883,
+   "fin": 39.385
+  },
+  {
+   "palabra": "y",
+   "inicio": 39.419,
+   "fin": 39.453
+  },
+  {
+   "palabra": "nada",
+   "inicio": 39.59,
+   "fin": 39.726
+  },
+  {
+   "palabra": "cambia",
+   "inicio": 39.863,
+   "fin": 40.068
+  },
+  {
+   "palabra": "sin",
+   "inicio": 40.137,
+   "fin": 40.274
+  },
+  {
+   "palabra": "saber",
+   "inicio": 40.308,
+   "fin": 40.479
+  },
+  {
+   "palabra": "por",
+   "inicio": 40.547,
+   "fin": 40.684
+  },
+  {
+   "palabra": "qué.",
+   "inicio": 40.752,
+   "fin": 41.094
+  },
+  {
+   "palabra": "Con",
+   "inicio": 41.162,
+   "fin": 41.231
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 41.299,
+   "fin": 41.504
+  },
+  {
+   "palabra": "las",
+   "inicio": 41.573,
+   "fin": 41.641
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 41.709,
+   "fin": 42.051
+  },
+  {
+   "palabra": "vienen",
+   "inicio": 42.12,
+   "fin": 42.393
+  },
+  {
+   "palabra": "contadas",
+   "inicio": 42.53,
+   "fin": 42.872
+  },
+  {
+   "palabra": "y",
+   "inicio": 42.94,
+   "fin": 43.009
+  },
+  {
+   "palabra": "dejas",
+   "inicio": 43.111,
+   "fin": 43.35
+  },
+  {
+   "palabra": "de",
+   "inicio": 43.385,
+   "fin": 43.419
+  },
+  {
+   "palabra": "adivinar.",
+   "inicio": 43.453,
+   "fin": 44.034
+  },
+  {
+   "palabra": "Si",
+   "inicio": 44.103,
+   "fin": 44.171
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 44.239,
+   "fin": 44.444
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 44.513,
+   "fin": 44.855
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 44.923,
+   "fin": 45.265
+  },
+  {
+   "palabra": "APP",
+   "inicio": 45.333,
+   "fin": 45.607
+  },
+  {
+   "palabra": "y",
+   "inicio": 45.641,
+   "fin": 45.675
+  },
+  {
+   "palabra": "te",
+   "inicio": 45.744,
+   "fin": 45.812
+  },
+  {
+   "palabra": "envío",
+   "inicio": 45.915,
+   "fin": 46.085
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 46.154,
+   "fin": 46.769
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "salto"
+ }
+}
