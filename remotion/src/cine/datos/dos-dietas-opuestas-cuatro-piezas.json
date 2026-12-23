@@ -1,0 +1,849 @@
+{
+ "id": "dos-dietas-opuestas-cuatro-piezas",
+ "fondo": "crema",
+ "audio": "audio/dos-dietas-opuestas-cuatro-piezas.mp3",
+ "duracion": 49.93,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Por qué dos dietas opuestas bajan casi lo mismo?",
+   "muestra": "Parque de columpios al amanecer, a ras de césped y de lado. Balancín de madera grande en el centro, con carita en el pivote que abre un ojo; en el asiento izquierdo una bandeja con pan y aguacate sonriente, en el derecho otra con arroz y pollo, también con carita; alrededor, hojas cayendo, un columpio vacío que se mece y un sol bajo. Al decir 'opuestas' las bandejas se miran de lado a lado y el balancín cabecea; en 'casi lo mismo' se detiene casi nivelado con un temblor. Letrero de madera con el texto de la pregunta. Corte seco al siguiente plano.",
+   "inicio": 0.0,
+   "fin": 2.615
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Son cuatro piezas; la última se va sin avisar.",
+   "muestra": "Cenital sobre la mesa de pícnic a cuadros: cuatro piezas de puzle grandes en fila (una balanza, un paquete, medio plato verde, una mancuerna), numeradas 1 a 4; las tres primeras entran de golpe con la voz y la cuarta, en la esquina, parpadea y se desvanece a medias en 'se va sin avisar'. Un caracol cruza la mesa de fondo. Fundido a la mesa con gente-plato.",
+   "inicio": 2.615,
+   "fin": 5.487
+  },
+  {
+   "tipo": "dato",
+   "voz": "Seiscientas personas, un año: menos carbohidratos o grasa, resultado parecido.",
+   "muestra": "Mesa de pícnic desde arriba. A la izquierda un grupo grande de figuritas redondas en círculos (platos con carita) con una etiqueta 'menos grasa', a la derecha otro grupo con 'menos carbohidratos'; un calendario de hojas pasa de un lado a otro en 'un año'. En 'resultado parecido' cada grupo suelta una moneda-kilo y las dos pilas quedan al mismo nivel; un símbolo = aparece entre ambas. Tamaño: calendario pequeño arriba, los dos grupos ocupan la pantalla. Corte con zoom al balancín.",
+   "inicio": 5.487,
+   "fin": 10.273
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Entonces qué manda? Una cuenta invisible.",
+   "muestra": "El balancín a ras de césped, grande, con un signo de interrogación flotando sobre el pivote. En '¿qué manda?' el balancín se agita sin que nadie lo toque, con sombras de manos que no se ven; en 'invisible' aparecen en el aire dos platillos de luz transparentes sobre los asientos con unos números que no se leen. Carita del balancín guiña. Giro de cámara hacia abajo al siguiente plano.",
+   "inicio": 10.273,
+   "fin": 13.008
+  },
+  {
+   "tipo": "paso",
+   "voz": "Pieza uno: gastar algo más de lo que comes.",
+   "muestra": "Balancín de lado en plano medio. En el asiento izquierdo una bandeja pequeña con una manzana y un pan; en el derecho un zapato de correr y una bicicleta en miniatura que pesan más y lo bajan lentamente. Al decir 'gastar' el zapato da un pisotón y el balancín baja de ese lado; en 'lo que comes' la bandeja sube con la manzana asustada. Flechas de brisa por el césped. Número 1 grande en la esquina. Corte por barrido lateral.",
+   "inicio": 13.008,
+   "fin": 15.606
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pieza dos: ¿qué se cuela? Ultraprocesados: quinientas calorías diarias, en un estudio.",
+   "muestra": "Mesa de pícnic de lado con una bandeja grande del lado izquierdo del balancín. De pronto, en 'ultraprocesados', unos paquetes brillantes con ojos pícaros (una bolsa de snacks, una caja de galletas, una lata, un envase de salsa) se cuelan a escondidas en la bandeja uno a uno; el balancín se hunde de ese lado con un crujido. En 'quinientas calorías' un contador de madera salta a '+500' sobre la bandeja y el rótulo 'en un estudio' aparece pequeño con una lupa. Número 2 en la esquina. Corte con golpe al plato.",
+   "inicio": 15.606,
+   "fin": 20.803
+  },
+  {
+   "tipo": "dato",
+   "voz": "Pieza tres: medio plato de verduras, volumen con pocas calorías.",
+   "muestra": "Plato grande visto desde arriba sobre mantel de pícnic, ocupando la pantalla; una línea de hierba lo divide en dos mitades. La mitad izquierda se llena con brócoli, zanahoria y tomate sonrientes que caen y se acomodan uno a uno en 'medio plato de verduras'; la mitad derecha, con arroz y pollo. En 'volumen' el plato se ve generoso y lleno con un destello; en 'pocas calorías' un pequeño medidor de calorías al borde del plato se queda casi vacío. Número 3 en la esquina. Corte con zoom hacia el brazo.",
+   "inicio": 20.803,
+   "fin": 24.632
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero no todo lo que baja es grasa.",
+   "muestra": "Corte transversal de un brazo, en azul clarito de fondo, con cuatro elementos: piel arriba, grasa como gotas amarillas con ojos, un músculo rojo grande en el centro con carita y un hueso. En 'Pero' las gotas amarillas se despegan y salen flotando hacia arriba, y con 'no todo' una de las pilas del propio músculo se desprende también y el músculo se queda preocupado, con una gotita de sudor. Música baja. Corte seco.",
+   "inicio": 24.632,
+   "fin": 26.41
+  },
+  {
+   "tipo": "dato",
+   "voz": "Una cuarta parte puede ser músculo.",
+   "muestra": "El mismo brazo en corte, más cerca: el músculo grande es ahora un pastel cortado en cuatro; un cuarto se separa y levita con un hilito, y ese trozo tiene la carita triste y los brazos estirados. Alrededor, cuatro gotas de grasa flotan y se alejan. En 'una cuarta parte' el cuarto se ilumina con una marca de 1/4. Texto 'puede ser' pequeño sobre el trozo. Corte con zoom al músculo.",
+   "inicio": 26.41,
+   "fin": 28.461
+  },
+  {
+   "tipo": "paso",
+   "voz": "Pieza cuatro: la fuerza ayuda a conservarlo.",
+   "muestra": "El músculo solo, en grande, centrado en un parque al fondo desenfocado. Una mancuerna cae del cielo y el músculo la atrapa y la levanta con esfuerzo y un destello; en 'entrenar fuerza' hace dos repeticiones y el cuarto que levitaba vuelve y se pega con un clic. En 'conservarlo' los cuatro cuartos forman un músculo redondo y feliz con un pequeño escudo. Número 4 en la esquina; las gotas de grasa siguen alejándose a su lado. Corte con fundido al balancín.",
+   "inicio": 28.461,
+   "fin": 31.196
+  },
+  {
+   "tipo": "paso",
+   "voz": "Así baja más grasa y se queda más músculo.",
+   "muestra": "Balancín a ras de césped y de lado. A la izquierda una pila de gotas de grasa con carita se desliza fuera de la bandeja y cae a la hierba, y a la derecha el músculo sonriente se sienta con su mancuerna; el balancín se nivela con un destello cálido. En 'baja más grasa' las gotas descienden; en 'se queda más músculo' el músculo se infla un poco y hace el signo de victoria. El sol sale del todo y las hojas sueltan un chispazo. Corte suave a la mesa.",
+   "inicio": 31.196,
+   "fin": 33.863
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien confunde comer menos con no comer.",
+   "muestra": "Mesa de pícnic desde arriba. Un plato casi vacío con una sola hoja de lechuga con carita triste, una servilleta y un reloj de bolsillo; alrededor, un móvil que entra por la derecha y envía un corazón-mensaje con un 'plop' que vuela hacia afuera de la mesa. En 'confunde' la lechuga mira el plato vacío y se encoge; en 'mándaselo' el móvil vibra y el mensaje sale volando. Barrido a la cocina.",
+   "inicio": 33.863,
+   "fin": 36.53
+  },
+  {
+   "tipo": "regla",
+   "voz": "Media cena de verdura, proteína al lado.",
+   "muestra": "Encimera de cocina de casa, desde arriba, luz cálida de noche. Un plato blanco grande se divide con una línea de mantequilla: a la izquierda un montón de brócoli, calabacín y zanahoria, a la derecha un trozo de pollo y un huevo; al lado una cuchara de palo y un trapo de cocina. En 'media cena' la mitad se rellena de verdura y en 'proteína al lado' el pollo y el huevo se colocan al lado con un 'plop'. Corte al sofá en 'hoy'.",
+   "inicio": 36.53,
+   "fin": 38.718
+  },
+  {
+   "tipo": "problema",
+   "voz": "Quieres comer mejor, pero entre recetas y cantidades acabas rindiéndote.",
+   "muestra": "Cocina de casa por la noche, ventana oscura con farola; una persona estilizada (dibujo de muñeco, sin cara realista, ojeras suaves y hombros caídos) está de pie delante de una encimera con verduras sueltas: brócoli, calabacín, zanahoria sin cortar, una pechuga cruda y una báscula. En una mano un móvil con tres pestañas de recetas abiertas; sobre su cabeza flotan nubecitas con signos de interrogación y gramos que cambian ('¿cuánto?', '¿cuántos gramos?'). En 'recetas' las pestañas se multiplican; en 'cantidades' los números bailan; en 'rindiéndote' la persona se deja caer sobre un taburete y la verdura queda sola. Corte con luz que se enciende.",
+   "inicio": 38.718,
+   "fin": 42.273
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru las cantidades vienen exactas, y comer bien deja de ser un lío.",
+   "muestra": "La misma cocina, ahora con luz cálida y la ventana amanecida: la persona estilizada sonríe, relajada, con el móvil grande delante mostrando una receta de Caluru con ingredientes y cantidades exactas ('150 g', '1 cucharada'). La báscula marca justo y las verduras ya cortadas esperan en la tabla; el pollo en la sartén suelta un vapor suave. En 'exactas' las cifras de la pantalla se iluminan una a una; en 'deja de ser un lío' los interrogantes se desvanecen y la persona suspira con alivio. Corte al fundido con el logo de Caluru.",
+   "inicio": 42.273,
+   "fin": 46.342
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Fondo liso melocotón con hojas verdes en las esquinas; en el centro el logo de Caluru (brote verde con cabeza redonda) y un iPhone en grande con la palabra APP en un globo de comentario. El brote hace un pequeño salto al decir 'Caluru' y un corazón sube desde el móvil. Texto grande con la frase exacta del CTA; música que cierra.",
+   "inicio": 46.342,
+   "fin": 49.93
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Por",
+   "inicio": 0.0,
+   "fin": 0.137
+  },
+  {
+   "palabra": "qué",
+   "inicio": 0.205,
+   "fin": 0.274
+  },
+  {
+   "palabra": "dos",
+   "inicio": 0.342,
+   "fin": 0.41
+  },
+  {
+   "palabra": "dietas",
+   "inicio": 0.479,
+   "fin": 0.684
+  },
+  {
+   "palabra": "opuestas",
+   "inicio": 0.752,
+   "fin": 1.162
+  },
+  {
+   "palabra": "bajan",
+   "inicio": 1.231,
+   "fin": 1.504
+  },
+  {
+   "palabra": "casi",
+   "inicio": 1.573,
+   "fin": 1.846
+  },
+  {
+   "palabra": "lo",
+   "inicio": 1.88,
+   "fin": 1.915
+  },
+  {
+   "palabra": "mismo?",
+   "inicio": 1.983,
+   "fin": 2.496
+  },
+  {
+   "palabra": "Son",
+   "inicio": 2.735,
+   "fin": 2.872
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 3.009,
+   "fin": 3.214
+  },
+  {
+   "palabra": "piezas;",
+   "inicio": 3.282,
+   "fin": 3.897
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.966,
+   "fin": 4.034
+  },
+  {
+   "palabra": "última",
+   "inicio": 4.103,
+   "fin": 4.444
+  },
+  {
+   "palabra": "se",
+   "inicio": 4.513,
+   "fin": 4.581
+  },
+  {
+   "palabra": "va",
+   "inicio": 4.65,
+   "fin": 4.718
+  },
+  {
+   "palabra": "sin",
+   "inicio": 4.786,
+   "fin": 4.855
+  },
+  {
+   "palabra": "avisar.",
+   "inicio": 4.923,
+   "fin": 5.436
+  },
+  {
+   "palabra": "Seiscientas",
+   "inicio": 5.607,
+   "fin": 6.085
+  },
+  {
+   "palabra": "personas,",
+   "inicio": 6.154,
+   "fin": 6.838
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.906,
+   "fin": 6.974
+  },
+  {
+   "palabra": "año:",
+   "inicio": 7.043,
+   "fin": 7.521
+  },
+  {
+   "palabra": "menos",
+   "inicio": 7.59,
+   "fin": 7.795
+  },
+  {
+   "palabra": "carbohidratos",
+   "inicio": 7.863,
+   "fin": 8.41
+  },
+  {
+   "palabra": "o",
+   "inicio": 8.479,
+   "fin": 8.513
+  },
+  {
+   "palabra": "grasa,",
+   "inicio": 8.547,
+   "fin": 9.094
+  },
+  {
+   "palabra": "resultado",
+   "inicio": 9.162,
+   "fin": 9.641
+  },
+  {
+   "palabra": "parecido.",
+   "inicio": 9.709,
+   "fin": 10.188
+  },
+  {
+   "palabra": "¿Entonces",
+   "inicio": 10.393,
+   "fin": 10.872
+  },
+  {
+   "palabra": "qué",
+   "inicio": 10.94,
+   "fin": 11.009
+  },
+  {
+   "palabra": "manda?",
+   "inicio": 11.077,
+   "fin": 11.521
+  },
+  {
+   "palabra": "Una",
+   "inicio": 11.692,
+   "fin": 11.829
+  },
+  {
+   "palabra": "cuenta",
+   "inicio": 11.966,
+   "fin": 12.239
+  },
+  {
+   "palabra": "invisible.",
+   "inicio": 12.513,
+   "fin": 12.957
+  },
+  {
+   "palabra": "Pieza",
+   "inicio": 13.128,
+   "fin": 13.47
+  },
+  {
+   "palabra": "uno:",
+   "inicio": 13.538,
+   "fin": 13.949
+  },
+  {
+   "palabra": "gastar",
+   "inicio": 14.017,
+   "fin": 14.291
+  },
+  {
+   "palabra": "algo",
+   "inicio": 14.393,
+   "fin": 14.496
+  },
+  {
+   "palabra": "más",
+   "inicio": 14.564,
+   "fin": 14.769
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.803,
+   "fin": 14.838
+  },
+  {
+   "palabra": "lo",
+   "inicio": 14.872,
+   "fin": 14.906
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.974,
+   "fin": 15.009
+  },
+  {
+   "palabra": "comes.",
+   "inicio": 15.043,
+   "fin": 15.556
+  },
+  {
+   "palabra": "Pieza",
+   "inicio": 15.726,
+   "fin": 16.0
+  },
+  {
+   "palabra": "dos:",
+   "inicio": 16.103,
+   "fin": 16.274
+  },
+  {
+   "palabra": "¿qué",
+   "inicio": 16.479,
+   "fin": 16.615
+  },
+  {
+   "palabra": "se",
+   "inicio": 16.684,
+   "fin": 16.752
+  },
+  {
+   "palabra": "cuela?",
+   "inicio": 16.786,
+   "fin": 17.094
+  },
+  {
+   "palabra": "Ultraprocesados:",
+   "inicio": 17.299,
+   "fin": 18.393
+  },
+  {
+   "palabra": "quinientas",
+   "inicio": 18.496,
+   "fin": 18.872
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 18.94,
+   "fin": 19.282
+  },
+  {
+   "palabra": "diarias,",
+   "inicio": 19.35,
+   "fin": 19.897
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.966,
+   "fin": 20.034
+  },
+  {
+   "palabra": "un",
+   "inicio": 20.103,
+   "fin": 20.137
+  },
+  {
+   "palabra": "estudio.",
+   "inicio": 20.171,
+   "fin": 20.752
+  },
+  {
+   "palabra": "Pieza",
+   "inicio": 20.923,
+   "fin": 21.197
+  },
+  {
+   "palabra": "tres:",
+   "inicio": 21.265,
+   "fin": 21.744
+  },
+  {
+   "palabra": "medio",
+   "inicio": 21.812,
+   "fin": 22.017
+  },
+  {
+   "palabra": "plato",
+   "inicio": 22.085,
+   "fin": 22.291
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.359,
+   "fin": 22.393
+  },
+  {
+   "palabra": "verduras,",
+   "inicio": 22.427,
+   "fin": 23.043
+  },
+  {
+   "palabra": "volumen",
+   "inicio": 23.111,
+   "fin": 23.453
+  },
+  {
+   "palabra": "con",
+   "inicio": 23.521,
+   "fin": 23.658
+  },
+  {
+   "palabra": "pocas",
+   "inicio": 23.795,
+   "fin": 24.0
+  },
+  {
+   "palabra": "calorías.",
+   "inicio": 24.068,
+   "fin": 24.547
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 24.752,
+   "fin": 24.957
+  },
+  {
+   "palabra": "no",
+   "inicio": 25.026,
+   "fin": 25.094
+  },
+  {
+   "palabra": "todo",
+   "inicio": 25.162,
+   "fin": 25.299
+  },
+  {
+   "palabra": "lo",
+   "inicio": 25.368,
+   "fin": 25.436
+  },
+  {
+   "palabra": "que",
+   "inicio": 25.47,
+   "fin": 25.504
+  },
+  {
+   "palabra": "baja",
+   "inicio": 25.573,
+   "fin": 25.846
+  },
+  {
+   "palabra": "es",
+   "inicio": 25.915,
+   "fin": 25.983
+  },
+  {
+   "palabra": "grasa.",
+   "inicio": 26.017,
+   "fin": 26.427
+  },
+  {
+   "palabra": "Una",
+   "inicio": 26.53,
+   "fin": 26.735
+  },
+  {
+   "palabra": "cuarta",
+   "inicio": 26.803,
+   "fin": 27.077
+  },
+  {
+   "palabra": "parte",
+   "inicio": 27.145,
+   "fin": 27.419
+  },
+  {
+   "palabra": "puede",
+   "inicio": 27.487,
+   "fin": 27.692
+  },
+  {
+   "palabra": "ser",
+   "inicio": 27.761,
+   "fin": 27.829
+  },
+  {
+   "palabra": "músculo.",
+   "inicio": 27.897,
+   "fin": 28.444
+  },
+  {
+   "palabra": "Pieza",
+   "inicio": 28.581,
+   "fin": 28.855
+  },
+  {
+   "palabra": "cuatro:",
+   "inicio": 28.923,
+   "fin": 29.47
+  },
+  {
+   "palabra": "la",
+   "inicio": 29.538,
+   "fin": 29.607
+  },
+  {
+   "palabra": "fuerza",
+   "inicio": 29.675,
+   "fin": 30.017
+  },
+  {
+   "palabra": "ayuda",
+   "inicio": 30.085,
+   "fin": 30.427
+  },
+  {
+   "palabra": "a",
+   "inicio": 30.496,
+   "fin": 30.53
+  },
+  {
+   "palabra": "conservarlo.",
+   "inicio": 30.564,
+   "fin": 31.179
+  },
+  {
+   "palabra": "Así",
+   "inicio": 31.316,
+   "fin": 31.59
+  },
+  {
+   "palabra": "baja",
+   "inicio": 31.624,
+   "fin": 31.863
+  },
+  {
+   "palabra": "más",
+   "inicio": 31.932,
+   "fin": 32.068
+  },
+  {
+   "palabra": "grasa",
+   "inicio": 32.137,
+   "fin": 32.41
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.479,
+   "fin": 32.547
+  },
+  {
+   "palabra": "se",
+   "inicio": 32.615,
+   "fin": 32.684
+  },
+  {
+   "palabra": "queda",
+   "inicio": 32.752,
+   "fin": 32.957
+  },
+  {
+   "palabra": "más",
+   "inicio": 33.026,
+   "fin": 33.162
+  },
+  {
+   "palabra": "músculo.",
+   "inicio": 33.231,
+   "fin": 33.812
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 33.983,
+   "fin": 34.325
+  },
+  {
+   "palabra": "a",
+   "inicio": 34.359,
+   "fin": 34.393
+  },
+  {
+   "palabra": "quien",
+   "inicio": 34.427,
+   "fin": 34.53
+  },
+  {
+   "palabra": "confunde",
+   "inicio": 34.598,
+   "fin": 34.94
+  },
+  {
+   "palabra": "comer",
+   "inicio": 35.009,
+   "fin": 35.214
+  },
+  {
+   "palabra": "menos",
+   "inicio": 35.282,
+   "fin": 35.556
+  },
+  {
+   "palabra": "con",
+   "inicio": 35.624,
+   "fin": 35.761
+  },
+  {
+   "palabra": "no",
+   "inicio": 35.829,
+   "fin": 35.897
+  },
+  {
+   "palabra": "comer.",
+   "inicio": 35.966,
+   "fin": 36.308
+  },
+  {
+   "palabra": "Media",
+   "inicio": 36.65,
+   "fin": 36.923
+  },
+  {
+   "palabra": "cena",
+   "inicio": 36.957,
+   "fin": 37.128
+  },
+  {
+   "palabra": "de",
+   "inicio": 37.162,
+   "fin": 37.197
+  },
+  {
+   "palabra": "verdura,",
+   "inicio": 37.265,
+   "fin": 37.744
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 37.812,
+   "fin": 38.222
+  },
+  {
+   "palabra": "al",
+   "inicio": 38.256,
+   "fin": 38.291
+  },
+  {
+   "palabra": "lado.",
+   "inicio": 38.359,
+   "fin": 38.701
+  },
+  {
+   "palabra": "Quieres",
+   "inicio": 38.838,
+   "fin": 39.043
+  },
+  {
+   "palabra": "comer",
+   "inicio": 39.111,
+   "fin": 39.248
+  },
+  {
+   "palabra": "mejor,",
+   "inicio": 39.316,
+   "fin": 39.726
+  },
+  {
+   "palabra": "pero",
+   "inicio": 39.795,
+   "fin": 39.897
+  },
+  {
+   "palabra": "entre",
+   "inicio": 39.932,
+   "fin": 40.068
+  },
+  {
+   "palabra": "recetas",
+   "inicio": 40.137,
+   "fin": 40.547
+  },
+  {
+   "palabra": "y",
+   "inicio": 40.581,
+   "fin": 40.615
+  },
+  {
+   "palabra": "cantidades",
+   "inicio": 40.684,
+   "fin": 41.162
+  },
+  {
+   "palabra": "acabas",
+   "inicio": 41.231,
+   "fin": 41.573
+  },
+  {
+   "palabra": "rindiéndote.",
+   "inicio": 41.641,
+   "fin": 42.291
+  },
+  {
+   "palabra": "Con",
+   "inicio": 42.393,
+   "fin": 42.53
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 42.632,
+   "fin": 42.94
+  },
+  {
+   "palabra": "las",
+   "inicio": 43.009,
+   "fin": 43.077
+  },
+  {
+   "palabra": "cantidades",
+   "inicio": 43.145,
+   "fin": 43.624
+  },
+  {
+   "palabra": "vienen",
+   "inicio": 43.658,
+   "fin": 43.897
+  },
+  {
+   "palabra": "exactas,",
+   "inicio": 44.103,
+   "fin": 44.581
+  },
+  {
+   "palabra": "y",
+   "inicio": 44.615,
+   "fin": 44.65
+  },
+  {
+   "palabra": "comer",
+   "inicio": 44.718,
+   "fin": 44.923
+  },
+  {
+   "palabra": "bien",
+   "inicio": 44.991,
+   "fin": 45.197
+  },
+  {
+   "palabra": "deja",
+   "inicio": 45.333,
+   "fin": 45.607
+  },
+  {
+   "palabra": "de",
+   "inicio": 45.641,
+   "fin": 45.675
+  },
+  {
+   "palabra": "ser",
+   "inicio": 45.744,
+   "fin": 45.88
+  },
+  {
+   "palabra": "un",
+   "inicio": 45.915,
+   "fin": 45.949
+  },
+  {
+   "palabra": "lío.",
+   "inicio": 46.017,
+   "fin": 46.427
+  },
+  {
+   "palabra": "Si",
+   "inicio": 46.462,
+   "fin": 46.496
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 46.564,
+   "fin": 46.769
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 46.838,
+   "fin": 47.179
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 47.248,
+   "fin": 47.521
+  },
+  {
+   "palabra": "APP",
+   "inicio": 47.59,
+   "fin": 47.795
+  },
+  {
+   "palabra": "y",
+   "inicio": 47.863,
+   "fin": 47.932
+  },
+  {
+   "palabra": "te",
+   "inicio": 48.0,
+   "fin": 48.068
+  },
+  {
+   "palabra": "envío",
+   "inicio": 48.137,
+   "fin": 48.342
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 48.41,
+   "fin": 49.026
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "salto"
+ }
+}
