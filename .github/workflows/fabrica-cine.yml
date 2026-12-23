@@ -52,7 +52,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: toonenmathias/caluru-animaciones
-          ref: prueba-2
+          ref: ${{ github.ref_name }}
           ssh-key: ${{ secrets.CEREBRO_DEPLOY_KEY }}
           persist-credentials: false
       - id: p
@@ -93,7 +93,7 @@ jobs:
         hueco: ${{ fromJSON(needs.plan.outputs.huecos) }}
     env:
       HUECO: ${{ matrix.hueco }}
-      MODO_PRUEBA: '1'   # en esta rama NUNCA se publica
+      MODO_PRUEBA: ${{ (github.ref_name != 'main' || (github.event_name == 'workflow_dispatch' && inputs.prueba)) && '1' || '0' }}   # fuera de main NUNCA se publica
       FORZAR: ${{ github.event_name == 'workflow_dispatch' && inputs.forzar && '1' || '0' }}
       SIN_AGENTE: ${{ github.event_name == 'workflow_dispatch' && inputs.sin_agente && '1' || '0' }}
       AHORA: ${{ github.event_name == 'workflow_dispatch' && inputs.ahora && '1' || '0' }}
@@ -104,7 +104,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: toonenmathias/caluru-animaciones
-          ref: prueba-2               # rama de prueba (siempre lo último (el reel anterior de esta misma tanda ya guardó lo suyo)
+          ref: ${{ github.ref_name }}   # main, o la rama de prueba (siempre lo último: el reel anterior de esta misma tanda ya guardó lo suyo)
           ssh-key: ${{ secrets.CEREBRO_DEPLOY_KEY }}
           persist-credentials: false
 
@@ -144,7 +144,7 @@ jobs:
         if: env.TOCA == 'si'
         run: |
           REPO=$(python3 -c "import json;print(json.load(open('config.json'))['media']['repo'])")
-          git clone -q --depth 1 --branch prueba-2 "https://github.com/$REPO.git" _media
+          git clone -q --depth 1 --branch "$GITHUB_REF_NAME" "https://github.com/$REPO.git" _media
           command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
 
       - uses: actions/setup-node@v4
@@ -178,15 +178,15 @@ jobs:
           MODELO=$(python3 -c "import json;print(json.load(open('config.json'))['agente']['modelo_cine'])")
           # Reparto opcional: guion y voz con modelo_cine, escenas con modelo_cine_dibujo (config.json → agente). Vacío = todo con modelo_cine.
           DIBUJO=$(python3 -c "import json,os;a=json.load(open('config.json'))['agente'];h=a.get('dibujo_huecos') or [];print(a.get('modelo_cine_dibujo','') if (not h or os.environ.get('HUECO','') in h) else '')")
-          if [ -n "$MODELO_PEDIDO" ]; then MODELO="$MODELO_PEDIDO"; DIBUJO=""; fi
-          [ "$DIBUJO" = "$MODELO" ] && DIBUJO=""
+          if [ -n "$MODELO_PEDIDO" ]; then MODELO="$MODELO_PEDIDO"; DIBUJO="$MODELO_PEDIDO"; fi
+          ESF=$(python3 -c "import json;print(json.load(open('config.json'))['agente'].get('esfuerzo',''))"); export CLAUDE_CODE_EFFORT_LEVEL="$ESF"; ESFUERZO=""; if [ -n "$ESF" ] && claude --help | grep -q -- "--effort"; then ESFUERZO="--effort $ESF"; fi; echo "Esfuerzo: ${ESFUERZO:-el de siempre}"
           echo "Modelo: $MODELO${DIBUJO:+ (guion y voz) + $DIBUJO (escenas)}"
           mkdir -p "data/cine/$CARPETA"; rm -f "data/cine/$CARPETA/LISTO.md" "data/cine/$CARPETA/FALLO.md"
           PROMPT="$(sed -e "s/{{FECHA}}/$CARPETA/g" agente/CINE.md)"
           : > "data/cine/$CARPETA/agente.log"
           correr() { claude -p "$1" --model "$2" \
             --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch,Bash(python3 scripts/cine.py:*)" \
-            --permission-mode acceptEdits --output-format json >> "data/cine/$CARPETA/agente.log" 2>&1 || { echo "::error::El agente terminó con error (detalle en agente.log, en el repo privado)"; exit 1; }; }
+            $ESFUERZO --permission-mode acceptEdits --output-format json >> "data/cine/$CARPETA/agente.log" 2>&1 || { tail -c 3000 "data/cine/$CARPETA/agente.log" | grep -qiE "usage limit|limit reached|hit your .*limit|rate.?limit|overloaded" && { python3 scripts/cine.py devolver; echo "::warning::Límite del plan: se reintenta en el próximo turno"; }; echo "::error::El agente terminó con error (detalle en agente.log, en el repo privado)"; exit 1; }; }
           if [ -n "$DIBUJO" ]; then
             if ! ls "data/cine/$CARPETA/audio/"*.mp3 >/dev/null 2>&1; then
               echo "Fase guion ($MODELO)"; correr "$(cat agente/CINE-fase-guion.md; echo "$PROMPT")" "$MODELO"
@@ -227,13 +227,19 @@ jobs:
         if: env.TOCA == 'si' && env.MODO_PRUEBA != '1'
         env:
           MEDIA_DEPLOY_KEY: ${{ secrets.MEDIA_DEPLOY_KEY }}
+          PUBLISHER_DEPLOY_KEY: ${{ secrets.PUBLISHER_DEPLOY_KEY }}
         run: |
           printf '%s\n' "$MEDIA_DEPLOY_KEY" > ~/.ssh/media && chmod 600 ~/.ssh/media
           export GIT_SSH_COMMAND="ssh -i ~/.ssh/media -o IdentitiesOnly=yes"
           REPO=$(python3 -c "import json;print(json.load(open('config.json'))['media']['repo'])")
           git clone -q --depth 1 --branch gh-pages "git@github.com:$REPO.git" _pages
           mkdir -p "_pages/v/$FECHA" && cp "data/cine/$CARPETA/$ID.mp4" "_pages/v/$FECHA/$ID.mp4"
-          LIM=$(date -u -d '-3 days' +%F); for d in _pages/v/20*/; do b=$(basename "$d"); if [ "$b" \< "$LIM" ]; then rm -rf "$d"; fi; done   # Pages admite 1 GB: solo se guardan los vídeos de los últimos 3 días (Instagram ya los copió al publicar)
+          # Borrar de Pages lo ya publicado (solo si media.borrar_publicados = true en config.json)
+          printf '%s\n' "$PUBLISHER_DEPLOY_KEY" > ~/.ssh/publisher && chmod 600 ~/.ssh/publisher
+          GIT_SSH_COMMAND="ssh -i ~/.ssh/publisher -o IdentitiesOnly=yes" git clone -q --depth 1 git@github.com:toonenmathias/caluru-publisher.git _publisher || true
+          B=$(python3 -c "import json;print('--borrar' if json.load(open('config.json'))['media'].get('borrar_publicados') else '')")
+          if [ -d _publisher/cola ]; then python3 scripts/limpiar_pages.py _pages _publisher $B; else echo "Sin acceso al publicador: no se borra nada"; fi
+          rm -rf _publisher ~/.ssh/publisher
           (cd _pages && git add -A && git commit -qm "Reel cine $FECHA: $ID" && git push -q)
           cd _media && git remote set-url origin "git@github.com:$REPO.git"
           git add remotion/src/cine/reels remotion/src/cine/datos && (git diff --cached --quiet || (git commit -qm "Reel cine $FECHA: $ID" && git pull -q --rebase && git push -q))
@@ -274,5 +280,5 @@ jobs:
           export GIT_SSH_COMMAND="ssh -i ~/.ssh/cerebro -o IdentitiesOnly=yes"
           git remote set-url origin git@github.com:toonenmathias/caluru-animaciones.git
           git add -A data conocimiento/hechos.csv
-          git diff --cached --quiet || (git commit -qm "Cine ${CARPETA:-} $(date -u +%H:%M)" && git pull -q --rebase origin prueba-2 && git push -q origin HEAD:prueba-2)
+          git diff --cached --quiet || (git commit -qm "Cine ${CARPETA:-} $(date -u +%H:%M)" && git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME")
           rm -f ~/.ssh/cerebro
