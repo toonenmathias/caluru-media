@@ -1,0 +1,846 @@
+{
+ "id": "caldo-picado-fino-pulpa-tortilla",
+ "fondo": "crema",
+ "audio": "audio/caldo-picado-fino-pulpa-tortilla.mp3",
+ "duracion": 47.53,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Hierves las verduras una hora para el caldo. Ese es el error.",
+   "muestra": "Lugar: cocina-taller de relojero, desde arriba sobre la olla. Elementos: olla roja enorme al centro hirviendo; zanahoria grande con carita agobiada, cebolla y apio en trozos enormes flotando alrededor; reloj de pared grande arriba a la derecha con manecillas girando rápido; vapor en espirales; tres relojes pequeños colgados al fondo. Con «una hora» las manecillas aceleran y las verduras sudan; con «error» cae un sello rojo ERROR sobre la olla con un golpe. Paso al siguiente plano con un barrido de vapor.",
+   "inicio": 0.0,
+   "fin": 3.367
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Y el final: una tortilla hecha con lo que tirabas.",
+   "muestra": "Lugar: a ras de mesa, ventana al fondo. Elementos: tortilla dorada humeante en un plato grande al centro; colador con pulpa naranja a la izquierda; huevo con carita presumida a la derecha; bote de basura pequeño al fondo; la zanahoria asomando curiosa. Con «tortilla» aparece la tortilla con un plop y brillo; con «tirabas» el bote de basura se asusta y se esconde. Corte con un golpe de cuchara.",
+   "inicio": 3.367,
+   "fin": 6.171
+  },
+  {
+   "tipo": "paso",
+   "voz": "El calor largo gasta vitaminas.",
+   "muestra": "Lugar: dentro de la olla, corte lateral del caldo hirviendo con burbujas grandes. Elementos: trozo gigante de zanahoria con carita sudando; estrellitas amarillas (vitaminas) con carita que suben evaporándose con el vapor; burbujas; termómetro rojo a un lado; reloj pequeño en la esquina. Con «largo» el reloj corre; con «gasta» las estrellitas se apagan una a una. Paso con una burbuja que explota y cubre la pantalla.",
+   "inicio": 6.171,
+   "fin": 8.154
+  },
+  {
+   "tipo": "giro",
+   "voz": "Primero: tritura todo unos segundos, como arena.",
+   "muestra": "Lugar: encimera de madera, procesador visto de lado en corte transparente. Elementos: jarra del procesador al centro con cuchillas; zanahoria, cebolla y apio con cara cayendo dentro y gritando; montoncito de verdura fina como arena al lado; botón verde grande; tabla; cronómetro de 3 segundos. Con «segundos» el cronómetro marca y las cuchillas giran borrosas; con «arena» sale la verdura fina en un montoncito y las caritas quedan mareadas con espirales. Corte con un zumbido hacia la olla.",
+   "inicio": 8.154,
+   "fin": 10.957
+  },
+  {
+   "tipo": "dato",
+   "voz": "Más superficie, y el caldo sale en menos rato.",
+   "muestra": "Lugar: dentro de la olla, microcorte del agua. Elementos: a la izquierda un trozo grande de zanahoria con pocos hilos naranjas; a la derecha miles de partículas finas de zanahoria con carita rodeadas de agua soltando muchos hilos naranjas; gotas de agua con carita contentas; reloj pequeño. Con «más superficie» las partículas brillan y los hilos se multiplican; con «menos rato» el reloj salta adelante y el agua se vuelve dorada. Paso: el agua dorada se vierte al siguiente plano.",
+   "inicio": 10.957,
+   "fin": 13.624
+  },
+  {
+   "tipo": "giro",
+   "voz": "Falta algo para sacar el naranja de la zanahoria.",
+   "muestra": "Lugar: primer plano de la olla desde arriba con luz cálida. Elementos: caldo dorado; partículas de zanahoria con carita rascándose la cabeza; interrogante grande flotando; manchas naranjas pegadas a las partículas sin poder salir; sombra de una botella en el borde. Con «falta» aparece el interrogante; con «naranja» las manchas pulsan. Corte con una mano que entra con una botella.",
+   "inicio": 13.624,
+   "fin": 15.948
+  },
+  {
+   "tipo": "paso",
+   "voz": "¡Aceite! El betacaroteno se disuelve en grasa.",
+   "muestra": "Lugar: sobre la olla, plano frontal de la botella inclinada. Elementos: botella de aceite dorado a la izquierda; chorrito fino cayendo al caldo; gota de aceite con carita sonriente flotando; partícula de zanahoria soltando una nube naranja que se une a la gota; etiqueta «betacaroteno» en crema. Con «¡Aceite!» el chorrito cae con sonido de gota; con «disuelve» la nube naranja se mezcla en la gota y brilla. Corte con un destello.",
+   "inicio": 15.948,
+   "fin": 18.683
+  },
+  {
+   "tipo": "dato",
+   "voz": "En un estudio, sin grasa casi no absorbieron carotenoides.",
+   "muestra": "Lugar: mesa de madera vista desde arriba. Elementos: dos platos de ensalada con zanahoria, tomate y espinaca; el izquierdo con frasco de aderezo vacío, X roja y verduras tristes; el derecho con chorrito de aceite y verduras brillando; tubo de laboratorio naranja casi vacío a la izquierda y lleno a la derecha; rótulo «estudio pequeño». Con «sin grasa» el lado izquierdo se apaga; con «absorbieron» el tubo derecho se llena. Corte con un cuchillo que parte la pantalla.",
+   "inicio": 18.683,
+   "fin": 21.829
+  },
+  {
+   "tipo": "dato",
+   "voz": "Cucharada: unas ciento veinte calorías. Basta un chorrito.",
+   "muestra": "Lugar: encimera junto a la balanza, a ras. Elementos: cuchara sopera llena de aceite con cartel «120 kcal»; a su lado una cucharita con un chorrito; botella con carita pícara; zanahoria que niega con el dedo; reloj de cocina. Con «cucharada» la cuchara llena crece y aparece el número; con «chorrito» la cucharita brilla y la cuchara grande se retira. Corte con un siseo hacia la tela.",
+   "inicio": 21.829,
+   "fin": 25.179
+  },
+  {
+   "tipo": "giro",
+   "voz": "Cuela, sale dorado… ¿y esa pulpa?",
+   "muestra": "Lugar: junto al fregadero, frasco de vidrio y colador con tela. Elementos: colador sobre un frasco grande; caldo dorado cayendo en hilo fino; tela con pulpa naranja pesada; frasco que brilla ámbar; una mano con cuchara; la pulpa con carita asustada mirando al cubo. Con «dorado» el frasco brilla; con «pulpa» la cámara se acerca a la tela y la pulpa nos mira. Paso con la tela que se cierra.",
+   "inicio": 25.179,
+   "fin": 27.504
+  },
+  {
+   "tipo": "paso",
+   "voz": "¡No la tires! Aún guarda fibra.",
+   "muestra": "Lugar: primer plano de la tela abierta sobre la mesa. Elementos: pulpa naranja y verde en montón humeante al centro; partículas con carita levantando bandera «aún quedo yo»; un brazo que baja desde el cubo para tirarla y una mano que lo frena; motitas de brillo; cartel «fibra». Con «¡No la tires!» la mano frena y el cubo retrocede; con «fibra» las motitas brillan. Corte con un golpe suave.",
+   "inicio": 27.504,
+   "fin": 29.624
+  },
+  {
+   "tipo": "paso",
+   "voz": "Mézclala con huevo y es cena.",
+   "muestra": "Lugar: sartén en la cocina, vista cenital. Elementos: bol con la pulpa naranja; huevo con carita presumida rompiéndose sobre ella; tenedor batiendo; sartén humeante; tortilla dorada con vapor; tortitas pequeñas alrededor; chispa de aceite. Con «huevo» el huevo cae y se parte con un plop; con «cena» la tortilla se voltea y aparece dorada con ding. Corte con vapor.",
+   "inicio": 29.624,
+   "fin": 31.333
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien hierve el caldo una hora.",
+   "muestra": "Lugar: pared verde botella del taller con relojes colgados. Elementos: la zanahoria con carita grande al centro señalando a cámara; móvil con flecha de enviar a la derecha; olla roja a la izquierda con vapor y un reloj; bote de basura con carita triste; corazones pequeños. Con «Mándaselo» sale una flecha de enviar del móvil; con «tira» el cubo se hunde. Corte rápido.",
+   "inicio": 31.333,
+   "fin": 33.384
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy: pica fino, cocina menos, chorrito de aceite.",
+   "muestra": "Lugar: pared del taller con una pizarra de tres casillas. Elementos: pizarra con tres iconos (procesador, reloj con aguja corta, botella con gota); tres ticks verdes que aparecen; zanahoria feliz al lado; olla sonriente; relojes al fondo. Con «pica fino» tick uno con clic; con «menos rato» tick dos; con «aceite» tick tres con ding. Paso: la pizarra se apaga y cae la noche.",
+   "inicio": 33.384,
+   "fin": 36.632
+  },
+  {
+   "tipo": "problema",
+   "voz": "Son las nueve, abres la nevera y no sabes qué cenar.",
+   "muestra": "Lugar: cocina de casa de noche, luz fría de la nevera abierta. Elementos: persona estilizada tipo muñeco simple (sin cara realista, con ojeras y hombros caídos) en pijama delante de la nevera abierta; estantes casi vacíos con un limón y un frasco; reloj de pared marcando las 9; móvil apagado en la mano; zanahoria diminuta en el estante con gesto de lástima; sombra larga. Con «nueve» suena el reloj; con «no sabes» aparecen interrogantes sobre la cabeza. Corte con el cierre de la nevera.",
+   "inicio": 36.632,
+   "fin": 39.504
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru la semana ya viene decidida: abres, cocinas y cenas tranquilo.",
+   "muestra": "Lugar: la misma cocina, ahora cálida con luz de lámpara. Elementos: la misma persona estilizada sonriendo aliviada con el móvil grande mostrando el plan semanal de Caluru con siete días; mesa con la tortilla servida; nevera con comida; reloj en las 9 con tick verde; zanahoria feliz en la mesa. Con «semana» el calendario del móvil se llena de siete comidas; con «tranquilo» la persona suspira y la cámara se aleja. Corte con un destello verde.",
+   "inicio": 39.504,
+   "fin": 43.869
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Lugar: fondo verde claro con el logo de brote de Caluru. Elementos: móvil grande al centro con el logo; texto grande «Comenta APP»; zanahoria con carita saludando a un lado; huevo con carita al otro; burbujas de comentario con APP subiendo; relojes pequeños al fondo. Con «comenta» aparece la burbuja APP con un pop; con «Caluru» el logo del brote crece con brillo. Fin con fundido.",
+   "inicio": 43.869,
+   "fin": 47.53
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Hierves",
+   "inicio": 0.0,
+   "fin": 0.301
+  },
+  {
+   "palabra": "las",
+   "inicio": 0.342,
+   "fin": 0.456
+  },
+  {
+   "palabra": "verduras",
+   "inicio": 0.479,
+   "fin": 0.855
+  },
+  {
+   "palabra": "una",
+   "inicio": 0.889,
+   "fin": 1.094
+  },
+  {
+   "palabra": "hora",
+   "inicio": 1.162,
+   "fin": 1.333
+  },
+  {
+   "palabra": "para",
+   "inicio": 1.368,
+   "fin": 1.487
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.504,
+   "fin": 1.607
+  },
+  {
+   "palabra": "caldo.",
+   "inicio": 1.641,
+   "fin": 1.983
+  },
+  {
+   "palabra": "Ese",
+   "inicio": 2.325,
+   "fin": 2.598
+  },
+  {
+   "palabra": "es",
+   "inicio": 2.667,
+   "fin": 2.735
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.803,
+   "fin": 2.872
+  },
+  {
+   "palabra": "error.",
+   "inicio": 3.043,
+   "fin": 3.35
+  },
+  {
+   "palabra": "Y",
+   "inicio": 3.487,
+   "fin": 3.556
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.59,
+   "fin": 3.624
+  },
+  {
+   "palabra": "final:",
+   "inicio": 3.692,
+   "fin": 4.239
+  },
+  {
+   "palabra": "una",
+   "inicio": 4.308,
+   "fin": 4.376
+  },
+  {
+   "palabra": "tortilla",
+   "inicio": 4.444,
+   "fin": 4.855
+  },
+  {
+   "palabra": "hecha",
+   "inicio": 4.923,
+   "fin": 5.06
+  },
+  {
+   "palabra": "con",
+   "inicio": 5.128,
+   "fin": 5.197
+  },
+  {
+   "palabra": "lo",
+   "inicio": 5.265,
+   "fin": 5.333
+  },
+  {
+   "palabra": "que",
+   "inicio": 5.402,
+   "fin": 5.436
+  },
+  {
+   "palabra": "tirabas.",
+   "inicio": 5.47,
+   "fin": 6.017
+  },
+  {
+   "palabra": "El",
+   "inicio": 6.291,
+   "fin": 6.359
+  },
+  {
+   "palabra": "calor",
+   "inicio": 6.427,
+   "fin": 6.632
+  },
+  {
+   "palabra": "largo",
+   "inicio": 6.701,
+   "fin": 7.043
+  },
+  {
+   "palabra": "gasta",
+   "inicio": 7.111,
+   "fin": 7.385
+  },
+  {
+   "palabra": "vitaminas.",
+   "inicio": 7.453,
+   "fin": 8.0
+  },
+  {
+   "palabra": "Primero:",
+   "inicio": 8.274,
+   "fin": 8.718
+  },
+  {
+   "palabra": "tritura",
+   "inicio": 8.821,
+   "fin": 9.162
+  },
+  {
+   "palabra": "todo",
+   "inicio": 9.231,
+   "fin": 9.436
+  },
+  {
+   "palabra": "unos",
+   "inicio": 9.504,
+   "fin": 9.641
+  },
+  {
+   "palabra": "segundos,",
+   "inicio": 9.709,
+   "fin": 10.256
+  },
+  {
+   "palabra": "como",
+   "inicio": 10.325,
+   "fin": 10.462
+  },
+  {
+   "palabra": "arena.",
+   "inicio": 10.598,
+   "fin": 10.803
+  },
+  {
+   "palabra": "Más",
+   "inicio": 11.077,
+   "fin": 11.214
+  },
+  {
+   "palabra": "superficie,",
+   "inicio": 11.35,
+   "fin": 11.897
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.932,
+   "fin": 11.966
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.0,
+   "fin": 12.034
+  },
+  {
+   "palabra": "caldo",
+   "inicio": 12.103,
+   "fin": 12.308
+  },
+  {
+   "palabra": "sale",
+   "inicio": 12.376,
+   "fin": 12.581
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.65,
+   "fin": 12.718
+  },
+  {
+   "palabra": "menos",
+   "inicio": 12.786,
+   "fin": 12.991
+  },
+  {
+   "palabra": "rato.",
+   "inicio": 13.06,
+   "fin": 13.402
+  },
+  {
+   "palabra": "Falta",
+   "inicio": 13.744,
+   "fin": 14.017
+  },
+  {
+   "palabra": "algo",
+   "inicio": 14.12,
+   "fin": 14.222
+  },
+  {
+   "palabra": "para",
+   "inicio": 14.291,
+   "fin": 14.427
+  },
+  {
+   "palabra": "sacar",
+   "inicio": 14.462,
+   "fin": 14.632
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.701,
+   "fin": 14.769
+  },
+  {
+   "palabra": "naranja",
+   "inicio": 14.803,
+   "fin": 15.111
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.145,
+   "fin": 15.179
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.248,
+   "fin": 15.282
+  },
+  {
+   "palabra": "zanahoria.",
+   "inicio": 15.316,
+   "fin": 15.932
+  },
+  {
+   "palabra": "¡Aceite!",
+   "inicio": 16.068,
+   "fin": 16.615
+  },
+  {
+   "palabra": "El",
+   "inicio": 16.821,
+   "fin": 16.957
+  },
+  {
+   "palabra": "betacaroteno",
+   "inicio": 17.026,
+   "fin": 17.573
+  },
+  {
+   "palabra": "se",
+   "inicio": 17.641,
+   "fin": 17.709
+  },
+  {
+   "palabra": "disuelve",
+   "inicio": 17.812,
+   "fin": 18.12
+  },
+  {
+   "palabra": "en",
+   "inicio": 18.188,
+   "fin": 18.256
+  },
+  {
+   "palabra": "grasa.",
+   "inicio": 18.291,
+   "fin": 18.701
+  },
+  {
+   "palabra": "En",
+   "inicio": 18.803,
+   "fin": 18.94
+  },
+  {
+   "palabra": "un",
+   "inicio": 18.974,
+   "fin": 19.009
+  },
+  {
+   "palabra": "estudio,",
+   "inicio": 19.077,
+   "fin": 19.556
+  },
+  {
+   "palabra": "sin",
+   "inicio": 19.624,
+   "fin": 19.692
+  },
+  {
+   "palabra": "grasa",
+   "inicio": 19.761,
+   "fin": 20.034
+  },
+  {
+   "palabra": "casi",
+   "inicio": 20.103,
+   "fin": 20.376
+  },
+  {
+   "palabra": "no",
+   "inicio": 20.444,
+   "fin": 20.513
+  },
+  {
+   "palabra": "absorbieron",
+   "inicio": 20.615,
+   "fin": 21.06
+  },
+  {
+   "palabra": "carotenoides.",
+   "inicio": 21.128,
+   "fin": 21.744
+  },
+  {
+   "palabra": "Cucharada:",
+   "inicio": 21.949,
+   "fin": 22.53
+  },
+  {
+   "palabra": "unas",
+   "inicio": 22.632,
+   "fin": 22.906
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 22.94,
+   "fin": 23.179
+  },
+  {
+   "palabra": "veinte",
+   "inicio": 23.248,
+   "fin": 23.453
+  },
+  {
+   "palabra": "calorías.",
+   "inicio": 23.521,
+   "fin": 24.137
+  },
+  {
+   "palabra": "Basta",
+   "inicio": 24.274,
+   "fin": 24.479
+  },
+  {
+   "palabra": "un",
+   "inicio": 24.547,
+   "fin": 24.615
+  },
+  {
+   "palabra": "chorrito.",
+   "inicio": 24.684,
+   "fin": 25.162
+  },
+  {
+   "palabra": "Cuela,",
+   "inicio": 25.299,
+   "fin": 25.778
+  },
+  {
+   "palabra": "sale",
+   "inicio": 25.846,
+   "fin": 26.051
+  },
+  {
+   "palabra": "dorado…",
+   "inicio": 26.085,
+   "fin": 26.667
+  },
+  {
+   "palabra": "¿y",
+   "inicio": 26.701,
+   "fin": 26.803
+  },
+  {
+   "palabra": "esa",
+   "inicio": 26.906,
+   "fin": 27.009
+  },
+  {
+   "palabra": "pulpa?",
+   "inicio": 27.077,
+   "fin": 27.487
+  },
+  {
+   "palabra": "¡No",
+   "inicio": 27.624,
+   "fin": 27.761
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.795,
+   "fin": 27.829
+  },
+  {
+   "palabra": "tires!",
+   "inicio": 27.966,
+   "fin": 28.41
+  },
+  {
+   "palabra": "Aún",
+   "inicio": 28.513,
+   "fin": 28.786
+  },
+  {
+   "palabra": "guarda",
+   "inicio": 28.889,
+   "fin": 29.128
+  },
+  {
+   "palabra": "fibra.",
+   "inicio": 29.231,
+   "fin": 29.607
+  },
+  {
+   "palabra": "Mézclala",
+   "inicio": 29.744,
+   "fin": 30.085
+  },
+  {
+   "palabra": "con",
+   "inicio": 30.154,
+   "fin": 30.222
+  },
+  {
+   "palabra": "huevo",
+   "inicio": 30.291,
+   "fin": 30.564
+  },
+  {
+   "palabra": "y",
+   "inicio": 30.632,
+   "fin": 30.701
+  },
+  {
+   "palabra": "es",
+   "inicio": 30.803,
+   "fin": 30.906
+  },
+  {
+   "palabra": "cena.",
+   "inicio": 30.94,
+   "fin": 31.316
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 31.453,
+   "fin": 31.863
+  },
+  {
+   "palabra": "a",
+   "inicio": 31.897,
+   "fin": 31.932
+  },
+  {
+   "palabra": "quien",
+   "inicio": 31.966,
+   "fin": 32.137
+  },
+  {
+   "palabra": "hierve",
+   "inicio": 32.182,
+   "fin": 32.342
+  },
+  {
+   "palabra": "el",
+   "inicio": 32.41,
+   "fin": 32.479
+  },
+  {
+   "palabra": "caldo",
+   "inicio": 32.547,
+   "fin": 32.752
+  },
+  {
+   "palabra": "una",
+   "inicio": 32.821,
+   "fin": 32.889
+  },
+  {
+   "palabra": "hora.",
+   "inicio": 32.957,
+   "fin": 33.436
+  },
+  {
+   "palabra": "Hoy:",
+   "inicio": 33.504,
+   "fin": 33.915
+  },
+  {
+   "palabra": "pica",
+   "inicio": 33.949,
+   "fin": 34.188
+  },
+  {
+   "palabra": "fino,",
+   "inicio": 34.256,
+   "fin": 34.667
+  },
+  {
+   "palabra": "cocina",
+   "inicio": 34.769,
+   "fin": 35.009
+  },
+  {
+   "palabra": "menos,",
+   "inicio": 35.111,
+   "fin": 35.419
+  },
+  {
+   "palabra": "chorrito",
+   "inicio": 35.487,
+   "fin": 35.829
+  },
+  {
+   "palabra": "de",
+   "inicio": 35.897,
+   "fin": 35.932
+  },
+  {
+   "palabra": "aceite.",
+   "inicio": 35.966,
+   "fin": 36.65
+  },
+  {
+   "palabra": "Son",
+   "inicio": 36.752,
+   "fin": 36.855
+  },
+  {
+   "palabra": "las",
+   "inicio": 36.923,
+   "fin": 36.991
+  },
+  {
+   "palabra": "nueve,",
+   "inicio": 37.06,
+   "fin": 37.47
+  },
+  {
+   "palabra": "abres",
+   "inicio": 37.538,
+   "fin": 37.744
+  },
+  {
+   "palabra": "la",
+   "inicio": 37.778,
+   "fin": 37.812
+  },
+  {
+   "palabra": "nevera",
+   "inicio": 37.88,
+   "fin": 38.222
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.256,
+   "fin": 38.291
+  },
+  {
+   "palabra": "no",
+   "inicio": 38.427,
+   "fin": 38.564
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 38.632,
+   "fin": 38.906
+  },
+  {
+   "palabra": "qué",
+   "inicio": 38.974,
+   "fin": 39.043
+  },
+  {
+   "palabra": "cenar.",
+   "inicio": 39.145,
+   "fin": 39.59
+  },
+  {
+   "palabra": "Con",
+   "inicio": 39.624,
+   "fin": 39.658
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 39.726,
+   "fin": 40.068
+  },
+  {
+   "palabra": "la",
+   "inicio": 40.103,
+   "fin": 40.137
+  },
+  {
+   "palabra": "semana",
+   "inicio": 40.205,
+   "fin": 40.479
+  },
+  {
+   "palabra": "ya",
+   "inicio": 40.547,
+   "fin": 40.684
+  },
+  {
+   "palabra": "viene",
+   "inicio": 40.752,
+   "fin": 40.957
+  },
+  {
+   "palabra": "decidida:",
+   "inicio": 41.026,
+   "fin": 41.641
+  },
+  {
+   "palabra": "abres,",
+   "inicio": 41.709,
+   "fin": 42.188
+  },
+  {
+   "palabra": "cocinas",
+   "inicio": 42.291,
+   "fin": 42.735
+  },
+  {
+   "palabra": "y",
+   "inicio": 42.769,
+   "fin": 42.803
+  },
+  {
+   "palabra": "cenas",
+   "inicio": 42.872,
+   "fin": 43.214
+  },
+  {
+   "palabra": "tranquilo.",
+   "inicio": 43.316,
+   "fin": 43.943
+  },
+  {
+   "palabra": "Si",
+   "inicio": 43.989,
+   "fin": 44.034
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 44.103,
+   "fin": 44.308
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 44.376,
+   "fin": 44.718
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 44.786,
+   "fin": 45.128
+  },
+  {
+   "palabra": "APP",
+   "inicio": 45.197,
+   "fin": 45.47
+  },
+  {
+   "palabra": "y",
+   "inicio": 45.504,
+   "fin": 45.538
+  },
+  {
+   "palabra": "te",
+   "inicio": 45.607,
+   "fin": 45.675
+  },
+  {
+   "palabra": "envío",
+   "inicio": 45.778,
+   "fin": 45.949
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 46.085,
+   "fin": 46.632
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "salto"
+ }
+}
