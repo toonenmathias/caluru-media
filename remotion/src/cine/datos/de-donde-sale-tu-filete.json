@@ -1,0 +1,839 @@
+{
+ "id": "de-donde-sale-tu-filete",
+ "fondo": "crema",
+ "audio": "audio/de-donde-sale-tu-filete.mp3",
+ "duracion": 47.55,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿De qué parte de la vaca sale tu filete?",
+   "muestra": "Carnicería de barrio, encuadre frontal a ras de mostrador. Al centro, una vaca de dibujo de perfil, grande (ocupa 60 % de la pantalla), con carita; a la izquierda la pizarra «¿Dónde?», a la derecha un plato con un filete con carita que mira a la vaca, arriba ganchos con cuerdas que se balancean, fondo de azulejo crema. La vaca mueve la cola y parpadea desde el fotograma 0. Con «sitio exacto» aparece un signo de pregunta rojo sobre su lomo que late; con «¿Cuál?» el filete del plato da un saltito y señala a la vaca. Corte a plano siguiente con un barrido de cortina de papel de carnicero.",
+   "inicio": 0.0,
+   "fin": 1.815
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Te la enseño entera, pieza a pieza.",
+   "muestra": "Misma pared, la vaca de perfil más cerca, centrada, con el lomo a la vista. Una mano con puntero de madera entra desde la derecha. Con «entera» una línea punteada recorre todo el contorno de la vaca; con «pieza a pieza» ocho recuadros de colores (rojo, mostaza, verde, azul, naranja, rosa, morado, turquesa) parpadean uno tras otro sobre su cuerpo y el punteado se queda. En una esquina, una pequeña etiqueta «8». Pasa al siguiente con la vaca encogiéndose a un lado del encuadre.",
+   "inicio": 1.815,
+   "fin": 4.074
+  },
+  {
+   "tipo": "dato",
+   "voz": "Ocho piezas grandes: los cortes primarios.",
+   "muestra": "Plano de la pizarra de la carnicería a pantalla completa, madera clara y tiza. La vaca de perfil, mediana, a la izquierda, ya pintada en ocho zonas de colores; a la derecha una cuadrícula de ocho bandejas de metal vacías, numeradas 1 a 8, y un cuchillo grande de carnicero que baja del borde superior. Con «Ocho» las zonas se iluminan una a una; con «cortes primarios» el cuchillo hace un tajo con sonido de golpe y cada zona se despega de la vaca con un pequeño rebote y se queda flotando sobre su bandeja. Transición: las bandejas ruedan hacia la izquierda.",
+   "inicio": 4.074,
+   "fin": 6.525
+  },
+  {
+   "tipo": "paso",
+   "voz": "Delante, chambarete: guiso lento. Abajo, pecho: barbacoa texana.",
+   "muestra": "Mostrador visto desde arriba, madera oscura, dos bandejas grandes y una olla pequeña humeante entre ellas. Izquierda: la pieza de la pata delantera (zona morada) sobre la bandeja con etiqueta «CHAMBARETE», con un hueso redondo en el centro; a su lado la olla con vapor y un reloj de pared que gira despacio. Derecha: la pieza del pecho (zona naranja), grande y rectangular, con etiqueta «PECHO», una flecha hacia una parrilla pequeña con humo y un cartel «barbacoa texana». Con «chambarete» la pieza de la pata salta y el reloj acelera; con «pecho» la pieza del pecho se pone en la parrilla y sale humo. En una pequeña silueta de la vaca de arriba, un destello marca de dónde sale cada una.",
+   "inicio": 6.525,
+   "fin": 11.041
+  },
+  {
+   "tipo": "paso",
+   "voz": "Aguja o diezmillo: guisos. Pierna: asados magros.",
+   "muestra": "Pared de ganchos de la carnicería, de frente. Dos piezas colgadas a distinta altura: a la izquierda, sobre los hombros de una silueta de vaca, la aguja (zona verde) con etiquetas «AGUJA» y «DIEZMILLO» unidas por una «o»; debajo una olla y una hamburguesa pequeña con carita; a la derecha, la pierna (zona turquesa), grande y maciza, con etiqueta «PIERNA», y un asado atado con cuerda en el horno. Con «Aguja» la pieza se balancea y cae la hamburguesa; con «Pierna» la pierna se tensa como un músculo y el asado gira. La silueta de la vaca, en el centro, marca ambas zonas con puntos latiendo. Pasa al siguiente con un parpadeo de luz de nevera.",
+   "inicio": 11.041,
+   "fin": 14.59
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero en medio hay una pieza escondida.",
+   "muestra": "Plano oscuro de misterio: la vaca entera de perfil, grande, con sus zonas de colores apagadas salvo el centro (lomo y costillar) que brilla; un foco de luz cae desde arriba y barre el cuerpo. Dentro del lomo, apenas visible, una sombra con forma de tubo que late. Con «en medio» el foco se centra en el lomo; con «se esconde» una lupa grande entra y la sombra hace un guiño; la vaca la mira de lado con ojos grandes. Nube de signos de pregunta pequeños flotan. Transición: la lupa se agranda y llena la pantalla.",
+   "inicio": 14.59,
+   "fin": 16.525
+  },
+  {
+   "tipo": "giro",
+   "voz": "Costillar: el ribeye, el de más sabor. ¿Y el más tierno?",
+   "muestra": "Corte transversal gigante del costillar visto de frente: costillas curvas en azul pizarra formando una jaula, y dentro una gran pieza de carne jaspeada (el ribeye) con vetas blancas de grasa y una carita satisfecha. Alrededor: etiqueta «COSTILLAR», una miniatura de la vaca arriba a la izquierda con la zona rosa iluminada, y flechas pequeñas de aroma (olor ondulado) que salen del ribeye. Con «ribeye» el corte se infla un poco y se dora; con «más sabor» una balanza de cocina inclina un plato con carita feliz y una estrella «SABOR» sobre el ribeye. Transición: las costillas se abren como cortina.",
+   "inicio": 16.525,
+   "fin": 20.074
+  },
+  {
+   "tipo": "paso",
+   "voz": "Bajo las costillas, arrachera o entraña; luego, la falda.",
+   "muestra": "Vista lateral de la panza de la vaca, grande, con las costillas arriba y una tira larga y fina de carne con fibras (la arrachera, zona mostaza) debajo, rotulada «ARRACHERA / ENTRAÑA», con costillas cortas pequeñas junto a ella. Más a la derecha, en el vientre hacia la pata trasera, la falda (zona rosa), una pieza plana y alargada con etiqueta «FALDA» y «flank steak», señalada con una flecha curva. Debajo, dos tacos pequeños con carita en una bandeja. Con «arrachera» la tira ondea como una cinta; con «falda» la pieza rosa se despega con un plop y gira. La vaca se ríe por las cosquillas en la panza. Transición: un empujón lateral de las piezas hacia la derecha.",
+   "inicio": 20.074,
+   "fin": 23.493
+  },
+  {
+   "tipo": "giro",
+   "voz": "Arriba, el lomo: sirloin, picaña, New York strip. ¿Y la escondida?",
+   "muestra": "Corte lateral del lomo, grande y horizontal a lo largo del lomo de la vaca, visto desde un ángulo ligeramente superior; dividido en dos tramos con una línea de tiza: a la izquierda tramo «SIRLOIN» con una forma triangular pequeña marcada «PICAÑA» con un banderín; a la derecha tramo «SHORT LOIN» con un bistec de borde con grasa marcado «NEW YORK STRIP». Fondo azul pizarra con un cartel de calle neoyorquina diminuto. Con «sirloin» el tramo izquierdo se ilumina; con «picaña» se levanta el triángulo y gira; con «New York strip» el tramo derecho sube y se queda brillando. En el centro del lomo, un tubo largo hueco, tapado con una tapa (el misterio), que late. Transición: la cámara se mete por el tubo.",
+   "inicio": 23.493,
+   "fin": 27.428
+  },
+  {
+   "tipo": "paso",
+   "voz": "El filete, dentro del lomo. Casi no trabaja: el más tierno.",
+   "muestra": "Dentro del lomo, plano amplio con carne alrededor como túnel de paredes rosadas con fibras. En el centro, un tubo largo y liso de carne pálida, el filete, con carita relajada y un antifaz de dormir, tumbado en una hamaca; alrededor, los músculos vecinos con cara de esfuerzo levantando pesas diminutas y sudando. Etiqueta «FILETE (tenderloin)» y «filet mignon» en pizarra pequeña. Con «escondida» una linterna descubre al filete; con «casi no trabaja» el filete se estira bostezando, mientras los vecinos sudan; con «más tierno» una estrella «TIERNO» brilla sobre su cabeza. Transición: la cámara sale del lomo y se aleja.",
+   "inicio": 27.428,
+   "fin": 31.041
+  },
+  {
+   "tipo": "paso",
+   "voz": "Ribeye para sabor, filete para ternura.",
+   "muestra": "Mesa de comedor a ras, mantel de cuadros crema y verde botella, luz cálida de lámpara. Dos platos blancos: a la izquierda uno con el ribeye jaspeado y una etiqueta «SABOR» con una llama; a la derecha uno con el filete redondo y una etiqueta «TERNURA» con una nube. Entre ellos, de fondo, la vaca de perfil en pequeño sobre una pared de azulejo con dos flechas largas punteadas que bajan, una a cada plato, desde su costillar y desde su lomo. Con «Ribeye» el plato izquierdo humea; con «filete» el derecho humea; con «tu plato tiene dirección» las dos flechas se iluminan y la vaca guiña. Transición: la mesa se desliza hacia arriba.",
+   "inicio": 31.041,
+   "fin": 33.428
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien pide filete sin saber cuál.",
+   "muestra": "Plano de cliente en el mostrador de la carnicería, de frente: un cliente de dibujo (sin rasgos realistas, estilo muñeco redondo con bigote) señala la vitrina con cara de duda y signos de pregunta sobre la cabeza; el carnicero de dibujo, con delantal verde, le sonríe con un cuchillo en el mostrador. La vitrina llena de piezas de colores con etiquetas. Con «Mándaselo» un globo de mensaje con ícono de enviar sale volando desde el carnicero hacia fuera de pantalla; con «sin saber» el cliente se rasca la cabeza. Transición: la vitrina se cierra con un deslizamiento.",
+   "inicio": 33.428,
+   "fin": 35.59
+  },
+  {
+   "tipo": "regla",
+   "voz": "Pregunta al carnicero de qué parte es.",
+   "muestra": "Primer plano del mostrador de madera: una mano del cliente, de dibujo, señala una pieza de carne sobre papel de carnicero; el carnicero responde con un globo de diálogo que muestra la silueta de la vaca con el corte iluminado en su sitio. Alrededor: balanza, bolsa de papel, tarro de cuerdas, etiqueta de precio. Con «pregunta» aparece un signo de interrogación en el globo; con «de qué parte» la silueta de la vaca se ilumina en una zona de color y brilla. La pieza hace un saltito de alegría. Transición: el papel de carnicero se arruga y se cierra como una bolsa.",
+   "inicio": 35.59,
+   "fin": 37.299
+  },
+  {
+   "tipo": "problema",
+   "voz": "Compras carne por si acaso, y el viernes sigue en la nevera.",
+   "muestra": "Cocina de casa de noche, plano frontal a la nevera abierta con luz fría. Una persona de dibujo (muñeco redondo con cara cansada, pijama) con la puerta en la mano, mirando dentro: en el estante, una bandeja de carne olvidada con la fecha «VIE» en una etiqueta, un tomate arrugado con carita triste, un bote medio vacío, una bolsa del súper vacía en el suelo. Sobre la persona, un reloj en las 9 de la noche y un signo de interrogación. Con «por si acaso» entran bolsas llenas del súper volando a la nevera; con «el viernes» el calendario marca viernes y la carne pone cara de resignada. Transición: la puerta de la nevera se cierra con un golpe suave.",
+   "inicio": 37.299,
+   "fin": 40.267
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru la lista de la compra sale sola: compras lo justo y respiras.",
+   "muestra": "La misma cocina, ahora con luz cálida de mañana y la persona de dibujo sonriendo con el móvil grande en la mano (pantalla verde de lista de la compra con casillas marcadas y títulos genéricos, sin texto legible). A su lado, la bolsa del súper con lo justo (verduras, una bandeja de carne, un limón) y la nevera ordenada con luz cálida, con cada cosa en su sitio; arriba, un calendario con la semana marcada. Con «lista de la compra» las casillas del móvil se marcan una a una con un sonido de ding; con «sola» la bolsa se llena de manera ordenada; con «respiras» la persona suelta el aire y sonríe y salen estrellitas. Transición: el móvil se agranda hasta llenar la pantalla.",
+   "inicio": 40.267,
+   "fin": 44.041
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Fondo verde botella liso con el logo de Caluru (brote verde con cabeza redonda) grande, centrado, que late suavemente; debajo, el texto «Comenta APP» en letras grandes color crema con un globo de comentario animado que escribe «APP»; en un lado, un iPhone dibujado con la pantalla del plan; a la izquierda, la vaca de perfil, pequeña, saludando con la pezuña. Con «iPhone» el teléfono hace un balanceo; con «APP» el globo se llena de letras y sube; con «Caluru» el logo da un pulso. Fin con fundido a verde.",
+   "inicio": 44.041,
+   "fin": 47.55
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿De",
+   "inicio": 0.0,
+   "fin": 0.097
+  },
+  {
+   "palabra": "qué",
+   "inicio": 0.129,
+   "fin": 0.194
+  },
+  {
+   "palabra": "parte",
+   "inicio": 0.258,
+   "fin": 0.516
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.548,
+   "fin": 0.581
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.613,
+   "fin": 0.645
+  },
+  {
+   "palabra": "vaca",
+   "inicio": 0.71,
+   "fin": 0.903
+  },
+  {
+   "palabra": "sale",
+   "inicio": 0.968,
+   "fin": 1.161
+  },
+  {
+   "palabra": "tu",
+   "inicio": 1.226,
+   "fin": 1.29
+  },
+  {
+   "palabra": "filete?",
+   "inicio": 1.387,
+   "fin": 1.677
+  },
+  {
+   "palabra": "Te",
+   "inicio": 1.935,
+   "fin": 2.0
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.032,
+   "fin": 2.065
+  },
+  {
+   "palabra": "enseño",
+   "inicio": 2.129,
+   "fin": 2.387
+  },
+  {
+   "palabra": "entera,",
+   "inicio": 2.516,
+   "fin": 2.968
+  },
+  {
+   "palabra": "pieza",
+   "inicio": 3.065,
+   "fin": 3.29
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.419,
+   "fin": 3.484
+  },
+  {
+   "palabra": "pieza.",
+   "inicio": 3.548,
+   "fin": 3.871
+  },
+  {
+   "palabra": "Ocho",
+   "inicio": 4.194,
+   "fin": 4.387
+  },
+  {
+   "palabra": "piezas",
+   "inicio": 4.452,
+   "fin": 4.71
+  },
+  {
+   "palabra": "grandes:",
+   "inicio": 4.774,
+   "fin": 5.355
+  },
+  {
+   "palabra": "los",
+   "inicio": 5.419,
+   "fin": 5.484
+  },
+  {
+   "palabra": "cortes",
+   "inicio": 5.548,
+   "fin": 5.806
+  },
+  {
+   "palabra": "primarios.",
+   "inicio": 5.871,
+   "fin": 6.484
+  },
+  {
+   "palabra": "Delante,",
+   "inicio": 6.645,
+   "fin": 7.161
+  },
+  {
+   "palabra": "chambarete:",
+   "inicio": 7.29,
+   "fin": 8.0
+  },
+  {
+   "palabra": "guiso",
+   "inicio": 8.032,
+   "fin": 8.258
+  },
+  {
+   "palabra": "lento.",
+   "inicio": 8.323,
+   "fin": 8.645
+  },
+  {
+   "palabra": "Abajo,",
+   "inicio": 8.903,
+   "fin": 9.29
+  },
+  {
+   "palabra": "pecho:",
+   "inicio": 9.484,
+   "fin": 10.0
+  },
+  {
+   "palabra": "barbacoa",
+   "inicio": 10.065,
+   "fin": 10.452
+  },
+  {
+   "palabra": "texana.",
+   "inicio": 10.516,
+   "fin": 10.903
+  },
+  {
+   "palabra": "Aguja",
+   "inicio": 11.161,
+   "fin": 11.548
+  },
+  {
+   "palabra": "o",
+   "inicio": 11.613,
+   "fin": 11.677
+  },
+  {
+   "palabra": "diezmillo:",
+   "inicio": 11.742,
+   "fin": 12.387
+  },
+  {
+   "palabra": "guisos.",
+   "inicio": 12.419,
+   "fin": 12.839
+  },
+  {
+   "palabra": "Pierna:",
+   "inicio": 13.032,
+   "fin": 13.613
+  },
+  {
+   "palabra": "asados",
+   "inicio": 13.71,
+   "fin": 14.0
+  },
+  {
+   "palabra": "magros.",
+   "inicio": 14.065,
+   "fin": 14.581
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 14.71,
+   "fin": 14.839
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.871,
+   "fin": 14.903
+  },
+  {
+   "palabra": "medio",
+   "inicio": 14.968,
+   "fin": 15.226
+  },
+  {
+   "palabra": "hay",
+   "inicio": 15.29,
+   "fin": 15.419
+  },
+  {
+   "palabra": "una",
+   "inicio": 15.484,
+   "fin": 15.548
+  },
+  {
+   "palabra": "pieza",
+   "inicio": 15.613,
+   "fin": 15.871
+  },
+  {
+   "palabra": "escondida.",
+   "inicio": 15.935,
+   "fin": 16.516
+  },
+  {
+   "palabra": "Costillar:",
+   "inicio": 16.645,
+   "fin": 17.355
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.419,
+   "fin": 17.484
+  },
+  {
+   "palabra": "ribeye,",
+   "inicio": 17.548,
+   "fin": 18.065
+  },
+  {
+   "palabra": "el",
+   "inicio": 18.129,
+   "fin": 18.194
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.258,
+   "fin": 18.387
+  },
+  {
+   "palabra": "más",
+   "inicio": 18.452,
+   "fin": 18.581
+  },
+  {
+   "palabra": "sabor.",
+   "inicio": 18.645,
+   "fin": 18.968
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 19.226,
+   "fin": 19.29
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.355,
+   "fin": 19.387
+  },
+  {
+   "palabra": "más",
+   "inicio": 19.419,
+   "fin": 19.548
+  },
+  {
+   "palabra": "tierno?",
+   "inicio": 19.613,
+   "fin": 19.935
+  },
+  {
+   "palabra": "Bajo",
+   "inicio": 20.194,
+   "fin": 20.323
+  },
+  {
+   "palabra": "las",
+   "inicio": 20.387,
+   "fin": 20.452
+  },
+  {
+   "palabra": "costillas,",
+   "inicio": 20.516,
+   "fin": 21.097
+  },
+  {
+   "palabra": "arrachera",
+   "inicio": 21.161,
+   "fin": 21.613
+  },
+  {
+   "palabra": "o",
+   "inicio": 21.677,
+   "fin": 21.742
+  },
+  {
+   "palabra": "entraña;",
+   "inicio": 21.839,
+   "fin": 22.387
+  },
+  {
+   "palabra": "luego,",
+   "inicio": 22.452,
+   "fin": 22.839
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.871,
+   "fin": 22.903
+  },
+  {
+   "palabra": "falda.",
+   "inicio": 23.032,
+   "fin": 23.548
+  },
+  {
+   "palabra": "Arriba,",
+   "inicio": 23.613,
+   "fin": 24.0
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.065,
+   "fin": 24.129
+  },
+  {
+   "palabra": "lomo:",
+   "inicio": 24.161,
+   "fin": 24.645
+  },
+  {
+   "palabra": "sirloin,",
+   "inicio": 24.677,
+   "fin": 25.226
+  },
+  {
+   "palabra": "picaña,",
+   "inicio": 25.258,
+   "fin": 25.806
+  },
+  {
+   "palabra": "New",
+   "inicio": 25.871,
+   "fin": 25.935
+  },
+  {
+   "palabra": "York",
+   "inicio": 26.0,
+   "fin": 26.129
+  },
+  {
+   "palabra": "strip.",
+   "inicio": 26.194,
+   "fin": 26.516
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 26.71,
+   "fin": 26.774
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.839,
+   "fin": 26.871
+  },
+  {
+   "palabra": "escondida?",
+   "inicio": 26.903,
+   "fin": 27.355
+  },
+  {
+   "palabra": "El",
+   "inicio": 27.548,
+   "fin": 27.677
+  },
+  {
+   "palabra": "filete,",
+   "inicio": 27.742,
+   "fin": 28.258
+  },
+  {
+   "palabra": "dentro",
+   "inicio": 28.323,
+   "fin": 28.581
+  },
+  {
+   "palabra": "del",
+   "inicio": 28.645,
+   "fin": 28.71
+  },
+  {
+   "palabra": "lomo.",
+   "inicio": 28.774,
+   "fin": 29.032
+  },
+  {
+   "palabra": "Casi",
+   "inicio": 29.226,
+   "fin": 29.419
+  },
+  {
+   "palabra": "no",
+   "inicio": 29.452,
+   "fin": 29.484
+  },
+  {
+   "palabra": "trabaja:",
+   "inicio": 29.548,
+   "fin": 30.129
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.194,
+   "fin": 30.258
+  },
+  {
+   "palabra": "más",
+   "inicio": 30.323,
+   "fin": 30.452
+  },
+  {
+   "palabra": "tierno.",
+   "inicio": 30.516,
+   "fin": 31.0
+  },
+  {
+   "palabra": "Ribeye",
+   "inicio": 31.161,
+   "fin": 31.484
+  },
+  {
+   "palabra": "para",
+   "inicio": 31.548,
+   "fin": 31.613
+  },
+  {
+   "palabra": "sabor,",
+   "inicio": 31.677,
+   "fin": 32.194
+  },
+  {
+   "palabra": "filete",
+   "inicio": 32.258,
+   "fin": 32.645
+  },
+  {
+   "palabra": "para",
+   "inicio": 32.71,
+   "fin": 32.774
+  },
+  {
+   "palabra": "ternura.",
+   "inicio": 32.839,
+   "fin": 33.387
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 33.548,
+   "fin": 33.935
+  },
+  {
+   "palabra": "a",
+   "inicio": 33.968,
+   "fin": 34.0
+  },
+  {
+   "palabra": "quien",
+   "inicio": 34.032,
+   "fin": 34.129
+  },
+  {
+   "palabra": "pide",
+   "inicio": 34.194,
+   "fin": 34.387
+  },
+  {
+   "palabra": "filete",
+   "inicio": 34.484,
+   "fin": 34.71
+  },
+  {
+   "palabra": "sin",
+   "inicio": 34.774,
+   "fin": 34.903
+  },
+  {
+   "palabra": "saber",
+   "inicio": 34.968,
+   "fin": 35.161
+  },
+  {
+   "palabra": "cuál.",
+   "inicio": 35.226,
+   "fin": 35.677
+  },
+  {
+   "palabra": "Pregunta",
+   "inicio": 35.71,
+   "fin": 36.0
+  },
+  {
+   "palabra": "al",
+   "inicio": 36.032,
+   "fin": 36.065
+  },
+  {
+   "palabra": "carnicero",
+   "inicio": 36.129,
+   "fin": 36.516
+  },
+  {
+   "palabra": "de",
+   "inicio": 36.548,
+   "fin": 36.581
+  },
+  {
+   "palabra": "qué",
+   "inicio": 36.645,
+   "fin": 36.71
+  },
+  {
+   "palabra": "parte",
+   "inicio": 36.774,
+   "fin": 37.032
+  },
+  {
+   "palabra": "es.",
+   "inicio": 37.129,
+   "fin": 37.323
+  },
+  {
+   "palabra": "Compras",
+   "inicio": 37.419,
+   "fin": 37.677
+  },
+  {
+   "palabra": "carne",
+   "inicio": 37.742,
+   "fin": 37.935
+  },
+  {
+   "palabra": "por",
+   "inicio": 38.0,
+   "fin": 38.065
+  },
+  {
+   "palabra": "si",
+   "inicio": 38.129,
+   "fin": 38.194
+  },
+  {
+   "palabra": "acaso,",
+   "inicio": 38.258,
+   "fin": 38.645
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.71,
+   "fin": 38.774
+  },
+  {
+   "palabra": "el",
+   "inicio": 38.806,
+   "fin": 38.839
+  },
+  {
+   "palabra": "viernes",
+   "inicio": 38.903,
+   "fin": 39.226
+  },
+  {
+   "palabra": "sigue",
+   "inicio": 39.355,
+   "fin": 39.548
+  },
+  {
+   "palabra": "en",
+   "inicio": 39.581,
+   "fin": 39.613
+  },
+  {
+   "palabra": "la",
+   "inicio": 39.645,
+   "fin": 39.677
+  },
+  {
+   "palabra": "nevera.",
+   "inicio": 39.742,
+   "fin": 40.323
+  },
+  {
+   "palabra": "Con",
+   "inicio": 40.387,
+   "fin": 40.452
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 40.516,
+   "fin": 40.774
+  },
+  {
+   "palabra": "la",
+   "inicio": 40.839,
+   "fin": 40.903
+  },
+  {
+   "palabra": "lista",
+   "inicio": 41.0,
+   "fin": 41.097
+  },
+  {
+   "palabra": "de",
+   "inicio": 41.161,
+   "fin": 41.226
+  },
+  {
+   "palabra": "la",
+   "inicio": 41.258,
+   "fin": 41.29
+  },
+  {
+   "palabra": "compra",
+   "inicio": 41.355,
+   "fin": 41.613
+  },
+  {
+   "palabra": "sale",
+   "inicio": 41.677,
+   "fin": 41.871
+  },
+  {
+   "palabra": "sola:",
+   "inicio": 41.935,
+   "fin": 42.387
+  },
+  {
+   "palabra": "compras",
+   "inicio": 42.484,
+   "fin": 42.71
+  },
+  {
+   "palabra": "lo",
+   "inicio": 42.742,
+   "fin": 42.774
+  },
+  {
+   "palabra": "justo",
+   "inicio": 42.903,
+   "fin": 43.161
+  },
+  {
+   "palabra": "y",
+   "inicio": 43.29,
+   "fin": 43.323
+  },
+  {
+   "palabra": "respiras.",
+   "inicio": 43.355,
+   "fin": 44.129
+  },
+  {
+   "palabra": "Si",
+   "inicio": 44.161,
+   "fin": 44.194
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 44.258,
+   "fin": 44.452
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 44.516,
+   "fin": 44.903
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 44.968,
+   "fin": 45.226
+  },
+  {
+   "palabra": "APP",
+   "inicio": 45.29,
+   "fin": 45.484
+  },
+  {
+   "palabra": "y",
+   "inicio": 45.613,
+   "fin": 45.645
+  },
+  {
+   "palabra": "te",
+   "inicio": 45.677,
+   "fin": 45.742
+  },
+  {
+   "palabra": "envío",
+   "inicio": 45.806,
+   "fin": 46.065
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 46.129,
+   "fin": 46.645
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
