@@ -1,0 +1,835 @@
+{
+ "id": "por-que-la-pina-te-pica-la-lengua",
+ "fondo": "crema",
+ "audio": "audio/por-que-la-pina-te-pica-la-lengua.mp3",
+ "duracion": 42.06,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Mientras comes piña, ¡la piña te come a ti!",
+   "muestra": "Mostrador de carnicería visto de frente, papel blanco, azulejos mostaza, báscula a un lado. En el centro, grande, una lengua rosa (Lola) tumbada como un filete sobre el papel; encima, Piñi, rodaja de piña con carita y corona, sonríe pícara. Alrededor: ganchos con salchichas, una lata de piña, un cuchillo, un cartel «PIÑA» torcido. Con «comes» Piñi se muerde un trocito de sí misma y guiña a cámara; con «te come» seis tijeritas amarillas con ojos saltan de Piñi hacia Lola y la lengua pega un bote asustada. Corte: zoom a la lengua.",
+   "inicio": 0.0,
+   "fin": 2.525
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Ese picor en tu lengua es la prueba.",
+   "muestra": "Primer plano de la superficie de Lola, rosa con relieve de papilas, como una colina vista de cerca; fondo mostaza borroso. Elementos: la lengua ocupando el plano, cinco tijeritas pequeñas cortando el borde, chispitas amarillas de picor, una lupa, una flecha con el rótulo «picor». Con «picor» las chispitas estallan y la lengua tiembla; con «prueba» un sello rojo «PRUEBA» cae sobre ella con un golpe. Corte: la lengua se aplana y se convierte en un filete.",
+   "inicio": 2.525,
+   "fin": 4.461
+  },
+  {
+   "tipo": "paso",
+   "voz": "Tu lengua es carne: proteína, como un filete.",
+   "muestra": "Mesa de carnicería desde arriba, dos tablas de madera lado a lado. A la izquierda un filete de res rojo con vetas; a la derecha la lengua Lola. Entre ellas un signo «=» grande de papel. Alrededor: cuchillo, báscula, ramita de perejil, una etiqueta «proteína» sobre ambas. Con «carne» las dos piezas se miran y muestran las mismas fibras dibujadas; con «filete» el filete saluda y Lola saluda tímida. Corte: una tijerita se cuela entre ambas y la cámara se acerca a ella.",
+   "inicio": 4.461,
+   "fin": 7.235
+  },
+  {
+   "tipo": "dato",
+   "voz": "La piña lleva bromelina, una enzima que corta proteína.",
+   "muestra": "Corte por dentro de una rodaja de piña gigante, vista de frente, fibras doradas, corona verde arriba. Dentro, ocho bromelinas: tijeritas amarillas con ojos repartidas por la pulpa. Etiqueta «BROMELINA» con flecha hacia una tijerita grande en primer plano. Con «bromelina» la tijerita grande se presenta abriendo y cerrando; con «corta proteína» corta un hilo rojo de proteína que cuelga y cae en dos. Corte: la rodaja se desliza a la derecha hasta tocar la lengua.",
+   "inicio": 7.235,
+   "fin": 10.203
+  },
+  {
+   "tipo": "paso",
+   "voz": "Se come un poco de tu capa protectora, ¡y el ácido pica!",
+   "muestra": "Corte lateral de la superficie de la lengua como un paisaje: arriba una capa fina brillante (la capa protectora), debajo el tejido rosa. Una gota de jugo de piña con carita ácida cae desde la esquina. Elementos: cuatro tijeritas cortando la capa, la capa dibujada como una manta transparente, gotitas amarillas, flechas de picor y el cartel «capa protectora». Con «se come» las tijeritas cortan trocitos de la capa y los hacen migas; con «ácido» una gota cae por el hueco y la lengua se encoge con un ¡ay! Corte: la lengua sale volando hacia la derecha.",
+   "inicio": 10.203,
+   "fin": 13.299
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero entonces, ¿por qué no te deja la lengua pelada?",
+   "muestra": "Pizarra de carnicería (negra, con tiza) en una pared de azulejos. Lola, con carita preocupada, se palpa a sí misma. Elementos: pizarra con un signo de interrogación enorme, Lola a la izquierda, Piñi sonriente a la derecha con las manos atrás, tijeritas sentadas en fila, un espejito. Con «entonces» las tijeritas miran a cámara; con «pelada» Lola se mira en el espejito y se asusta. Corte: Piñi levanta un dedo y la pizarra se vuelve un reloj.",
+   "inicio": 13.299,
+   "fin": 15.686
+  },
+  {
+   "tipo": "paso",
+   "voz": "Porque en un trozo hay poca, y tu boca se renueva.",
+   "muestra": "Dos planos. Plano 1: un plato con un trozo pequeño de piña, dentro solo tres tijeritas diminutas junto a una lupa. Con «poca» las tijeritas se miran: son solo tres. Plano 2 (corta en «boca»): la superficie de la lengua con la capa rota que se rellena sola con cuadraditos rosas brillantes que suben desde abajo como ladrillos, con un reloj de arena girando al lado. Con «renueva» aparece una tirita y brilla; con «rápido» el reloj de arena corre. Corte: la tirita sale volando.",
+   "inicio": 15.686,
+   "fin": 18.332
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y es la única? No: kiwi, papaya e higo tienen enzimas parecidas.",
+   "muestra": "Estante de frutería de tres baldas, azulejo blanco y mostaza. Arriba el kiwi partido con carita verde, en medio la papaya naranja con semillas negras, abajo el higo morado, cada uno con su etiqueta y su pequeña tijera dentro. Piñi en la esquina con carita celosa. Con «kiwi» el kiwi guiña, con «papaya» la papaya saluda, con «higo» el higo se hace el interesante; con «parecidas» cada uno saca su tijera y las cuatro hacen clic juntas. Corte: las tijeras apuntan al filete.",
+   "inicio": 18.332,
+   "fin": 22.525
+  },
+  {
+   "tipo": "giro",
+   "voz": "Por eso ablandan carne: para ellos, tu lengua es otro filete.",
+   "muestra": "Encuadre a ras de mostrador: un filete grueso en una tabla con papel de carnicería. Alrededor, la papaya, el kiwi y el higo en fila con delantal como ayudantes, Lola mirando desde el borde con carita de susto, un bol de marinada. Con «ablandan» el kiwi exprime un chorrito sobre el filete y sus fibras se aflojan; con «tu lengua» todos giran la cabeza hacia Lola y la señalan; con «otro filete» Lola traga saliva y le sale una gota de sudor. Corte: un cuchillo gigante cruza la pantalla de izquierda a derecha como cortinilla.",
+   "inicio": 22.525,
+   "fin": 25.751
+  },
+  {
+   "tipo": "regla",
+   "voz": "Asada o cocida, la piña ya no te come: el calor la apaga.",
+   "muestra": "Cocina desde arriba, una sartén negra en el centro con rodajas de piña doradas con rayas de parrilla, vapor ondulado, fuego azul debajo. Alrededor: la lata de piña con carita tranquila, un horno al fondo, un termómetro, Lola sentada con alivio. Con «asada» las rodajas se doran y aparecen rayas negras; con «calor» las tijeritas amarillas se quedan flojas, se doblan y se duermen con un «zzz»; con «desactiva» Lola respira aliviada y muerde una rodaja. Corte: el vapor sube y llena la pantalla.",
+   "inicio": 25.751,
+   "fin": 29.138
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien siempre dice «uf, me pica».",
+   "muestra": "Mesa de merienda desde arriba, mantel de cuadros mostaza. En el centro un plato con trozos de piña con palillos, una mano en primer plano levanta un trozo; al lado un móvil grande con botón de enviar. Alrededor: servilleta, vaso de agua, Piñi guiñando. Con «Mándaselo» el móvil lanza un avioncito de papel; con «uf» el trozo de piña saca la lengua. Corte: el avioncito cruza la pantalla.",
+   "inicio": 29.138,
+   "fin": 31.88
+  },
+  {
+   "tipo": "problema",
+   "voz": "Es jueves, abres la nevera y media fruta ya no sirve.",
+   "muestra": "Cocina de noche, vista frontal de una nevera abierta con luz fría. Dentro: una piña mustia y marrón con carita triste, un plátano negro, lechuga marchita, tomates arrugados, una caja de huevos. Delante, una persona estilizada con pijama y cara cansada sostiene una bolsa de basura abierta. Con «jueves» un calendario en la puerta marca jueves; con «ya no sirve» cada alimento cae a la bolsa con un plof y la persona suspira. Corte: la nevera se cierra de golpe.",
+   "inicio": 31.88,
+   "fin": 34.912
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru la lista del súper sale hecha: compras lo justo y respiras.",
+   "muestra": "La misma cocina, ahora luminosa, de día. La misma persona estilizada sonríe aliviada sosteniendo un móvil grande en primer plano con una lista de la compra con ticks verdes. Detrás, la nevera ordenada: piña fresca con carita contenta, huevos, verduras frescas, tomates rojos. Con «lista» el móvil muestra la lista que se escribe sola; con «lo justo» los ticks se encienden uno a uno; con «respiras» la persona suelta aire, los hombros bajan y brillan chispas verdes. Corte: el móvil llena la pantalla.",
+   "inicio": 34.912,
+   "fin": 38.622
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Fondo crema con detalles de azulejo mostaza. Un iPhone grande en el centro con el logo de Caluru (brote verde de cabeza redonda), rodeado de Piñi guiñando, Lola sonriente, el kiwi y el higo saludando, y una burbuja de comentario con «APP». Con «comenta APP» la burbuja sube y rebota; con «te envío» un avioncito sale del móvil. Texto en pantalla: «Si tienes iPhone, comenta APP y te envío Caluru.»",
+   "inicio": 38.622,
+   "fin": 42.06
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Mientras",
+   "inicio": 0.0,
+   "fin": 0.285
+  },
+  {
+   "palabra": "comes",
+   "inicio": 0.323,
+   "fin": 0.555
+  },
+  {
+   "palabra": "piña,",
+   "inicio": 0.581,
+   "fin": 0.903
+  },
+  {
+   "palabra": "¡la",
+   "inicio": 1.097,
+   "fin": 1.194
+  },
+  {
+   "palabra": "piña",
+   "inicio": 1.226,
+   "fin": 1.484
+  },
+  {
+   "palabra": "te",
+   "inicio": 1.548,
+   "fin": 1.677
+  },
+  {
+   "palabra": "come",
+   "inicio": 1.742,
+   "fin": 1.952
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.0,
+   "fin": 2.032
+  },
+  {
+   "palabra": "ti!",
+   "inicio": 2.065,
+   "fin": 2.387
+  },
+  {
+   "palabra": "Ese",
+   "inicio": 2.645,
+   "fin": 2.774
+  },
+  {
+   "palabra": "picor",
+   "inicio": 2.839,
+   "fin": 3.097
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.129,
+   "fin": 3.161
+  },
+  {
+   "palabra": "tu",
+   "inicio": 3.226,
+   "fin": 3.29
+  },
+  {
+   "palabra": "lengua",
+   "inicio": 3.323,
+   "fin": 3.677
+  },
+  {
+   "palabra": "es",
+   "inicio": 3.742,
+   "fin": 3.806
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.871,
+   "fin": 3.935
+  },
+  {
+   "palabra": "prueba.",
+   "inicio": 4.0,
+   "fin": 4.419
+  },
+  {
+   "palabra": "Tu",
+   "inicio": 4.581,
+   "fin": 4.645
+  },
+  {
+   "palabra": "lengua",
+   "inicio": 4.71,
+   "fin": 4.968
+  },
+  {
+   "palabra": "es",
+   "inicio": 5.065,
+   "fin": 5.161
+  },
+  {
+   "palabra": "carne:",
+   "inicio": 5.258,
+   "fin": 5.677
+  },
+  {
+   "palabra": "proteína,",
+   "inicio": 5.774,
+   "fin": 6.387
+  },
+  {
+   "palabra": "como",
+   "inicio": 6.452,
+   "fin": 6.516
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.581,
+   "fin": 6.645
+  },
+  {
+   "palabra": "filete.",
+   "inicio": 6.71,
+   "fin": 7.194
+  },
+  {
+   "palabra": "La",
+   "inicio": 7.355,
+   "fin": 7.419
+  },
+  {
+   "palabra": "piña",
+   "inicio": 7.484,
+   "fin": 7.742
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 7.774,
+   "fin": 7.935
+  },
+  {
+   "palabra": "bromelina,",
+   "inicio": 8.0,
+   "fin": 8.645
+  },
+  {
+   "palabra": "una",
+   "inicio": 8.71,
+   "fin": 8.774
+  },
+  {
+   "palabra": "enzima",
+   "inicio": 8.871,
+   "fin": 9.097
+  },
+  {
+   "palabra": "que",
+   "inicio": 9.161,
+   "fin": 9.226
+  },
+  {
+   "palabra": "corta",
+   "inicio": 9.29,
+   "fin": 9.548
+  },
+  {
+   "palabra": "proteína.",
+   "inicio": 9.613,
+   "fin": 10.161
+  },
+  {
+   "palabra": "Se",
+   "inicio": 10.323,
+   "fin": 10.452
+  },
+  {
+   "palabra": "come",
+   "inicio": 10.548,
+   "fin": 10.645
+  },
+  {
+   "palabra": "un",
+   "inicio": 10.71,
+   "fin": 10.774
+  },
+  {
+   "palabra": "poco",
+   "inicio": 10.806,
+   "fin": 10.968
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.0,
+   "fin": 11.032
+  },
+  {
+   "palabra": "tu",
+   "inicio": 11.097,
+   "fin": 11.161
+  },
+  {
+   "palabra": "capa",
+   "inicio": 11.226,
+   "fin": 11.355
+  },
+  {
+   "palabra": "protectora,",
+   "inicio": 11.452,
+   "fin": 12.065
+  },
+  {
+   "palabra": "¡y",
+   "inicio": 12.086,
+   "fin": 12.129
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.194,
+   "fin": 12.323
+  },
+  {
+   "palabra": "ácido",
+   "inicio": 12.387,
+   "fin": 12.645
+  },
+  {
+   "palabra": "pica!",
+   "inicio": 12.774,
+   "fin": 13.161
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 13.419,
+   "fin": 13.548
+  },
+  {
+   "palabra": "entonces,",
+   "inicio": 13.613,
+   "fin": 14.097
+  },
+  {
+   "palabra": "¿por",
+   "inicio": 14.194,
+   "fin": 14.323
+  },
+  {
+   "palabra": "qué",
+   "inicio": 14.355,
+   "fin": 14.387
+  },
+  {
+   "palabra": "no",
+   "inicio": 14.452,
+   "fin": 14.516
+  },
+  {
+   "palabra": "te",
+   "inicio": 14.548,
+   "fin": 14.581
+  },
+  {
+   "palabra": "deja",
+   "inicio": 14.645,
+   "fin": 14.774
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.839,
+   "fin": 14.903
+  },
+  {
+   "palabra": "lengua",
+   "inicio": 14.935,
+   "fin": 15.129
+  },
+  {
+   "palabra": "pelada?",
+   "inicio": 15.161,
+   "fin": 15.742
+  },
+  {
+   "palabra": "Porque",
+   "inicio": 15.806,
+   "fin": 16.0
+  },
+  {
+   "palabra": "en",
+   "inicio": 16.032,
+   "fin": 16.065
+  },
+  {
+   "palabra": "un",
+   "inicio": 16.129,
+   "fin": 16.194
+  },
+  {
+   "palabra": "trozo",
+   "inicio": 16.29,
+   "fin": 16.516
+  },
+  {
+   "palabra": "hay",
+   "inicio": 16.581,
+   "fin": 16.71
+  },
+  {
+   "palabra": "poca,",
+   "inicio": 16.774,
+   "fin": 17.161
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.194,
+   "fin": 17.226
+  },
+  {
+   "palabra": "tu",
+   "inicio": 17.29,
+   "fin": 17.355
+  },
+  {
+   "palabra": "boca",
+   "inicio": 17.419,
+   "fin": 17.613
+  },
+  {
+   "palabra": "se",
+   "inicio": 17.677,
+   "fin": 17.742
+  },
+  {
+   "palabra": "renueva.",
+   "inicio": 17.806,
+   "fin": 18.323
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 18.452,
+   "fin": 18.581
+  },
+  {
+   "palabra": "es",
+   "inicio": 18.645,
+   "fin": 18.71
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.774,
+   "fin": 18.806
+  },
+  {
+   "palabra": "única?",
+   "inicio": 18.839,
+   "fin": 19.323
+  },
+  {
+   "palabra": "No:",
+   "inicio": 19.484,
+   "fin": 19.935
+  },
+  {
+   "palabra": "kiwi,",
+   "inicio": 20.032,
+   "fin": 20.387
+  },
+  {
+   "palabra": "papaya",
+   "inicio": 20.419,
+   "fin": 20.839
+  },
+  {
+   "palabra": "e",
+   "inicio": 20.903,
+   "fin": 20.968
+  },
+  {
+   "palabra": "higo",
+   "inicio": 21.0,
+   "fin": 21.226
+  },
+  {
+   "palabra": "tienen",
+   "inicio": 21.29,
+   "fin": 21.548
+  },
+  {
+   "palabra": "enzimas",
+   "inicio": 21.613,
+   "fin": 21.871
+  },
+  {
+   "palabra": "parecidas.",
+   "inicio": 21.935,
+   "fin": 22.452
+  },
+  {
+   "palabra": "Por",
+   "inicio": 22.645,
+   "fin": 22.71
+  },
+  {
+   "palabra": "eso",
+   "inicio": 22.774,
+   "fin": 22.903
+  },
+  {
+   "palabra": "ablandan",
+   "inicio": 22.968,
+   "fin": 23.355
+  },
+  {
+   "palabra": "carne:",
+   "inicio": 23.419,
+   "fin": 23.871
+  },
+  {
+   "palabra": "para",
+   "inicio": 23.968,
+   "fin": 24.065
+  },
+  {
+   "palabra": "ellos,",
+   "inicio": 24.129,
+   "fin": 24.452
+  },
+  {
+   "palabra": "tu",
+   "inicio": 24.484,
+   "fin": 24.516
+  },
+  {
+   "palabra": "lengua",
+   "inicio": 24.581,
+   "fin": 24.839
+  },
+  {
+   "palabra": "es",
+   "inicio": 24.903,
+   "fin": 24.968
+  },
+  {
+   "palabra": "otro",
+   "inicio": 25.032,
+   "fin": 25.226
+  },
+  {
+   "palabra": "filete.",
+   "inicio": 25.323,
+   "fin": 25.613
+  },
+  {
+   "palabra": "Asada",
+   "inicio": 25.871,
+   "fin": 26.258
+  },
+  {
+   "palabra": "o",
+   "inicio": 26.29,
+   "fin": 26.323
+  },
+  {
+   "palabra": "cocida,",
+   "inicio": 26.387,
+   "fin": 26.839
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.871,
+   "fin": 26.903
+  },
+  {
+   "palabra": "piña",
+   "inicio": 27.032,
+   "fin": 27.29
+  },
+  {
+   "palabra": "ya",
+   "inicio": 27.355,
+   "fin": 27.419
+  },
+  {
+   "palabra": "no",
+   "inicio": 27.484,
+   "fin": 27.548
+  },
+  {
+   "palabra": "te",
+   "inicio": 27.613,
+   "fin": 27.677
+  },
+  {
+   "palabra": "come:",
+   "inicio": 27.774,
+   "fin": 28.065
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.129,
+   "fin": 28.258
+  },
+  {
+   "palabra": "calor",
+   "inicio": 28.355,
+   "fin": 28.516
+  },
+  {
+   "palabra": "la",
+   "inicio": 28.581,
+   "fin": 28.645
+  },
+  {
+   "palabra": "apaga.",
+   "inicio": 28.71,
+   "fin": 29.226
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 29.258,
+   "fin": 29.613
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.645,
+   "fin": 29.677
+  },
+  {
+   "palabra": "quien",
+   "inicio": 29.71,
+   "fin": 29.806
+  },
+  {
+   "palabra": "siempre",
+   "inicio": 29.935,
+   "fin": 30.194
+  },
+  {
+   "palabra": "dice",
+   "inicio": 30.323,
+   "fin": 30.452
+  },
+  {
+   "palabra": "«uf,",
+   "inicio": 30.645,
+   "fin": 30.968
+  },
+  {
+   "palabra": "me",
+   "inicio": 31.032,
+   "fin": 31.161
+  },
+  {
+   "palabra": "pica».",
+   "inicio": 31.226,
+   "fin": 31.935
+  },
+  {
+   "palabra": "Es",
+   "inicio": 32.0,
+   "fin": 32.065
+  },
+  {
+   "palabra": "jueves,",
+   "inicio": 32.129,
+   "fin": 32.645
+  },
+  {
+   "palabra": "abres",
+   "inicio": 32.71,
+   "fin": 32.839
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.903,
+   "fin": 32.935
+  },
+  {
+   "palabra": "nevera",
+   "inicio": 32.968,
+   "fin": 33.355
+  },
+  {
+   "palabra": "y",
+   "inicio": 33.387,
+   "fin": 33.419
+  },
+  {
+   "palabra": "media",
+   "inicio": 33.548,
+   "fin": 33.806
+  },
+  {
+   "palabra": "fruta",
+   "inicio": 33.871,
+   "fin": 34.129
+  },
+  {
+   "palabra": "ya",
+   "inicio": 34.194,
+   "fin": 34.323
+  },
+  {
+   "palabra": "no",
+   "inicio": 34.387,
+   "fin": 34.452
+  },
+  {
+   "palabra": "sirve.",
+   "inicio": 34.484,
+   "fin": 34.968
+  },
+  {
+   "palabra": "Con",
+   "inicio": 35.032,
+   "fin": 35.097
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 35.194,
+   "fin": 35.484
+  },
+  {
+   "palabra": "la",
+   "inicio": 35.516,
+   "fin": 35.548
+  },
+  {
+   "palabra": "lista",
+   "inicio": 35.613,
+   "fin": 35.806
+  },
+  {
+   "palabra": "del",
+   "inicio": 35.839,
+   "fin": 35.871
+  },
+  {
+   "palabra": "súper",
+   "inicio": 35.935,
+   "fin": 36.258
+  },
+  {
+   "palabra": "sale",
+   "inicio": 36.355,
+   "fin": 36.452
+  },
+  {
+   "palabra": "hecha:",
+   "inicio": 36.516,
+   "fin": 36.903
+  },
+  {
+   "palabra": "compras",
+   "inicio": 36.968,
+   "fin": 37.226
+  },
+  {
+   "palabra": "lo",
+   "inicio": 37.29,
+   "fin": 37.355
+  },
+  {
+   "palabra": "justo",
+   "inicio": 37.484,
+   "fin": 37.742
+  },
+  {
+   "palabra": "y",
+   "inicio": 37.806,
+   "fin": 37.871
+  },
+  {
+   "palabra": "respiras.",
+   "inicio": 38.0,
+   "fin": 38.71
+  },
+  {
+   "palabra": "Si",
+   "inicio": 38.742,
+   "fin": 38.774
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 38.839,
+   "fin": 39.032
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 39.097,
+   "fin": 39.484
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 39.548,
+   "fin": 39.806
+  },
+  {
+   "palabra": "APP",
+   "inicio": 39.871,
+   "fin": 40.129
+  },
+  {
+   "palabra": "y",
+   "inicio": 40.194,
+   "fin": 40.226
+  },
+  {
+   "palabra": "te",
+   "inicio": 40.258,
+   "fin": 40.323
+  },
+  {
+   "palabra": "envío",
+   "inicio": 40.387,
+   "fin": 40.581
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 40.645,
+   "fin": 41.161
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
