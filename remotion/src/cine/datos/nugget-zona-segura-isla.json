@@ -1,0 +1,800 @@
+{
+ "id": "nugget-zona-segura-isla",
+ "fondo": "crema",
+ "audio": "audio/nugget-zona-segura-isla.mp3",
+ "duracion": 41.29,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Tu hijo solo come nuggets, pasta y quesadillas?",
+   "muestra": "Plano cenital de un plato infantil que es un mapa: isla amarilla en el centro (Nico el nugget con chaleco naranja, saludando, grande; Pasti el nido de pasta con mantequilla a su izquierda; Quesi el triángulo de quesadilla a su derecha), mar azul con olas que se mueven y una banderita en la isla. Mantel de cuadros alrededor, una cuchara-remo en la esquina. En 'nuggets' Nico da un salto y saca el pecho; en 'pasta' y 'quesadillas' cada uno brinca al nombrarlo. En el borde del plato asoman islas lejanas borrosas (brócoli, mandarina). Corte al siguiente plano con un zoom hacia la isla.",
+   "inicio": 0.0,
+   "fin": 2.525
+  },
+  {
+   "tipo": "golpe",
+   "voz": "No es capricho, y al final verás cómo ayudarle.",
+   "muestra": "Mismo mapa, un poco más lejos: sobre el mar cae con un golpe un cartel de madera 'NO ES CAPRICHO'; Nico respira aliviado y se seca la frente. Lejos, a la derecha, una luz dorada parpadea sobre el mar con una flecha 'al final'. En 'ayudarle' la cuchara-remo se desplaza hacia la luz. Pasa al siguiente plano con un barrido lateral del mantel.",
+   "inicio": 2.525,
+   "fin": 5.17
+  },
+  {
+   "tipo": "dato",
+   "voz": "El nugget sabe igual hoy y dentro de un año.",
+   "muestra": "A ras de mesa: tres platos en fila con un nugget idéntico en cada uno (el central, Nico, más grande), cada uno con una etiqueta colgando: HOY, MAÑANA, DENTRO DE UN AÑO. Detrás, un reloj de pared con la aguja corriendo y hojas de calendario que vuelan. Los tres Nicos sonríen igual y chocan los puños. En 'igual' cada uno suelta un 'crunch' con chispas de migas. Corte con un barrido de la mesa hacia una bandeja de fruta.",
+   "inicio": 5.17,
+   "fin": 7.686
+  },
+  {
+   "tipo": "giro",
+   "voz": "Una mandarina es una apuesta: dulce, ácida o seca. ¿Por qué?",
+   "muestra": "Primer plano de una bandeja de tres mandarinas idénticas por fuera, cada una con carita de póquer. Al decir 'dulce' la primera se abre y sale un corazón; en 'ácida' la segunda se abre y la carita se arruga con chispas amarillas; en 'seca' la tercera suelta polvo y tose. Una manita de niño de dibujo duda sobre ellas, con un '?' encima que crece en '¿Por qué?'. Corte con zoom a la manita y de ahí a su cabeza.",
+   "inicio": 7.686,
+   "fin": 11.557
+  },
+  {
+   "tipo": "giro",
+   "voz": "Hacia los dos años, el cerebro desconfía de lo nuevo. ¿Hasta cuándo?",
+   "muestra": "Corte por dentro de la cabeza de un niño de dibujo (de perfil, grande, a la izquierda). Dentro, un faro pequeño con luz ámbar: el Vigía, un farolero con linterna. Una mandarina y un brócoli aparecen en la entrada de la boca y el Vigía las apunta con la linterna y levanta una banderita roja 'CUIDADO'. A la derecha, un nugget con luz verde y el Vigía tranquilo. En 'dos años' aparece un pastel con 2 velitas. Pasa con un zoom en la linterna.",
+   "inicio": 11.557,
+   "fin": 15.041
+  },
+  {
+   "tipo": "giro",
+   "voz": "Aceptar un alimento nuevo puede necesitar ocho intentos o más.",
+   "muestra": "Un calendario de pared grande con ocho casillas numeradas del 1 al 8, y un brócoli arbolito con carita nerviosa en la primera. Una mano pone un sello 'intento' en cada casilla al ritmo de 'ocho intentos'; en 'o más' el calendario se alarga con casillas 9, 10, 11 que se despliegan hacia la derecha. En la casilla 1 el niño de dibujo gira la cara; en la 8 asoma un solo mordisquito. Abajo un '¿y qué hacemos mientras?' parpadea. Corte con barrido a la mesa.",
+   "inicio": 15.041,
+   "fin": 18.267
+  },
+  {
+   "tipo": "regla",
+   "voz": "Pon un poquito de lo nuevo junto a lo que ya le gusta.",
+   "muestra": "Vista cenital del plato-mapa: una cucharada diminuta de brócoli llega en una barquita al costado de la isla de Nico, que la mira curioso pero a salvo, con salvavidas. En 'lo que ya le gusta' Pasti y Quesi abrazan al visitante. Aparece un cartel tachado de 'cuchara-avioncito' y una mano abierta con el cartel 'sin obligar'. Nico levanta el pulgar. Corte con la barquita alejándose hacia la derecha.",
+   "inicio": 18.267,
+   "fin": 20.59
+  },
+  {
+   "tipo": "paso",
+   "voz": "Verlo, olerlo y tocarlo también cuenta.",
+   "muestra": "Primer plano de una manita de niño de dibujo sobre un trocito de brócoli: tres iconos grandes aparecen en pop uno tras otro con sus palabras: un ojo (ver), una nariz con rayitas de olor (oler), una mano (tocar). Cada icono tiene una palomita verde y una estrella. La mandarina y el pepino miran desde atrás con un sello 'cuenta'. Pasa con un zoom al ojo.",
+   "inicio": 20.59,
+   "fin": 23.235
+  },
+  {
+   "tipo": "dato",
+   "voz": "Si baja de peso o comer le angustia, llévalo al pediatra.",
+   "muestra": "Consulta amable: un escritorio de madera con una pediatra de dibujo con bata blanca, una balanza infantil y una cinta. Una adulta y el niño entran. Sobre la mesa asoman tres fichas: 'peso', 'grupos de comida', 'angustia'. En 'pediatra' aparece un corazoncito verde sobre la bata y un sello 'consulta'. Tono sereno. Corte con un fundido al plato-mapa.",
+   "inicio": 23.235,
+   "fin": 26.203
+  },
+  {
+   "tipo": "dato",
+   "voz": "El nugget no es el enemigo: es su zona segura. Agrándala.",
+   "muestra": "Plano cenital grande del plato-mapa. Nico en la costa abraza a la cámara y la isla se ensancha poco a poco: un nuevo pedazo de tierra verde brota con una mandarina, otro con un arbolito de brócoli y otro con el pepino, cada uno con una banderita que ondea y un 'plop'. En 'zona segura' un círculo de mantequilla remarca la isla; en 'agrándala' la isla se agranda con flechas hacia fuera. Final del plano con un zoom hacia Nico.",
+   "inicio": 26.203,
+   "fin": 29.815
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien sirve nuggets cada noche.",
+   "muestra": "Un móvil enorme sobre una encimera vista desde arriba con un botón de 'enviar' y un icono de mensaje en forma de nugget que vuela de una mano a otra con una estela. Al fondo, un plato con nuggets y un paño de cuadros. En 'cada noche' aparecen siete lunas pequeñas en fila sobre el móvil. Un corazón rebota. Transición con un deslizamiento.",
+   "inicio": 29.815,
+   "fin": 31.751
+  },
+  {
+   "tipo": "problema",
+   "voz": "Cocinas nuggets para él, otra cena para ti.",
+   "muestra": "Cocina de noche, plano medio: una persona adulta de dibujo, con cara cansada y ojeras, delante de dos sartenes (una con nuggets, otra con verduras), un plato infantil y otro de adulto, un reloj de las 21:15. En 'nuggets' una sartén chisporrotea; en 'otra cena' la otra humea; la persona acaba comiendo de pie, apoyada en la encimera, con la silla vacía al fondo. Corte con zoom a la persona.",
+   "inicio": 31.751,
+   "fin": 34.009
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru, una receta con cantidades para cada uno: una sola mesa.",
+   "muestra": "La misma cocina ya ordenada: la persona de dibujo sonríe aliviada con un móvil grande en la mano, que muestra la app con una receta y los chips 'Papá', 'Mamá', 'Peque' con cantidades distintas. Sobre la mesa, una sola olla y tres platos, uno infantil con la isla de Nico. La silla ahora está ocupada. En 'una sola mesa' los tres platos se juntan con un ding. Luz cálida de lámpara.",
+   "inicio": 34.009,
+   "fin": 37.751
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Plano final cenital: un iPhone enorme apoyado en la mesa de la cena, con el logo de Caluru (brote verde) y un globo de comentario con 'APP'. Alrededor, tres platos y la cuchara-remo de Nico, que saluda desde el plato. El texto 'Comenta APP' pulsa suavemente. Un corazón sube con un ding. Cierre con fundido cálido.",
+   "inicio": 37.751,
+   "fin": 41.29
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Tu",
+   "inicio": 0.0,
+   "fin": 0.129
+  },
+  {
+   "palabra": "hijo",
+   "inicio": 0.161,
+   "fin": 0.323
+  },
+  {
+   "palabra": "solo",
+   "inicio": 0.387,
+   "fin": 0.516
+  },
+  {
+   "palabra": "come",
+   "inicio": 0.581,
+   "fin": 0.774
+  },
+  {
+   "palabra": "nuggets,",
+   "inicio": 0.839,
+   "fin": 1.355
+  },
+  {
+   "palabra": "pasta",
+   "inicio": 1.462,
+   "fin": 1.677
+  },
+  {
+   "palabra": "y",
+   "inicio": 1.71,
+   "fin": 1.742
+  },
+  {
+   "palabra": "quesadillas?",
+   "inicio": 1.806,
+   "fin": 2.484
+  },
+  {
+   "palabra": "No",
+   "inicio": 2.645,
+   "fin": 2.774
+  },
+  {
+   "palabra": "es",
+   "inicio": 2.839,
+   "fin": 2.903
+  },
+  {
+   "palabra": "capricho,",
+   "inicio": 3.0,
+   "fin": 3.484
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.548,
+   "fin": 3.591
+  },
+  {
+   "palabra": "al",
+   "inicio": 3.635,
+   "fin": 3.677
+  },
+  {
+   "palabra": "final",
+   "inicio": 3.742,
+   "fin": 3.935
+  },
+  {
+   "palabra": "verás",
+   "inicio": 4.032,
+   "fin": 4.258
+  },
+  {
+   "palabra": "cómo",
+   "inicio": 4.323,
+   "fin": 4.516
+  },
+  {
+   "palabra": "ayudarle.",
+   "inicio": 4.581,
+   "fin": 5.129
+  },
+  {
+   "palabra": "El",
+   "inicio": 5.29,
+   "fin": 5.419
+  },
+  {
+   "palabra": "nugget",
+   "inicio": 5.452,
+   "fin": 5.742
+  },
+  {
+   "palabra": "sabe",
+   "inicio": 5.806,
+   "fin": 6.0
+  },
+  {
+   "palabra": "igual",
+   "inicio": 6.065,
+   "fin": 6.258
+  },
+  {
+   "palabra": "hoy",
+   "inicio": 6.323,
+   "fin": 6.581
+  },
+  {
+   "palabra": "y",
+   "inicio": 6.613,
+   "fin": 6.645
+  },
+  {
+   "palabra": "dentro",
+   "inicio": 6.71,
+   "fin": 6.968
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.0,
+   "fin": 7.032
+  },
+  {
+   "palabra": "un",
+   "inicio": 7.097,
+   "fin": 7.161
+  },
+  {
+   "palabra": "año.",
+   "inicio": 7.226,
+   "fin": 7.613
+  },
+  {
+   "palabra": "Una",
+   "inicio": 7.806,
+   "fin": 7.935
+  },
+  {
+   "palabra": "mandarina",
+   "inicio": 8.0,
+   "fin": 8.387
+  },
+  {
+   "palabra": "es",
+   "inicio": 8.452,
+   "fin": 8.516
+  },
+  {
+   "palabra": "una",
+   "inicio": 8.581,
+   "fin": 8.645
+  },
+  {
+   "palabra": "apuesta:",
+   "inicio": 8.71,
+   "fin": 9.355
+  },
+  {
+   "palabra": "dulce,",
+   "inicio": 9.387,
+   "fin": 9.871
+  },
+  {
+   "palabra": "ácida",
+   "inicio": 9.968,
+   "fin": 10.258
+  },
+  {
+   "palabra": "o",
+   "inicio": 10.323,
+   "fin": 10.387
+  },
+  {
+   "palabra": "seca.",
+   "inicio": 10.452,
+   "fin": 10.774
+  },
+  {
+   "palabra": "¿Por",
+   "inicio": 11.032,
+   "fin": 11.097
+  },
+  {
+   "palabra": "qué?",
+   "inicio": 11.161,
+   "fin": 11.355
+  },
+  {
+   "palabra": "Hacia",
+   "inicio": 11.677,
+   "fin": 11.871
+  },
+  {
+   "palabra": "los",
+   "inicio": 11.935,
+   "fin": 12.0
+  },
+  {
+   "palabra": "dos",
+   "inicio": 12.065,
+   "fin": 12.129
+  },
+  {
+   "palabra": "años,",
+   "inicio": 12.194,
+   "fin": 12.516
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.581,
+   "fin": 12.645
+  },
+  {
+   "palabra": "cerebro",
+   "inicio": 12.71,
+   "fin": 12.968
+  },
+  {
+   "palabra": "desconfía",
+   "inicio": 13.065,
+   "fin": 13.484
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.548,
+   "fin": 13.613
+  },
+  {
+   "palabra": "lo",
+   "inicio": 13.645,
+   "fin": 13.677
+  },
+  {
+   "palabra": "nuevo.",
+   "inicio": 13.742,
+   "fin": 14.161
+  },
+  {
+   "palabra": "¿Hasta",
+   "inicio": 14.323,
+   "fin": 14.516
+  },
+  {
+   "palabra": "cuándo?",
+   "inicio": 14.581,
+   "fin": 15.0
+  },
+  {
+   "palabra": "Aceptar",
+   "inicio": 15.161,
+   "fin": 15.484
+  },
+  {
+   "palabra": "un",
+   "inicio": 15.516,
+   "fin": 15.548
+  },
+  {
+   "palabra": "alimento",
+   "inicio": 15.581,
+   "fin": 15.871
+  },
+  {
+   "palabra": "nuevo",
+   "inicio": 15.935,
+   "fin": 16.194
+  },
+  {
+   "palabra": "puede",
+   "inicio": 16.258,
+   "fin": 16.387
+  },
+  {
+   "palabra": "necesitar",
+   "inicio": 16.452,
+   "fin": 16.903
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 16.968,
+   "fin": 17.161
+  },
+  {
+   "palabra": "intentos",
+   "inicio": 17.226,
+   "fin": 17.677
+  },
+  {
+   "palabra": "o",
+   "inicio": 17.742,
+   "fin": 17.806
+  },
+  {
+   "palabra": "más.",
+   "inicio": 17.871,
+   "fin": 18.129
+  },
+  {
+   "palabra": "Pon",
+   "inicio": 18.387,
+   "fin": 18.452
+  },
+  {
+   "palabra": "un",
+   "inicio": 18.516,
+   "fin": 18.581
+  },
+  {
+   "palabra": "poquito",
+   "inicio": 18.645,
+   "fin": 18.903
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.968,
+   "fin": 19.0
+  },
+  {
+   "palabra": "lo",
+   "inicio": 19.032,
+   "fin": 19.097
+  },
+  {
+   "palabra": "nuevo",
+   "inicio": 19.161,
+   "fin": 19.355
+  },
+  {
+   "palabra": "junto",
+   "inicio": 19.419,
+   "fin": 19.548
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.613,
+   "fin": 19.635
+  },
+  {
+   "palabra": "lo",
+   "inicio": 19.656,
+   "fin": 19.677
+  },
+  {
+   "palabra": "que",
+   "inicio": 19.742,
+   "fin": 19.806
+  },
+  {
+   "palabra": "ya",
+   "inicio": 19.871,
+   "fin": 19.935
+  },
+  {
+   "palabra": "le",
+   "inicio": 20.0,
+   "fin": 20.065
+  },
+  {
+   "palabra": "gusta.",
+   "inicio": 20.129,
+   "fin": 20.645
+  },
+  {
+   "palabra": "Verlo,",
+   "inicio": 20.71,
+   "fin": 21.161
+  },
+  {
+   "palabra": "olerlo",
+   "inicio": 21.323,
+   "fin": 21.613
+  },
+  {
+   "palabra": "y",
+   "inicio": 21.645,
+   "fin": 21.677
+  },
+  {
+   "palabra": "tocarlo",
+   "inicio": 21.742,
+   "fin": 22.129
+  },
+  {
+   "palabra": "también",
+   "inicio": 22.258,
+   "fin": 22.645
+  },
+  {
+   "palabra": "cuenta.",
+   "inicio": 22.71,
+   "fin": 23.032
+  },
+  {
+   "palabra": "Si",
+   "inicio": 23.355,
+   "fin": 23.419
+  },
+  {
+   "palabra": "baja",
+   "inicio": 23.484,
+   "fin": 23.613
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.677,
+   "fin": 23.742
+  },
+  {
+   "palabra": "peso",
+   "inicio": 23.806,
+   "fin": 24.065
+  },
+  {
+   "palabra": "o",
+   "inicio": 24.129,
+   "fin": 24.194
+  },
+  {
+   "palabra": "comer",
+   "inicio": 24.258,
+   "fin": 24.452
+  },
+  {
+   "palabra": "le",
+   "inicio": 24.516,
+   "fin": 24.581
+  },
+  {
+   "palabra": "angustia,",
+   "inicio": 24.645,
+   "fin": 25.161
+  },
+  {
+   "palabra": "llévalo",
+   "inicio": 25.226,
+   "fin": 25.484
+  },
+  {
+   "palabra": "al",
+   "inicio": 25.516,
+   "fin": 25.548
+  },
+  {
+   "palabra": "pediatra.",
+   "inicio": 25.613,
+   "fin": 26.0
+  },
+  {
+   "palabra": "El",
+   "inicio": 26.323,
+   "fin": 26.387
+  },
+  {
+   "palabra": "nugget",
+   "inicio": 26.452,
+   "fin": 26.774
+  },
+  {
+   "palabra": "no",
+   "inicio": 26.839,
+   "fin": 26.968
+  },
+  {
+   "palabra": "es",
+   "inicio": 27.032,
+   "fin": 27.161
+  },
+  {
+   "palabra": "el",
+   "inicio": 27.194,
+   "fin": 27.226
+  },
+  {
+   "palabra": "enemigo:",
+   "inicio": 27.29,
+   "fin": 27.871
+  },
+  {
+   "palabra": "es",
+   "inicio": 27.935,
+   "fin": 28.0
+  },
+  {
+   "palabra": "su",
+   "inicio": 28.065,
+   "fin": 28.129
+  },
+  {
+   "palabra": "zona",
+   "inicio": 28.194,
+   "fin": 28.387
+  },
+  {
+   "palabra": "segura.",
+   "inicio": 28.452,
+   "fin": 28.903
+  },
+  {
+   "palabra": "Agrándala.",
+   "inicio": 29.032,
+   "fin": 29.613
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 29.935,
+   "fin": 30.258
+  },
+  {
+   "palabra": "a",
+   "inicio": 30.29,
+   "fin": 30.323
+  },
+  {
+   "palabra": "quien",
+   "inicio": 30.355,
+   "fin": 30.452
+  },
+  {
+   "palabra": "sirve",
+   "inicio": 30.516,
+   "fin": 30.71
+  },
+  {
+   "palabra": "nuggets",
+   "inicio": 30.774,
+   "fin": 31.097
+  },
+  {
+   "palabra": "cada",
+   "inicio": 31.129,
+   "fin": 31.29
+  },
+  {
+   "palabra": "noche.",
+   "inicio": 31.355,
+   "fin": 31.742
+  },
+  {
+   "palabra": "Cocinas",
+   "inicio": 31.871,
+   "fin": 32.194
+  },
+  {
+   "palabra": "nuggets",
+   "inicio": 32.226,
+   "fin": 32.516
+  },
+  {
+   "palabra": "para",
+   "inicio": 32.613,
+   "fin": 32.71
+  },
+  {
+   "palabra": "él,",
+   "inicio": 32.774,
+   "fin": 33.032
+  },
+  {
+   "palabra": "otra",
+   "inicio": 33.097,
+   "fin": 33.226
+  },
+  {
+   "palabra": "cena",
+   "inicio": 33.29,
+   "fin": 33.548
+  },
+  {
+   "palabra": "para",
+   "inicio": 33.613,
+   "fin": 33.677
+  },
+  {
+   "palabra": "ti.",
+   "inicio": 33.742,
+   "fin": 34.0
+  },
+  {
+   "palabra": "Con",
+   "inicio": 34.129,
+   "fin": 34.194
+  },
+  {
+   "palabra": "Caluru,",
+   "inicio": 34.258,
+   "fin": 34.774
+  },
+  {
+   "palabra": "una",
+   "inicio": 34.839,
+   "fin": 34.903
+  },
+  {
+   "palabra": "receta",
+   "inicio": 34.968,
+   "fin": 35.226
+  },
+  {
+   "palabra": "con",
+   "inicio": 35.29,
+   "fin": 35.355
+  },
+  {
+   "palabra": "cantidades",
+   "inicio": 35.419,
+   "fin": 35.806
+  },
+  {
+   "palabra": "para",
+   "inicio": 35.871,
+   "fin": 36.0
+  },
+  {
+   "palabra": "cada",
+   "inicio": 36.129,
+   "fin": 36.323
+  },
+  {
+   "palabra": "uno:",
+   "inicio": 36.387,
+   "fin": 36.774
+  },
+  {
+   "palabra": "una",
+   "inicio": 36.839,
+   "fin": 37.032
+  },
+  {
+   "palabra": "sola",
+   "inicio": 37.097,
+   "fin": 37.29
+  },
+  {
+   "palabra": "mesa.",
+   "inicio": 37.355,
+   "fin": 37.677
+  },
+  {
+   "palabra": "Si",
+   "inicio": 37.871,
+   "fin": 37.935
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 38.0,
+   "fin": 38.194
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 38.258,
+   "fin": 38.581
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 38.645,
+   "fin": 38.968
+  },
+  {
+   "palabra": "APP",
+   "inicio": 39.032,
+   "fin": 39.29
+  },
+  {
+   "palabra": "y",
+   "inicio": 39.323,
+   "fin": 39.355
+  },
+  {
+   "palabra": "te",
+   "inicio": 39.419,
+   "fin": 39.484
+  },
+  {
+   "palabra": "envío",
+   "inicio": 39.581,
+   "fin": 39.742
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 39.806,
+   "fin": 40.387
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
