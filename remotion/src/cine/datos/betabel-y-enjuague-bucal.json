@@ -1,0 +1,837 @@
+{
+ "id": "betabel-y-enjuague-bucal",
+ "fondo": "crema",
+ "audio": "audio/betabel-y-enjuague-bucal.mp3",
+ "duracion": 43.35,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Un vaso de jugo de betabel te deja entrenar más tiempo?",
+   "muestra": "Lugar: barra de cocina nocturna de azulejo oscuro vista desde arriba en picado suave, con luz amarilla de metro. Elementos: vaso alto de jugo magenta grande en el centro con burbujas subiendo; Beti (betabel con gorra de corredor y carita fanfarrona) asomado en el borde del vaso; cronómetro amarillo gigante detrás; una cinta de correr diminuta a la izquierda; gotas magenta salpicando; letrero de metro 'BOCA → SANGRE' arriba. Acciones: al empezar, Beti salta dentro del vaso y salpica; con la palabra 'betabel' el jugo se enciende magenta y brilla; con 'más tiempo' la aguja del cronómetro gira rápido. Paso: zoom hacia la superficie del jugo que se vuelve el techo del siguiente plano.",
+   "inicio": 0.0,
+   "fin": 2.17
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Y por qué el enjuague bucal lo estropea.",
+   "muestra": "Lugar: lavabo de baño de azulejo blanco azulado, plano frontal a ras del lavabo. Elementos: botella de enjuague azul grande con carita de guardia seria y gorra de poli, vaso de jugo magenta pequeño a un lado, Beti nervioso mirando, espejo detrás, cronómetro pequeño colgando del grifo, un cartel 'PROHIBIDO PASAR' con flecha. Acciones: con 'enjuague bucal' la botella da un paso al frente y sopla burbujas azules; con 'estropea' la botella cruza los brazos y el cartel se pone rojo; Beti traga saliva (gota de sudor). Paso: la botella estornuda burbujas que tapan la pantalla y se abren en la siguiente escena.",
+   "inicio": 2.17,
+   "fin": 4.074
+  },
+  {
+   "tipo": "dato",
+   "voz": "Ocho hombres tomaron medio litro al día durante seis días.",
+   "muestra": "Lugar: sala de laboratorio-cocina vista a ras de mesa, pared de azulejo gris azulado con una hoja de calendario. Elementos: ocho siluetas de hombres de palo-estilizados (sin cara realista, solo círculo y gorra) alineadas al fondo, ocho vasos magenta en fila en primer plano, jarra de medio litro grande con marca '500 ml' en el centro, calendario con seis casillas, Beti de pie sobre la jarra. Acciones: con 'ocho' se encienden de una en una las ocho siluetas; con 'medio litro' la jarra se llena con chorro y marca 500 ml; con 'seis días' se tachan seis casillas del calendario con un ding. Paso: la última casilla tachada se convierte en el cronómetro del siguiente plano.",
+   "inicio": 4.074,
+   "fin": 7.084
+  },
+  {
+   "tipo": "dato",
+   "voz": "Al mismo ritmo, gastaron menos oxígeno.",
+   "muestra": "Lugar: gimnasio de metro visto de lado, cinta de correr en primer plano con dos carriles paralelos. Elementos: dos corredores de palo-estilizado corriendo al mismo ritmo (uno con gorra magenta = con jugo, otro con gorra gris = sin jugo), dos globos de aire a su espalda como mochilas de oxígeno, indicador de velocidad igual '=' en el centro, flechas de aire, Beti animando abajo. Acciones: con 'mismo ritmo' ambos corren sincronizados con un signo igual parpadeando; con 'menos oxígeno' el globo del corredor magenta se desinfla despacio y el gris sigue lleno; Beti levanta el pulgar. Paso: el globo desinflado se convierte en un tubo que sube hacia la boca.",
+   "inicio": 7.084,
+   "fin": 9.128
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Cómo lo hace una raíz? Empieza en tu boca.",
+   "muestra": "Lugar: dentro de la boca vista de frente, como la taquilla de un metro: lengua rosa enorme en el suelo, dientes blancos como arcada, paladar arriba con cartel luminoso 'ESTACIÓN BOCA'. Elementos: Beti pequeño entrando por los labios con maleta, cuatro bolitas-bacteria verdes con chaleco amarillo y carita curiosa sobre la lengua, hilo de saliva brillante, un signo de interrogación gigante flotando, el cronómetro pequeño en una esquina. Acciones: con 'raíz' Beti aparece con raíces en forma de pies; con 'boca' el cartel se enciende y las bacterias se giran a mirar; el interrogante se transforma en una flecha. Paso: Beti es tragado y la cámara baja siguiéndolo por la lengua.",
+   "inicio": 9.128,
+   "fin": 11.815
+  },
+  {
+   "tipo": "paso",
+   "voz": "El betabel trae nitrato; las bacterias de tu lengua lo vuelven nitrito.",
+   "muestra": "Lugar: superficie de la lengua en primer plano, vista de tres cuartos con papilas como césped rosa. Elementos: grandes maletitas verdes con la etiqueta NO₃ cayendo del bocado de betabel, seis bolitas-bacteria con chaleco amarillo y carita concentrada, cinta transportadora de saliva, maletitas amarillas más pequeñas etiquetadas NO₂ que salen por el otro lado, cartel 'NITRATO' verde y cartel 'NITRITO' amarillo, Beti masticado al fondo sonriente. Acciones: con 'nitrato' caen las maletas verdes; con 'bacterias' las bolitas las atrapan y las abren; con 'nitrito' salen las maletas amarillas por la derecha con un clic. Paso: las maletas amarillas deslizan por un tobogán hacia abajo (garganta).",
+   "inicio": 11.815,
+   "fin": 15.332
+  },
+  {
+   "tipo": "giro",
+   "voz": "En la sangre pasa a óxido nítrico, que relaja los vasos.",
+   "muestra": "Lugar: corte longitudinal de un vaso sanguíneo como túnel de metro, vista lateral con paredes musculares rosas y glóbulos rojos como vagones. Elementos: maletitas amarillas NO₂ llegando, destellos blancos con estrella (óxido nítrico) que salen al abrirse, paredes del túnel apretadas al principio, vagones rojos pequeños en fila, flechas azules que indican el flujo, cartel 'VASO' en la entrada, Beti saludando desde un vagón. Acciones: con 'sangre' entran los vagones rojos; con 'óxido nítrico' las maletas se rompen en destellos blancos; con 'relaja' las paredes del túnel se estiran y ensanchan y los vagones pasan de uno en uno a varios en paralelo con un suspiro. Paso: el túnel ensanchado se abre como pantalla hacia la cinta de correr.",
+   "inicio": 15.332,
+   "fin": 18.203
+  },
+  {
+   "tipo": "dato",
+   "voz": "En esfuerzo intenso aguantaron minuto y medio más.",
+   "muestra": "Lugar: pista de cinta de correr en esfuerzo máximo, vista de lado con un cronómetro gigante amarillo al fondo; ambiente de metro con luces rítmicas. Elementos: dos corredores de palo-estilizado agotados (gorra gris sudando) y con jugo (gorra magenta aún corriendo), dos barras de tiempo horizontales sobre ellos con '583 s' gris y '675 s' magenta, el vaso de jugo pequeño en un lado, Beti animando con banderines, gotas de sudor. Acciones: con 'esfuerzo intenso' ambos aceleran y el gris suda; con 'minuto y medio' el corredor gris se desploma en el 583 s y el magenta sigue hasta el 675 s con las barras creciendo y un ding; una llave '+92 s' aparece entre ambas. Paso: el cronómetro se queda congelado en 675 y se esconde tras una mancha azul.",
+   "inicio": 18.203,
+   "fin": 20.751
+  },
+  {
+   "tipo": "paso",
+   "voz": "Ojo: el enjuague mata esas bacterias y el truco puede apagarse.",
+   "muestra": "Lugar: otra vez la estación Boca, pero ahora desde dentro con luz azul fría y todo gris. Elementos: botella de enjuague azul gigante entrando como ola desde un lado, bolitas-bacteria con chaleco desmayadas con ojos en espiral y chaleco apagado, maletitas verdes NO₃ acumuladas sin abrir en la cinta, cartel 'CERRADO' rojo, Beti asustado detrás de una maleta, lamparita de la sala que parpadea. Acciones: con 'enjuague' la ola azul entra y barre; con 'mata' las bacterias se ponen en espiral y se apagan una a una con un bajón; con 'apagarse' se apaga la luz amarilla del cartel y queda solo CERRADO. Paso: oscuridad total y un destello rosa que sirve de entrada al gag siguiente.",
+   "inicio": 20.751,
+   "fin": 24.267
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Pipí rosa? Tranquilo, es el pigmento del betabel.",
+   "muestra": "Lugar: puerta de un baño de metro con cartel luminoso de aseo, vista frontal a ras de suelo. Elementos: Beti asomando con cara de culpable y pintura magenta en la cara, inodoro de dibujo animado en tono tenue sin detalle explícito (solo un vaso rosado con una gotita saltando con carita), botella de agua, cartel de 'tranquilo' con un guiño, confeti rosa. Acciones: con 'pipí rosa' una gota rosa salta del vaso con cara de sorpresa; con 'tranquilo' la gota hace una reverencia y el cartel con visto bueno verde aparece; con 'pigmento' Beti se sonroja de color magenta con un boing. Paso: la gota rosa rueda hacia fuera y empuja la puerta que se abre a la siguiente escena.",
+   "inicio": 24.267,
+   "fin": 27.267
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien siempre se enjuaga antes de entrenar.",
+   "muestra": "Lugar: vestuario de gimnasio nocturno, vista frontal con taquillas verdes y un banco. Elementos: personaje estilizado de mochila deportiva (gorra, sin cara realista) sentado atándose las zapatillas con una botella de enjuague azul en la mano, móvil grande flotando a su lado con una flecha de 'enviar', burbuja de chat con un corazón, cronómetro en la pared, Beti saludando desde la mochila. Acciones: con 'mándaselo' el móvil se enciende y vuela un sobre magenta hacia la derecha; con 'siempre se enjuaga' el personaje levanta la botella con orgullo; con 'antes de entrenar' el cronómetro de la pared hace tic. Paso: el sobre magenta cruza la pantalla y se convierte en un vaso de jugo.",
+   "inicio": 27.267,
+   "fin": 29.622
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy: el jugo, un par de horas antes. El enjuague, después.",
+   "muestra": "Lugar: cocina de casa por la tarde, vista de frente a la encimera con un reloj de pared grande. Elementos: vaso de jugo magenta sobre la encimera, reloj de pared con aguja que gira dos horas y una flecha curva, mochila deportiva colgada, botella de enjuague azul que espera sentada al otro lado con una etiqueta 'después', cuaderno con una lista de dos casillas marcadas, Beti sentado en el vaso. Acciones: con 'el jugo' Beti levanta el vaso y brinda; con 'un par de horas antes' el reloj marca dos vueltas y suena un ding; con 'el enjuague, después' la botella pasa a la derecha detrás del reloj y se marca la segunda casilla. Paso: el reloj se aleja hasta un fondo oscuro y de ahí se enciende una luz de nevera.",
+   "inicio": 29.622,
+   "fin": 33.299
+  },
+  {
+   "tipo": "problema",
+   "voz": "Entrenas, comes bien y no sabes qué falla.",
+   "muestra": "Lugar: cocina de noche con luz fría de la nevera, vista frontal con el personaje estilizado (con cara dibujada, cansada y confusa, sin rostro realista) sentado a la mesa. Elementos: plato con pollo y arroz a medio comer, zapatillas de correr en el suelo, cuaderno con tachones y números sin sumar, calculadora, un signo de interrogación grande sobre la cabeza, reloj de pared marcando las diez, móvil boca abajo. Acciones: con 'entrenas' las zapatillas se mueven solas en el suelo; con 'comes bien' el plato brilla; con 'no sabes qué falla' los interrogantes se multiplican y el cuaderno se llena de tachones con un error. Paso: el personaje coge el móvil y la pantalla se enciende, expandiéndose.",
+   "inicio": 33.299,
+   "fin": 35.856
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru tus calorías y proteína ya vienen contadas: dejas de adivinar.",
+   "muestra": "Lugar: la misma cocina de noche, ahora cálida y ordenada, vista frontal con la mesa y el mismo personaje ya con cara de alivio. Elementos: móvil muy grande en el centro mostrando la receta de Caluru con 'kcal' y 'proteína' ya contadas y un botón verde 'Agregar al diario', el plato bien presentado, las zapatillas ordenadas, el cuaderno cerrado a un lado, un brote verde (logo) suave, Beti brindando con un vaso de agua. Acciones: con 'Caluru' el móvil crece y aparece el brote; con 'calorías y proteína' se encienden dos números en pantalla con un ding; con 'dejas de adivinar' el personaje suelta el aire y el interrogante se deshace en confeti verde. Paso: el móvil sube de tamaño hasta ocupar la pantalla para el CTA.",
+   "inicio": 35.856,
+   "fin": 39.912
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Lugar: fondo de metro nocturno limpio en gris azulado con líneas de mapa de colores, vista frontal. Elementos: móvil grande y centrado con el logo de brote verde de Caluru en la pantalla, burbuja de comentario con la palabra APP escribiéndose, cursor parpadeando, sobre de mensaje que sale volando hacia el móvil, Beti con gorra levantando la mano a un lado, estrellitas amarillas. Acciones: con 'iPhone' el móvil gira un poco y brilla; con 'comenta APP' se escribe APP en la burbuja y suena un clic; con 'te envío Caluru' el sobre entra al móvil con un destello. Cierre: un último ding y el brote verde queda latiendo.",
+   "inicio": 39.912,
+   "fin": 43.35
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Un",
+   "inicio": 0.0,
+   "fin": 0.097
+  },
+  {
+   "palabra": "vaso",
+   "inicio": 0.129,
+   "fin": 0.323
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.323,
+   "fin": 0.323
+  },
+  {
+   "palabra": "jugo",
+   "inicio": 0.323,
+   "fin": 0.516
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.581,
+   "fin": 0.623
+  },
+  {
+   "palabra": "betabel",
+   "inicio": 0.645,
+   "fin": 0.903
+  },
+  {
+   "palabra": "te",
+   "inicio": 0.968,
+   "fin": 1.097
+  },
+  {
+   "palabra": "deja",
+   "inicio": 1.161,
+   "fin": 1.323
+  },
+  {
+   "palabra": "entrenar",
+   "inicio": 1.339,
+   "fin": 1.656
+  },
+  {
+   "palabra": "más",
+   "inicio": 1.699,
+   "fin": 1.806
+  },
+  {
+   "palabra": "tiempo?",
+   "inicio": 1.871,
+   "fin": 2.242
+  },
+  {
+   "palabra": "Y",
+   "inicio": 2.29,
+   "fin": 2.339
+  },
+  {
+   "palabra": "por",
+   "inicio": 2.387,
+   "fin": 2.774
+  },
+  {
+   "palabra": "qué",
+   "inicio": 2.839,
+   "fin": 2.903
+  },
+  {
+   "palabra": "el",
+   "inicio": 2.968,
+   "fin": 3.01
+  },
+  {
+   "palabra": "enjuague",
+   "inicio": 3.032,
+   "fin": 3.355
+  },
+  {
+   "palabra": "bucal",
+   "inicio": 3.387,
+   "fin": 3.548
+  },
+  {
+   "palabra": "lo",
+   "inicio": 3.613,
+   "fin": 3.742
+  },
+  {
+   "palabra": "estropea.",
+   "inicio": 3.806,
+   "fin": 4.129
+  },
+  {
+   "palabra": "Ocho",
+   "inicio": 4.194,
+   "fin": 4.774
+  },
+  {
+   "palabra": "hombres",
+   "inicio": 4.839,
+   "fin": 5.097
+  },
+  {
+   "palabra": "tomaron",
+   "inicio": 5.129,
+   "fin": 5.355
+  },
+  {
+   "palabra": "medio",
+   "inicio": 5.403,
+   "fin": 5.656
+  },
+  {
+   "palabra": "litro",
+   "inicio": 5.699,
+   "fin": 5.914
+  },
+  {
+   "palabra": "al",
+   "inicio": 5.957,
+   "fin": 6.016
+  },
+  {
+   "palabra": "día",
+   "inicio": 6.032,
+   "fin": 6.129
+  },
+  {
+   "palabra": "durante",
+   "inicio": 6.194,
+   "fin": 6.452
+  },
+  {
+   "palabra": "seis",
+   "inicio": 6.5,
+   "fin": 6.774
+  },
+  {
+   "palabra": "días.",
+   "inicio": 6.806,
+   "fin": 7.161
+  },
+  {
+   "palabra": "Al",
+   "inicio": 7.204,
+   "fin": 7.29
+  },
+  {
+   "palabra": "mismo",
+   "inicio": 7.419,
+   "fin": 7.806
+  },
+  {
+   "palabra": "ritmo,",
+   "inicio": 7.823,
+   "fin": 8.022
+  },
+  {
+   "palabra": "gastaron",
+   "inicio": 8.065,
+   "fin": 8.452
+  },
+  {
+   "palabra": "menos",
+   "inicio": 8.5,
+   "fin": 8.752
+  },
+  {
+   "palabra": "oxígeno.",
+   "inicio": 8.796,
+   "fin": 9.204
+  },
+  {
+   "palabra": "¿Cómo",
+   "inicio": 9.248,
+   "fin": 9.806
+  },
+  {
+   "palabra": "lo",
+   "inicio": 9.823,
+   "fin": 9.855
+  },
+  {
+   "palabra": "hace",
+   "inicio": 9.871,
+   "fin": 10.065
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.129,
+   "fin": 10.194
+  },
+  {
+   "palabra": "raíz?",
+   "inicio": 10.258,
+   "fin": 10.484
+  },
+  {
+   "palabra": "Empieza",
+   "inicio": 10.516,
+   "fin": 11.29
+  },
+  {
+   "palabra": "en",
+   "inicio": 11.355,
+   "fin": 11.484
+  },
+  {
+   "palabra": "tu",
+   "inicio": 11.548,
+   "fin": 11.645
+  },
+  {
+   "palabra": "boca.",
+   "inicio": 11.677,
+   "fin": 11.871
+  },
+  {
+   "palabra": "El",
+   "inicio": 11.935,
+   "fin": 12.065
+  },
+  {
+   "palabra": "betabel",
+   "inicio": 12.226,
+   "fin": 12.581
+  },
+  {
+   "palabra": "trae",
+   "inicio": 12.645,
+   "fin": 12.903
+  },
+  {
+   "palabra": "nitrato;",
+   "inicio": 12.925,
+   "fin": 13.29
+  },
+  {
+   "palabra": "las",
+   "inicio": 13.355,
+   "fin": 13.742
+  },
+  {
+   "palabra": "bacterias",
+   "inicio": 13.806,
+   "fin": 14.168
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.194,
+   "fin": 14.236
+  },
+  {
+   "palabra": "tu",
+   "inicio": 14.258,
+   "fin": 14.306
+  },
+  {
+   "palabra": "lengua",
+   "inicio": 14.323,
+   "fin": 14.559
+  },
+  {
+   "palabra": "lo",
+   "inicio": 14.602,
+   "fin": 14.677
+  },
+  {
+   "palabra": "vuelven",
+   "inicio": 14.71,
+   "fin": 15.01
+  },
+  {
+   "palabra": "nitrito.",
+   "inicio": 15.032,
+   "fin": 15.403
+  },
+  {
+   "palabra": "En",
+   "inicio": 15.452,
+   "fin": 15.548
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.613,
+   "fin": 15.839
+  },
+  {
+   "palabra": "sangre",
+   "inicio": 15.871,
+   "fin": 16.107
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 16.151,
+   "fin": 16.323
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.419,
+   "fin": 16.452
+  },
+  {
+   "palabra": "óxido",
+   "inicio": 16.484,
+   "fin": 16.839
+  },
+  {
+   "palabra": "nítrico,",
+   "inicio": 16.903,
+   "fin": 17.29
+  },
+  {
+   "palabra": "que",
+   "inicio": 17.333,
+   "fin": 17.548
+  },
+  {
+   "palabra": "relaja",
+   "inicio": 17.581,
+   "fin": 17.764
+  },
+  {
+   "palabra": "los",
+   "inicio": 17.806,
+   "fin": 17.935
+  },
+  {
+   "palabra": "vasos.",
+   "inicio": 18.0,
+   "fin": 18.28
+  },
+  {
+   "palabra": "En",
+   "inicio": 18.323,
+   "fin": 18.452
+  },
+  {
+   "palabra": "esfuerzo",
+   "inicio": 18.645,
+   "fin": 18.946
+  },
+  {
+   "palabra": "intenso",
+   "inicio": 18.957,
+   "fin": 19.226
+  },
+  {
+   "palabra": "aguantaron",
+   "inicio": 19.29,
+   "fin": 19.806
+  },
+  {
+   "palabra": "minuto",
+   "inicio": 19.839,
+   "fin": 20.086
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.129,
+   "fin": 20.194
+  },
+  {
+   "palabra": "medio",
+   "inicio": 20.258,
+   "fin": 20.581
+  },
+  {
+   "palabra": "más.",
+   "inicio": 20.613,
+   "fin": 20.774
+  },
+  {
+   "palabra": "Ojo:",
+   "inicio": 20.871,
+   "fin": 21.29
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.355,
+   "fin": 21.484
+  },
+  {
+   "palabra": "enjuague",
+   "inicio": 21.742,
+   "fin": 22.065
+  },
+  {
+   "palabra": "mata",
+   "inicio": 22.113,
+   "fin": 22.29
+  },
+  {
+   "palabra": "esas",
+   "inicio": 22.323,
+   "fin": 22.581
+  },
+  {
+   "palabra": "bacterias",
+   "inicio": 22.613,
+   "fin": 23.006
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.032,
+   "fin": 23.097
+  },
+  {
+   "palabra": "el",
+   "inicio": 23.161,
+   "fin": 23.355
+  },
+  {
+   "palabra": "truco",
+   "inicio": 23.387,
+   "fin": 23.591
+  },
+  {
+   "palabra": "puede",
+   "inicio": 23.635,
+   "fin": 23.968
+  },
+  {
+   "palabra": "apagarse.",
+   "inicio": 23.992,
+   "fin": 24.323
+  },
+  {
+   "palabra": "¿Pipí",
+   "inicio": 24.387,
+   "fin": 24.935
+  },
+  {
+   "palabra": "rosa?",
+   "inicio": 24.968,
+   "fin": 25.29
+  },
+  {
+   "palabra": "Tranquilo,",
+   "inicio": 25.355,
+   "fin": 26.0
+  },
+  {
+   "palabra": "es",
+   "inicio": 26.065,
+   "fin": 26.194
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.323,
+   "fin": 26.419
+  },
+  {
+   "palabra": "pigmento",
+   "inicio": 26.452,
+   "fin": 26.758
+  },
+  {
+   "palabra": "del",
+   "inicio": 26.806,
+   "fin": 26.968
+  },
+  {
+   "palabra": "betabel.",
+   "inicio": 27.032,
+   "fin": 27.339
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 27.387,
+   "fin": 27.968
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.0,
+   "fin": 28.043
+  },
+  {
+   "palabra": "quien",
+   "inicio": 28.086,
+   "fin": 28.242
+  },
+  {
+   "palabra": "siempre",
+   "inicio": 28.258,
+   "fin": 28.555
+  },
+  {
+   "palabra": "se",
+   "inicio": 28.594,
+   "fin": 28.671
+  },
+  {
+   "palabra": "enjuaga",
+   "inicio": 28.71,
+   "fin": 28.935
+  },
+  {
+   "palabra": "antes",
+   "inicio": 28.968,
+   "fin": 29.316
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.342,
+   "fin": 29.394
+  },
+  {
+   "palabra": "entrenar.",
+   "inicio": 29.419,
+   "fin": 29.699
+  },
+  {
+   "palabra": "Hoy:",
+   "inicio": 29.742,
+   "fin": 30.258
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.323,
+   "fin": 30.452
+  },
+  {
+   "palabra": "jugo,",
+   "inicio": 30.71,
+   "fin": 30.903
+  },
+  {
+   "palabra": "un",
+   "inicio": 30.968,
+   "fin": 31.097
+  },
+  {
+   "palabra": "par",
+   "inicio": 31.226,
+   "fin": 31.355
+  },
+  {
+   "palabra": "de",
+   "inicio": 31.419,
+   "fin": 31.506
+  },
+  {
+   "palabra": "horas",
+   "inicio": 31.548,
+   "fin": 31.699
+  },
+  {
+   "palabra": "antes.",
+   "inicio": 31.72,
+   "fin": 32.097
+  },
+  {
+   "palabra": "El",
+   "inicio": 32.129,
+   "fin": 32.194
+  },
+  {
+   "palabra": "enjuague,",
+   "inicio": 32.29,
+   "fin": 32.758
+  },
+  {
+   "palabra": "después.",
+   "inicio": 32.806,
+   "fin": 33.355
+  },
+  {
+   "palabra": "Entrenas,",
+   "inicio": 33.419,
+   "fin": 34.151
+  },
+  {
+   "palabra": "comes",
+   "inicio": 34.194,
+   "fin": 34.671
+  },
+  {
+   "palabra": "bien",
+   "inicio": 34.697,
+   "fin": 34.806
+  },
+  {
+   "palabra": "y",
+   "inicio": 34.839,
+   "fin": 34.881
+  },
+  {
+   "palabra": "no",
+   "inicio": 34.925,
+   "fin": 35.097
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 35.161,
+   "fin": 35.484
+  },
+  {
+   "palabra": "qué",
+   "inicio": 35.516,
+   "fin": 35.677
+  },
+  {
+   "palabra": "falla.",
+   "inicio": 35.742,
+   "fin": 35.952
+  },
+  {
+   "palabra": "Con",
+   "inicio": 35.976,
+   "fin": 36.323
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 36.387,
+   "fin": 36.559
+  },
+  {
+   "palabra": "tus",
+   "inicio": 36.581,
+   "fin": 36.774
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 36.806,
+   "fin": 37.129
+  },
+  {
+   "palabra": "y",
+   "inicio": 37.161,
+   "fin": 37.355
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 37.419,
+   "fin": 37.806
+  },
+  {
+   "palabra": "ya",
+   "inicio": 37.871,
+   "fin": 38.0
+  },
+  {
+   "palabra": "vienen",
+   "inicio": 38.065,
+   "fin": 38.323
+  },
+  {
+   "palabra": "contadas:",
+   "inicio": 38.419,
+   "fin": 38.968
+  },
+  {
+   "palabra": "dejas",
+   "inicio": 39.032,
+   "fin": 39.29
+  },
+  {
+   "palabra": "de",
+   "inicio": 39.323,
+   "fin": 39.355
+  },
+  {
+   "palabra": "adivinar.",
+   "inicio": 39.419,
+   "fin": 40.0
+  },
+  {
+   "palabra": "Si",
+   "inicio": 40.032,
+   "fin": 40.065
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 40.129,
+   "fin": 40.323
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 40.387,
+   "fin": 40.774
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 40.806,
+   "fin": 41.097
+  },
+  {
+   "palabra": "APP",
+   "inicio": 41.194,
+   "fin": 41.29
+  },
+  {
+   "palabra": "y",
+   "inicio": 41.355,
+   "fin": 41.419
+  },
+  {
+   "palabra": "te",
+   "inicio": 41.484,
+   "fin": 41.548
+  },
+  {
+   "palabra": "envío",
+   "inicio": 41.645,
+   "fin": 41.806
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 41.871,
+   "fin": 42.452
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
