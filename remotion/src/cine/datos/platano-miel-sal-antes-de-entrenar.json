@@ -1,0 +1,753 @@
+{
+ "id": "platano-miel-sal-antes-de-entrenar",
+ "fondo": "crema",
+ "audio": "audio/platano-miel-sal-antes-de-entrenar.mp3",
+ "duracion": 38.51,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Y si tu mejor energía para entrenar se está pudriendo en tu frutero?",
+   "muestra": "Frutero de madera a ras de mesa, amanecer melocotón por la ventana, tostadora y taza de fondo. Centro grande: Manchas, plátano maduro con manchas marrones, gorra de ciclista y carita seria; a la izquierda un plátano verde que lo mira con envidia; a la derecha una lata de energético brillante con cara chulesca; arriba un reloj de pared. Con 'energía' la lata hace brillar un rayo falso y se infla; con 'pudriendo' una mosca diminuta aterriza en Manchas y él la espanta con gesto digno; con 'frutero' la cámara se acerca a sus manchas, que sueltan vapor dorado. Corte rápido: el vapor tapa la pantalla y se abre en el plano siguiente.",
+   "inicio": 0.0,
+   "fin": 3.17
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Plátano, miel y sal: mira cómo viajan hasta tus piernas.",
+   "muestra": "Encuadre cenital sobre una mesa de cocina clara. Tres objetos caen en fila y rebotan: Manchas grande al centro, un tarro de miel con carita risueña a la izquierda y un salero pequeño con gorra de portero a la derecha; abajo un mapa dibujado de recorrido con una flecha punteada que sube desde la mesa hasta unas piernas de palo al final. Con 'plátano' Manchas saluda, con 'miel' el tarro gotea una gota feliz, con 'sal' el salero suelta tres granitos que tintinean, con 'piernas' la flecha punteada se enciende hasta las piernas. Pasa al siguiente cortando con un barrido de pista de velódromo.",
+   "inicio": 3.17,
+   "fin": 6.59
+  },
+  {
+   "tipo": "dato",
+   "voz": "Un plátano manchado ya convirtió su almidón en azúcar.",
+   "muestra": "Corte por dentro de la pulpa de Manchas, vista de frente, fondo amarillo cremoso con fibras. Dibuja una cáscara con manchas marrones grandes a los lados y la pulpa en el centro llena de granitos blancos de almidón (octógonos grises con ojitos dormidos), unos 12. Con 'manchado' aparecen manchas marrones que crecen por la cáscara; con 'almidón' los granitos se agitan y bostezan; con 'azúcar' cada granito se rompe en cristalitos dorados brillantes que giran y le ponen gafas de sol. A un lado un plátano verde en miniatura con etiqueta 'almidón' y el maduro con etiqueta 'azúcar'. Pasa con un zoom hacia dentro de un cristalito.",
+   "inicio": 6.59,
+   "fin": 9.364
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero un solo azúcar no basta. Falta la miel.",
+   "muestra": "Pista de velódromo vista desde arriba, madera clara. Un cristalito dorado de azúcar con carita pedalea solo en una bici diminuta por el carril interior, sudando y cansado; fuera de la pista, una nube de duda con signo de interrogación. Con 'solo' el ciclista cristalito se queda en un solo carril con un cartel de 'un carril'; con 'falta' un tarro de miel entra rodando desde el borde derecho y se detiene a la salida de la pista; con 'miel' el tarro guiña un ojo. Pasa con el tarro volcándose hacia el siguiente plano.",
+   "inicio": 9.364,
+   "fin": 11.815
+  },
+  {
+   "tipo": "paso",
+   "voz": "La miel trae glucosa y fructosa: cada una entra por su propia puerta.",
+   "muestra": "Pared del intestino vista de frente, rosa suave con vellosidades como alfombra, dos puertas grandes arriba y abajo con rótulos 'puerta A' y 'puerta B' (sin tecnicismos). El tarro de miel gotea en el centro: gotas amarillas con ojos (glucosa) y gotas naranjas con ojos (fructosa), tres de cada una. Con 'glucosa' las gotas amarillas se alinean frente a la puerta A; con 'fructosa' las naranjas giran hacia la puerta B; con 'propia puerta' ambas puertas se abren a la vez y ambos grupos entran en paralelo, sin chocar, con cara de alivio. En el suelo una flecha doble. Primer plano: las puertas; segundo plano (con 'puerta'): zoom a la puerta A.",
+   "inicio": 11.815,
+   "fin": 15.299
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y para qué la sal? La glucosa solo pasa con sodio.",
+   "muestra": "Zoom a la puerta A del intestino, vista de frente. Un salero guardia con gorra de portero y chaleco se pone junto a la puerta y comprueba una gota amarilla de glucosa que intenta entrar; la gota se queda sin pasar, con cara avergonzada. Con 'sodio' aparece el granito de sal con carita blanca brillante de la mano del guardia como pase; con 'pasa' la gota amarilla coge de la mano al granito y cruza la puerta que se abre con chispa; con 'pizca' el salero deja caer una pizca en cámara lenta, tres granitos blancos tintineando sobre la pared rosa. Al lado una cucharita de sal pequeña como guiño de cantidad. Pasa con un destello blanco.",
+   "inicio": 15.299,
+   "fin": 18.245
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y sirve de verdad? Catorce ciclistas lo probaron en plena carrera.",
+   "muestra": "Velódromo desde arriba al amanecer, pista ovalada grande, fondo turquesa con gradas de palitos. Catorce ciclistas de palo con casco amarillo arrancan en pelotón; cada uno lleva un plátano en el bolsillo del maillot y algunos lo muerden. Con 'sirve' un signo de interrogación gigante cruza el cielo; con 'catorce' un contador sobre la pista cuenta del uno al catorce y cada ciclista se ilumina; con 'carrera' el pelotón arranca con silbato de salida y la cámara baja a ras de pista. Pasa con el pelotón saliendo por el borde.",
+   "inicio": 18.245,
+   "fin": 21.622
+  },
+  {
+   "tipo": "dato",
+   "voz": "Plátano contra bebida deportiva: ¡rindieron parecido!",
+   "muestra": "Línea de meta a ras de pista, dos ciclistas de palo en bicis lado a lado cruzando una cinta de meta: el de la izquierda con un plátano en la mano y gorra de Manchas, el de la derecha con un bidón azul de bebida deportiva. Detrás en las gradas, un marcador con dos barras casi iguales, una amarilla y una azul. Con 'plátano' el ciclista amarillo levanta el plátano; con 'bebida' el otro levanta el bidón; con 'rindieron parecido' cruzan la meta a la vez, la cinta se parte en dos y las dos barras del marcador se igualan con un signo igual. El plátano guiña un ojo al bidón. Pasa con confeti amarillo que cubre la pantalla.",
+   "inicio": 21.622,
+   "fin": 24.525
+  },
+  {
+   "tipo": "regla",
+   "voz": "Prueba: plátano maduro, miel y pizca de sal, media hora antes.",
+   "muestra": "Mesa de cocina a ras de encimera, luz de mañana. Una tabla de madera con Manchas en el centro, un tarro de miel con una cucharada colgando a la izquierda, un salero con tres granitos a la derecha, y un reloj de pared grande arriba. Con 'maduro' Manchas muestra sus manchas orgulloso; con 'miel' la cuchara deja caer un hilo de miel sobre el plátano; con 'sal' el salero espolvorea una pizca; con 'media hora' el reloj gira hasta marcar 30 minutos y suena un tic. Una mano de persona entra y se lleva el plato hacia unas zapatillas deportivas junto a la puerta. Pasa con la puerta que se abre.",
+   "inicio": 24.525,
+   "fin": 27.815
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien entrena sin fuerzas.",
+   "muestra": "Gimnasio de barrio a ras de suelo, esterilla azul, pesa y botella. Un personaje de palo estilizado con gorra y gesto agotado, medio tirado sobre la esterilla, con una nube gris sobre la cabeza y un signo de batería vacía sobre su cabeza. Manchas entra rodando en una bicicletita, con una mano de palo le acerca un mensaje con el icono de enviar. Con 'mándaselo' un globo de chat vuela de Manchas al móvil de la persona; con 'sin fuerzas' la batería parpadea en rojo y se llena a mitad con un ding suave. Pasa deslizando el móvil hacia arriba.",
+   "inicio": 27.815,
+   "fin": 29.557
+  },
+  {
+   "tipo": "problema",
+   "voz": "Compras plátanos el domingo y el jueves están negros.",
+   "muestra": "Cocina doméstica por la noche, vista a ras de encimera, luz cálida de lámpara. Una persona estilizada con cara de cansancio y gesto de resignación, sujeta un racimo de plátanos totalmente negros sobre un cubo de basura abierto; en la encimera un calendario de pared con 'domingo' marcado con check verde y 'jueves' con una cruz. Con 'domingo' el calendario salta la hoja a ese día y aparecen plátanos amarillos frescos; con 'jueves' los plátanos se ennegrecen de golpe y las moscas diminutas giran; con 'negros' la persona suspira y el racimo cae al cubo con un golpe. Pasa con la tapa del cubo cerrándose.",
+   "inicio": 29.557,
+   "fin": 32.009
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru la lista del súper sale hecha y compras lo justo.",
+   "muestra": "La misma cocina, ahora de mañana y luminosa, la misma persona sonriente y relajada con el móvil grande en la mano mostrando la lista de la compra de Caluru con casillas marcadas: plátanos, miel, sal. En la encimera, plátanos amarillos y otros con manchas, ordenados, todos con carita feliz, ninguno negro; el cubo de basura vacío al fondo. Con 'Caluru' el móvil se agranda y brilla con el logo de brote verde; con 'lista' las casillas se marcan una a una con un clic; con 'lo justo' los plátanos se alinean en la cesta en una fila perfecta y la persona suelta un suspiro de alivio. Pasa con un encuadre cerrado sobre la cara sonriente.",
+   "inicio": 32.009,
+   "fin": 34.977
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Fondo turquesa liso con confeti de granitos de sal y gotas de miel. Centro: un iPhone grande con el logo de Caluru (brote verde con cabeza redonda) y debajo el texto grande 'Comenta APP'. A los lados, Manchas con gorra de ciclista saludando y el tarro de miel con carita guiñando, y un globo de comentario con la palabra APP que sube y se convierte en un sobre de mensaje. Con 'iPhone' el móvil entra desde abajo con rebote; con 'APP' el globo de comentario aparece y sube; con 'Caluru' el logo late una vez. Final con Manchas haciendo el gesto de victoria de ciclista.",
+   "inicio": 34.977,
+   "fin": 38.51
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Y",
+   "inicio": 0.0,
+   "fin": 0.043
+  },
+  {
+   "palabra": "si",
+   "inicio": 0.065,
+   "fin": 0.161
+  },
+  {
+   "palabra": "tu",
+   "inicio": 0.194,
+   "fin": 0.242
+  },
+  {
+   "palabra": "mejor",
+   "inicio": 0.258,
+   "fin": 0.484
+  },
+  {
+   "palabra": "energía",
+   "inicio": 0.516,
+   "fin": 0.903
+  },
+  {
+   "palabra": "para",
+   "inicio": 0.968,
+   "fin": 1.032
+  },
+  {
+   "palabra": "entrenar",
+   "inicio": 1.097,
+   "fin": 1.419
+  },
+  {
+   "palabra": "se",
+   "inicio": 1.484,
+   "fin": 1.548
+  },
+  {
+   "palabra": "está",
+   "inicio": 1.613,
+   "fin": 1.742
+  },
+  {
+   "palabra": "pudriendo",
+   "inicio": 1.806,
+   "fin": 2.215
+  },
+  {
+   "palabra": "en",
+   "inicio": 2.236,
+   "fin": 2.258
+  },
+  {
+   "palabra": "tu",
+   "inicio": 2.323,
+   "fin": 2.387
+  },
+  {
+   "palabra": "frutero?",
+   "inicio": 2.452,
+   "fin": 3.032
+  },
+  {
+   "palabra": "Plátano,",
+   "inicio": 3.29,
+   "fin": 3.806
+  },
+  {
+   "palabra": "miel",
+   "inicio": 3.871,
+   "fin": 4.065
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.129,
+   "fin": 4.194
+  },
+  {
+   "palabra": "sal:",
+   "inicio": 4.258,
+   "fin": 4.774
+  },
+  {
+   "palabra": "mira",
+   "inicio": 4.806,
+   "fin": 4.968
+  },
+  {
+   "palabra": "cómo",
+   "inicio": 5.032,
+   "fin": 5.226
+  },
+  {
+   "palabra": "viajan",
+   "inicio": 5.323,
+   "fin": 5.548
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 5.591,
+   "fin": 5.677
+  },
+  {
+   "palabra": "tus",
+   "inicio": 5.742,
+   "fin": 5.871
+  },
+  {
+   "palabra": "piernas.",
+   "inicio": 5.935,
+   "fin": 6.484
+  },
+  {
+   "palabra": "Un",
+   "inicio": 6.71,
+   "fin": 6.839
+  },
+  {
+   "palabra": "plátano",
+   "inicio": 6.871,
+   "fin": 7.161
+  },
+  {
+   "palabra": "manchado",
+   "inicio": 7.226,
+   "fin": 7.548
+  },
+  {
+   "palabra": "ya",
+   "inicio": 7.613,
+   "fin": 7.742
+  },
+  {
+   "palabra": "convirtió",
+   "inicio": 7.806,
+   "fin": 8.129
+  },
+  {
+   "palabra": "su",
+   "inicio": 8.194,
+   "fin": 8.258
+  },
+  {
+   "palabra": "almidón",
+   "inicio": 8.323,
+   "fin": 8.645
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.71,
+   "fin": 8.774
+  },
+  {
+   "palabra": "azúcar.",
+   "inicio": 8.839,
+   "fin": 9.226
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 9.484,
+   "fin": 9.613
+  },
+  {
+   "palabra": "un",
+   "inicio": 9.677,
+   "fin": 9.742
+  },
+  {
+   "palabra": "solo",
+   "inicio": 9.806,
+   "fin": 9.935
+  },
+  {
+   "palabra": "azúcar",
+   "inicio": 10.0,
+   "fin": 10.323
+  },
+  {
+   "palabra": "no",
+   "inicio": 10.387,
+   "fin": 10.452
+  },
+  {
+   "palabra": "basta.",
+   "inicio": 10.516,
+   "fin": 10.839
+  },
+  {
+   "palabra": "Falta",
+   "inicio": 11.032,
+   "fin": 11.29
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.355,
+   "fin": 11.419
+  },
+  {
+   "palabra": "miel.",
+   "inicio": 11.484,
+   "fin": 11.806
+  },
+  {
+   "palabra": "La",
+   "inicio": 11.935,
+   "fin": 12.0
+  },
+  {
+   "palabra": "miel",
+   "inicio": 12.065,
+   "fin": 12.258
+  },
+  {
+   "palabra": "trae",
+   "inicio": 12.323,
+   "fin": 12.484
+  },
+  {
+   "palabra": "glucosa",
+   "inicio": 12.516,
+   "fin": 12.903
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.935,
+   "fin": 12.968
+  },
+  {
+   "palabra": "fructosa:",
+   "inicio": 13.032,
+   "fin": 13.677
+  },
+  {
+   "palabra": "cada",
+   "inicio": 13.742,
+   "fin": 13.871
+  },
+  {
+   "palabra": "una",
+   "inicio": 13.935,
+   "fin": 14.065
+  },
+  {
+   "palabra": "entra",
+   "inicio": 14.129,
+   "fin": 14.323
+  },
+  {
+   "palabra": "por",
+   "inicio": 14.387,
+   "fin": 14.452
+  },
+  {
+   "palabra": "su",
+   "inicio": 14.484,
+   "fin": 14.516
+  },
+  {
+   "palabra": "propia",
+   "inicio": 14.645,
+   "fin": 14.839
+  },
+  {
+   "palabra": "puerta.",
+   "inicio": 14.903,
+   "fin": 15.29
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 15.419,
+   "fin": 15.548
+  },
+  {
+   "palabra": "para",
+   "inicio": 15.613,
+   "fin": 15.742
+  },
+  {
+   "palabra": "qué",
+   "inicio": 15.806,
+   "fin": 15.871
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.935,
+   "fin": 16.0
+  },
+  {
+   "palabra": "sal?",
+   "inicio": 16.065,
+   "fin": 16.387
+  },
+  {
+   "palabra": "La",
+   "inicio": 16.516,
+   "fin": 16.581
+  },
+  {
+   "palabra": "glucosa",
+   "inicio": 16.613,
+   "fin": 16.968
+  },
+  {
+   "palabra": "solo",
+   "inicio": 17.097,
+   "fin": 17.29
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 17.355,
+   "fin": 17.548
+  },
+  {
+   "palabra": "con",
+   "inicio": 17.613,
+   "fin": 17.742
+  },
+  {
+   "palabra": "sodio.",
+   "inicio": 17.806,
+   "fin": 18.323
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 18.365,
+   "fin": 18.452
+  },
+  {
+   "palabra": "sirve",
+   "inicio": 18.581,
+   "fin": 18.774
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.839,
+   "fin": 18.871
+  },
+  {
+   "palabra": "verdad?",
+   "inicio": 18.903,
+   "fin": 19.355
+  },
+  {
+   "palabra": "Catorce",
+   "inicio": 19.484,
+   "fin": 19.774
+  },
+  {
+   "palabra": "ciclistas",
+   "inicio": 19.806,
+   "fin": 20.258
+  },
+  {
+   "palabra": "lo",
+   "inicio": 20.29,
+   "fin": 20.323
+  },
+  {
+   "palabra": "probaron",
+   "inicio": 20.387,
+   "fin": 20.645
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.71,
+   "fin": 20.839
+  },
+  {
+   "palabra": "plena",
+   "inicio": 20.871,
+   "fin": 21.032
+  },
+  {
+   "palabra": "carrera.",
+   "inicio": 21.161,
+   "fin": 21.484
+  },
+  {
+   "palabra": "Plátano",
+   "inicio": 21.742,
+   "fin": 22.065
+  },
+  {
+   "palabra": "contra",
+   "inicio": 22.129,
+   "fin": 22.323
+  },
+  {
+   "palabra": "bebida",
+   "inicio": 22.387,
+   "fin": 22.645
+  },
+  {
+   "palabra": "deportiva:",
+   "inicio": 22.71,
+   "fin": 23.355
+  },
+  {
+   "palabra": "¡rindieron",
+   "inicio": 23.419,
+   "fin": 23.871
+  },
+  {
+   "palabra": "parecido!",
+   "inicio": 23.968,
+   "fin": 24.484
+  },
+  {
+   "palabra": "Prueba:",
+   "inicio": 24.645,
+   "fin": 25.097
+  },
+  {
+   "palabra": "plátano",
+   "inicio": 25.129,
+   "fin": 25.419
+  },
+  {
+   "palabra": "maduro,",
+   "inicio": 25.484,
+   "fin": 25.871
+  },
+  {
+   "palabra": "miel",
+   "inicio": 25.935,
+   "fin": 26.129
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.194,
+   "fin": 26.258
+  },
+  {
+   "palabra": "pizca",
+   "inicio": 26.323,
+   "fin": 26.516
+  },
+  {
+   "palabra": "de",
+   "inicio": 26.581,
+   "fin": 26.645
+  },
+  {
+   "palabra": "sal,",
+   "inicio": 26.71,
+   "fin": 26.968
+  },
+  {
+   "palabra": "media",
+   "inicio": 27.097,
+   "fin": 27.226
+  },
+  {
+   "palabra": "hora",
+   "inicio": 27.29,
+   "fin": 27.355
+  },
+  {
+   "palabra": "antes.",
+   "inicio": 27.419,
+   "fin": 27.742
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 27.935,
+   "fin": 28.323
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.344,
+   "fin": 28.365
+  },
+  {
+   "palabra": "quien",
+   "inicio": 28.387,
+   "fin": 28.516
+  },
+  {
+   "palabra": "entrena",
+   "inicio": 28.581,
+   "fin": 28.774
+  },
+  {
+   "palabra": "sin",
+   "inicio": 28.839,
+   "fin": 28.903
+  },
+  {
+   "palabra": "fuerzas.",
+   "inicio": 28.968,
+   "fin": 29.516
+  },
+  {
+   "palabra": "Compras",
+   "inicio": 29.677,
+   "fin": 29.935
+  },
+  {
+   "palabra": "plátanos",
+   "inicio": 29.968,
+   "fin": 30.258
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.323,
+   "fin": 30.355
+  },
+  {
+   "palabra": "domingo",
+   "inicio": 30.387,
+   "fin": 30.71
+  },
+  {
+   "palabra": "y",
+   "inicio": 30.774,
+   "fin": 30.839
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.871,
+   "fin": 30.903
+  },
+  {
+   "palabra": "jueves",
+   "inicio": 30.968,
+   "fin": 31.226
+  },
+  {
+   "palabra": "están",
+   "inicio": 31.29,
+   "fin": 31.613
+  },
+  {
+   "palabra": "negros.",
+   "inicio": 31.677,
+   "fin": 32.0
+  },
+  {
+   "palabra": "Con",
+   "inicio": 32.129,
+   "fin": 32.258
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 32.323,
+   "fin": 32.645
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.677,
+   "fin": 32.71
+  },
+  {
+   "palabra": "lista",
+   "inicio": 32.774,
+   "fin": 32.968
+  },
+  {
+   "palabra": "del",
+   "inicio": 33.0,
+   "fin": 33.032
+  },
+  {
+   "palabra": "súper",
+   "inicio": 33.097,
+   "fin": 33.355
+  },
+  {
+   "palabra": "sale",
+   "inicio": 33.419,
+   "fin": 33.613
+  },
+  {
+   "palabra": "hecha",
+   "inicio": 33.677,
+   "fin": 33.871
+  },
+  {
+   "palabra": "y",
+   "inicio": 33.935,
+   "fin": 34.0
+  },
+  {
+   "palabra": "compras",
+   "inicio": 34.065,
+   "fin": 34.387
+  },
+  {
+   "palabra": "lo",
+   "inicio": 34.452,
+   "fin": 34.516
+  },
+  {
+   "palabra": "justo.",
+   "inicio": 34.581,
+   "fin": 34.968
+  },
+  {
+   "palabra": "Si",
+   "inicio": 35.097,
+   "fin": 35.161
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 35.226,
+   "fin": 35.419
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 35.484,
+   "fin": 35.806
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 35.871,
+   "fin": 36.194
+  },
+  {
+   "palabra": "APP",
+   "inicio": 36.258,
+   "fin": 36.452
+  },
+  {
+   "palabra": "y",
+   "inicio": 36.516,
+   "fin": 36.548
+  },
+  {
+   "palabra": "te",
+   "inicio": 36.581,
+   "fin": 36.645
+  },
+  {
+   "palabra": "envío",
+   "inicio": 36.71,
+   "fin": 36.968
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 37.032,
+   "fin": 37.613
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
