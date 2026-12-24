@@ -1,0 +1,847 @@
+{
+ "id": "frutos-secos-catorce-semanas",
+ "fondo": "crema",
+ "audio": "audio/frutos-secos-catorce-semanas.mp3",
+ "duracion": 47.42,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Tus espermatozoides de hoy se empezaron a fabricar hace unos tres meses.",
+   "muestra": "Lugar: pared de una cocina al amanecer, azul petróleo, vista de frente. Elementos: calendario de pared enorme en el centro (hojas crema con números), reloj redondo con carita arriba a la derecha, cuenco de madera abajo con Nuez, Almendra y Avellanita con caritas asomando, una taza de café humeante a un lado, una flecha curva corta que va de 'hoy' (círculo coral) hacia atrás en el calendario. Acción: ya en movimiento, las hojas del calendario se pasan hacia atrás y vuelan; con la palabra 'hoy' el círculo coral se enciende en la hoja actual; con 'tres meses' se arrancan hojas hacia atrás y un cartel '≈ 3 meses' aparece con boing. Los frutos secos miran las hojas con ojos grandes. Paso al siguiente: el calendario se desliza hacia abajo como una persiana y deja ver la mesa.",
+   "inicio": 0.0,
+   "fin": 3.364
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Mira qué hizo un puñado diario en catorce semanas.",
+   "muestra": "Lugar: mesa de madera vista desde arriba (cenital), mantel de cuadros crema y coral. Elementos: cuenco grande centrado con nueces, almendras y avellanas; alrededor, una cucharita de medir, un calendario pequeño de 14 casillas dibujado a un lado, una taza, una servilleta y un lápiz. Nuez guiña. Acción: con 'puñado' una mano estilizada (sin cara, guante crema) saca un puñado del cuenco y lo deja en la palma; con 'catorce semanas' las 14 casillas del calendario se tachan una a una con un lápiz que corre solo, y Almendra hace gesto de 'uf'. Paso: las casillas se llenan y la imagen se aleja como en un zoom hacia dos bandejas.",
+   "inicio": 3.364,
+   "fin": 6.203
+  },
+  {
+   "tipo": "dato",
+   "voz": "En España, 119 hombres jóvenes y sanos se dividieron en dos grupos.",
+   "muestra": "Lugar: sala de ensayo vista a ras de una mesa larga, fondo azul claro con un mapa de España dibujado en la pared (silueta de la península con un punto coral). Elementos: 119 pictogramas de personitas (figuras redondas sin cara, ropa de colores) apiladas en dos filas al fondo, un contador grande '119' arriba al centro, dos grandes cestas vacías a izquierda y derecha, un cartel '18-35 años' y un cartel 'sanos' con un tick verde. Acción: con '119' el contador sube rápido de 0 a 119 y los pictogramas aparecen en olas; con 'dos grupos' una línea blanca los parte por la mitad y se separan en dos filas que se acercan cada una a su cesta, con boing. Paso: cada grupo se coloca delante de una bandeja y el plano baja a ras de mesa.",
+   "inicio": 6.203,
+   "fin": 10.074
+  },
+  {
+   "tipo": "paso",
+   "voz": "Unos sumaron sesenta gramos de frutos secos al día. Otros, nada.",
+   "muestra": "Lugar: mesa a ras, dos bandejas de comida en primer plano, fondo de cocina desenfocado. Elementos: bandeja izquierda con un plato de comida occidental normal (pizza, sándwich, vaso) más un cuenco con nueces, almendras y avellanas con caritas y un cartel '60 g'; bandeja derecha con lo mismo pero sin cuenco, y una casilla vacía con un signo '0'; una pequeña báscula de cocina entre ambas mostrando 60 g; Nuez a la izquierda, un vaso con carita triste-simpática a la derecha. Acción: con 'sesenta gramos' la báscula sube hasta 60 g y los frutos secos caen en el cuenco con plop; con 'Otros, nada' la bandeja derecha se queda sola y un grillo-pictograma pasa de largo con tic. Paso: ambas bandejas se deslizan fuera y entran las hojas de calendario.",
+   "inicio": 10.074,
+   "fin": 13.686
+  },
+  {
+   "tipo": "giro",
+   "voz": "Catorce semanas después, midieron cuatro cosas.",
+   "muestra": "Lugar: la pared calendario del inicio, ahora con 14 hojas pegadas en fila como un tren de cartulina. Elementos: las 14 hojas numeradas, una gran aguja de reloj, un cartel 'semana 14' en coral, un cuaderno con lupa a la derecha, cuatro puntos de interrogación flotando sobre una pizarra cubierta con una tela. Acción: las hojas se pasan rápidas con tic y la última se queda quieta; con 'cuatro cosas' la tela de la pizarra cae y aparecen cuatro casillas vacías con '?' en cada una que pulsan una a una con latido. Paso: la pizarra se acerca hasta llenar la pantalla.",
+   "inicio": 13.686,
+   "fin": 16.074
+  },
+  {
+   "tipo": "dato",
+   "voz": "Cantidad, vitalidad, movimiento y forma salieron mejor con frutos secos.",
+   "muestra": "Lugar: pizarra verde botella vista de frente, con marco de madera y tiza. Elementos: cuatro medidores (barras de dos colores, azul control y miel frutos secos) con iconos tiza: grupo de puntitos para cantidad, corazón para vitalidad, flecha para movimiento, forma ovalada para forma; un cartel '14 semanas' arriba; Nuez saliendo por una esquina con pulgar arriba; los cuatro puntos de interrogación anteriores en el suelo. Acción: con cada palabra (cantidad, vitalidad, movimiento, forma) su barra miel crece un poco más que la azul con ding; con 'frutos secos' Nuez da un salto pequeño. Paso: la pizarra se oscurece con un circulito que se cierra y deja ver un tubo.",
+   "inicio": 16.074,
+   "fin": 20.203
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y por qué justo catorce semanas?",
+   "muestra": "Lugar: corte de microscopio, círculo grande con borde de lente, fondo azul petróleo oscuro con rayitas de luz. Elementos: un tubo largo diagonal transparente con diminutos espermatozoides estilizados (cabeza ovalada azul claro con carita simple y cola ondulante) quietos, un reloj de arena pequeño y un signo de interrogación grande coral, el calendario de 14 hojas reducido en una esquina. Acción: con 'por qué' el interrogante crece y late; con 'catorce semanas' el calendario pequeño parpadea y los espermatozoides empiezan a mover las colas despacio. Paso: el tubo se alarga y una cinta de meses aparece debajo.",
+   "inicio": 20.203,
+   "fin": 22.203
+  },
+  {
+   "tipo": "paso",
+   "voz": "Una tanda nueva de espermatozoides tarda unos tres meses en estar lista.",
+   "muestra": "Lugar: mismo microscopio, ahora con el tubo atravesando la pantalla de izquierda a derecha y una cinta de calendario de tres meses (tres franjas: mes uno, mes dos, mes tres, con un sol y hojas) corriendo por debajo. Elementos: unos doce espermatozoides pequeños con carita en distintos tamaños de madurez (los de la izquierda pálidos y borrosos, los de la derecha nítidos y azules), una puerta de salida con un cartel 'lista' a la derecha, el reloj del hook pegado arriba. Acción: con 'tanda nueva' el grupo aparece en la entrada con plop; con 'tres meses' avanzan por el tubo mientras la cinta pasa por las tres franjas y se van volviendo nítidos; al llegar a 'lista' suena campanita y levantan colas. Aparece un cartel pequeño 'estimación'. Paso: la cinta de tres meses se enrolla y vuelve el cuenco.",
+   "inicio": 22.203,
+   "fin": 25.557
+  },
+  {
+   "tipo": "giro",
+   "voz": "Catorce semanas: casi una tanda entera. Un día no basta; los seguidos, quizá.",
+   "muestra": "Lugar: mesa de cocina de lado a ras, con el calendario de 14 hojas colgado detrás. Elementos: el cuenco de Nuez, Almendra y Avellanita centrado en la mesa; a la derecha una hilera de 14 mini cuencos idénticos en fila hasta el fondo; a la izquierda un solo mini cuenco con una cruz roja suave y un cartel '1 día'; cinta de tres meses pequeña arriba como regla. Acción: con 'casi una tanda entera' la fila de 14 cuencos se enciende de uno en uno bajo la cinta de tres meses con tic; con 'Un día no basta' el cuenco solo se queda apagado y Almendra se encoge de hombros; con 'los seguidos, quizá' la fila entera brilla con exito y Nuez asiente. Paso: la fila se pliega y entra un cartel de aviso.",
+   "inicio": 25.557,
+   "fin": 30.267
+  },
+  {
+   "tipo": "dato",
+   "voz": "Ojo: midieron semen, no embarazos.",
+   "muestra": "Lugar: consulta amable vista de frente, pared crema con un tablón de corcho y una cruz verde. Elementos: un portapapeles gigante en el centro con dos líneas, '✔ semen: se midió' y '✖ embarazos: no se midió'; un tubito de muestra pequeño; Nuez con lupa a la derecha asomando serio; un cartel 'consulta a tu médico' con una cruz verde a la izquierda. Acción: con 'Ojo' el portapapeles da un golpe suave de atención; con 'semen' el primer renglón se marca con tick; con 'no embarazos' el segundo se marca con una cruz tranquila y Nuez asiente. Paso: el portapapeles se cierra y sale una mano con un teléfono.",
+   "inicio": 30.267,
+   "fin": 32.59
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a ese amigo que quiere ser papá.",
+   "muestra": "Lugar: móvil enorme en primer plano sobre una mesa cálida con luz ámbar, visto desde arriba en ángulo. Elementos: pantalla del chat con un mensaje saliendo ('mira esto'), un avioncito de papel coral, un corazón, dos pictogramas de amigos (uno con camiseta verde y otro con camiseta azul), una taza de café, un pañal de peluche y un cuenco de frutos secos al fondo con caritas. Acción: con 'Mándaselo' el avioncito de papel sale de la pantalla y cruza hacia el amigo con silbo; con 'papá' el pañal se endereza y los frutos secos aplauden. Paso: el amigo coge el cuenco y la imagen se aleja a la cocina.",
+   "inicio": 32.59,
+   "fin": 34.654
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy, deja un puñado de nueces a la vista.",
+   "muestra": "Lugar: encimera de cocina a ras, con ventana y luz de mañana. Elementos: un tarro de cristal grande con nueces, almendras y avellanas con caritas, colocado junto a la cafetera, la fruta y las llaves; un papelito pegado en el tarro con un tick; una mano estilizada coge un puñado; un reloj pequeño señala la mañana. Acción: con 'Hoy' el papelito se ilumina con un tic; con 'puñado' la mano saca un puñado y Nuez dice sí con la cabeza; con 'a la vista' el tarro sube al centro de la encimera con un brillo. Paso: el tarro se queda y la cocina se oscurece como al llegar el jueves.",
+   "inicio": 34.654,
+   "fin": 36.848
+  },
+  {
+   "tipo": "problema",
+   "voz": "Es lunes y empiezas bien. El jueves, ya ni te acuerdas.",
+   "muestra": "Lugar: una semana dividida en cuatro viñetas de la misma cocina, vista de frente, desde luz de mañana (lunes) hasta noche (jueves). Elementos: persona estilizada (pictograma redondo con cara sencilla, camiseta verde) en cada viñeta; el tarro de frutos secos en la encimera, lleno el lunes y vacío y polvoriento el jueves; calendario con L M X J con un tick el lunes y un signo de duda el jueves; una pizza en caja al fondo. Acción: con 'lunes' el tarro está lleno y la persona sonríe con tick; con 'jueves' la viñeta pasa a noche, el tarro está vacío y la persona, cansada, mira la nevera con una nube de '¿?' con error suave. Paso: el móvil entra desde abajo.",
+   "inicio": 36.848,
+   "fin": 40.074
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru la semana ya viene decidida, y mantenerlo deja de pesar.",
+   "muestra": "Lugar: la misma cocina, ahora de mañana con luz cálida y todo ordenado. Elementos: la persona (misma camiseta verde) sonriendo con alivio y cara relajada, móvil grande en su mano con la pantalla del plan semanal de Caluru (siete días con comidas y un recuadro de frutos secos cada día), la nevera con el logo del brote verde, el tarro lleno con las caritas aplaudiendo, el calendario con los siete días tachados con tick. Acción: con 'Caluru' el móvil se enciende y el plan se despliega día a día con ding; con 'decidida' los siete ticks se encienden de golpe con exito; con 'deja de pesar' los hombros de la persona bajan y respira con alivio. Paso: el móvil sube al centro y llena la pantalla.",
+   "inicio": 40.074,
+   "fin": 43.686
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Lugar: fondo azul petróleo liso con el calendario y las hojas flotando suavemente, vistos de frente. Elementos: un iPhone grande centrado con el logo del brote verde de Caluru, una burbuja de comentario con la palabra 'APP' en grande, un avioncito de papel coral, Nuez, Almendra y Avellanita sonriendo abajo, el texto 'Si tienes iPhone, comenta APP y te envío Caluru.' como subtítulo legible. Acción: con 'comenta' la burbuja 'APP' aparece con boing; con 'envío' el avioncito sale del móvil hacia el espectador con silbo; los frutos secos saludan. Paso: fundido corto.",
+   "inicio": 43.686,
+   "fin": 47.42
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Tus",
+   "inicio": 0.0,
+   "fin": 0.107
+  },
+  {
+   "palabra": "espermatozoides",
+   "inicio": 0.129,
+   "fin": 0.774
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.839,
+   "fin": 0.887
+  },
+  {
+   "palabra": "hoy",
+   "inicio": 0.903,
+   "fin": 1.161
+  },
+  {
+   "palabra": "se",
+   "inicio": 1.226,
+   "fin": 1.29
+  },
+  {
+   "palabra": "empezaron",
+   "inicio": 1.323,
+   "fin": 1.613
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.677,
+   "fin": 1.71
+  },
+  {
+   "palabra": "fabricar",
+   "inicio": 1.742,
+   "fin": 2.065
+  },
+  {
+   "palabra": "hace",
+   "inicio": 2.129,
+   "fin": 2.258
+  },
+  {
+   "palabra": "unos",
+   "inicio": 2.323,
+   "fin": 2.516
+  },
+  {
+   "palabra": "tres",
+   "inicio": 2.581,
+   "fin": 2.774
+  },
+  {
+   "palabra": "meses.",
+   "inicio": 2.839,
+   "fin": 3.323
+  },
+  {
+   "palabra": "Mira",
+   "inicio": 3.484,
+   "fin": 3.613
+  },
+  {
+   "palabra": "qué",
+   "inicio": 3.677,
+   "fin": 3.806
+  },
+  {
+   "palabra": "hizo",
+   "inicio": 3.871,
+   "fin": 4.0
+  },
+  {
+   "palabra": "un",
+   "inicio": 4.032,
+   "fin": 4.065
+  },
+  {
+   "palabra": "puñado",
+   "inicio": 4.129,
+   "fin": 4.452
+  },
+  {
+   "palabra": "diario",
+   "inicio": 4.516,
+   "fin": 4.774
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.839,
+   "fin": 4.968
+  },
+  {
+   "palabra": "catorce",
+   "inicio": 5.032,
+   "fin": 5.419
+  },
+  {
+   "palabra": "semanas.",
+   "inicio": 5.484,
+   "fin": 6.097
+  },
+  {
+   "palabra": "En",
+   "inicio": 6.323,
+   "fin": 6.387
+  },
+  {
+   "palabra": "España,",
+   "inicio": 6.452,
+   "fin": 6.968
+  },
+  {
+   "palabra": "119",
+   "inicio": 7.032,
+   "fin": 7.613
+  },
+  {
+   "palabra": "hombres",
+   "inicio": 7.677,
+   "fin": 7.935
+  },
+  {
+   "palabra": "jóvenes",
+   "inicio": 8.0,
+   "fin": 8.323
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.355,
+   "fin": 8.387
+  },
+  {
+   "palabra": "sanos",
+   "inicio": 8.484,
+   "fin": 8.71
+  },
+  {
+   "palabra": "se",
+   "inicio": 8.774,
+   "fin": 8.839
+  },
+  {
+   "palabra": "dividieron",
+   "inicio": 8.903,
+   "fin": 9.226
+  },
+  {
+   "palabra": "en",
+   "inicio": 9.29,
+   "fin": 9.355
+  },
+  {
+   "palabra": "dos",
+   "inicio": 9.419,
+   "fin": 9.548
+  },
+  {
+   "palabra": "grupos.",
+   "inicio": 9.613,
+   "fin": 10.065
+  },
+  {
+   "palabra": "Unos",
+   "inicio": 10.194,
+   "fin": 10.452
+  },
+  {
+   "palabra": "sumaron",
+   "inicio": 10.516,
+   "fin": 10.774
+  },
+  {
+   "palabra": "sesenta",
+   "inicio": 10.839,
+   "fin": 11.161
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 11.226,
+   "fin": 11.419
+  },
+  {
+   "palabra": "de",
+   "inicio": 11.484,
+   "fin": 11.548
+  },
+  {
+   "palabra": "frutos",
+   "inicio": 11.613,
+   "fin": 11.806
+  },
+  {
+   "palabra": "secos",
+   "inicio": 11.871,
+   "fin": 12.065
+  },
+  {
+   "palabra": "al",
+   "inicio": 12.129,
+   "fin": 12.194
+  },
+  {
+   "palabra": "día.",
+   "inicio": 12.29,
+   "fin": 12.516
+  },
+  {
+   "palabra": "Otros,",
+   "inicio": 12.645,
+   "fin": 13.161
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 13.226,
+   "fin": 13.645
+  },
+  {
+   "palabra": "Catorce",
+   "inicio": 13.806,
+   "fin": 14.129
+  },
+  {
+   "palabra": "semanas",
+   "inicio": 14.194,
+   "fin": 14.452
+  },
+  {
+   "palabra": "después,",
+   "inicio": 14.516,
+   "fin": 14.968
+  },
+  {
+   "palabra": "midieron",
+   "inicio": 15.032,
+   "fin": 15.29
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 15.355,
+   "fin": 15.613
+  },
+  {
+   "palabra": "cosas.",
+   "inicio": 15.677,
+   "fin": 16.0
+  },
+  {
+   "palabra": "Cantidad,",
+   "inicio": 16.194,
+   "fin": 16.774
+  },
+  {
+   "palabra": "vitalidad,",
+   "inicio": 16.839,
+   "fin": 17.484
+  },
+  {
+   "palabra": "movimiento",
+   "inicio": 17.548,
+   "fin": 18.065
+  },
+  {
+   "palabra": "y",
+   "inicio": 18.129,
+   "fin": 18.194
+  },
+  {
+   "palabra": "forma",
+   "inicio": 18.258,
+   "fin": 18.516
+  },
+  {
+   "palabra": "salieron",
+   "inicio": 18.645,
+   "fin": 18.968
+  },
+  {
+   "palabra": "mejor",
+   "inicio": 19.032,
+   "fin": 19.226
+  },
+  {
+   "palabra": "con",
+   "inicio": 19.29,
+   "fin": 19.419
+  },
+  {
+   "palabra": "frutos",
+   "inicio": 19.452,
+   "fin": 19.677
+  },
+  {
+   "palabra": "secos.",
+   "inicio": 19.742,
+   "fin": 20.065
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 20.323,
+   "fin": 20.452
+  },
+  {
+   "palabra": "por",
+   "inicio": 20.581,
+   "fin": 20.645
+  },
+  {
+   "palabra": "qué",
+   "inicio": 20.71,
+   "fin": 20.839
+  },
+  {
+   "palabra": "justo",
+   "inicio": 20.903,
+   "fin": 21.161
+  },
+  {
+   "palabra": "catorce",
+   "inicio": 21.226,
+   "fin": 21.548
+  },
+  {
+   "palabra": "semanas?",
+   "inicio": 21.613,
+   "fin": 22.161
+  },
+  {
+   "palabra": "Una",
+   "inicio": 22.323,
+   "fin": 22.452
+  },
+  {
+   "palabra": "tanda",
+   "inicio": 22.516,
+   "fin": 22.71
+  },
+  {
+   "palabra": "nueva",
+   "inicio": 22.742,
+   "fin": 22.968
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.0,
+   "fin": 23.032
+  },
+  {
+   "palabra": "espermatozoides",
+   "inicio": 23.097,
+   "fin": 23.742
+  },
+  {
+   "palabra": "tarda",
+   "inicio": 23.806,
+   "fin": 24.0
+  },
+  {
+   "palabra": "unos",
+   "inicio": 24.097,
+   "fin": 24.194
+  },
+  {
+   "palabra": "tres",
+   "inicio": 24.258,
+   "fin": 24.452
+  },
+  {
+   "palabra": "meses",
+   "inicio": 24.516,
+   "fin": 24.71
+  },
+  {
+   "palabra": "en",
+   "inicio": 24.774,
+   "fin": 24.839
+  },
+  {
+   "palabra": "estar",
+   "inicio": 24.968,
+   "fin": 25.097
+  },
+  {
+   "palabra": "lista.",
+   "inicio": 25.226,
+   "fin": 25.419
+  },
+  {
+   "palabra": "Catorce",
+   "inicio": 25.677,
+   "fin": 26.0
+  },
+  {
+   "palabra": "semanas:",
+   "inicio": 26.065,
+   "fin": 26.645
+  },
+  {
+   "palabra": "casi",
+   "inicio": 26.677,
+   "fin": 26.903
+  },
+  {
+   "palabra": "una",
+   "inicio": 27.0,
+   "fin": 27.097
+  },
+  {
+   "palabra": "tanda",
+   "inicio": 27.161,
+   "fin": 27.419
+  },
+  {
+   "palabra": "entera.",
+   "inicio": 27.548,
+   "fin": 27.903
+  },
+  {
+   "palabra": "Un",
+   "inicio": 28.065,
+   "fin": 28.129
+  },
+  {
+   "palabra": "día",
+   "inicio": 28.194,
+   "fin": 28.387
+  },
+  {
+   "palabra": "no",
+   "inicio": 28.452,
+   "fin": 28.516
+  },
+  {
+   "palabra": "basta;",
+   "inicio": 28.581,
+   "fin": 29.097
+  },
+  {
+   "palabra": "los",
+   "inicio": 29.161,
+   "fin": 29.226
+  },
+  {
+   "palabra": "seguidos,",
+   "inicio": 29.29,
+   "fin": 29.806
+  },
+  {
+   "palabra": "quizá.",
+   "inicio": 29.903,
+   "fin": 30.129
+  },
+  {
+   "palabra": "Ojo:",
+   "inicio": 30.387,
+   "fin": 30.774
+  },
+  {
+   "palabra": "midieron",
+   "inicio": 30.839,
+   "fin": 31.161
+  },
+  {
+   "palabra": "semen,",
+   "inicio": 31.226,
+   "fin": 31.677
+  },
+  {
+   "palabra": "no",
+   "inicio": 31.742,
+   "fin": 31.806
+  },
+  {
+   "palabra": "embarazos.",
+   "inicio": 31.871,
+   "fin": 32.387
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 32.71,
+   "fin": 33.097
+  },
+  {
+   "palabra": "a",
+   "inicio": 33.129,
+   "fin": 33.161
+  },
+  {
+   "palabra": "ese",
+   "inicio": 33.226,
+   "fin": 33.29
+  },
+  {
+   "palabra": "amigo",
+   "inicio": 33.355,
+   "fin": 33.548
+  },
+  {
+   "palabra": "que",
+   "inicio": 33.613,
+   "fin": 33.677
+  },
+  {
+   "palabra": "quiere",
+   "inicio": 33.742,
+   "fin": 33.871
+  },
+  {
+   "palabra": "ser",
+   "inicio": 33.935,
+   "fin": 34.065
+  },
+  {
+   "palabra": "papá.",
+   "inicio": 34.097,
+   "fin": 34.387
+  },
+  {
+   "palabra": "Hoy,",
+   "inicio": 34.774,
+   "fin": 35.161
+  },
+  {
+   "palabra": "deja",
+   "inicio": 35.226,
+   "fin": 35.355
+  },
+  {
+   "palabra": "un",
+   "inicio": 35.419,
+   "fin": 35.484
+  },
+  {
+   "palabra": "puñado",
+   "inicio": 35.548,
+   "fin": 35.806
+  },
+  {
+   "palabra": "de",
+   "inicio": 35.871,
+   "fin": 35.903
+  },
+  {
+   "palabra": "nueces",
+   "inicio": 35.935,
+   "fin": 36.258
+  },
+  {
+   "palabra": "a",
+   "inicio": 36.28,
+   "fin": 36.301
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.323,
+   "fin": 36.387
+  },
+  {
+   "palabra": "vista.",
+   "inicio": 36.419,
+   "fin": 36.71
+  },
+  {
+   "palabra": "Es",
+   "inicio": 36.968,
+   "fin": 37.097
+  },
+  {
+   "palabra": "lunes",
+   "inicio": 37.161,
+   "fin": 37.419
+  },
+  {
+   "palabra": "y",
+   "inicio": 37.548,
+   "fin": 37.581
+  },
+  {
+   "palabra": "empiezas",
+   "inicio": 37.613,
+   "fin": 38.065
+  },
+  {
+   "palabra": "bien.",
+   "inicio": 38.097,
+   "fin": 38.387
+  },
+  {
+   "palabra": "El",
+   "inicio": 38.516,
+   "fin": 38.581
+  },
+  {
+   "palabra": "jueves,",
+   "inicio": 38.645,
+   "fin": 39.097
+  },
+  {
+   "palabra": "ya",
+   "inicio": 39.161,
+   "fin": 39.29
+  },
+  {
+   "palabra": "ni",
+   "inicio": 39.323,
+   "fin": 39.355
+  },
+  {
+   "palabra": "te",
+   "inicio": 39.419,
+   "fin": 39.484
+  },
+  {
+   "palabra": "acuerdas.",
+   "inicio": 39.548,
+   "fin": 39.935
+  },
+  {
+   "palabra": "Con",
+   "inicio": 40.194,
+   "fin": 40.258
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 40.323,
+   "fin": 40.645
+  },
+  {
+   "palabra": "la",
+   "inicio": 40.71,
+   "fin": 40.774
+  },
+  {
+   "palabra": "semana",
+   "inicio": 40.839,
+   "fin": 41.097
+  },
+  {
+   "palabra": "ya",
+   "inicio": 41.161,
+   "fin": 41.226
+  },
+  {
+   "palabra": "viene",
+   "inicio": 41.29,
+   "fin": 41.548
+  },
+  {
+   "palabra": "decidida,",
+   "inicio": 41.613,
+   "fin": 42.129
+  },
+  {
+   "palabra": "y",
+   "inicio": 42.161,
+   "fin": 42.194
+  },
+  {
+   "palabra": "mantenerlo",
+   "inicio": 42.258,
+   "fin": 42.71
+  },
+  {
+   "palabra": "deja",
+   "inicio": 42.903,
+   "fin": 43.097
+  },
+  {
+   "palabra": "de",
+   "inicio": 43.129,
+   "fin": 43.161
+  },
+  {
+   "palabra": "pesar.",
+   "inicio": 43.226,
+   "fin": 43.548
+  },
+  {
+   "palabra": "Si",
+   "inicio": 43.806,
+   "fin": 43.935
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 43.968,
+   "fin": 44.194
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 44.258,
+   "fin": 44.645
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 44.71,
+   "fin": 44.968
+  },
+  {
+   "palabra": "APP",
+   "inicio": 45.032,
+   "fin": 45.29
+  },
+  {
+   "palabra": "y",
+   "inicio": 45.355,
+   "fin": 45.387
+  },
+  {
+   "palabra": "te",
+   "inicio": 45.419,
+   "fin": 45.484
+  },
+  {
+   "palabra": "envío",
+   "inicio": 45.548,
+   "fin": 45.806
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 45.871,
+   "fin": 46.516
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
