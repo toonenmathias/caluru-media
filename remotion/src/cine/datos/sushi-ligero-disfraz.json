@@ -1,0 +1,847 @@
+{
+ "id": "sushi-ligero-disfraz",
+ "fondo": "crema",
+ "audio": "audio/sushi-ligero-disfraz.mp3",
+ "duracion": 44.9,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Pides sushi para cenar ligero? Mira lo que se le sube encima.",
+   "muestra": "Restaurante de sushi, vista lateral de la cinta transportadora con platos de colores al fondo y farolillos rojos. Maki, un rollo grande cortado y visible en corte (arroz blanco, alga negra, trocito de pescado naranja) con carita orgullosa y una etiqueta «LIGERO» en la frente, ocupa el centro. Alrededor: palillos cruzados, un cuenco de salsa de soja, un nigiri sereno a la izquierda. Con «sushi» Maki se infla orgulloso; con «encima» caen desde arriba una nube de queso crema, una gota de aceite y un chorro de salsa blanca que le rodean mientras su sonrisa se tuerce. Corte seco al siguiente plano.",
+   "inicio": 0.0,
+   "fin": 3.299
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Vamos a desmontar un rollo, capa a capa.",
+   "muestra": "Plano cenital sobre una tabla de madera clara con ambiente de cocina japonesa (esterilla de bambú, cuenco de arroz, vinagre). Maki en el centro, grande, se desmonta como una cebolla: unas manitas levantan el alga, luego el arroz, dejando una pila de capas flotando en vertical con etiquetas a su lado. Con «desmontar» el rollo se abre y las capas se separan hacia arriba; con «capa a capa» aparecen tres huecos vacíos numerados 1, 2, 3 a la derecha, esperando. La esterilla gira y pasa al corte.",
+   "inicio": 3.299,
+   "fin": 5.622
+  },
+  {
+   "tipo": "dato",
+   "voz": "Por dentro, un rollo simple es pescado, alga y sobre todo arroz.",
+   "muestra": "Corte por dentro de Maki a pantalla completa, fondo turquesa con granitos de arroz sueltos. Se ven los componentes con rótulos que aparecen: alga negra (el anillo), arroz blanco con vinagre (la gran masa, con muchas pequeñas piezas de arroz con ojitos sonrientes), y en el centro una barrita de pescado naranja pequeña y tímida. Con «pescado» la barrita naranja brilla y saluda; con «sobre todo arroz» el arroz crece hasta ocupar más de la mitad del círculo y el pescado se encoge a un lado. Una flecha de vapor sube. Transición: una cuchara de queso entra desde arriba y empuja el encuadre.",
+   "inicio": 5.622,
+   "fin": 9.235
+  },
+  {
+   "tipo": "giro",
+   "voz": "Hasta ahí, plan tranquilo. Pero ahora entra el queso.",
+   "muestra": "Primer plano de una cocina de sushi a ras de encimera: tabla de bambú, cuchillo, una báscula de cocina con pantalla en blanco. Maki espera sonriendo al fondo. Con «tranquilo» una brisa mece una plantita de bambú; con «queso» una cuchara de queso crema blanca y vergonzosa, con carita, entra deslizándose desde la izquierda y se detiene sobre el plato de la báscula; la pantalla parpadea con signos de interrogación. Maki suda una gota. Corte con un golpe de la cuchara.",
+   "inicio": 9.235,
+   "fin": 12.074
+  },
+  {
+   "tipo": "dato",
+   "voz": "Una cucharada de queso crema: unas cincuenta calorías.",
+   "muestra": "Primer plano de la báscula de cocina con la cuchara de queso crema encima, visto de frente a ras de encimera. La pantalla de la báscula muestra un contador que sube de 0 a 50 con una etiqueta «kcal» y un icono de llama. Con «cucharada» la cuchara se llena con un montículo blanco y cremoso; con «cincuenta» el contador llega a 50 y un sello redondo «≈ 50 kcal · 1 cucharada» cae sobre la báscula. Alrededor: pequeños pañuelos de papel, una hoja de bambú. Maki mira de reojo desde el fondo. Transición: el queso resbala dentro de Maki y la sartén aparece.",
+   "inicio": 12.074,
+   "fin": 14.912
+  },
+  {
+   "tipo": "giro",
+   "voz": "Luego lo rebozan y lo fríen. ¿Cuánto aceite bebe ese crujido?",
+   "muestra": "Vista cenital de una sartén grande llena de aceite dorado con burbujas, sobre un fogón con llamas azules; ambiente de cocina de restaurante con una campana extractora arriba. Maki, ya cubierto de rebozado crujiente tipo copos blancos con carita aprensiva, flota en el centro. Con «rebozan» una lluvia de migas lo cubre; con «fríen» entra al aceite con salpicaduras y burbujas gigantes; con «bebe aceite» una esponja imaginaria: el rebozado se vuelve poroso con poros que absorben gotitas doradas con ojos. Cuatro gotas de aceite con gafas de sol se cuelan en el rollo. Transición: una gota grande cae y llena la siguiente escena.",
+   "inicio": 14.912,
+   "fin": 18.235
+  },
+  {
+   "tipo": "dato",
+   "voz": "Y una cucharada de aceite son unas ciento veinte calorías.",
+   "muestra": "Primer plano de una cuchara sopera llena de aceite dorado brillante, visto a ras de mesa, sobre la misma báscula de antes pero ahora con pantalla grande. Fondo azulejo turquesa. La gota con gafas de sol hace el papel de presentador junto a la cuchara. Con «cucharada» la cuchara se levanta; con «ciento veinte» el contador de la báscula sube de 0 a 120 y da un salto más alto que el de 50 de antes (mostrado como una pequeña marca fantasma a la izquierda). Un sello «≈ 120 kcal · 1 cucharada» cae. Maki frita se encoge un poco en una esquina. Corte rápido hacia arriba, al rollo.",
+   "inicio": 18.235,
+   "fin": 20.977
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Terminó? No. Falta la salsa de arriba.",
+   "muestra": "Mesa de restaurante vista desde arriba, con platos, palillos, cuenco de soja y el rollo Maki ya servido en el plato con su rebozado. Un tarro de mayonesa blanco con bigote y cara pícara entra deslizándose por el borde derecho como un villano elegante. Con «¿Terminó?» Maki suspira aliviado y se limpia la frente; con «No» un golpe de sonido y el tarro se planta delante; con «salsa» el tarro se inclina listo para verter. Un letrero «¿última capa?» parpadea sobre el plato. Transición: el chorro de salsa cubre la pantalla.",
+   "inicio": 20.977,
+   "fin": 23.428
+  },
+  {
+   "tipo": "dato",
+   "voz": "Es cremosa porque suele llevar mayonesa: unas noventa calorías por cucharada.",
+   "muestra": "Plano cercano de una cucharada de mayonesa cremosa goteando en zigzag sobre el rollo, con la báscula al fondo a la derecha. Fondo rojo lacado de restaurante, con una pizarra pequeña que dice «salsa cremosa». El tarro de mayonesa con bigote observa. Con «cremosa» el zigzag de salsa se dibuja sobre el rollo; con «mayonesa» el tarro hace una reverencia; con «noventa» el contador de la báscula sube a 90 y cae el sello «≈ 90 kcal · 1 cucharada». Tres sellos (50, 120, 90) quedan apilados en una columna a la derecha. Transición: la columna de sellos se alinea y se suman en una barra.",
+   "inicio": 23.428,
+   "fin": 27.235
+  },
+  {
+   "tipo": "paso",
+   "voz": "El pescado nunca fue el problema. Fue el disfraz.",
+   "muestra": "Mesa de cinta transportadora vista de frente. A la izquierda, un nigiri sereno de salmón y un trozo de sashimi limpio en un platito, tranquilos, con carita relajada. A la derecha, Maki con tres capas apiladas encima: sombrero de queso crema blanco, abrigo de rebozado dorado, bufanda de salsa blanca. Con «nunca fue» el pescado del centro de Maki asoma entre las capas con cara inocente y un halo; con «disfraz» las tres capas se sueltan como un disfraz que se cae al suelo y Maki queda sorprendido en pijama de arroz. El letrero «ligero» de la frente cae y se rompe. Transición: Maki mira a cámara y guiña un ojo.",
+   "inicio": 27.235,
+   "fin": 29.815
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a ese amigo que pide sushi por ligero.",
+   "muestra": "Interior de un móvil visto de frente, con una pantalla de chat de mensajes sobre fondo turquesa. Burbujas de mensaje con iconos de sushi emoji. Maki en miniatura sostiene un letrero «el de los viernes de sushi». Con «Mándaselo» una flecha de enviar vuela de izquierda a derecha y una burbuja nueva con el rollo y un «¿en serio?» aparece; con «ligero» un letrero «ligero» sale en grande y una manita de amigo pone un pulgar sorprendido. Corte a cocina doméstica.",
+   "inicio": 29.815,
+   "fin": 31.945
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy, nigiri o sashimi, y la salsa aparte.",
+   "muestra": "Mesa de casa vista desde arriba, con un plato blanco, palillos y bolsa de reparto de sushi abierta. En el plato: dos nigiri y tres cortes de sashimi bien ordenados; a un lado, un cuenco pequeño de salsa. Con «nigiri» los dos nigiri se iluminan con un check verde; con «sashimi» los cortes ganan otro check; con «salsa aparte» una manita saca un tarrito a un lado y un letrero «tú decides cuánta» sube. Fondo cálido de cocina. Transición: la pantalla se oscurece, un reloj marca las nueve.",
+   "inicio": 31.945,
+   "fin": 34.783
+  },
+  {
+   "tipo": "problema",
+   "voz": "Son las nueve, nadie quiere cocinar y pides lo de siempre.",
+   "muestra": "Salón de casa por la noche, luz cálida de una lámpara, sofá, ventana con ciudad al fondo. Una persona cansada con sudadera (personaje estilizado, sin rasgos realistas, cara de agotamiento) sentada en el sofá con el móvil en la mano, mirando una aplicación de pedidos que muestra el mismo restaurante de sushi de siempre. En la mesa baja un reloj marca las 21:00 y una nevera abierta al fondo se ve casi vacía. Con «nadie quiere cocinar» una nubecita de pensamiento con una sartén tachada; con «lo de siempre» el dedo pulsa «Repetir pedido» y el icono del rollo reaparece. Transición: el móvil se ilumina más y se agranda.",
+   "inicio": 34.783,
+   "fin": 37.557
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru la semana ya está decidida: abres, cocinas y respiras.",
+   "muestra": "El mismo salón, ahora con luz más clara y la persona sonriendo aliviada, de pie en la cocina con el móvil grande y bien visible en la mano mostrando el plan de la semana de Caluru con los días y los platos de comida real. Con «semana decidida» el calendario del móvil se llena de siete días con platos; con «abres» el móvil abre una receta; con «respiras» la persona cierra los ojos, exhala y una nube de calma sube de su pecho; la nevera ahora está llena de comida real. Mismo ángulo que el plano anterior para notar el cambio. Transición: el logo de Caluru crece.",
+   "inicio": 37.557,
+   "fin": 41.299
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Primer plano del móvil grande de frente sobre fondo verde Caluru, mostrando el plan de la semana. Con «iPhone» el icono de la app (un brote verde) aparece en la pantalla; con «comenta APP» una burbuja de comentario con «APP» sube desde abajo; con «te envío» una flecha lleva un sobre hasta el móvil. Maki, ya sin disfraz y sonriente, asoma por una esquina con un pulgar en alto. Cierre limpio.",
+   "inicio": 41.299,
+   "fin": 44.9
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Pides",
+   "inicio": 0.0,
+   "fin": 0.21
+  },
+  {
+   "palabra": "sushi",
+   "inicio": 0.258,
+   "fin": 0.468
+  },
+  {
+   "palabra": "para",
+   "inicio": 0.516,
+   "fin": 0.677
+  },
+  {
+   "palabra": "cenar",
+   "inicio": 0.71,
+   "fin": 0.903
+  },
+  {
+   "palabra": "ligero?",
+   "inicio": 0.968,
+   "fin": 1.516
+  },
+  {
+   "palabra": "Mira",
+   "inicio": 1.677,
+   "fin": 1.871
+  },
+  {
+   "palabra": "lo",
+   "inicio": 1.935,
+   "fin": 2.0
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.032,
+   "fin": 2.065
+  },
+  {
+   "palabra": "se",
+   "inicio": 2.129,
+   "fin": 2.194
+  },
+  {
+   "palabra": "le",
+   "inicio": 2.226,
+   "fin": 2.258
+  },
+  {
+   "palabra": "sube",
+   "inicio": 2.323,
+   "fin": 2.516
+  },
+  {
+   "palabra": "encima.",
+   "inicio": 2.613,
+   "fin": 3.161
+  },
+  {
+   "palabra": "Vamos",
+   "inicio": 3.419,
+   "fin": 3.613
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.635,
+   "fin": 3.656
+  },
+  {
+   "palabra": "desmontar",
+   "inicio": 3.677,
+   "fin": 4.0
+  },
+  {
+   "palabra": "un",
+   "inicio": 4.065,
+   "fin": 4.129
+  },
+  {
+   "palabra": "rollo,",
+   "inicio": 4.194,
+   "fin": 4.645
+  },
+  {
+   "palabra": "capa",
+   "inicio": 4.774,
+   "fin": 4.968
+  },
+  {
+   "palabra": "a",
+   "inicio": 5.032,
+   "fin": 5.097
+  },
+  {
+   "palabra": "capa.",
+   "inicio": 5.161,
+   "fin": 5.581
+  },
+  {
+   "palabra": "Por",
+   "inicio": 5.742,
+   "fin": 5.806
+  },
+  {
+   "palabra": "dentro,",
+   "inicio": 5.871,
+   "fin": 6.323
+  },
+  {
+   "palabra": "un",
+   "inicio": 6.355,
+   "fin": 6.387
+  },
+  {
+   "palabra": "rollo",
+   "inicio": 6.452,
+   "fin": 6.645
+  },
+  {
+   "palabra": "simple",
+   "inicio": 6.71,
+   "fin": 6.968
+  },
+  {
+   "palabra": "es",
+   "inicio": 7.032,
+   "fin": 7.097
+  },
+  {
+   "palabra": "pescado,",
+   "inicio": 7.129,
+   "fin": 7.677
+  },
+  {
+   "palabra": "alga",
+   "inicio": 7.742,
+   "fin": 8.0
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.065,
+   "fin": 8.129
+  },
+  {
+   "palabra": "sobre",
+   "inicio": 8.194,
+   "fin": 8.387
+  },
+  {
+   "palabra": "todo",
+   "inicio": 8.452,
+   "fin": 8.645
+  },
+  {
+   "palabra": "arroz.",
+   "inicio": 8.71,
+   "fin": 9.226
+  },
+  {
+   "palabra": "Hasta",
+   "inicio": 9.355,
+   "fin": 9.548
+  },
+  {
+   "palabra": "ahí,",
+   "inicio": 9.581,
+   "fin": 9.871
+  },
+  {
+   "palabra": "plan",
+   "inicio": 9.968,
+   "fin": 10.065
+  },
+  {
+   "palabra": "tranquilo.",
+   "inicio": 10.161,
+   "fin": 10.581
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 10.71,
+   "fin": 10.839
+  },
+  {
+   "palabra": "ahora",
+   "inicio": 10.903,
+   "fin": 11.097
+  },
+  {
+   "palabra": "entra",
+   "inicio": 11.226,
+   "fin": 11.484
+  },
+  {
+   "palabra": "el",
+   "inicio": 11.548,
+   "fin": 11.613
+  },
+  {
+   "palabra": "queso.",
+   "inicio": 11.677,
+   "fin": 12.065
+  },
+  {
+   "palabra": "Una",
+   "inicio": 12.194,
+   "fin": 12.323
+  },
+  {
+   "palabra": "cucharada",
+   "inicio": 12.387,
+   "fin": 12.71
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.742,
+   "fin": 12.774
+  },
+  {
+   "palabra": "queso",
+   "inicio": 12.839,
+   "fin": 13.032
+  },
+  {
+   "palabra": "crema:",
+   "inicio": 13.097,
+   "fin": 13.548
+  },
+  {
+   "palabra": "unas",
+   "inicio": 13.613,
+   "fin": 13.806
+  },
+  {
+   "palabra": "cincuenta",
+   "inicio": 13.839,
+   "fin": 14.258
+  },
+  {
+   "palabra": "calorías.",
+   "inicio": 14.323,
+   "fin": 14.903
+  },
+  {
+   "palabra": "Luego",
+   "inicio": 15.032,
+   "fin": 15.29
+  },
+  {
+   "palabra": "lo",
+   "inicio": 15.323,
+   "fin": 15.355
+  },
+  {
+   "palabra": "rebozan",
+   "inicio": 15.419,
+   "fin": 15.871
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.935,
+   "fin": 15.968
+  },
+  {
+   "palabra": "lo",
+   "inicio": 16.0,
+   "fin": 16.065
+  },
+  {
+   "palabra": "fríen.",
+   "inicio": 16.129,
+   "fin": 16.548
+  },
+  {
+   "palabra": "¿Cuánto",
+   "inicio": 16.645,
+   "fin": 16.903
+  },
+  {
+   "palabra": "aceite",
+   "inicio": 17.0,
+   "fin": 17.29
+  },
+  {
+   "palabra": "bebe",
+   "inicio": 17.355,
+   "fin": 17.484
+  },
+  {
+   "palabra": "ese",
+   "inicio": 17.581,
+   "fin": 17.677
+  },
+  {
+   "palabra": "crujido?",
+   "inicio": 17.71,
+   "fin": 18.323
+  },
+  {
+   "palabra": "Y",
+   "inicio": 18.355,
+   "fin": 18.387
+  },
+  {
+   "palabra": "una",
+   "inicio": 18.452,
+   "fin": 18.516
+  },
+  {
+   "palabra": "cucharada",
+   "inicio": 18.581,
+   "fin": 18.903
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.935,
+   "fin": 18.968
+  },
+  {
+   "palabra": "aceite",
+   "inicio": 19.032,
+   "fin": 19.355
+  },
+  {
+   "palabra": "son",
+   "inicio": 19.419,
+   "fin": 19.484
+  },
+  {
+   "palabra": "unas",
+   "inicio": 19.548,
+   "fin": 19.742
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 19.774,
+   "fin": 20.0
+  },
+  {
+   "palabra": "veinte",
+   "inicio": 20.129,
+   "fin": 20.323
+  },
+  {
+   "palabra": "calorías.",
+   "inicio": 20.387,
+   "fin": 20.968
+  },
+  {
+   "palabra": "¿Terminó?",
+   "inicio": 21.097,
+   "fin": 21.484
+  },
+  {
+   "palabra": "No.",
+   "inicio": 21.806,
+   "fin": 22.129
+  },
+  {
+   "palabra": "Falta",
+   "inicio": 22.258,
+   "fin": 22.452
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.516,
+   "fin": 22.581
+  },
+  {
+   "palabra": "salsa",
+   "inicio": 22.645,
+   "fin": 22.903
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.935,
+   "fin": 22.968
+  },
+  {
+   "palabra": "arriba.",
+   "inicio": 23.032,
+   "fin": 23.419
+  },
+  {
+   "palabra": "Es",
+   "inicio": 23.548,
+   "fin": 23.613
+  },
+  {
+   "palabra": "cremosa",
+   "inicio": 23.677,
+   "fin": 24.065
+  },
+  {
+   "palabra": "porque",
+   "inicio": 24.129,
+   "fin": 24.258
+  },
+  {
+   "palabra": "suele",
+   "inicio": 24.323,
+   "fin": 24.452
+  },
+  {
+   "palabra": "llevar",
+   "inicio": 24.516,
+   "fin": 24.774
+  },
+  {
+   "palabra": "mayonesa:",
+   "inicio": 24.839,
+   "fin": 25.419
+  },
+  {
+   "palabra": "unas",
+   "inicio": 25.484,
+   "fin": 25.677
+  },
+  {
+   "palabra": "noventa",
+   "inicio": 25.742,
+   "fin": 26.065
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 26.129,
+   "fin": 26.516
+  },
+  {
+   "palabra": "por",
+   "inicio": 26.581,
+   "fin": 26.645
+  },
+  {
+   "palabra": "cucharada.",
+   "inicio": 26.71,
+   "fin": 27.226
+  },
+  {
+   "palabra": "El",
+   "inicio": 27.355,
+   "fin": 27.419
+  },
+  {
+   "palabra": "pescado",
+   "inicio": 27.484,
+   "fin": 27.871
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 27.903,
+   "fin": 28.129
+  },
+  {
+   "palabra": "fue",
+   "inicio": 28.194,
+   "fin": 28.258
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.29,
+   "fin": 28.323
+  },
+  {
+   "palabra": "problema.",
+   "inicio": 28.387,
+   "fin": 28.839
+  },
+  {
+   "palabra": "Fue",
+   "inicio": 28.968,
+   "fin": 29.097
+  },
+  {
+   "palabra": "el",
+   "inicio": 29.129,
+   "fin": 29.161
+  },
+  {
+   "palabra": "disfraz.",
+   "inicio": 29.226,
+   "fin": 29.806
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 29.935,
+   "fin": 30.258
+  },
+  {
+   "palabra": "a",
+   "inicio": 30.323,
+   "fin": 30.365
+  },
+  {
+   "palabra": "ese",
+   "inicio": 30.409,
+   "fin": 30.452
+  },
+  {
+   "palabra": "amigo",
+   "inicio": 30.516,
+   "fin": 30.71
+  },
+  {
+   "palabra": "que",
+   "inicio": 30.742,
+   "fin": 30.774
+  },
+  {
+   "palabra": "pide",
+   "inicio": 30.839,
+   "fin": 31.032
+  },
+  {
+   "palabra": "sushi",
+   "inicio": 31.097,
+   "fin": 31.355
+  },
+  {
+   "palabra": "por",
+   "inicio": 31.419,
+   "fin": 31.484
+  },
+  {
+   "palabra": "ligero.",
+   "inicio": 31.548,
+   "fin": 31.935
+  },
+  {
+   "palabra": "Hoy,",
+   "inicio": 32.065,
+   "fin": 32.355
+  },
+  {
+   "palabra": "nigiri",
+   "inicio": 32.452,
+   "fin": 32.839
+  },
+  {
+   "palabra": "o",
+   "inicio": 32.903,
+   "fin": 32.968
+  },
+  {
+   "palabra": "sashimi,",
+   "inicio": 33.0,
+   "fin": 33.548
+  },
+  {
+   "palabra": "y",
+   "inicio": 33.581,
+   "fin": 33.613
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.677,
+   "fin": 33.742
+  },
+  {
+   "palabra": "salsa",
+   "inicio": 33.806,
+   "fin": 34.065
+  },
+  {
+   "palabra": "aparte.",
+   "inicio": 34.161,
+   "fin": 34.516
+  },
+  {
+   "palabra": "Son",
+   "inicio": 34.903,
+   "fin": 34.968
+  },
+  {
+   "palabra": "las",
+   "inicio": 35.032,
+   "fin": 35.161
+  },
+  {
+   "palabra": "nueve,",
+   "inicio": 35.226,
+   "fin": 35.613
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 35.677,
+   "fin": 35.871
+  },
+  {
+   "palabra": "quiere",
+   "inicio": 35.935,
+   "fin": 36.065
+  },
+  {
+   "palabra": "cocinar",
+   "inicio": 36.129,
+   "fin": 36.516
+  },
+  {
+   "palabra": "y",
+   "inicio": 36.581,
+   "fin": 36.645
+  },
+  {
+   "palabra": "pides",
+   "inicio": 36.71,
+   "fin": 36.968
+  },
+  {
+   "palabra": "lo",
+   "inicio": 37.0,
+   "fin": 37.032
+  },
+  {
+   "palabra": "de",
+   "inicio": 37.065,
+   "fin": 37.097
+  },
+  {
+   "palabra": "siempre.",
+   "inicio": 37.161,
+   "fin": 37.581
+  },
+  {
+   "palabra": "Con",
+   "inicio": 37.677,
+   "fin": 37.742
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 37.806,
+   "fin": 38.129
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.161,
+   "fin": 38.194
+  },
+  {
+   "palabra": "semana",
+   "inicio": 38.258,
+   "fin": 38.516
+  },
+  {
+   "palabra": "ya",
+   "inicio": 38.581,
+   "fin": 38.71
+  },
+  {
+   "palabra": "está",
+   "inicio": 38.774,
+   "fin": 38.903
+  },
+  {
+   "palabra": "decidida:",
+   "inicio": 38.968,
+   "fin": 39.548
+  },
+  {
+   "palabra": "abres,",
+   "inicio": 39.613,
+   "fin": 40.0
+  },
+  {
+   "palabra": "cocinas",
+   "inicio": 40.097,
+   "fin": 40.516
+  },
+  {
+   "palabra": "y",
+   "inicio": 40.581,
+   "fin": 40.613
+  },
+  {
+   "palabra": "respiras.",
+   "inicio": 40.645,
+   "fin": 41.29
+  },
+  {
+   "palabra": "Si",
+   "inicio": 41.419,
+   "fin": 41.484
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 41.548,
+   "fin": 41.742
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 41.806,
+   "fin": 42.129
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 42.194,
+   "fin": 42.516
+  },
+  {
+   "palabra": "APP",
+   "inicio": 42.581,
+   "fin": 42.774
+  },
+  {
+   "palabra": "y",
+   "inicio": 42.903,
+   "fin": 42.935
+  },
+  {
+   "palabra": "te",
+   "inicio": 42.968,
+   "fin": 43.032
+  },
+  {
+   "palabra": "envío",
+   "inicio": 43.097,
+   "fin": 43.355
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 43.419,
+   "fin": 44.0
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
