@@ -1,0 +1,805 @@
+{
+ "id": "que-hace-el-marisco-dentro-de-ti",
+ "fondo": "crema",
+ "audio": "audio/que-hace-el-marisco-dentro-de-ti.mp3",
+ "duracion": 42.19,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Una almeja con más vitamina B12 que todo tu día?",
+   "muestra": "Lugar: mostrador de pescadería visto de frente, hielo picado brillante, pizarra de precios al fondo, rodajas de limón. Elementos: Abelina, la almeja azul marino grande y centrada (ocupa un tercio del cuadro); balanza de platillos a su derecha; camarones coral a la izquierda; calamar crema y sardina plateada al fondo en el hielo; pizarra con un «B12?» garabateado. Acción: al arrancar, Abelina se abre de golpe y saca un frasquito azul luminoso «B12» con orgullo; en la palabra «almeja» da un saltito y guiña; en «todo tu día» la balanza se inclina hacia ella y un calendario de un día queda ligero en el otro platillo. Los demás mariscos miran con ojos grandes. Pasa al siguiente con un zoom hacia el frasquito.",
+   "inicio": 0.0,
+   "fin": 2.686
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Te enseño qué hace cada bocado dentro de ti.",
+   "muestra": "Lugar: la misma lonja, pero el cuadro se abre como una ventana de rayos X sobre una silueta de torso de persona de perfil, simple y estilizada, sin cara realista, sentada a una mesa con un plato de mariscos visto desde arriba. Elementos: plato de camarones, almejas y calamares grande en primer plano; cuchara; silueta del torso translúcido con tres puntos brillantes (sangre, músculo, corazón); flechas curvas azules que salen del plato; limón; servilleta. Acción: en «cada bocado» un camarón sube en un tenedor y desaparece hacia el torso; en «dentro de ti» el torso se ilumina y tres puntos pulsan. Transición: el tenedor atraviesa la silueta y entramos al interior del cuerpo.",
+   "inicio": 2.686,
+   "fin": 5.106
+  },
+  {
+   "tipo": "dato",
+   "voz": "Una ración de almejas: siete veces la B12 que necesitas al día.",
+   "muestra": "Lugar: de vuelta en el mostrador, plano cenital sobre la balanza de platillos grande. Elementos: platillo izquierdo con una ración de almejas cocidas (pequeño montón, Abelina encima saludando); platillo derecho con siete frasquitos B12 pequeños con ojos, uno por cada día de la semana, rotulados L M X J V S D; base de la balanza; pizarra con «17 mcg» y «2,4 mcg/día»; hielo alrededor. Acción: en «una ración» el platillo de las almejas baja con un golpe; en «siete veces» los siete frasquitos aparecen uno a uno saltando y la balanza se equilibra exacta; en «al día» un solo frasquito se separa para mostrar que es un día. Transición: un frasquito sale rodando hacia la derecha y entra al cuerpo.",
+   "inicio": 5.106,
+   "fin": 8.783
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Para qué quiere tu cuerpo tanta B12?",
+   "muestra": "Lugar: dentro de un vaso sanguíneo visto en corte longitudinal, paredes rosadas, fondo rojo oscuro cálido. Elementos: el frasquito B12 con ojitos flotando al centro; glóbulos rojos redondos con carita pálida y cansada a la izquierda; un cable amarillo de nervio que cruza el fondo con chispas apagadas; flechas de flujo; un signo de interrogación grande hecho de burbujas. Acción: en «para qué» los glóbulos miran al frasquito con curiosidad; en «tanta» el frasquito se multiplica a tres; el cable amarillo parpadea a media luz. Transición: las tres cápsulas se lanzan hacia los glóbulos.",
+   "inicio": 8.783,
+   "fin": 10.815
+  },
+  {
+   "tipo": "paso",
+   "voz": "Ayuda a fabricar tus glóbulos rojos y a cuidar tus nervios.",
+   "muestra": "Lugar: el mismo vaso sanguíneo, plano dividido en dos mitades: arriba la sangre, abajo el nervio. Elementos arriba: una fábrica-no, un taller sencillo: cápsulas B12 azules entregan 'llaves' a glóbulos rojos que salen nuevos, brillantes y sonrientes; abajo: un cable-nervio amarillo con su funda blanca (mielina) que una cápsula B12 envuelve con cuidado como si pusiera cinta aislante; chispas amarillas que ahora corren por el cable. Acción: en «glóbulos rojos» un glóbulo pálido recibe una cápsula y se pone rojo vivo con una chispa; en «nervios» la chispa recorre el cable de izquierda a derecha y se enciende una bombillita al final. Transición: la bombillita se apaga a un plano de la lonja.",
+   "inicio": 10.815,
+   "fin": 13.751
+  },
+  {
+   "tipo": "paso",
+   "voz": "Camarones y calamares: proteína para tu músculo y poca grasa.",
+   "muestra": "Lugar: plano cercano de un corte de músculo del brazo, fibras rojizas como cuerdas gruesas sobre un fondo tipo tabla de lonja azul. Elementos: dos camarones coral con carita chulita a la izquierda con gorrito de albañil; un calamar crema tímido a la derecha; fibras de músculo grandes en el centro con pequeños huecos; ladrillitos naranjas con ojos (aminoácidos) que los camarones y el calamar reparten; una etiqueta «poca grasa» con una gotita de aceite diminuta. Acción: en «proteína» los ladrillitos pasan en cadena de los mariscos a la fibra y tapan los huecos; en «músculo» la fibra se hincha un poco y flexiona; en «poca grasa» la gotita diminuta se asusta y se esconde. Transición: la fibra flexionada empuja hacia arriba y sale por el pecho.",
+   "inicio": 13.751,
+   "fin": 17.235
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y el corazón? Entra una sardina plateada.",
+   "muestra": "Lugar: dentro del pecho, corazón rojo grande y latiendo al centro con tubitos que salen; luz cálida de fondo. Elementos: corazón con carita preocupada y gafas de leer; arterias como tubos; una sardina plateada con aire misterioso, entrando por la izquierda con gabardina azul; gotas de aceite dorado (omega 3) saliendo de ella; sombra de signo de interrogación; ritmo del latido marcado. Acción: en «el corazón» el corazón da un latido y mira alrededor; en «sardina plateada» la sardina entra deslizándose con un destello y guiña; las gotas doradas flotan en el aire. Transición: las gotas doradas caen sobre el corazón.",
+   "inicio": 17.235,
+   "fin": 19.622
+  },
+  {
+   "tipo": "paso",
+   "voz": "Su omega 3 se asocia con un corazón más cuidado.",
+   "muestra": "Lugar: el mismo corazón, ahora en corte con la pared interna del vaso visible, tonos rojos y dorados. Elementos: corazón grande con carita ahora tranquila; gotas de omega 3 doradas con ojitos que se acomodan en la pared de las arterias como si fueran masilla suave; arterias que se ven más lisas y brillantes; sardina plateada al fondo saludando; un termómetro del latido que marca ritmo calmado. Acción: en «omega 3» las gotas se posan en la pared y la brillan; en «corazón más cuidado» el corazón late más suave con un suspiro de alivio y una nota musical; la sardina hace un saludo con la aleta. Transición: zoom hacia atrás para ver el torso completo.",
+   "inicio": 19.622,
+   "fin": 22.267
+  },
+  {
+   "tipo": "giro",
+   "voz": "Tres platos de mar, tres trabajos: sangre, músculo y corazón.",
+   "muestra": "Lugar: la silueta del torso de perfil de la escena 2 en rayos X, ahora con tres puntos que se encienden, vista a pantalla completa con la lonja de fondo (azul marino). Elementos: torso translúcido grande; abajo, tres platos pequeños (almejas, camarones y calamares, sardinas) en fila sobre el mostrador de hielo; tres cables luminosos azul, coral y dorado que suben de cada plato a cada órgano: vaso sanguíneo, músculo del brazo, corazón; etiquetas «sangre y nervios», «músculo», «corazón». Acción: en «sangre» se enciende el azul; en «músculo» el coral; en «corazón» el dorado late; al final los tres brillan a la vez y el torso hace un destello de satisfacción. Transición: el brillo se funde en un flash blanco.",
+   "inicio": 22.267,
+   "fin": 25.88
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien pone cara de asco ante las almejas.",
+   "muestra": "Lugar: una mesa de restaurante junto a una ventana con vistas al mar, mantel a cuadros azules, luz de atardecer. Elementos: una persona estilizada (muñeco sin rasgos realistas, solo ojos y boca simples) con cara de asco sentada a la izquierda; un plato de almejas con Abelina asomando en el centro con una sonrisa traviesa; un móvil con el reel y un icono de avión de papel que vuela; una servilleta; vasito de limón. Acción: en «cara de asco» la persona estira la lengua y se aparta; en «almejas» Abelina le guiña; en «Mándaselo» el avioncito sale del móvil volando hacia la persona. Transición: el avión se pliega y se vuelve la lata de sardinas.",
+   "inicio": 25.88,
+   "fin": 28.332
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy: sardinas de lata sobre pan, con limón.",
+   "muestra": "Lugar: encimera de cocina vista desde arriba, madera clara, luz de mañana. Elementos: lata de sardinas abierta grande en el centro con sardinas plateadas; una rebanada de pan tostado a la derecha; un limón partido a la izquierda; un tenedor; un platito con aceitunas; mano estilizada sin rostro. Acción: en «abre» la tapa de la lata se enrolla con un clic; en «sardinas» las sardinas brillan y guiñan; en «ponla en el pan» una mano pasa las sardinas al pan y exprime unas gotas de limón. Transición: el pan se desliza fuera de cuadro y aparece la nevera.",
+   "inicio": 28.332,
+   "fin": 31.17
+  },
+  {
+   "tipo": "problema",
+   "voz": "Son las nueve, abres la nevera y otra vez no sabes qué cenar.",
+   "muestra": "Lugar: cocina de noche, luz fría y azulada de la nevera abierta, reloj de pared marcando las nueve. Elementos: una persona estilizada de espaldas medio cansada (sin cara realista, gesto de hombros caídos y brazos cruzados) delante de la nevera abierta; estantes con tarros, huevos, medio limón, un yogur solitario; reloj grande; signos de interrogación flotando; un platito vacío en la mesa. Acción: en «las nueve» las manecillas marcan las 9 con tic; en «abres la nevera» la luz fría baña la cara; en «otra vez no sabes» los signos de interrogación suben sobre la cabeza; un suspiro se dibuja con una nubecita. Transición: la luz de la nevera se vuelve cálida y se apaga.",
+   "inicio": 31.17,
+   "fin": 34.525
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru la semana ya viene decidida: abres, cocinas y respiras tranquilo.",
+   "muestra": "Lugar: la misma cocina, ahora cálida con luz amarilla, mismo reloj marcando las nueve. Elementos: la misma persona estilizada sonriendo aliviada, sentada con un móvil grande en las manos que muestra una pantalla verde con una semana de cenas (calendario con L M X J V S D y platos dibujados, uno de ellos de almejas); olla con vapor al fondo; sardinas en la encimera; una planta; el logo de Caluru en la pantalla (brote verde). Acción: en «semana ya viene decidida» las casillas del calendario se llenan una a una con un plop; en «abres, cocinas» la persona abre el móvil y la olla empieza a humear; en «respiras tranquilo» sube los hombros y suelta el aire con una nubecita de alivio. Transición: el móvil crece a pantalla completa.",
+   "inicio": 34.525,
+   "fin": 38.751
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Lugar: fondo verde Caluru liso con ondas suaves y un poco de hielo y conchas dibujadas en las esquinas. Elementos: un iPhone grande al centro con el logo de Caluru (brote verde); un globo de comentario con la palabra APP que se escribe; un corazón; Abelina la almeja saludando desde una esquina; el texto «Si tienes iPhone, comenta APP». Acción: en «iPhone» el móvil rebota; en «comenta APP» el globo con APP aparece con un plop y el brote verde crece; en «te envío Caluru» un sobre de papel vuela del móvil hacia la cámara. Cierre: Abelina guiña.",
+   "inicio": 38.751,
+   "fin": 42.19
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Una",
+   "inicio": 0.0,
+   "fin": 0.115
+  },
+  {
+   "palabra": "almeja",
+   "inicio": 0.129,
+   "fin": 0.419
+  },
+  {
+   "palabra": "con",
+   "inicio": 0.516,
+   "fin": 0.623
+  },
+  {
+   "palabra": "más",
+   "inicio": 0.645,
+   "fin": 0.806
+  },
+  {
+   "palabra": "vitamina",
+   "inicio": 0.839,
+   "fin": 1.187
+  },
+  {
+   "palabra": "B12",
+   "inicio": 1.226,
+   "fin": 1.581
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.613,
+   "fin": 1.785
+  },
+  {
+   "palabra": "todo",
+   "inicio": 1.806,
+   "fin": 2.129
+  },
+  {
+   "palabra": "tu",
+   "inicio": 2.194,
+   "fin": 2.258
+  },
+  {
+   "palabra": "día?",
+   "inicio": 2.355,
+   "fin": 2.774
+  },
+  {
+   "palabra": "Te",
+   "inicio": 2.806,
+   "fin": 2.839
+  },
+  {
+   "palabra": "enseño",
+   "inicio": 2.935,
+   "fin": 3.161
+  },
+  {
+   "palabra": "qué",
+   "inicio": 3.226,
+   "fin": 3.29
+  },
+  {
+   "palabra": "hace",
+   "inicio": 3.323,
+   "fin": 3.548
+  },
+  {
+   "palabra": "cada",
+   "inicio": 3.613,
+   "fin": 3.742
+  },
+  {
+   "palabra": "bocado",
+   "inicio": 3.806,
+   "fin": 4.129
+  },
+  {
+   "palabra": "dentro",
+   "inicio": 4.194,
+   "fin": 4.452
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.484,
+   "fin": 4.516
+  },
+  {
+   "palabra": "ti.",
+   "inicio": 4.581,
+   "fin": 4.968
+  },
+  {
+   "palabra": "Una",
+   "inicio": 5.226,
+   "fin": 5.355
+  },
+  {
+   "palabra": "ración",
+   "inicio": 5.419,
+   "fin": 5.677
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.742,
+   "fin": 5.774
+  },
+  {
+   "palabra": "almejas:",
+   "inicio": 5.806,
+   "fin": 6.452
+  },
+  {
+   "palabra": "siete",
+   "inicio": 6.516,
+   "fin": 6.71
+  },
+  {
+   "palabra": "veces",
+   "inicio": 6.774,
+   "fin": 7.032
+  },
+  {
+   "palabra": "la",
+   "inicio": 7.097,
+   "fin": 7.161
+  },
+  {
+   "palabra": "B12",
+   "inicio": 7.226,
+   "fin": 7.548
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.613,
+   "fin": 7.677
+  },
+  {
+   "palabra": "necesitas",
+   "inicio": 7.742,
+   "fin": 8.194
+  },
+  {
+   "palabra": "al",
+   "inicio": 8.258,
+   "fin": 8.323
+  },
+  {
+   "palabra": "día.",
+   "inicio": 8.419,
+   "fin": 8.581
+  },
+  {
+   "palabra": "¿Para",
+   "inicio": 8.903,
+   "fin": 8.968
+  },
+  {
+   "palabra": "qué",
+   "inicio": 9.032,
+   "fin": 9.097
+  },
+  {
+   "palabra": "quiere",
+   "inicio": 9.161,
+   "fin": 9.355
+  },
+  {
+   "palabra": "tu",
+   "inicio": 9.419,
+   "fin": 9.484
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 9.527,
+   "fin": 9.806
+  },
+  {
+   "palabra": "tanta",
+   "inicio": 9.871,
+   "fin": 10.129
+  },
+  {
+   "palabra": "B12?",
+   "inicio": 10.194,
+   "fin": 10.839
+  },
+  {
+   "palabra": "Ayuda",
+   "inicio": 10.935,
+   "fin": 11.161
+  },
+  {
+   "palabra": "a",
+   "inicio": 11.194,
+   "fin": 11.226
+  },
+  {
+   "palabra": "fabricar",
+   "inicio": 11.355,
+   "fin": 11.548
+  },
+  {
+   "palabra": "tus",
+   "inicio": 11.613,
+   "fin": 11.742
+  },
+  {
+   "palabra": "glóbulos",
+   "inicio": 11.774,
+   "fin": 12.065
+  },
+  {
+   "palabra": "rojos",
+   "inicio": 12.129,
+   "fin": 12.452
+  },
+  {
+   "palabra": "y",
+   "inicio": 12.516,
+   "fin": 12.548
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.581,
+   "fin": 12.613
+  },
+  {
+   "palabra": "cuidar",
+   "inicio": 12.645,
+   "fin": 12.903
+  },
+  {
+   "palabra": "tus",
+   "inicio": 12.968,
+   "fin": 13.097
+  },
+  {
+   "palabra": "nervios.",
+   "inicio": 13.129,
+   "fin": 13.677
+  },
+  {
+   "palabra": "Camarones",
+   "inicio": 13.871,
+   "fin": 14.323
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.387,
+   "fin": 14.419
+  },
+  {
+   "palabra": "calamares:",
+   "inicio": 14.452,
+   "fin": 15.161
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 15.226,
+   "fin": 15.548
+  },
+  {
+   "palabra": "para",
+   "inicio": 15.613,
+   "fin": 15.677
+  },
+  {
+   "palabra": "tu",
+   "inicio": 15.742,
+   "fin": 15.806
+  },
+  {
+   "palabra": "músculo",
+   "inicio": 15.871,
+   "fin": 16.194
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.323,
+   "fin": 16.387
+  },
+  {
+   "palabra": "poca",
+   "inicio": 16.452,
+   "fin": 16.645
+  },
+  {
+   "palabra": "grasa.",
+   "inicio": 16.71,
+   "fin": 17.194
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 17.355,
+   "fin": 17.419
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.484,
+   "fin": 17.516
+  },
+  {
+   "palabra": "corazón?",
+   "inicio": 17.548,
+   "fin": 17.935
+  },
+  {
+   "palabra": "Entra",
+   "inicio": 18.194,
+   "fin": 18.452
+  },
+  {
+   "palabra": "una",
+   "inicio": 18.516,
+   "fin": 18.581
+  },
+  {
+   "palabra": "sardina",
+   "inicio": 18.645,
+   "fin": 18.968
+  },
+  {
+   "palabra": "plateada.",
+   "inicio": 19.032,
+   "fin": 19.484
+  },
+  {
+   "palabra": "Su",
+   "inicio": 19.742,
+   "fin": 19.806
+  },
+  {
+   "palabra": "omega",
+   "inicio": 19.871,
+   "fin": 20.129
+  },
+  {
+   "palabra": "3",
+   "inicio": 20.194,
+   "fin": 20.323
+  },
+  {
+   "palabra": "se",
+   "inicio": 20.452,
+   "fin": 20.516
+  },
+  {
+   "palabra": "asocia",
+   "inicio": 20.581,
+   "fin": 20.774
+  },
+  {
+   "palabra": "con",
+   "inicio": 20.839,
+   "fin": 20.903
+  },
+  {
+   "palabra": "un",
+   "inicio": 20.968,
+   "fin": 21.032
+  },
+  {
+   "palabra": "corazón",
+   "inicio": 21.097,
+   "fin": 21.355
+  },
+  {
+   "palabra": "más",
+   "inicio": 21.484,
+   "fin": 21.613
+  },
+  {
+   "palabra": "cuidado.",
+   "inicio": 21.677,
+   "fin": 22.065
+  },
+  {
+   "palabra": "Tres",
+   "inicio": 22.387,
+   "fin": 22.516
+  },
+  {
+   "palabra": "platos",
+   "inicio": 22.581,
+   "fin": 22.839
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.871,
+   "fin": 22.903
+  },
+  {
+   "palabra": "mar,",
+   "inicio": 22.968,
+   "fin": 23.29
+  },
+  {
+   "palabra": "tres",
+   "inicio": 23.355,
+   "fin": 23.484
+  },
+  {
+   "palabra": "trabajos:",
+   "inicio": 23.548,
+   "fin": 24.194
+  },
+  {
+   "palabra": "sangre,",
+   "inicio": 24.258,
+   "fin": 24.71
+  },
+  {
+   "palabra": "músculo",
+   "inicio": 24.742,
+   "fin": 25.097
+  },
+  {
+   "palabra": "y",
+   "inicio": 25.161,
+   "fin": 25.226
+  },
+  {
+   "palabra": "corazón.",
+   "inicio": 25.29,
+   "fin": 25.839
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 26.0,
+   "fin": 26.323
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.387,
+   "fin": 26.419
+  },
+  {
+   "palabra": "quien",
+   "inicio": 26.452,
+   "fin": 26.516
+  },
+  {
+   "palabra": "pone",
+   "inicio": 26.581,
+   "fin": 26.774
+  },
+  {
+   "palabra": "cara",
+   "inicio": 26.839,
+   "fin": 26.968
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.032,
+   "fin": 27.097
+  },
+  {
+   "palabra": "asco",
+   "inicio": 27.161,
+   "fin": 27.355
+  },
+  {
+   "palabra": "ante",
+   "inicio": 27.419,
+   "fin": 27.484
+  },
+  {
+   "palabra": "las",
+   "inicio": 27.548,
+   "fin": 27.613
+  },
+  {
+   "palabra": "almejas.",
+   "inicio": 27.677,
+   "fin": 28.258
+  },
+  {
+   "palabra": "Hoy:",
+   "inicio": 28.452,
+   "fin": 28.903
+  },
+  {
+   "palabra": "sardinas",
+   "inicio": 28.968,
+   "fin": 29.29
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.355,
+   "fin": 29.387
+  },
+  {
+   "palabra": "lata",
+   "inicio": 29.419,
+   "fin": 29.613
+  },
+  {
+   "palabra": "sobre",
+   "inicio": 29.677,
+   "fin": 29.871
+  },
+  {
+   "palabra": "pan,",
+   "inicio": 29.935,
+   "fin": 30.323
+  },
+  {
+   "palabra": "con",
+   "inicio": 30.387,
+   "fin": 30.452
+  },
+  {
+   "palabra": "limón.",
+   "inicio": 30.516,
+   "fin": 30.839
+  },
+  {
+   "palabra": "Son",
+   "inicio": 31.29,
+   "fin": 31.419
+  },
+  {
+   "palabra": "las",
+   "inicio": 31.484,
+   "fin": 31.548
+  },
+  {
+   "palabra": "nueve,",
+   "inicio": 31.613,
+   "fin": 32.065
+  },
+  {
+   "palabra": "abres",
+   "inicio": 32.129,
+   "fin": 32.323
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.355,
+   "fin": 32.387
+  },
+  {
+   "palabra": "nevera",
+   "inicio": 32.516,
+   "fin": 32.774
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.806,
+   "fin": 32.839
+  },
+  {
+   "palabra": "otra",
+   "inicio": 32.903,
+   "fin": 33.097
+  },
+  {
+   "palabra": "vez",
+   "inicio": 33.161,
+   "fin": 33.29
+  },
+  {
+   "palabra": "no",
+   "inicio": 33.419,
+   "fin": 33.484
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 33.548,
+   "fin": 33.871
+  },
+  {
+   "palabra": "qué",
+   "inicio": 33.935,
+   "fin": 34.0
+  },
+  {
+   "palabra": "cenar.",
+   "inicio": 34.097,
+   "fin": 34.581
+  },
+  {
+   "palabra": "Con",
+   "inicio": 34.645,
+   "fin": 34.71
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 34.774,
+   "fin": 35.032
+  },
+  {
+   "palabra": "la",
+   "inicio": 35.065,
+   "fin": 35.097
+  },
+  {
+   "palabra": "semana",
+   "inicio": 35.161,
+   "fin": 35.419
+  },
+  {
+   "palabra": "ya",
+   "inicio": 35.484,
+   "fin": 35.613
+  },
+  {
+   "palabra": "viene",
+   "inicio": 35.677,
+   "fin": 35.871
+  },
+  {
+   "palabra": "decidida:",
+   "inicio": 35.935,
+   "fin": 36.581
+  },
+  {
+   "palabra": "abres,",
+   "inicio": 36.677,
+   "fin": 37.032
+  },
+  {
+   "palabra": "cocinas",
+   "inicio": 37.097,
+   "fin": 37.548
+  },
+  {
+   "palabra": "y",
+   "inicio": 37.581,
+   "fin": 37.613
+  },
+  {
+   "palabra": "respiras",
+   "inicio": 37.677,
+   "fin": 38.129
+  },
+  {
+   "palabra": "tranquilo.",
+   "inicio": 38.226,
+   "fin": 38.839
+  },
+  {
+   "palabra": "Si",
+   "inicio": 38.871,
+   "fin": 38.903
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 38.968,
+   "fin": 39.161
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 39.226,
+   "fin": 39.613
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 39.677,
+   "fin": 40.0
+  },
+  {
+   "palabra": "APP",
+   "inicio": 40.129,
+   "fin": 40.258
+  },
+  {
+   "palabra": "y",
+   "inicio": 40.29,
+   "fin": 40.323
+  },
+  {
+   "palabra": "te",
+   "inicio": 40.387,
+   "fin": 40.452
+  },
+  {
+   "palabra": "envío",
+   "inicio": 40.548,
+   "fin": 40.71
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 40.774,
+   "fin": 41.29
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
