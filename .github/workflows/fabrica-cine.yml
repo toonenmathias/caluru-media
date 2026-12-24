@@ -3,6 +3,12 @@ name: Fábrica de reels cine
 # Hace los reels del día y los publica como Reels de prueba. Corre aquí porque este repo es público (minutos de Actions gratis);
 # el guion, la guía y los datos viven en un repo privado que se trae con una llave y nunca se imprime en estos registros.
 on:
+  schedule:                           # reloj diario (UTC). El día empieza a las 13:00 UTC (7 de la mañana en México). El primero hace los reels del día;
+    - cron: "7 13 * * *"              # los demás son red de seguridad: si GitHub se salta uno, si un reel falló o si el plan de Claude llegó al límite,
+    - cron: "37 16 * * *"             # retoman lo que falte. Si no falta nada, cuestan 1 minuto.
+    - cron: "7 20 * * *"
+    - cron: "37 23 * * *"
+    - cron: "7 3 * * *"
   workflow_dispatch:
     inputs:
       prueba:
