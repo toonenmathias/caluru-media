@@ -1,0 +1,842 @@
+{
+ "id": "kiwi-con-casc-ara",
+ "fondo": "crema",
+ "audio": "audio/kiwi-con-casc-ara.mp3",
+ "duracion": 40.9,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Y si la parte del kiwi que tiras es la mejor?",
+   "muestra": "Puesto de fruta a ras de mostrador, toldo a rayas coral encima y sol de mañana. Un kiwi verde grande y con carita, en el centro, abraza su cáscara peluda; a la derecha una mano con pelador se acerca; a la izquierda la cesta con 4 kiwis chicos asustados y un kiwi amarillo curioso; una balanza de aguja y el cartel «KIWIS» detrás. Con «tiras» la mano pela una tira y el kiwi grande suelta una gotita de susto; con «la mejor» el kiwi levanta la cáscara como trofeo y la cesta aplaude. Pasa al siguiente con un barrido lateral del toldo.",
+   "inicio": 0.0,
+   "fin": 2.267
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Cómo comerla sin pelitos, y cuándo no.",
+   "muestra": "Mismo puesto, encuadre más cerca desde arriba del mostrador sobre una tabla de madera. Kiwi verde grande al centro con la cáscara puesta y carita guiñando; a su izquierda un cartel con un pelito dibujado tachado y a su derecha un cartel de «?» con un cartel de PRECAUCIÓN pequeño; dos abejitas de fruta (puntos) revolotean. Con «sin pelitos» un cepillito de aire peina la cáscara y los pelitos se aplanan; con «cuándo no» aparece el cartel amarillo de precaución con un parpadeo. Transición: el kiwi se parte con un corte limpio que se abre como puerta al interior.",
+   "inicio": 2.267,
+   "fin": 4.654
+  },
+  {
+   "tipo": "dato",
+   "voz": "Sí, la cáscara del kiwi se come.",
+   "muestra": "Cocina de día a ras de mesa de madera, ventana con luz cálida. Un kiwi verde entero a la izquierda, un kiwi amarillo liso a la derecha, ambos con carita; entre ellos una tabla con un cuchillo y una rodaja con cáscara incluida, grande al centro; un plato con una mordida limpia; manzana al fondo mirando. Con «Sí» un check verde gigante sella la rodaja; con «se come» el kiwi verde da un mordisco a su propia cáscara (mordida) y sonríe. Transición: la rodaja crece hasta llenar la pantalla.",
+   "inicio": 4.654,
+   "fin": 6.654
+  },
+  {
+   "tipo": "dato",
+   "voz": "Con cáscara, el kiwi amarillo trae cerca de la mitad más de fibra.",
+   "muestra": "Corte transversal gigante de un kiwi amarillo, visto de frente como un círculo grande: cáscara fina marrón dorada por fuera, pulpa amarilla, semillas negras en anillo al centro, y un recuadro de lupa. A la izquierda se ve la pulpa sola con 2 filamentos de fibra (hebras verdes finas); a la derecha, pulpa más cáscara con 3 hebras gruesas. Con «Con cáscara» la cáscara se ilumina y las hebras aparecen una a una; con «la mitad más» una barrita de fibra crece 1,5 veces su tamaño y el kiwi amarillo flexiona su bíceps. Transición: las hebras viajan hacia abajo como hilos.",
+   "inicio": 6.654,
+   "fin": 9.815
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y la fibra para qué? Mira este estudio.",
+   "muestra": "Corte del intestino como un tubo ancho y claro, rosado suave, horizontal de lado a lado de la pantalla, con fondo azul claro. Una esponja amarilla con carita (la fibra) entra por la izquierda, flotando; detrás un grupito de restos de comida (bolitas marrones con cara de cansadas) forma un atasco; arriba una lupa con la etiqueta «ESTUDIO» y un cuaderno. Con «fibra» la esponja chupa agua de gotitas azules y se hincha; con «estudio» la lupa baja y señala el atasco. Transición: la lupa se vuelve el círculo de un calendario.",
+   "inicio": 9.815,
+   "fin": 12.009
+  },
+  {
+   "tipo": "dato",
+   "voz": "Estreñidos, dos kiwis verdes al día, cuatro semanas: iban más al baño.",
+   "muestra": "Mesa de consulta sencilla vista desde arriba, mantel crema: dos kiwis verdes cortados por la mitad en un plato grande, una taza, y un calendario de 4 semanas con casillas que se tachan, junto a un cuaderno con una flechita ascendente. Un muñeco de papel sin cara (silueta) camina de izquierda a derecha por el calendario. Con «dos kiwis» aparece el número 2 sobre los platos; con «cuatro semanas» las 4 filas del calendario se tachan una por una (tic); con «más al baño» la flecha del cuaderno sube y el muñeco avanza más rápido y con alivio. Transición: el calendario se pliega y sale un pelito gigante.",
+   "inicio": 12.009,
+   "fin": 16.009
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y los pelitos?",
+   "muestra": "Primer plano a ras de un kiwi verde enorme, cáscara con pelitos dorados visibles, que ocupa casi toda la pantalla; el kiwi con carita nerviosa se rasca; alrededor 3 pelitos sueltos flotan con ojitos; a un lado un pañuelo que dice «¿?» y una lengua de lengua asustada dibujada en burbuja de pensamiento. Con «pelitos» los pelitos se erizan y vibran; con el signo «?» un hilo de sudor baja. Transición: una mano con paño entra tapando la pantalla con una pasada blanca.",
+   "inicio": 16.009,
+   "fin": 16.977
+  },
+  {
+   "tipo": "paso",
+   "voz": "Lávalo y frótalo con un paño: casi no se sienten.",
+   "muestra": "Fregadero visto desde arriba, grifo plateado a la derecha, agua azul brillante, un paño de cocina de cuadros a la izquierda y un kiwi en el centro con carita. Una mano grande sostiene el kiwi bajo el chorro; luego otra mano frota con el paño y los pelitos salen como motitas doradas que se van por el desagüe. Con «Lávalo» el chorro cae con burbujas; con «frótalo» el paño pasa dos veces y el kiwi se pone más liso y brillante; con «casi no se sienten» una estrella de limpio y un dedo acariciando suave sin pinchar. Transición: el kiwi limpio rueda hasta el frutero.",
+   "inicio": 16.977,
+   "fin": 19.622
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Duro? Déjalo fuera del refri hasta que ceda al apretarlo.",
+   "muestra": "Frutero de cocina sobre una encimera, ventana al fondo con luz del mediodía; dos kiwis con carita en un cuenco, uno duro con cara de piedra y otro blando con cara relajada; a la derecha el refri cerrado con un cartel «NO» pequeño y una manzana y un plátano al lado soltando humitos de vapor suave (el gas que madura); un reloj de pared. Con «¿Duro?» el kiwi duro se pone rígido; con «fuera del refri» el refri se queda tachado y el kiwi respira; con «ceda al apretarlo» un dedo lo aprieta y se hunde un poquito (plop) y el kiwi sonríe. Transición: el dedo queda marcado y la cámara sube.",
+   "inicio": 19.622,
+   "fin": 22.396
+  },
+  {
+   "tipo": "paso",
+   "voz": "Con piedras en el riñón, pregunta antes a tu médico.",
+   "muestra": "Consulta médica con luz clara, mostrador, un médico dibujado sin cara realista (bata blanca, estetoscopio) detrás de un escritorio; sobre el escritorio un kiwi con cara tranquila, un riñón de dibujo con forma de frijol y una libreta; un cartel de cruz verde en la pared. Con «piedras» aparece el riñón con 2 piedritas grises dentro; con «médico» el médico levanta el pulgar y anota en la libreta; el kiwi se queda al lado sin cáscara. Transición: la libreta se cierra y se abre como un libro que cambia de escena.",
+   "inicio": 22.396,
+   "fin": 24.977
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy, lava un kiwi y pruébalo con cáscara, en rodajas.",
+   "muestra": "Mostrador de cocina de tarde, tabla de madera, luz naranja; un kiwi verde lavado y brillante al centro, un cuchillo que corta tres rodajas finas con cáscara y un plato con las rodajas ordenadas en abanico; el kiwi con carita guiña un ojo; una servilleta y un vaso de agua. Con «lava» una gota brilla en el kiwi; con «rodajas» las tres rodajas caen una a una (golpe) sobre el plato. Transición: la cámara se acerca a la rodaja con cáscara.",
+   "inicio": 24.977,
+   "fin": 27.88
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien pela hasta las manzanas.",
+   "muestra": "Mesa de merienda desde arriba con una manzana a la que un pelador le saca una espiral larga y una persona dibujada con delantal que pela sin parar; una bandeja de frutas peladas con caritas de frío (kiwi, manzana, pera desnudas) y un móvil con el botón de compartir en la esquina. Con «Mándaselo» una flecha de enviar sale del móvil hacia la persona; con «pela hasta las manzanas» la espiral de cáscara cae enroscada y las frutas desnudas tiritan. Transición: la espiral de cáscara se convierte en una cinta.",
+   "inicio": 27.88,
+   "fin": 29.815
+  },
+  {
+   "tipo": "problema",
+   "voz": "En la cocina siempre dudas: ¿esto se pela, se cocina o se tira?",
+   "muestra": "Cocina de noche con luz de lámpara cálida, encimera con kiwi, manzana, un pimiento y una cebolla; una persona (silueta estilizada, sin cara realista, hombros caídos y mano en la frente) con un trapo al hombro y gesto de cansancio; sobre su cabeza tres burbujas de pensamiento: «¿pelar?», «¿cocinar?», «¿tirar?»; reloj de pared marcando las nueve. Con «dudas» las tres burbujas se agitan y los alimentos miran a la persona con carita de duda; con «tira» el bote de basura se abre. Transición: la luz se atenúa y baja el móvil en primer plano.",
+   "inicio": 29.815,
+   "fin": 33.557
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru sigues cada paso en la receta, y cocinar deja de darte dudas.",
+   "muestra": "La misma cocina de noche ahora cálida y ordenada: la persona sonríe con los hombros relajados, sosteniendo un móvil grande y brillante en primer plano con la pantalla del modo cocina («Paso 1 de 4», temporizador); sobre la encimera el kiwi, la manzana, el pimiento y la cebolla ya tienen un visto verde en cada uno; las burbujas de dudas se disuelven en pompas. Con «Caluru» el móvil se ilumina con un destello verde; con «paso» el número del paso avanza de 1 a 2 (clic); con «dudas» las burbujas explotan y la persona exhala aliviada. Transición: el móvil crece hasta llenar la pantalla.",
+   "inicio": 33.557,
+   "fin": 37.299
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Pantalla final sobre el mismo mercadillo de día: el kiwi verde con carita y el kiwi amarillo a los lados de un móvil enorme con el logo del brote verde de Caluru; sobre el móvil un globo de comentario con la palabra «APP» que parpadea y un corazón; el toldo coral arriba y confeti de motas verdes. Con «iPhone» el móvil gira un poco; con «APP» el globo salta y se llena; con «Caluru» el brote crece del logo. Cierre fijo con ambos kiwis saludando.",
+   "inicio": 37.299,
+   "fin": 40.9
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Y",
+   "inicio": 0.0,
+   "fin": 0.043
+  },
+  {
+   "palabra": "si",
+   "inicio": 0.065,
+   "fin": 0.161
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.194,
+   "fin": 0.242
+  },
+  {
+   "palabra": "parte",
+   "inicio": 0.258,
+   "fin": 0.452
+  },
+  {
+   "palabra": "del",
+   "inicio": 0.516,
+   "fin": 0.645
+  },
+  {
+   "palabra": "kiwi",
+   "inicio": 0.71,
+   "fin": 0.968
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.0,
+   "fin": 1.032
+  },
+  {
+   "palabra": "tiras",
+   "inicio": 1.097,
+   "fin": 1.419
+  },
+  {
+   "palabra": "es",
+   "inicio": 1.484,
+   "fin": 1.613
+  },
+  {
+   "palabra": "la",
+   "inicio": 1.677,
+   "fin": 1.71
+  },
+  {
+   "palabra": "mejor?",
+   "inicio": 1.742,
+   "fin": 2.194
+  },
+  {
+   "palabra": "Cómo",
+   "inicio": 2.387,
+   "fin": 2.516
+  },
+  {
+   "palabra": "comerla",
+   "inicio": 2.581,
+   "fin": 2.903
+  },
+  {
+   "palabra": "sin",
+   "inicio": 2.968,
+   "fin": 3.097
+  },
+  {
+   "palabra": "pelitos,",
+   "inicio": 3.161,
+   "fin": 3.677
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.742,
+   "fin": 3.806
+  },
+  {
+   "palabra": "cuándo",
+   "inicio": 3.871,
+   "fin": 4.161
+  },
+  {
+   "palabra": "no.",
+   "inicio": 4.194,
+   "fin": 4.387
+  },
+  {
+   "palabra": "Sí,",
+   "inicio": 4.774,
+   "fin": 5.097
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.161,
+   "fin": 5.226
+  },
+  {
+   "palabra": "cáscara",
+   "inicio": 5.29,
+   "fin": 5.613
+  },
+  {
+   "palabra": "del",
+   "inicio": 5.677,
+   "fin": 5.742
+  },
+  {
+   "palabra": "kiwi",
+   "inicio": 5.806,
+   "fin": 6.0
+  },
+  {
+   "palabra": "se",
+   "inicio": 6.065,
+   "fin": 6.194
+  },
+  {
+   "palabra": "come.",
+   "inicio": 6.323,
+   "fin": 6.516
+  },
+  {
+   "palabra": "Con",
+   "inicio": 6.774,
+   "fin": 6.839
+  },
+  {
+   "palabra": "cáscara,",
+   "inicio": 6.903,
+   "fin": 7.355
+  },
+  {
+   "palabra": "el",
+   "inicio": 7.419,
+   "fin": 7.484
+  },
+  {
+   "palabra": "kiwi",
+   "inicio": 7.548,
+   "fin": 7.742
+  },
+  {
+   "palabra": "amarillo",
+   "inicio": 7.839,
+   "fin": 8.065
+  },
+  {
+   "palabra": "trae",
+   "inicio": 8.129,
+   "fin": 8.258
+  },
+  {
+   "palabra": "cerca",
+   "inicio": 8.323,
+   "fin": 8.516
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.581,
+   "fin": 8.613
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.645,
+   "fin": 8.677
+  },
+  {
+   "palabra": "mitad",
+   "inicio": 8.71,
+   "fin": 9.032
+  },
+  {
+   "palabra": "más",
+   "inicio": 9.097,
+   "fin": 9.29
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.323,
+   "fin": 9.355
+  },
+  {
+   "palabra": "fibra.",
+   "inicio": 9.419,
+   "fin": 9.806
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 9.935,
+   "fin": 10.032
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.065,
+   "fin": 10.129
+  },
+  {
+   "palabra": "fibra",
+   "inicio": 10.194,
+   "fin": 10.387
+  },
+  {
+   "palabra": "para",
+   "inicio": 10.516,
+   "fin": 10.645
+  },
+  {
+   "palabra": "qué?",
+   "inicio": 10.71,
+   "fin": 10.839
+  },
+  {
+   "palabra": "Mira",
+   "inicio": 11.161,
+   "fin": 11.355
+  },
+  {
+   "palabra": "este",
+   "inicio": 11.452,
+   "fin": 11.548
+  },
+  {
+   "palabra": "estudio.",
+   "inicio": 11.613,
+   "fin": 11.935
+  },
+  {
+   "palabra": "Estreñidos,",
+   "inicio": 12.129,
+   "fin": 12.839
+  },
+  {
+   "palabra": "dos",
+   "inicio": 12.903,
+   "fin": 13.032
+  },
+  {
+   "palabra": "kiwis",
+   "inicio": 13.097,
+   "fin": 13.355
+  },
+  {
+   "palabra": "verdes",
+   "inicio": 13.419,
+   "fin": 13.613
+  },
+  {
+   "palabra": "al",
+   "inicio": 13.677,
+   "fin": 13.742
+  },
+  {
+   "palabra": "día,",
+   "inicio": 13.839,
+   "fin": 14.065
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 14.129,
+   "fin": 14.323
+  },
+  {
+   "palabra": "semanas:",
+   "inicio": 14.387,
+   "fin": 14.968
+  },
+  {
+   "palabra": "iban",
+   "inicio": 15.032,
+   "fin": 15.29
+  },
+  {
+   "palabra": "más",
+   "inicio": 15.323,
+   "fin": 15.484
+  },
+  {
+   "palabra": "al",
+   "inicio": 15.548,
+   "fin": 15.613
+  },
+  {
+   "palabra": "baño.",
+   "inicio": 15.677,
+   "fin": 16.0
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 16.129,
+   "fin": 16.226
+  },
+  {
+   "palabra": "los",
+   "inicio": 16.258,
+   "fin": 16.387
+  },
+  {
+   "palabra": "pelitos?",
+   "inicio": 16.452,
+   "fin": 16.839
+  },
+  {
+   "palabra": "Lávalo",
+   "inicio": 17.097,
+   "fin": 17.419
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.452,
+   "fin": 17.484
+  },
+  {
+   "palabra": "frótalo",
+   "inicio": 17.516,
+   "fin": 17.806
+  },
+  {
+   "palabra": "con",
+   "inicio": 17.871,
+   "fin": 17.935
+  },
+  {
+   "palabra": "un",
+   "inicio": 18.0,
+   "fin": 18.065
+  },
+  {
+   "palabra": "paño:",
+   "inicio": 18.129,
+   "fin": 18.516
+  },
+  {
+   "palabra": "casi",
+   "inicio": 18.548,
+   "fin": 18.774
+  },
+  {
+   "palabra": "no",
+   "inicio": 18.839,
+   "fin": 18.903
+  },
+  {
+   "palabra": "se",
+   "inicio": 18.968,
+   "fin": 19.032
+  },
+  {
+   "palabra": "sienten.",
+   "inicio": 19.097,
+   "fin": 19.581
+  },
+  {
+   "palabra": "¿Duro?",
+   "inicio": 19.742,
+   "fin": 20.129
+  },
+  {
+   "palabra": "Déjalo",
+   "inicio": 20.258,
+   "fin": 20.516
+  },
+  {
+   "palabra": "fuera",
+   "inicio": 20.548,
+   "fin": 20.71
+  },
+  {
+   "palabra": "del",
+   "inicio": 20.774,
+   "fin": 20.839
+  },
+  {
+   "palabra": "refri",
+   "inicio": 20.935,
+   "fin": 21.097
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 21.129,
+   "fin": 21.29
+  },
+  {
+   "palabra": "que",
+   "inicio": 21.355,
+   "fin": 21.419
+  },
+  {
+   "palabra": "ceda",
+   "inicio": 21.484,
+   "fin": 21.677
+  },
+  {
+   "palabra": "al",
+   "inicio": 21.742,
+   "fin": 21.806
+  },
+  {
+   "palabra": "apretarlo.",
+   "inicio": 21.839,
+   "fin": 22.387
+  },
+  {
+   "palabra": "Con",
+   "inicio": 22.516,
+   "fin": 22.581
+  },
+  {
+   "palabra": "piedras",
+   "inicio": 22.645,
+   "fin": 22.903
+  },
+  {
+   "palabra": "en",
+   "inicio": 22.968,
+   "fin": 23.032
+  },
+  {
+   "palabra": "el",
+   "inicio": 23.065,
+   "fin": 23.097
+  },
+  {
+   "palabra": "riñón,",
+   "inicio": 23.161,
+   "fin": 23.548
+  },
+  {
+   "palabra": "pregunta",
+   "inicio": 23.645,
+   "fin": 23.935
+  },
+  {
+   "palabra": "antes",
+   "inicio": 24.0,
+   "fin": 24.194
+  },
+  {
+   "palabra": "a",
+   "inicio": 24.258,
+   "fin": 24.29
+  },
+  {
+   "palabra": "tu",
+   "inicio": 24.323,
+   "fin": 24.387
+  },
+  {
+   "palabra": "médico.",
+   "inicio": 24.452,
+   "fin": 24.935
+  },
+  {
+   "palabra": "Hoy,",
+   "inicio": 25.097,
+   "fin": 25.419
+  },
+  {
+   "palabra": "lava",
+   "inicio": 25.452,
+   "fin": 25.677
+  },
+  {
+   "palabra": "un",
+   "inicio": 25.71,
+   "fin": 25.742
+  },
+  {
+   "palabra": "kiwi",
+   "inicio": 25.806,
+   "fin": 26.065
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.129,
+   "fin": 26.194
+  },
+  {
+   "palabra": "pruébalo",
+   "inicio": 26.258,
+   "fin": 26.581
+  },
+  {
+   "palabra": "con",
+   "inicio": 26.645,
+   "fin": 26.71
+  },
+  {
+   "palabra": "cáscara,",
+   "inicio": 26.774,
+   "fin": 27.226
+  },
+  {
+   "palabra": "en",
+   "inicio": 27.29,
+   "fin": 27.355
+  },
+  {
+   "palabra": "rodajas.",
+   "inicio": 27.419,
+   "fin": 27.903
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 28.0,
+   "fin": 28.387
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.419,
+   "fin": 28.452
+  },
+  {
+   "palabra": "quien",
+   "inicio": 28.484,
+   "fin": 28.645
+  },
+  {
+   "palabra": "pela",
+   "inicio": 28.71,
+   "fin": 28.903
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 28.946,
+   "fin": 29.032
+  },
+  {
+   "palabra": "las",
+   "inicio": 29.097,
+   "fin": 29.161
+  },
+  {
+   "palabra": "manzanas.",
+   "inicio": 29.226,
+   "fin": 29.806
+  },
+  {
+   "palabra": "En",
+   "inicio": 29.935,
+   "fin": 30.065
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.097,
+   "fin": 30.129
+  },
+  {
+   "palabra": "cocina",
+   "inicio": 30.194,
+   "fin": 30.516
+  },
+  {
+   "palabra": "siempre",
+   "inicio": 30.581,
+   "fin": 30.839
+  },
+  {
+   "palabra": "dudas:",
+   "inicio": 30.903,
+   "fin": 31.355
+  },
+  {
+   "palabra": "¿esto",
+   "inicio": 31.441,
+   "fin": 31.613
+  },
+  {
+   "palabra": "se",
+   "inicio": 31.677,
+   "fin": 31.806
+  },
+  {
+   "palabra": "pela,",
+   "inicio": 31.839,
+   "fin": 32.258
+  },
+  {
+   "palabra": "se",
+   "inicio": 32.323,
+   "fin": 32.387
+  },
+  {
+   "palabra": "cocina",
+   "inicio": 32.484,
+   "fin": 32.774
+  },
+  {
+   "palabra": "o",
+   "inicio": 32.903,
+   "fin": 32.968
+  },
+  {
+   "palabra": "se",
+   "inicio": 33.032,
+   "fin": 33.097
+  },
+  {
+   "palabra": "tira?",
+   "inicio": 33.161,
+   "fin": 33.613
+  },
+  {
+   "palabra": "Con",
+   "inicio": 33.677,
+   "fin": 33.742
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 33.839,
+   "fin": 34.129
+  },
+  {
+   "palabra": "sigues",
+   "inicio": 34.194,
+   "fin": 34.452
+  },
+  {
+   "palabra": "cada",
+   "inicio": 34.494,
+   "fin": 34.581
+  },
+  {
+   "palabra": "paso",
+   "inicio": 34.71,
+   "fin": 34.903
+  },
+  {
+   "palabra": "en",
+   "inicio": 34.935,
+   "fin": 34.968
+  },
+  {
+   "palabra": "la",
+   "inicio": 35.0,
+   "fin": 35.032
+  },
+  {
+   "palabra": "receta,",
+   "inicio": 35.129,
+   "fin": 35.548
+  },
+  {
+   "palabra": "y",
+   "inicio": 35.613,
+   "fin": 35.645
+  },
+  {
+   "palabra": "cocinar",
+   "inicio": 35.677,
+   "fin": 36.129
+  },
+  {
+   "palabra": "deja",
+   "inicio": 36.258,
+   "fin": 36.452
+  },
+  {
+   "palabra": "de",
+   "inicio": 36.516,
+   "fin": 36.581
+  },
+  {
+   "palabra": "darte",
+   "inicio": 36.613,
+   "fin": 36.839
+  },
+  {
+   "palabra": "dudas.",
+   "inicio": 36.903,
+   "fin": 37.355
+  },
+  {
+   "palabra": "Si",
+   "inicio": 37.419,
+   "fin": 37.484
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 37.548,
+   "fin": 37.742
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 37.806,
+   "fin": 38.129
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 38.194,
+   "fin": 38.581
+  },
+  {
+   "palabra": "APP",
+   "inicio": 38.71,
+   "fin": 38.839
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.903,
+   "fin": 38.935
+  },
+  {
+   "palabra": "te",
+   "inicio": 38.968,
+   "fin": 39.032
+  },
+  {
+   "palabra": "envío",
+   "inicio": 39.097,
+   "fin": 39.355
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 39.419,
+   "fin": 40.0
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
