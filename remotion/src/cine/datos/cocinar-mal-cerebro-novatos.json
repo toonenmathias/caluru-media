@@ -1,0 +1,833 @@
+{
+ "id": "cocinar-mal-cerebro-novatos",
+ "fondo": "crema",
+ "audio": "audio/cocinar-mal-cerebro-novatos.mp3",
+ "duracion": 41.87,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Cocinar mal podría ser lo mejor que le haces a tu cerebro.",
+   "muestra": "Lugar: la casa de muñecas-cabeza vista de frente, cortada por un lado, en una mesa de cocina con mantel de cuadros. Encuadre fijo a media distancia. Elementos: cabeza enorme en el centro (lila, 70 % de pantalla) con cuatro habitaciones iluminadas; Seso con carita y delantal en la habitación Cocina, centro-derecha, grande; una receta arrugada en sus manos; una sartén con humo negro pequeño al lado; bombillitas apagadas en las otras tres habitaciones; una tostada quemada sobre la mesa abajo. Acciones: al decir «mal» la tostada echa humo y Seso hace una mueca; al decir «lo mejor» se encienden las tres bombillas una por una con un ding. Paso: zoom hacia la habitación Cocina de Seso.",
+   "inicio": 0.0,
+   "fin": 2.686
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Mira qué hallaron en Japón con once mil personas.",
+   "muestra": "Lugar: un mapa de Japón estilizado, crema y turquesa, sobre una mesa de madera con una taza de té. Encuadre cenital. Elementos: Japón grande al centro; once mil muñequitos de manos minúsculos formando un mar de puntitos (cien siluetas de mayores con bastón y gafas, grandes, en primer plano); un cartel «+65 años»; Seso pequeño asomado en una esquina con lupa; un pergamino enrollado con la palabra «6 años» y un calendario. Acciones: al decir «Japón» el mapa cae con un plop; al decir «once mil» el mar de puntitos se llena en oleada. Paso: el mar de puntitos se encoge hasta un solo mayor, que se vuelve cocinero.",
+   "inicio": 2.686,
+   "fin": 5.149
+  },
+  {
+   "tipo": "dato",
+   "voz": "Siguieron seis años a casi once mil mayores y les preguntaron cuánto cocinaban.",
+   "muestra": "Lugar: una cocina doméstica vista a ras de mesa con ventana al amanecer. Encuadre medio, de frente. Elementos: un señor mayor y una señora mayor (estilizados, con carita amable y gafas) uno a cada lado de la mesa; entre ellos un calendario grande que arranca páginas a medida que pasan los años; una encuestadora con tablilla y bolígrafo a la izquierda; tres cuadritos flotantes con una sartén, una olla y una cucharita; Seso mirando desde la repisa. Acciones: al decir «seis años» el calendario arranca seis hojas con un pasa-hojas; al decir «cuánto cocinaban» sobre cada mayor aparece un reloj de una semana con una marca. Paso: las hojas del calendario vuelan y se convierten en la gráfica siguiente.",
+   "inicio": 5.149,
+   "fin": 8.88
+  },
+  {
+   "tipo": "giro",
+   "voz": "Quien cocinaba cada semana tuvo menos demencia. Pero ¿a quién le sirvió más?",
+   "muestra": "Lugar: un mostrador de feria con dos puestos, vista frontal. Encuadre ancho. Elementos: dos cestas; la cesta izquierda con una tabla de cortar y un cuchillo (marca «cocina cada semana») que lleva un cerebro-Seso fuerte y sano; la cesta derecha con la palabra «cada semana» tachada; una balanza de feria en el centro que baja hacia el lado del cocinero; un signo de interrogación grande y dorado que flota arriba; dos siluetas, una novata con delantal puesto al revés y un chef con gorro alto. Acciones: al decir «menos demencia» la balanza baja del lado de cocinar; al decir «¿a quién?» el signo de pregunta gira y se queda parpadeando sobre las dos siluetas. Paso: la silueta novata se agranda al centro.",
+   "inicio": 8.88,
+   "fin": 12.934
+  },
+  {
+   "tipo": "dato",
+   "voz": "¡A los novatos! Entre ellos la diferencia fue la mayor.",
+   "muestra": "Lugar: la habitación Planear de la casa de muñecas, con pizarra y estantes. Encuadre medio frontal. Elementos: Seso novato en el centro (rosa pálido, ojos grandes, gorro de cocinero ladeado, receta al revés); una balanza grande con dos platos, a la izquierda poca ceniza gris y a la derecha una torre de bombillitas encendidas; a su lado un chef experto de bigote que mira con los brazos cruzados; una lupa; confeti en pequeño. Acciones: al decir «novatos» Seso novato levanta la mano y salta un plop; al decir «la mayor» la balanza baja con un boing y las bombillas se encienden en cadena. Paso: la torre de bombillas sube y deja ver la habitación Vigilar.",
+   "inicio": 12.934,
+   "fin": 15.945
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Por qué ellos? Cocinar algo nuevo es planear, recordar y vigilar tres cosas.",
+   "muestra": "Lugar: dentro de la casa de muñecas, cortada en tres habitaciones apiladas (Planear arriba, Recordar en medio, Vigilar abajo). Encuadre vertical, con desplazamiento suave. Elementos: arriba pizarra con lista y calendario; en medio estantes con cajitas numeradas 1, 2, 3; abajo tres fogones con una olla que hierve, una sartén que chisporrotea y un cazo con leche que sube; Seso corriendo entre ellos con tres manos de dibujo; vapor en flechas curvas hacia arriba. Acciones: al decir «planear» la pizarra marca una casilla con un clic; al decir «recordar» la cajita 2 se abre y sale un papelito con un tic; al decir «vigilar tres cosas» las tres ollas silban a la vez con un silbo y Seso se gira a mirar cada una. Paso: las tres ollas se apagan y un letrero se desliza: «¡Ojo!».",
+   "inicio": 15.945,
+   "fin": 20.203
+  },
+  {
+   "tipo": "giro",
+   "voz": "Ojo: ¿prueba algo? No; solo muestra que van de la mano.",
+   "muestra": "Lugar: una consulta con pizarra blanca y un pupitre de científico, color crema y turquesa. Encuadre frontal medio. Elementos: una científica estilizada (bata blanca, gafas, sin rostro realista) a la derecha; una pizarra con dos flechas que corren paralelas, una etiquetada «cocinar» y otra «menos demencia», unidas por un símbolo de manos entrelazadas, no por una flecha de causa; un cartel grande «OJO» en amarillo; una cadena con un eslabón roto entre las dos flechas; Seso sentado con una libreta. Acciones: al decir «no prueba» la flecha de causa en el aire se tacha con una X roja y un golpe seco; al decir «van de la mano» aparecen dos manitas que se dan la mano con un clic. Paso: la pizarra se desliza a un lado y entra la cocina.",
+   "inicio": 20.203,
+   "fin": 23.299
+  },
+  {
+   "tipo": "paso",
+   "voz": "Esa receta que nunca te sale podría ser la que más te entrena.",
+   "muestra": "Lugar: la encimera de una cocina cálida vista de frente, con un libro de recetas abierto sobre un atril. Encuadre medio que acaba en primer plano. Elementos: libro de recetas grande en el centro con una página manchada de salsa y una receta tachada «mi pesadilla»; Seso fuerte con bíceps de cerebro y delantal bien atado a la derecha; una olla, una cuchara de madera, un limón y un tomate con carita al lado; un plato terminado, humeante y rico en primer plano; bombillitas brillando alrededor de Seso. Acciones: al decir «nunca te sale» el tomate se encoge de hombros con un boing; al decir «más te entrena» Seso levanta el brazo y le sale un bíceps con una bombilla encendida (chispa). Paso: el libro se cierra con un golpe y se abre el chat de un móvil.",
+   "inicio": 23.299,
+   "fin": 26.332
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien dice «yo no sé cocinar».",
+   "muestra": "Lugar: un sofá de salón al atardecer con un móvil grande en primer plano, mano en la parte baja. Encuadre cenital-oblicuo sobre el móvil. Elementos: un móvil con la conversación abierta; una burbuja de mensaje que dice «yo no sé cocinar» con una cara de pereza; un tupper cerrado, una bolsa de comida a domicilio y un cojín lila; un corazón; un avión de papel que sale de la pantalla; la cabeza-casa de muñecas en miniatura como foto de contacto. Acciones: al decir «Mándaselo» el avión de papel sale volando con un silbo; al decir «yo no sé cocinar» la burbuja suelta una gotita de sudor. Paso: el avión cruza la pantalla y entra a una nevera.",
+   "inicio": 26.332,
+   "fin": 28.557
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy cocina una receta nueva entera, aunque salga fea.",
+   "muestra": "Lugar: una cocina de casa en la noche, mesa de madera con luz cálida. Encuadre a ras de mesa de frente. Elementos: una persona estilizada (de espaldas o de perfil, sin cara realista) con delantal; una tabla con verduras cortadas desiguales; una sartén con un huevo y una salsa; un plato final torcido pero humeante con una carita de contento; un reloj de cocina; una cuchara de madera; un cartel «aunque salga fea» en forma de pegatina; Seso aplaudiendo desde el estante con un trofeo. Acciones: al decir «nueva» cae un libro de recetas sobre la mesa con un plop; al decir «entera» se tacha una lista de pasos con tics; al decir «fea» el plato asoma torcido y Seso le da un trofeo con una campanita. Paso: el plato se acerca a cámara y se vuelve el móvil.",
+   "inicio": 28.557,
+   "fin": 31.267
+  },
+  {
+   "tipo": "problema",
+   "voz": "Pero abres la receta, no entiendes el paso tres y pides comida.",
+   "muestra": "Lugar: una cocina de noche, mostrador con luz fría y un móvil apoyado en una taza. Encuadre medio frontal. Elementos: una persona estilizada con cara cansada y delantal ladeado, con una mano en la frente (cara con gesto, sin realismo IA); el móvil con una receta larga y un paso 3 marcado en rojo con un signo de interrogación; un plato de ingredientes a medio cortar; una olla que ya se pasa de vapor; una app de reparto abierta en otro móvil en segundo plano; un reloj que marca las nueve. Acciones: al decir «paso tres» el signo de interrogación rojo se hincha con un error y la persona se agarra la cabeza; al decir «pides comida» el dedo se desliza a la app de reparto con un clic. Paso: el reparto se encoge y todo se vuelve gris antes de que entre el color.",
+   "inicio": 31.267,
+   "fin": 34.525
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru sigues un paso, luego otro, y cocinar deja de darte miedo.",
+   "muestra": "Lugar: la misma cocina, ahora cálida y soleada. Encuadre medio con el móvil grande en primer plano a la derecha. Elementos: la misma persona estilizada ahora sonriendo aliviada, con delantal bien atado; el móvil grande mostrando el modo cocina de Caluru: un paso grande con casilla y un botón; la olla en su punto con vapor; un plato servido, ya listo; el logo verde de Caluru (brote con cabeza redonda) en una esquina; Seso con pulgar arriba y sus bombillitas en el estante. Acciones: al decir «un paso» una casilla del móvil se marca con un clic; al decir «luego otro» la siguiente se marca con un ding; al decir «deja de darte miedo» los hombros de la persona bajan y se enciende una bombilla. Paso: el móvil sube y llena la pantalla hacia el cierre.",
+   "inicio": 34.525,
+   "fin": 38.299
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Lugar: fondo crema liso con detalles de cocina (tabla, cuchara, hoja verde) dibujados alrededor, sin ruido. Encuadre frontal. Elementos: el logo verde de Caluru (brote con cabeza redonda) grande en el centro; un iPhone con la pantalla de Caluru a la izquierda; el texto «Comenta APP» en un globo de comentario grande turquesa; una flecha curva que apunta al globo; Seso con delantal saludando desde un rincón, con una bombilla encendida. Acciones: al decir «iPhone» el móvil entra con un boing; al decir «comenta APP» el globo aparece con un pop y se agita; al decir «te envío Caluru» una carta con el logo vuela del globo hacia el móvil con un ding. Paso: cierre con el logo.",
+   "inicio": 38.299,
+   "fin": 41.87
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Cocinar",
+   "inicio": 0.0,
+   "fin": 0.274
+  },
+  {
+   "palabra": "mal",
+   "inicio": 0.323,
+   "fin": 0.581
+  },
+  {
+   "palabra": "podría",
+   "inicio": 0.645,
+   "fin": 0.903
+  },
+  {
+   "palabra": "ser",
+   "inicio": 1.0,
+   "fin": 1.097
+  },
+  {
+   "palabra": "lo",
+   "inicio": 1.161,
+   "fin": 1.226
+  },
+  {
+   "palabra": "mejor",
+   "inicio": 1.323,
+   "fin": 1.548
+  },
+  {
+   "palabra": "que",
+   "inicio": 1.613,
+   "fin": 1.677
+  },
+  {
+   "palabra": "le",
+   "inicio": 1.742,
+   "fin": 1.806
+  },
+  {
+   "palabra": "haces",
+   "inicio": 1.871,
+   "fin": 2.0
+  },
+  {
+   "palabra": "a",
+   "inicio": 2.032,
+   "fin": 2.065
+  },
+  {
+   "palabra": "tu",
+   "inicio": 2.129,
+   "fin": 2.194
+  },
+  {
+   "palabra": "cerebro.",
+   "inicio": 2.258,
+   "fin": 2.774
+  },
+  {
+   "palabra": "Mira",
+   "inicio": 2.806,
+   "fin": 2.968
+  },
+  {
+   "palabra": "qué",
+   "inicio": 3.032,
+   "fin": 3.097
+  },
+  {
+   "palabra": "hallaron",
+   "inicio": 3.161,
+   "fin": 3.355
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.419,
+   "fin": 3.484
+  },
+  {
+   "palabra": "Japón",
+   "inicio": 3.548,
+   "fin": 3.806
+  },
+  {
+   "palabra": "con",
+   "inicio": 3.871,
+   "fin": 3.935
+  },
+  {
+   "palabra": "once",
+   "inicio": 4.032,
+   "fin": 4.129
+  },
+  {
+   "palabra": "mil",
+   "inicio": 4.258,
+   "fin": 4.323
+  },
+  {
+   "palabra": "personas.",
+   "inicio": 4.452,
+   "fin": 5.226
+  },
+  {
+   "palabra": "Siguieron",
+   "inicio": 5.269,
+   "fin": 5.613
+  },
+  {
+   "palabra": "seis",
+   "inicio": 5.645,
+   "fin": 5.806
+  },
+  {
+   "palabra": "años",
+   "inicio": 5.871,
+   "fin": 6.065
+  },
+  {
+   "palabra": "a",
+   "inicio": 6.129,
+   "fin": 6.194
+  },
+  {
+   "palabra": "casi",
+   "inicio": 6.258,
+   "fin": 6.387
+  },
+  {
+   "palabra": "once",
+   "inicio": 6.484,
+   "fin": 6.581
+  },
+  {
+   "palabra": "mil",
+   "inicio": 6.71,
+   "fin": 6.774
+  },
+  {
+   "palabra": "mayores",
+   "inicio": 6.839,
+   "fin": 7.29
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.323,
+   "fin": 7.355
+  },
+  {
+   "palabra": "les",
+   "inicio": 7.419,
+   "fin": 7.484
+  },
+  {
+   "palabra": "preguntaron",
+   "inicio": 7.548,
+   "fin": 7.935
+  },
+  {
+   "palabra": "cuánto",
+   "inicio": 8.0,
+   "fin": 8.258
+  },
+  {
+   "palabra": "cocinaban.",
+   "inicio": 8.323,
+   "fin": 8.968
+  },
+  {
+   "palabra": "Quien",
+   "inicio": 9.0,
+   "fin": 9.097
+  },
+  {
+   "palabra": "cocinaba",
+   "inicio": 9.161,
+   "fin": 9.548
+  },
+  {
+   "palabra": "cada",
+   "inicio": 9.613,
+   "fin": 9.742
+  },
+  {
+   "palabra": "semana",
+   "inicio": 9.806,
+   "fin": 10.129
+  },
+  {
+   "palabra": "tuvo",
+   "inicio": 10.258,
+   "fin": 10.516
+  },
+  {
+   "palabra": "menos",
+   "inicio": 10.581,
+   "fin": 10.839
+  },
+  {
+   "palabra": "demencia.",
+   "inicio": 10.903,
+   "fin": 11.484
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 11.548,
+   "fin": 11.677
+  },
+  {
+   "palabra": "¿a",
+   "inicio": 11.871,
+   "fin": 11.935
+  },
+  {
+   "palabra": "quién",
+   "inicio": 12.0,
+   "fin": 12.129
+  },
+  {
+   "palabra": "le",
+   "inicio": 12.194,
+   "fin": 12.258
+  },
+  {
+   "palabra": "sirvió",
+   "inicio": 12.29,
+   "fin": 12.516
+  },
+  {
+   "palabra": "más?",
+   "inicio": 12.581,
+   "fin": 13.032
+  },
+  {
+   "palabra": "¡A",
+   "inicio": 13.054,
+   "fin": 13.097
+  },
+  {
+   "palabra": "los",
+   "inicio": 13.161,
+   "fin": 13.29
+  },
+  {
+   "palabra": "novatos!",
+   "inicio": 13.355,
+   "fin": 13.968
+  },
+  {
+   "palabra": "Entre",
+   "inicio": 14.065,
+   "fin": 14.323
+  },
+  {
+   "palabra": "ellos",
+   "inicio": 14.387,
+   "fin": 14.581
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.613,
+   "fin": 14.645
+  },
+  {
+   "palabra": "diferencia",
+   "inicio": 14.71,
+   "fin": 15.097
+  },
+  {
+   "palabra": "fue",
+   "inicio": 15.226,
+   "fin": 15.29
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.355,
+   "fin": 15.419
+  },
+  {
+   "palabra": "mayor.",
+   "inicio": 15.484,
+   "fin": 15.903
+  },
+  {
+   "palabra": "¿Por",
+   "inicio": 16.065,
+   "fin": 16.129
+  },
+  {
+   "palabra": "qué",
+   "inicio": 16.194,
+   "fin": 16.323
+  },
+  {
+   "palabra": "ellos?",
+   "inicio": 16.387,
+   "fin": 16.806
+  },
+  {
+   "palabra": "Cocinar",
+   "inicio": 16.968,
+   "fin": 17.226
+  },
+  {
+   "palabra": "algo",
+   "inicio": 17.29,
+   "fin": 17.419
+  },
+  {
+   "palabra": "nuevo",
+   "inicio": 17.484,
+   "fin": 17.742
+  },
+  {
+   "palabra": "es",
+   "inicio": 17.806,
+   "fin": 17.871
+  },
+  {
+   "palabra": "planear,",
+   "inicio": 17.935,
+   "fin": 18.452
+  },
+  {
+   "palabra": "recordar",
+   "inicio": 18.613,
+   "fin": 18.903
+  },
+  {
+   "palabra": "y",
+   "inicio": 18.968,
+   "fin": 19.032
+  },
+  {
+   "palabra": "vigilar",
+   "inicio": 19.097,
+   "fin": 19.419
+  },
+  {
+   "palabra": "tres",
+   "inicio": 19.484,
+   "fin": 19.677
+  },
+  {
+   "palabra": "cosas.",
+   "inicio": 19.742,
+   "fin": 20.194
+  },
+  {
+   "palabra": "Ojo:",
+   "inicio": 20.323,
+   "fin": 20.677
+  },
+  {
+   "palabra": "¿prueba",
+   "inicio": 20.774,
+   "fin": 21.032
+  },
+  {
+   "palabra": "algo?",
+   "inicio": 21.161,
+   "fin": 21.452
+  },
+  {
+   "palabra": "No;",
+   "inicio": 21.613,
+   "fin": 21.806
+  },
+  {
+   "palabra": "solo",
+   "inicio": 22.0,
+   "fin": 22.129
+  },
+  {
+   "palabra": "muestra",
+   "inicio": 22.194,
+   "fin": 22.452
+  },
+  {
+   "palabra": "que",
+   "inicio": 22.516,
+   "fin": 22.581
+  },
+  {
+   "palabra": "van",
+   "inicio": 22.645,
+   "fin": 22.774
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.806,
+   "fin": 22.839
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.903,
+   "fin": 22.935
+  },
+  {
+   "palabra": "mano.",
+   "inicio": 22.968,
+   "fin": 23.226
+  },
+  {
+   "palabra": "Esa",
+   "inicio": 23.419,
+   "fin": 23.613
+  },
+  {
+   "palabra": "receta",
+   "inicio": 23.677,
+   "fin": 23.935
+  },
+  {
+   "palabra": "que",
+   "inicio": 24.0,
+   "fin": 24.065
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 24.129,
+   "fin": 24.323
+  },
+  {
+   "palabra": "te",
+   "inicio": 24.387,
+   "fin": 24.452
+  },
+  {
+   "palabra": "sale",
+   "inicio": 24.516,
+   "fin": 24.71
+  },
+  {
+   "palabra": "podría",
+   "inicio": 24.774,
+   "fin": 25.032
+  },
+  {
+   "palabra": "ser",
+   "inicio": 25.097,
+   "fin": 25.226
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.258,
+   "fin": 25.29
+  },
+  {
+   "palabra": "que",
+   "inicio": 25.355,
+   "fin": 25.484
+  },
+  {
+   "palabra": "más",
+   "inicio": 25.548,
+   "fin": 25.677
+  },
+  {
+   "palabra": "te",
+   "inicio": 25.742,
+   "fin": 25.806
+  },
+  {
+   "palabra": "entrena.",
+   "inicio": 25.871,
+   "fin": 26.323
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 26.452,
+   "fin": 26.839
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.871,
+   "fin": 26.903
+  },
+  {
+   "palabra": "quien",
+   "inicio": 26.935,
+   "fin": 27.032
+  },
+  {
+   "palabra": "dice",
+   "inicio": 27.097,
+   "fin": 27.355
+  },
+  {
+   "palabra": "«yo",
+   "inicio": 27.548,
+   "fin": 27.677
+  },
+  {
+   "palabra": "no",
+   "inicio": 27.742,
+   "fin": 27.806
+  },
+  {
+   "palabra": "sé",
+   "inicio": 27.871,
+   "fin": 28.0
+  },
+  {
+   "palabra": "cocinar».",
+   "inicio": 28.065,
+   "fin": 28.645
+  },
+  {
+   "palabra": "Hoy",
+   "inicio": 28.677,
+   "fin": 28.774
+  },
+  {
+   "palabra": "cocina",
+   "inicio": 28.839,
+   "fin": 29.097
+  },
+  {
+   "palabra": "una",
+   "inicio": 29.161,
+   "fin": 29.226
+  },
+  {
+   "palabra": "receta",
+   "inicio": 29.29,
+   "fin": 29.548
+  },
+  {
+   "palabra": "nueva",
+   "inicio": 29.613,
+   "fin": 29.806
+  },
+  {
+   "palabra": "entera,",
+   "inicio": 29.935,
+   "fin": 30.258
+  },
+  {
+   "palabra": "aunque",
+   "inicio": 30.29,
+   "fin": 30.516
+  },
+  {
+   "palabra": "salga",
+   "inicio": 30.581,
+   "fin": 30.839
+  },
+  {
+   "palabra": "fea.",
+   "inicio": 30.903,
+   "fin": 31.355
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 31.387,
+   "fin": 31.548
+  },
+  {
+   "palabra": "abres",
+   "inicio": 31.613,
+   "fin": 31.871
+  },
+  {
+   "palabra": "la",
+   "inicio": 31.903,
+   "fin": 31.935
+  },
+  {
+   "palabra": "receta,",
+   "inicio": 32.032,
+   "fin": 32.516
+  },
+  {
+   "palabra": "no",
+   "inicio": 32.548,
+   "fin": 32.581
+  },
+  {
+   "palabra": "entiendes",
+   "inicio": 32.677,
+   "fin": 32.968
+  },
+  {
+   "palabra": "el",
+   "inicio": 33.032,
+   "fin": 33.097
+  },
+  {
+   "palabra": "paso",
+   "inicio": 33.161,
+   "fin": 33.29
+  },
+  {
+   "palabra": "tres",
+   "inicio": 33.355,
+   "fin": 33.613
+  },
+  {
+   "palabra": "y",
+   "inicio": 33.645,
+   "fin": 33.677
+  },
+  {
+   "palabra": "pides",
+   "inicio": 33.806,
+   "fin": 34.0
+  },
+  {
+   "palabra": "comida.",
+   "inicio": 34.065,
+   "fin": 34.581
+  },
+  {
+   "palabra": "Con",
+   "inicio": 34.645,
+   "fin": 34.71
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 34.806,
+   "fin": 35.097
+  },
+  {
+   "palabra": "sigues",
+   "inicio": 35.161,
+   "fin": 35.355
+  },
+  {
+   "palabra": "un",
+   "inicio": 35.419,
+   "fin": 35.484
+  },
+  {
+   "palabra": "paso,",
+   "inicio": 35.548,
+   "fin": 35.935
+  },
+  {
+   "palabra": "luego",
+   "inicio": 35.968,
+   "fin": 36.258
+  },
+  {
+   "palabra": "otro,",
+   "inicio": 36.323,
+   "fin": 36.645
+  },
+  {
+   "palabra": "y",
+   "inicio": 36.677,
+   "fin": 36.71
+  },
+  {
+   "palabra": "cocinar",
+   "inicio": 36.774,
+   "fin": 37.161
+  },
+  {
+   "palabra": "deja",
+   "inicio": 37.226,
+   "fin": 37.419
+  },
+  {
+   "palabra": "de",
+   "inicio": 37.484,
+   "fin": 37.548
+  },
+  {
+   "palabra": "darte",
+   "inicio": 37.613,
+   "fin": 37.806
+  },
+  {
+   "palabra": "miedo.",
+   "inicio": 37.871,
+   "fin": 38.387
+  },
+  {
+   "palabra": "Si",
+   "inicio": 38.419,
+   "fin": 38.452
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 38.516,
+   "fin": 38.71
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 38.774,
+   "fin": 39.161
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 39.226,
+   "fin": 39.548
+  },
+  {
+   "palabra": "APP",
+   "inicio": 39.677,
+   "fin": 39.806
+  },
+  {
+   "palabra": "y",
+   "inicio": 39.871,
+   "fin": 39.903
+  },
+  {
+   "palabra": "te",
+   "inicio": 39.935,
+   "fin": 40.0
+  },
+  {
+   "palabra": "envío",
+   "inicio": 40.065,
+   "fin": 40.323
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 40.387,
+   "fin": 40.968
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
