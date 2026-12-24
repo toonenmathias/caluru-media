@@ -1,0 +1,837 @@
+{
+ "id": "verduras-definicion-volumen-pesaje",
+ "fondo": "crema",
+ "audio": "audio/verduras-definicion-volumen-pesaje.mp3",
+ "duracion": 43.74,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Tu ensalada de definición puede arruinarte el volumen.",
+   "muestra": "Lugar: un puesto de mercado al amanecer convertido en ring de pesaje, visto desde el público a ras de suelo. Elementos: una báscula de platillos gigante al centro (aguja arriba), a la izquierda lona azul hielo con Bruno el brócoli grande con guantes de papel, pepino y lechuga con carita a su lado; a la derecha lona naranja con Cami el camote y cuatro arvejas hermanitas; cuerdas de cinta de mercado; pizarra marcador arriba con el rótulo 'DEFINICIÓN vs VOLUMEN'. Todo ya en movimiento: la aguja tiembla, Bruno guiña. Con la palabra 'arruinarte' la aguja se pasa al lado naranja y Cami frunce el ceño. Corte: la cámara se acerca al platillo azul.",
+   "inicio": 0.0,
+   "fin": 2.719
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Dos platos, dos listas y una papa sorpresa.",
+   "muestra": "Lugar: plano cenital del ring, dos platos redondos sobre la lona partida en azul y naranja. Elementos: plato azul con brócoli, pepino y lechuga; plato naranja con camote y arvejas; en el borde del ring, tapada con una manta de mercado, una papa grande con bultito de ojos. Con 'dos platos' cada plato sube con un plop; con 'dos listas' dos carteles de lista caen sobre cada lona; con 'sorpresa' la manta se mueve y asoma un ojo de la papa que se esconde. Corte: wipe de lona azul hacia el platillo de la báscula.",
+   "inicio": 2.719,
+   "fin": 5.493
+  },
+  {
+   "tipo": "dato",
+   "voz": "Un plato enorme de brócoli: menos calorías que una cucharada de aceite.",
+   "muestra": "Lugar: close de la báscula de platillos, a ras de mesa, fondo de lona azul desenfocada. Elementos: platillo izquierdo con una montaña de brócoli que casi se sale, con carita feliz de Bruno; platillo derecho con una sola cucharada grande de aceite dorado con carita pícara; en la pizarra, números '≈ 70 kcal' bajo el brócoli y '≈ 120 kcal' bajo el aceite. Con 'enorme' la montaña crece; con 'menos' la aguja marca más peso en el aceite aunque ocupa casi nada, el platillo del brócoli sube ligero y el aceite baja y se ríe; Bruno levanta una ceja. Corte: zoom al verde del brócoli que se abre hacia el siguiente plano.",
+   "inicio": 5.493,
+   "fin": 9.106
+  },
+  {
+   "tipo": "dato",
+   "voz": "El pepino y la lechuga son casi pura agua.",
+   "muestra": "Final del plano: con '¿Y el que más llena?' la cámara sube a un podio de tres escalones vacíos con focos y un signo de pregunta; un cortinón cae sobre el escalón alto y se abre en el siguiente corte. Plano base:Lugar: corte de tabla de cortar a ras, luz fresca azulada, vista de frente con una hoja de lechuga y medio pepino cortados. Elementos: pepino grande en rodajas con carita sudando, lechuga con carita asustada, ambos llenos de gotas azules que brillan; una probeta transparente a la derecha que se va llenando; un letrero 'casi todo agua' sobre una cinta. Con 'agua' todas las gotas se juntan y caen a la probeta con sonido de gota, y el pepino queda flaquito y se encoge de hombros; con 'casi pura' la probeta se llena hasta casi arriba. Corte: la última gota cae y salpica hacia el siguiente plano.",
+   "inicio": 9.106,
+   "fin": 11.493
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero el que más llena no es ninguno de esos.",
+   "muestra": "Lugar: podio de carrera en el mercado, vista de frente, sobre un fondo de cuerdas de ring y focos. Elementos: podio de tres escalones vacíos con luces de foco; Bruno, el pepino y la lechuga en fila abajo, mirando hacia arriba; un signo de interrogación grande sobre el escalón alto; foco que baila. Con 'no es ninguno' los tres hacen cara de sorpresa y bajan la mirada; con 'esos' un cortinón cae sobre el escalón más alto. Corte: el cortinón se cierra, pantalla negra un instante, y se abre.",
+   "inicio": 11.493,
+   "fin": 13.751
+  },
+  {
+   "tipo": "dato",
+   "voz": "Entre treinta y ocho comidas, la papa hervida llenó más.",
+   "muestra": "Lugar: el mismo podio ahora iluminado, con treinta y ocho figuritas de comidas pequeñas (croissant, pan, manzana, naranja, huevo, galletas) en dos gradas detrás. Elementos: papa hervida con carita tranquila en el escalón 1 con una medalla dorada y vapor; naranja y avena en los escalones 2 y 3; el croissant diminuto al fondo con cara de 'bueno'; rótulo 'estudio de saciedad, 38 comidas'. Con 'treinta y ocho' las figuritas aparecen por filas con pop; con 'papa hervida' el cortinón sube y la papa salta al escalón uno con un confeti de vapor; la papa ni se inmuta. Corte: confeti sube y se transforma en luces de la esquina naranja.",
+   "inicio": 13.751,
+   "fin": 16.525
+  },
+  {
+   "tipo": "giro",
+   "voz": "En volumen es al revés: si te llenas rápido, no comes.",
+   "muestra": "Lugar: esquina naranja del ring, vista lateral de una mesa con un plato muy grande de ensalada, fondo de lona naranja con focos cálidos. Elementos: una persona estilizada de espaldas (silueta de mascota sin cara realista, solo gorra y manos) con un medidor de barriga de dibujo animado a su lado marcado de 0 a 100; un plato de ensalada enorme con hojas que se hinchan; un reloj de cocina; un plato de pollo y arroz medio vacío al fondo que se queda sin tocar. Con 'llenas' el medidor sube con un zumbido hasta arriba y la silueta suelta el tenedor; con 'no terminas' el plato de pollo y arroz sigue entero y suspira. Corte: el medidor se vacía de golpe y pasa a la báscula.",
+   "inicio": 16.525,
+   "fin": 19.557
+  },
+  {
+   "tipo": "dato",
+   "voz": "El camote da carbohidratos para entrenar fuerte.",
+   "muestra": "Lugar: gimnasio de mercado, rincón naranja con una mancuerna de lata de conservas y una colchoneta, vista frontal. Elementos: Cami el camote grande en el centro con carita decidida y bufanda de vapor; a su lado, bolitas amarillas de energía que flotan y se juntan en una batería de dibujo; una mancuerna hecha con dos latas; una barra de carga que sube; un letrero 'carbohidratos'. Con 'carbohidratos' las bolitas amarillas entran en la batería, que pasa de roja a verde; con 'más fuerte' Cami levanta la mancuerna de latas con un golpe y una chispa. Corte: la mancuerna sube y sale por arriba del cuadro.",
+   "inicio": 19.557,
+   "fin": 21.88
+  },
+  {
+   "tipo": "dato",
+   "voz": "Las arvejas casi duplican la proteína del brócoli.",
+   "muestra": "(Plano del camote: Cami el camote grande con bufanda de vapor levanta una mancuerna de latas y bolitas amarillas de energía llenan una batería con 'carbohidratos'; luego corte a:)Lugar: mesa de mercado de madera con báscula pequeña de cocina digital, vista cenital, fondo cálido naranja. Elementos: vaina de arvejas abierta con cuatro arvejas hermanitas con carita y gorritas; Bruno el brócoli a su lado, ya más pequeño; dos barras de proteína (una verde para el brócoli al 50% de altura, una naranja para las arvejas casi al doble); ambos montones sobre un platillo cada uno marcados '100 g'. Con 'casi duplican' la barra de las arvejas crece justo al doble y las cuatro hermanitas hacen un choque de manos; Bruno mira su barra y se rasca la cabeza. Corte: las barras se estiran y se vuelven cuerdas del ring.",
+   "inicio": 21.88,
+   "fin": 24.396
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y cuál es la buena? Ninguna: hay una para cada etapa.",
+   "muestra": "Lugar: el ring completo visto desde arriba en ángulo, ambos lados iluminados por igual, con la báscula ahora en perfecto equilibrio. Elementos: Bruno y Cami chocan los guantes en el centro, el pepino y la lechuga aplauden en el lado azul, las arvejas y la papa en el lado naranja; un cartel colgado en el centro 'cada una, su etapa'; la aguja de la báscula en el centro verde; confeti de hojas. Con 'ni malas' un cartel de 'buena' y otro de 'mala' se caen y se rompen; con 'cada etapa' el cartel se enciende y los platos suben con un ding. Corte: el confeti de hojas cubre la pantalla.",
+   "inicio": 24.396,
+   "fin": 27.622
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien come lechuga y no sube.",
+   "muestra": "Lugar: salón de gimnasio con espejo de pared, vista frontal de un móvil grande en primer plano con la rutina abierta. Elementos: un plato de lechuga gigante con carita aburrida; una mancuerna; el móvil con un botón de compartir con flecha; una mano que lo toca; otra silueta de amigo a lo lejos que mira su plato con gesto triste. Con 'mándaselo' la flecha de compartir vuela hacia la silueta; con 'lechuga' el plato de lechuga suspira y suelta una hoja marchita. Corte: la flecha cruza la pantalla y entra en la cocina.",
+   "inicio": 27.622,
+   "fin": 29.751
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy: papa hervida para definir, camote para volumen.",
+   "muestra": "Lugar: encimera de cocina con una pizarra de dos columnas, vista frontal, luz de tarde. Elementos: columna azul con una papa hervida con vapor, brócoli, pepino y lechuga; columna naranja con camote y arvejas; un lápiz que subraya; nota adhesiva 'hoy'. Con 'definir' se ilumina la columna azul y los alimentos saltan; con 'volumen' se ilumina la columna naranja y Cami levanta el pulgar. Corte: la pizarra se desliza a la izquierda y entra la noche.",
+   "inicio": 29.751,
+   "fin": 32.719
+  },
+  {
+   "tipo": "problema",
+   "voz": "Semanas de hambre, ensalada tras ensalada, y la báscula ni se mueve.",
+   "muestra": "Lugar: cocina de noche con luz de nevera abierta, vista de frente. Elementos: una persona estilizada con cara cansada y gesto, en pijama, mirando un plato de ensalada vacío sobre la mesa; una pila de cinco platos de ensalada en el fregadero; una báscula de baño en el suelo con la aguja inmóvil y un signo de pregunta sobre ella; un reloj marcando las 22:00; el estómago que gruñe con una onomatopeya. Con 'hambre' el estómago ruge con onda; con 'ni se mueve' la aguja de la báscula se queda quieta con un 'tic'. Corte: un destello de pantalla del móvil que se enciende sobre la mesa.",
+   "inicio": 32.719,
+   "fin": 36.557
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru calorías y proteína ya vienen contadas, y dejas de adivinar.",
+   "muestra": "Lugar: la misma cocina, ahora con luz cálida y la nevera cerrada, vista frontal. Elementos: la misma persona sonriente con cara de alivio, sentada con un móvil grande en las manos que muestra la comida del día con calorías y proteína ya anotadas en dos números grandes (pantalla de plan, estilo app, sin logos reales); un plato bien servido de camote, pollo y arvejas con vapor; Bruno y Cami asomando por detrás del móvil guiñando. Con 'ya vienen contadas' dos cifras con check verde aparecen en la pantalla; con 'dejas de adivinar' la persona suelta un suspiro y el signo de pregunta de la báscula se rompe. Corte: el móvil crece hasta ocupar toda la pantalla.",
+   "inicio": 36.557,
+   "fin": 40.235
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Lugar: fondo liso de crema con el ring de mercado apenas dibujado al fondo con luz suave, vista frontal. Elementos: un iPhone grande al centro con la pantalla de plan de comidas; sobre él una burbuja de comentario con la palabra 'APP' grande; flecha curva que va del comentario al móvil; Bruno y Cami a los lados haciendo un gesto de pulgares; el texto 'Si tienes iPhone, comenta APP y te envío Caluru.' en letras grandes abajo. Con 'comenta APP' la burbuja salta y se lanza hacia el móvil con un ding; con 'te envío' un sobre sale volando del móvil. Fin: los dos personajes saludan y la pantalla se queda quieta.",
+   "inicio": 40.235,
+   "fin": 43.74
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Tu",
+   "inicio": 0.0,
+   "fin": 0.048
+  },
+  {
+   "palabra": "ensalada",
+   "inicio": 0.065,
+   "fin": 0.409
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.452,
+   "fin": 0.532
+  },
+  {
+   "palabra": "definición",
+   "inicio": 0.548,
+   "fin": 1.097
+  },
+  {
+   "palabra": "puede",
+   "inicio": 1.161,
+   "fin": 1.355
+  },
+  {
+   "palabra": "arruinarte",
+   "inicio": 1.419,
+   "fin": 1.935
+  },
+  {
+   "palabra": "el",
+   "inicio": 1.968,
+   "fin": 2.0
+  },
+  {
+   "palabra": "volumen.",
+   "inicio": 2.032,
+   "fin": 2.452
+  },
+  {
+   "palabra": "Dos",
+   "inicio": 2.839,
+   "fin": 2.968
+  },
+  {
+   "palabra": "platos,",
+   "inicio": 3.032,
+   "fin": 3.613
+  },
+  {
+   "palabra": "dos",
+   "inicio": 3.677,
+   "fin": 3.742
+  },
+  {
+   "palabra": "listas",
+   "inicio": 3.806,
+   "fin": 4.129
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.258,
+   "fin": 4.323
+  },
+  {
+   "palabra": "una",
+   "inicio": 4.387,
+   "fin": 4.516
+  },
+  {
+   "palabra": "papa",
+   "inicio": 4.645,
+   "fin": 4.839
+  },
+  {
+   "palabra": "sorpresa.",
+   "inicio": 4.871,
+   "fin": 5.452
+  },
+  {
+   "palabra": "Un",
+   "inicio": 5.613,
+   "fin": 5.677
+  },
+  {
+   "palabra": "plato",
+   "inicio": 5.806,
+   "fin": 6.0
+  },
+  {
+   "palabra": "enorme",
+   "inicio": 6.097,
+   "fin": 6.419
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.452,
+   "fin": 6.516
+  },
+  {
+   "palabra": "brócoli:",
+   "inicio": 6.581,
+   "fin": 7.161
+  },
+  {
+   "palabra": "menos",
+   "inicio": 7.226,
+   "fin": 7.419
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 7.484,
+   "fin": 7.806
+  },
+  {
+   "palabra": "que",
+   "inicio": 7.871,
+   "fin": 7.935
+  },
+  {
+   "palabra": "una",
+   "inicio": 8.0,
+   "fin": 8.065
+  },
+  {
+   "palabra": "cucharada",
+   "inicio": 8.194,
+   "fin": 8.516
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.581,
+   "fin": 8.613
+  },
+  {
+   "palabra": "aceite.",
+   "inicio": 8.645,
+   "fin": 9.097
+  },
+  {
+   "palabra": "El",
+   "inicio": 9.226,
+   "fin": 9.29
+  },
+  {
+   "palabra": "pepino",
+   "inicio": 9.355,
+   "fin": 9.677
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.699,
+   "fin": 9.72
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.742,
+   "fin": 9.774
+  },
+  {
+   "palabra": "lechuga",
+   "inicio": 9.806,
+   "fin": 10.194
+  },
+  {
+   "palabra": "son",
+   "inicio": 10.258,
+   "fin": 10.323
+  },
+  {
+   "palabra": "casi",
+   "inicio": 10.452,
+   "fin": 10.71
+  },
+  {
+   "palabra": "pura",
+   "inicio": 10.839,
+   "fin": 11.032
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 11.097,
+   "fin": 11.484
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 11.613,
+   "fin": 11.742
+  },
+  {
+   "palabra": "el",
+   "inicio": 11.774,
+   "fin": 11.806
+  },
+  {
+   "palabra": "que",
+   "inicio": 11.871,
+   "fin": 11.935
+  },
+  {
+   "palabra": "más",
+   "inicio": 12.0,
+   "fin": 12.129
+  },
+  {
+   "palabra": "llena",
+   "inicio": 12.194,
+   "fin": 12.387
+  },
+  {
+   "palabra": "no",
+   "inicio": 12.581,
+   "fin": 12.645
+  },
+  {
+   "palabra": "es",
+   "inicio": 12.71,
+   "fin": 12.774
+  },
+  {
+   "palabra": "ninguno",
+   "inicio": 12.839,
+   "fin": 13.226
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.29,
+   "fin": 13.355
+  },
+  {
+   "palabra": "esos.",
+   "inicio": 13.419,
+   "fin": 13.742
+  },
+  {
+   "palabra": "Entre",
+   "inicio": 13.871,
+   "fin": 14.065
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 14.129,
+   "fin": 14.323
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.355,
+   "fin": 14.387
+  },
+  {
+   "palabra": "ocho",
+   "inicio": 14.452,
+   "fin": 14.516
+  },
+  {
+   "palabra": "comidas,",
+   "inicio": 14.581,
+   "fin": 15.097
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.129,
+   "fin": 15.161
+  },
+  {
+   "palabra": "papa",
+   "inicio": 15.29,
+   "fin": 15.419
+  },
+  {
+   "palabra": "hervida",
+   "inicio": 15.484,
+   "fin": 15.806
+  },
+  {
+   "palabra": "llenó",
+   "inicio": 15.871,
+   "fin": 16.129
+  },
+  {
+   "palabra": "más.",
+   "inicio": 16.194,
+   "fin": 16.452
+  },
+  {
+   "palabra": "En",
+   "inicio": 16.645,
+   "fin": 16.71
+  },
+  {
+   "palabra": "volumen",
+   "inicio": 16.774,
+   "fin": 17.161
+  },
+  {
+   "palabra": "es",
+   "inicio": 17.226,
+   "fin": 17.29
+  },
+  {
+   "palabra": "al",
+   "inicio": 17.323,
+   "fin": 17.355
+  },
+  {
+   "palabra": "revés:",
+   "inicio": 17.419,
+   "fin": 17.871
+  },
+  {
+   "palabra": "si",
+   "inicio": 17.935,
+   "fin": 18.0
+  },
+  {
+   "palabra": "te",
+   "inicio": 18.065,
+   "fin": 18.129
+  },
+  {
+   "palabra": "llenas",
+   "inicio": 18.161,
+   "fin": 18.387
+  },
+  {
+   "palabra": "rápido,",
+   "inicio": 18.452,
+   "fin": 18.903
+  },
+  {
+   "palabra": "no",
+   "inicio": 18.968,
+   "fin": 19.032
+  },
+  {
+   "palabra": "comes.",
+   "inicio": 19.097,
+   "fin": 19.484
+  },
+  {
+   "palabra": "El",
+   "inicio": 19.677,
+   "fin": 19.742
+  },
+  {
+   "palabra": "camote",
+   "inicio": 19.806,
+   "fin": 20.129
+  },
+  {
+   "palabra": "da",
+   "inicio": 20.194,
+   "fin": 20.258
+  },
+  {
+   "palabra": "carbohidratos",
+   "inicio": 20.323,
+   "fin": 20.839
+  },
+  {
+   "palabra": "para",
+   "inicio": 20.903,
+   "fin": 20.968
+  },
+  {
+   "palabra": "entrenar",
+   "inicio": 21.032,
+   "fin": 21.355
+  },
+  {
+   "palabra": "fuerte.",
+   "inicio": 21.419,
+   "fin": 21.871
+  },
+  {
+   "palabra": "Las",
+   "inicio": 22.0,
+   "fin": 22.129
+  },
+  {
+   "palabra": "arvejas",
+   "inicio": 22.194,
+   "fin": 22.581
+  },
+  {
+   "palabra": "casi",
+   "inicio": 22.645,
+   "fin": 22.839
+  },
+  {
+   "palabra": "duplican",
+   "inicio": 22.903,
+   "fin": 23.29
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.323,
+   "fin": 23.355
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 23.419,
+   "fin": 23.742
+  },
+  {
+   "palabra": "del",
+   "inicio": 23.806,
+   "fin": 23.871
+  },
+  {
+   "palabra": "brócoli.",
+   "inicio": 23.935,
+   "fin": 24.387
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 24.516,
+   "fin": 24.645
+  },
+  {
+   "palabra": "cuál",
+   "inicio": 24.774,
+   "fin": 24.903
+  },
+  {
+   "palabra": "es",
+   "inicio": 24.935,
+   "fin": 24.968
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.032,
+   "fin": 25.097
+  },
+  {
+   "palabra": "buena?",
+   "inicio": 25.129,
+   "fin": 25.613
+  },
+  {
+   "palabra": "Ninguna:",
+   "inicio": 25.677,
+   "fin": 26.258
+  },
+  {
+   "palabra": "hay",
+   "inicio": 26.323,
+   "fin": 26.452
+  },
+  {
+   "palabra": "una",
+   "inicio": 26.516,
+   "fin": 26.645
+  },
+  {
+   "palabra": "para",
+   "inicio": 26.71,
+   "fin": 26.839
+  },
+  {
+   "palabra": "cada",
+   "inicio": 26.968,
+   "fin": 27.097
+  },
+  {
+   "palabra": "etapa.",
+   "inicio": 27.161,
+   "fin": 27.613
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 27.742,
+   "fin": 28.129
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.161,
+   "fin": 28.194
+  },
+  {
+   "palabra": "quien",
+   "inicio": 28.226,
+   "fin": 28.323
+  },
+  {
+   "palabra": "come",
+   "inicio": 28.387,
+   "fin": 28.516
+  },
+  {
+   "palabra": "lechuga",
+   "inicio": 28.581,
+   "fin": 28.903
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.032,
+   "fin": 29.097
+  },
+  {
+   "palabra": "no",
+   "inicio": 29.161,
+   "fin": 29.226
+  },
+  {
+   "palabra": "sube.",
+   "inicio": 29.29,
+   "fin": 29.613
+  },
+  {
+   "palabra": "Hoy:",
+   "inicio": 29.871,
+   "fin": 30.323
+  },
+  {
+   "palabra": "papa",
+   "inicio": 30.355,
+   "fin": 30.516
+  },
+  {
+   "palabra": "hervida",
+   "inicio": 30.581,
+   "fin": 30.839
+  },
+  {
+   "palabra": "para",
+   "inicio": 30.903,
+   "fin": 30.968
+  },
+  {
+   "palabra": "definir,",
+   "inicio": 31.032,
+   "fin": 31.613
+  },
+  {
+   "palabra": "camote",
+   "inicio": 31.71,
+   "fin": 32.0
+  },
+  {
+   "palabra": "para",
+   "inicio": 32.065,
+   "fin": 32.194
+  },
+  {
+   "palabra": "volumen.",
+   "inicio": 32.226,
+   "fin": 32.71
+  },
+  {
+   "palabra": "Semanas",
+   "inicio": 32.839,
+   "fin": 33.29
+  },
+  {
+   "palabra": "de",
+   "inicio": 33.323,
+   "fin": 33.355
+  },
+  {
+   "palabra": "hambre,",
+   "inicio": 33.419,
+   "fin": 33.806
+  },
+  {
+   "palabra": "ensalada",
+   "inicio": 33.903,
+   "fin": 34.323
+  },
+  {
+   "palabra": "tras",
+   "inicio": 34.387,
+   "fin": 34.516
+  },
+  {
+   "palabra": "ensalada,",
+   "inicio": 34.581,
+   "fin": 35.161
+  },
+  {
+   "palabra": "y",
+   "inicio": 35.194,
+   "fin": 35.226
+  },
+  {
+   "palabra": "la",
+   "inicio": 35.258,
+   "fin": 35.29
+  },
+  {
+   "palabra": "báscula",
+   "inicio": 35.355,
+   "fin": 35.677
+  },
+  {
+   "palabra": "ni",
+   "inicio": 35.806,
+   "fin": 35.871
+  },
+  {
+   "palabra": "se",
+   "inicio": 35.935,
+   "fin": 36.0
+  },
+  {
+   "palabra": "mueve.",
+   "inicio": 36.129,
+   "fin": 36.645
+  },
+  {
+   "palabra": "Con",
+   "inicio": 36.677,
+   "fin": 36.71
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 36.774,
+   "fin": 37.097
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 37.161,
+   "fin": 37.548
+  },
+  {
+   "palabra": "y",
+   "inicio": 37.57,
+   "fin": 37.591
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 37.613,
+   "fin": 38.065
+  },
+  {
+   "palabra": "ya",
+   "inicio": 38.129,
+   "fin": 38.258
+  },
+  {
+   "palabra": "vienen",
+   "inicio": 38.323,
+   "fin": 38.581
+  },
+  {
+   "palabra": "contadas,",
+   "inicio": 38.677,
+   "fin": 39.161
+  },
+  {
+   "palabra": "y",
+   "inicio": 39.194,
+   "fin": 39.226
+  },
+  {
+   "palabra": "dejas",
+   "inicio": 39.29,
+   "fin": 39.613
+  },
+  {
+   "palabra": "de",
+   "inicio": 39.635,
+   "fin": 39.656
+  },
+  {
+   "palabra": "adivinar.",
+   "inicio": 39.677,
+   "fin": 40.323
+  },
+  {
+   "palabra": "Si",
+   "inicio": 40.355,
+   "fin": 40.387
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 40.452,
+   "fin": 40.645
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 40.71,
+   "fin": 41.097
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 41.161,
+   "fin": 41.419
+  },
+  {
+   "palabra": "APP",
+   "inicio": 41.484,
+   "fin": 41.742
+  },
+  {
+   "palabra": "y",
+   "inicio": 41.774,
+   "fin": 41.806
+  },
+  {
+   "palabra": "te",
+   "inicio": 41.871,
+   "fin": 41.935
+  },
+  {
+   "palabra": "envío",
+   "inicio": 42.032,
+   "fin": 42.194
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 42.258,
+   "fin": 42.839
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
