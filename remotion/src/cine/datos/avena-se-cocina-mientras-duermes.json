@@ -1,0 +1,837 @@
+{
+ "id": "avena-se-cocina-mientras-duermes",
+ "fondo": "crema",
+ "audio": "audio/avena-se-cocina-mientras-duermes.mp3",
+ "duracion": 43.42,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Y si tu desayuno se cocina solo mientras duermes?",
+   "muestra": "Lugar: dentro de una nevera de noche, encuadre frontal a ras del estante. Elementos: un frasco de cristal enorme en el centro (ocupa dos tercios de la pantalla), Copo el copo de avena con gorro de dormir y los ojos medio cerrados dentro del frasco, un reloj de pared pequeño arriba a la derecha marcando 22:00 visto por la rendija de la puerta, la luna en una ventanita al fondo, escarcha en las esquinas y la bombilla cálida arriba. Acción: al empezar, Copo bosteza y el reloj gira solo; en la palabra «solo» el frasco hace un pequeño rebote y salen tres «Z» flotando; en «duermes» la luna se acerca y brilla. Salida: la puerta de la nevera se cierra de un portazo suave y la pantalla se oscurece un instante.",
+   "inicio": 0.0,
+   "fin": 2.461
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Sin fuego. Y al final, el truco para no aburrirte.",
+   "muestra": "Lugar: la cocina de noche vista desde arriba, una encimera azul oscuro con una hornalla apagada y un cazo vacío a la izquierda, tachados con una gran X roja. Elementos: la hornalla con carita triste, el cazo, un tarro cerrado con candado de lazo en el centro marcado con un interrogante dorado, una cuchara mirando, una taza de café vacía, la luna reflejada en la encimera. Acción: en «Sin fuego» aparece un sello rojo «SIN FUEGO» sobre la hornalla y esta apaga su llamita con un siseo; en «el truco» el tarro del centro se abre un poquito y asoma una estrella dorada que vuelve a esconderse. Salida: el plano se hunde dentro del tarro como un zoom por el cristal.",
+   "inicio": 2.461,
+   "fin": 5.686
+  },
+  {
+   "tipo": "paso",
+   "voz": "Un frasco: avena, yogur natural y un chorrito de leche.",
+   "muestra": "Lugar: primer plano de una mesa de madera clara desde arriba, luz azulada de madrugada. Elementos: un frasco de cristal grande y vacío en el centro, un montoncito de copos de avena en una cuchara de madera a la izquierda (Copo y sus hermanos, con caritas dormilonas), un bote de yogur natural blanco con carita a la derecha, una jarrita de leche arriba, una cucharilla, un reloj pequeño. Acción: en «avena» los copos caen en el frasco y se apilan; en «yogur» una cucharada de yogur cae con un plop y Yogui hace un saludo; en «leche» un chorrito fino cae y Lecha salpica con timidez. Salida: la mano de dibujo invisible ya no aparece; el frasco sube y se llena de luz para pasar a la tapa.",
+   "inicio": 5.686,
+   "fin": 8.912
+  },
+  {
+   "tipo": "paso",
+   "voz": "Fruta encima, tapa, y a la nevera toda la noche.",
+   "muestra": "Lugar: encimera cálida junto a la nevera abierta, plano medio lateral. Elementos: el frasco con la mezcla blanca y cremosa abajo, rodajas de plátano y trocitos de fresa con carita encima, la tapa metálica dorada descendiendo, la nevera abierta a la derecha con su luz y un estante vacío listo, el reloj de pared marcando 22:00, la luna en la ventana. Acción: en «Fruta» caen fresas y plátano con un plop y se saludan; en «tapa» la tapa gira y se cierra con un clic; en «nevera» el frasco se desliza sobre el estante y la puerta se cierra con un golpe suave; en «noche» el cielo de la ventana se oscurece del todo. Salida: la pantalla queda en negro y se oye el zumbido de la nevera.",
+   "inicio": 8.912,
+   "fin": 11.686
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Cómo se ablanda la avena sin fuego?",
+   "muestra": "Lugar: dentro del frasco, corte transversal visto como acuario a media altura, luz azul fría. Elementos: Copo grande en el centro, plano, seco y arrugado, con cara de sed y una gotita de sudor; a su alrededor otros cuatro copos tiesos y apilados como tejas; Yogui y Lecha flotando fuera de él mirando con curiosidad; un cartel de duda con un gran signo de interrogación sobre Copo; el reloj de pared pequeño en una esquina marcando 23:00. Acción: en «ablanda» Copo se toca el cuerpo y suena un crujido seco; en «sin fuego» una llamita dibujada aparece, se tacha y desaparece con un siseo. Salida: un destello sube desde el fondo y la imagen retrocede en el tiempo al flashback de la fábrica.",
+   "inicio": 11.686,
+   "fin": 13.557
+  },
+  {
+   "tipo": "dato",
+   "voz": "Los copos van al vapor y aplastados: son esponjas secas.",
+   "muestra": "Lugar: flashback en sepia dentro de una fábrica de avena de juguete, vista lateral en corte. Elementos: una cinta transportadora con granos de avena redondos y con carita, una nube de vapor blanco a la izquierda saliendo de una caldera pequeña, dos rodillos grandes y brillantes en el centro que aplastan los granos, una bandeja a la derecha con copos ya planos y finísimos, Copo recién aplastado con los ojos en espiral, una etiqueta «vapor» y otra «aplastado». Acción: en «vapor» la nube envuelve los granos y suben mejillas rosadas; en «aplastados» los rodillos bajan con un golpe y los granos salen planos como copos; en «esponjas secas» Copo se arruga, se le ven mil agujeritos y aparece una esponja amarilla dibujada sobre él. Salida: un fundido blanco para volver al frasco de noche.",
+   "inicio": 13.557,
+   "fin": 16.59
+  },
+  {
+   "tipo": "paso",
+   "voz": "Yogur y leche se meten dentro, hora tras hora.",
+   "muestra": "Lugar: dentro del frasco, plano muy cercano al cuerpo de Copo con poros enormes como una esponja, luz azul con reflejos blancos. Elementos: Copo grande a la derecha, lleno de agujeritos; Yogui y Lecha en fila desde la izquierda, empujando para entrar; un reloj grande en el fondo con la aguja girando de 23:00 a 3:00; burbujitas diminutas subiendo; tres copos más pequeños ya hinchados al fondo; una luna que cambia de posición en una ventanita. Acción: en «Yogur» Yogui se mete por un poro con un plop y Copo se hincha un poco; en «leche» Lecha entra detrás y Copo suelta un suspiro de alivio; en «hora tras hora» el reloj acelera, Copo engorda en tres pasos y su gorro se le queda pequeño. Salida: Copo, ya blando y redondo, rebota y la cámara sube hacia la tapa del frasco.",
+   "inicio": 16.59,
+   "fin": 19.041
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y aguanta toda la mañana?",
+   "muestra": "Lugar: una cocina a las 7:00, luz dorada de la mañana entrando por la ventana, plano medio a ras de mesa. Elementos: el frasco hinchado y cremoso en el centro con la fruta encima, una persona de dibujo en pijama (con cara de sueño y un bostezo) a la izquierda con la mano en la barriga, un reloj de pared grande a la derecha marcando 7:00, una taza de café humeante, una mochila lista junto a la puerta, el sol saliendo. Acción: en «aguanta» el estómago de la persona gruñe con un rugido y aparece un signo de interrogación; en «mañana» el sol sube y el reloj salta a las 13:00 con un tic-tac rápido. Salida: la persona se ajusta las gafas y el plano se acerca al frasco.",
+   "inicio": 19.041,
+   "fin": 20.59
+  },
+  {
+   "tipo": "dato",
+   "voz": "Media taza: unas ciento cincuenta calorías y cuatro gramos de fibra, que sacia.",
+   "muestra": "Lugar: una báscula de cocina vista desde arriba sobre una mesa de madera, ambiente de mañana soleada. Elementos: una taza medidora de media taza llena de copos de avena en el centro (grande), una báscula con el número 40 g en su pantalla, un cartel dorado «150 kcal» a la izquierda con una llama pequeña sonriente, otro cartel verde «4 g de fibra» a la derecha con una espiga de trigo sonriente, una barriga dibujada con carita satisfecha abajo, la cuchara y un cuenco. Acción: en «ciento cincuenta calorías» el cartel dorado salta sobre la taza con un ding; en «cuatro gramos de fibra» el cartel verde se une y la espiga saluda; en «saciar» la barriga se infla un poco y sonríe satisfecha. Salida: los carteles se meten dentro del frasco y la cámara enfoca la tapa.",
+   "inicio": 20.59,
+   "fin": 24.783
+  },
+  {
+   "tipo": "giro",
+   "voz": "No necesitaba fuego, solo tiempo, y el tiempo lo pone tu sueño.",
+   "muestra": "Lugar: dormitorio de noche visto desde arriba, en corte como una casa de muñecas con dos plantas: arriba una persona de dibujo durmiendo en la cama bajo la luna, abajo la cocina con la nevera abierta como ventana. Elementos: la cama con la persona durmiendo y tres «Z» saliendo, la luna enorme, la nevera abajo con el frasco brillante en el estante, Copo dentro del frasco ya blando y sonriente con el gorro puesto, un reloj de arena grande en el centro que se vacía, un hilo dorado que une a la persona con el frasco, estrellitas. Acción: en «fuego» una llamita aparece y se apaga con un siseo; en «tiempo» el reloj de arena gira y cae la arena; en «sueño» el hilo dorado late y el frasco se ilumina con un destello. Salida: la luna se apaga y todo se funde en la luz del amanecer.",
+   "inicio": 24.783,
+   "fin": 28.396
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien sale corriendo sin desayunar.",
+   "muestra": "Lugar: un recibidor de casa por la mañana, plano frontal, con la puerta de la calle abierta y luz blanca. Elementos: una persona de dibujo con cara de prisa, mochila a medio poner, un zapato desatado y una tostada en la boca; un reloj de pared enorme marcando 8:05; un llavero cayéndose; un móvil en su mano con una burbuja de chat y un frasco de avena dibujado en el mensaje; un perro mirando; una alfombra. Acción: en «Mándaselo» el móvil lanza una burbuja con el frasco hacia el otro lado con un pop; en «corriendo» la persona se escurre por la puerta dejando una nube de polvo. Salida: la puerta se cierra y el frasco de la burbuja se queda flotando solo.",
+   "inicio": 28.396,
+   "fin": 30.525
+  },
+  {
+   "tipo": "regla",
+   "voz": "Cambia la fruta cada noche y cada desayuno será distinto.",
+   "muestra": "Lugar: la encimera de la cocina vista desde arriba, con cinco frascos alineados como en una fila de estantes, uno por cada día de la semana. Elementos: cinco frascos de cristal iguales con la misma base cremosa de avena; encima de cada uno una fruta distinta con carita (fresa, plátano, manzana roja, arándanos, mango), una tabla de madera con un cuchillo, un calendario pequeño con L M X J V, un mantel de cuadros crema. Acción: en «Cambia» los frutos de un frasco saltan y se cambian por otros con un boing; en «cada noche» una luna pequeña se pone sobre cada frasco, uno tras otro, con un tic; en «distinto» los cinco frascos se iluminan a la vez y las frutas se ríen. Salida: la cámara se aleja y la mesa se oscurece al estilo noche.",
+   "inicio": 30.525,
+   "fin": 33.622
+  },
+  {
+   "tipo": "problema",
+   "voz": "Son las nueve, abres la nevera y no sabes qué cenar.",
+   "muestra": "Lugar: cocina de noche, plano medio frontal frente a una nevera abierta con luz blanca fría. Elementos: una persona de dibujo con cara de cansancio, ojeras y hombros caídos, mirando dentro; la nevera con estantes casi vacíos (medio limón, un tarro solitario, un yogur); un reloj de pared marcando 21:00; un móvil en la mano con la pantalla apagada; un signo de interrogación grande flotando sobre su cabeza; una bolsa de la compra vacía en el suelo. Acción: en «nevera» la luz fría la ilumina y los estantes brillan vacíos; en «no sabes» el signo de interrogación crece y una gota de sudor cae; en «cenar» suspira y el estómago suena. Salida: el reloj salta a las 21:30 y la cocina se enfría.",
+   "inicio": 33.622,
+   "fin": 36.267
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru la semana ya está decidida: abres, cocinas y listo.",
+   "muestra": "Lugar: la misma cocina, ahora cálida y luminosa, plano medio frontal. Elementos: la misma persona de dibujo sonriendo con cara de alivio, con un iPhone grande y brillante en las manos mostrando el plan semanal de Caluru (una cuadrícula de siete días con platos y colores); el reloj de pared marcando 21:00 tranquilo; un frasco de avena a un lado de la encimera; una olla humeante; una luz cálida y estrellitas de alivio alrededor. Acción: en «Caluru» el iPhone crece y se ilumina con un ding; en «decidida» cada día de la semana se llena con un plato y suena un tic en cada uno; en «abres, cocinas y listo» la persona abre la nevera, saca los ingredientes y sonríe con los hombros relajados. Salida: el logo de Caluru aparece sobre el iPhone.",
+   "inicio": 36.267,
+   "fin": 39.848
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Lugar: fondo liso cálido crema con un iPhone grande centrado, el icono de Caluru en pantalla y un frasco de avena dibujado pequeño a un lado. Elementos: el iPhone, un globo de comentario gigante con la palabra APP en mayúsculas, un corazón, una lluvia de confeti suave, el reloj de pared pequeño marcando las 7:00 en una esquina, la luna ya dormida. Acción: en «comenta APP» el globo con APP aparece con un pop y salta; en «te envío Caluru» el icono de la app vuela desde el globo hacia el iPhone con un ding; confeti. Salida: fin con el logo de Caluru fijo.",
+   "inicio": 39.848,
+   "fin": 43.42
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Y",
+   "inicio": 0.0,
+   "fin": 0.043
+  },
+  {
+   "palabra": "si",
+   "inicio": 0.065,
+   "fin": 0.161
+  },
+  {
+   "palabra": "tu",
+   "inicio": 0.194,
+   "fin": 0.242
+  },
+  {
+   "palabra": "desayuno",
+   "inicio": 0.258,
+   "fin": 0.645
+  },
+  {
+   "palabra": "se",
+   "inicio": 0.71,
+   "fin": 0.806
+  },
+  {
+   "palabra": "cocina",
+   "inicio": 0.839,
+   "fin": 1.161
+  },
+  {
+   "palabra": "solo",
+   "inicio": 1.226,
+   "fin": 1.484
+  },
+  {
+   "palabra": "mientras",
+   "inicio": 1.516,
+   "fin": 1.806
+  },
+  {
+   "palabra": "duermes?",
+   "inicio": 1.871,
+   "fin": 2.387
+  },
+  {
+   "palabra": "Sin",
+   "inicio": 2.581,
+   "fin": 2.71
+  },
+  {
+   "palabra": "fuego.",
+   "inicio": 2.839,
+   "fin": 3.161
+  },
+  {
+   "palabra": "Y",
+   "inicio": 3.548,
+   "fin": 3.613
+  },
+  {
+   "palabra": "al",
+   "inicio": 3.645,
+   "fin": 3.677
+  },
+  {
+   "palabra": "final,",
+   "inicio": 3.742,
+   "fin": 4.129
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.194,
+   "fin": 4.258
+  },
+  {
+   "palabra": "truco",
+   "inicio": 4.323,
+   "fin": 4.581
+  },
+  {
+   "palabra": "para",
+   "inicio": 4.645,
+   "fin": 4.774
+  },
+  {
+   "palabra": "no",
+   "inicio": 4.839,
+   "fin": 4.903
+  },
+  {
+   "palabra": "aburrirte.",
+   "inicio": 4.968,
+   "fin": 5.484
+  },
+  {
+   "palabra": "Un",
+   "inicio": 5.806,
+   "fin": 5.935
+  },
+  {
+   "palabra": "frasco:",
+   "inicio": 6.0,
+   "fin": 6.581
+  },
+  {
+   "palabra": "avena,",
+   "inicio": 6.742,
+   "fin": 7.097
+  },
+  {
+   "palabra": "yogur",
+   "inicio": 7.129,
+   "fin": 7.355
+  },
+  {
+   "palabra": "natural",
+   "inicio": 7.548,
+   "fin": 7.742
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.806,
+   "fin": 7.871
+  },
+  {
+   "palabra": "un",
+   "inicio": 7.935,
+   "fin": 8.0
+  },
+  {
+   "palabra": "chorrito",
+   "inicio": 8.097,
+   "fin": 8.387
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.419,
+   "fin": 8.452
+  },
+  {
+   "palabra": "leche.",
+   "inicio": 8.516,
+   "fin": 8.903
+  },
+  {
+   "palabra": "Fruta",
+   "inicio": 9.032,
+   "fin": 9.226
+  },
+  {
+   "palabra": "encima,",
+   "inicio": 9.323,
+   "fin": 9.71
+  },
+  {
+   "palabra": "tapa,",
+   "inicio": 9.806,
+   "fin": 10.194
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.226,
+   "fin": 10.258
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.29,
+   "fin": 10.323
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.355,
+   "fin": 10.387
+  },
+  {
+   "palabra": "nevera",
+   "inicio": 10.452,
+   "fin": 10.71
+  },
+  {
+   "palabra": "toda",
+   "inicio": 10.839,
+   "fin": 11.032
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.065,
+   "fin": 11.097
+  },
+  {
+   "palabra": "noche.",
+   "inicio": 11.161,
+   "fin": 11.613
+  },
+  {
+   "palabra": "¿Cómo",
+   "inicio": 11.806,
+   "fin": 11.935
+  },
+  {
+   "palabra": "se",
+   "inicio": 12.0,
+   "fin": 12.065
+  },
+  {
+   "palabra": "ablanda",
+   "inicio": 12.129,
+   "fin": 12.387
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.452,
+   "fin": 12.484
+  },
+  {
+   "palabra": "avena",
+   "inicio": 12.516,
+   "fin": 12.774
+  },
+  {
+   "palabra": "sin",
+   "inicio": 12.839,
+   "fin": 12.968
+  },
+  {
+   "palabra": "fuego?",
+   "inicio": 13.032,
+   "fin": 13.484
+  },
+  {
+   "palabra": "Los",
+   "inicio": 13.677,
+   "fin": 13.806
+  },
+  {
+   "palabra": "copos",
+   "inicio": 13.903,
+   "fin": 14.129
+  },
+  {
+   "palabra": "van",
+   "inicio": 14.194,
+   "fin": 14.258
+  },
+  {
+   "palabra": "al",
+   "inicio": 14.29,
+   "fin": 14.323
+  },
+  {
+   "palabra": "vapor",
+   "inicio": 14.387,
+   "fin": 14.645
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.71,
+   "fin": 14.774
+  },
+  {
+   "palabra": "aplastados:",
+   "inicio": 14.839,
+   "fin": 15.548
+  },
+  {
+   "palabra": "son",
+   "inicio": 15.613,
+   "fin": 15.742
+  },
+  {
+   "palabra": "esponjas",
+   "inicio": 15.806,
+   "fin": 16.129
+  },
+  {
+   "palabra": "secas.",
+   "inicio": 16.226,
+   "fin": 16.581
+  },
+  {
+   "palabra": "Yogur",
+   "inicio": 16.71,
+   "fin": 16.968
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.0,
+   "fin": 17.032
+  },
+  {
+   "palabra": "leche",
+   "inicio": 17.097,
+   "fin": 17.29
+  },
+  {
+   "palabra": "se",
+   "inicio": 17.323,
+   "fin": 17.355
+  },
+  {
+   "palabra": "meten",
+   "inicio": 17.419,
+   "fin": 17.677
+  },
+  {
+   "palabra": "dentro,",
+   "inicio": 17.742,
+   "fin": 18.129
+  },
+  {
+   "palabra": "hora",
+   "inicio": 18.194,
+   "fin": 18.387
+  },
+  {
+   "palabra": "tras",
+   "inicio": 18.452,
+   "fin": 18.645
+  },
+  {
+   "palabra": "hora.",
+   "inicio": 18.742,
+   "fin": 19.0
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 19.161,
+   "fin": 19.226
+  },
+  {
+   "palabra": "aguanta",
+   "inicio": 19.29,
+   "fin": 19.613
+  },
+  {
+   "palabra": "toda",
+   "inicio": 19.742,
+   "fin": 19.871
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.935,
+   "fin": 20.0
+  },
+  {
+   "palabra": "mañana?",
+   "inicio": 20.065,
+   "fin": 20.387
+  },
+  {
+   "palabra": "Media",
+   "inicio": 20.71,
+   "fin": 20.968
+  },
+  {
+   "palabra": "taza:",
+   "inicio": 21.032,
+   "fin": 21.484
+  },
+  {
+   "palabra": "unas",
+   "inicio": 21.548,
+   "fin": 21.742
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 21.774,
+   "fin": 21.935
+  },
+  {
+   "palabra": "cincuenta",
+   "inicio": 22.0,
+   "fin": 22.323
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 22.387,
+   "fin": 22.774
+  },
+  {
+   "palabra": "y",
+   "inicio": 22.839,
+   "fin": 22.968
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 23.0,
+   "fin": 23.161
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 23.29,
+   "fin": 23.548
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.581,
+   "fin": 23.613
+  },
+  {
+   "palabra": "fibra,",
+   "inicio": 23.677,
+   "fin": 24.065
+  },
+  {
+   "palabra": "que",
+   "inicio": 24.129,
+   "fin": 24.194
+  },
+  {
+   "palabra": "sacia.",
+   "inicio": 24.258,
+   "fin": 24.742
+  },
+  {
+   "palabra": "No",
+   "inicio": 24.903,
+   "fin": 24.968
+  },
+  {
+   "palabra": "necesitaba",
+   "inicio": 25.0,
+   "fin": 25.419
+  },
+  {
+   "palabra": "fuego,",
+   "inicio": 25.484,
+   "fin": 25.935
+  },
+  {
+   "palabra": "solo",
+   "inicio": 26.0,
+   "fin": 26.194
+  },
+  {
+   "palabra": "tiempo,",
+   "inicio": 26.258,
+   "fin": 26.774
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.806,
+   "fin": 26.839
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.903,
+   "fin": 26.968
+  },
+  {
+   "palabra": "tiempo",
+   "inicio": 27.032,
+   "fin": 27.29
+  },
+  {
+   "palabra": "lo",
+   "inicio": 27.419,
+   "fin": 27.484
+  },
+  {
+   "palabra": "pone",
+   "inicio": 27.548,
+   "fin": 27.742
+  },
+  {
+   "palabra": "tu",
+   "inicio": 27.806,
+   "fin": 27.871
+  },
+  {
+   "palabra": "sueño.",
+   "inicio": 27.935,
+   "fin": 28.355
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 28.516,
+   "fin": 28.903
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.935,
+   "fin": 28.968
+  },
+  {
+   "palabra": "quien",
+   "inicio": 29.0,
+   "fin": 29.097
+  },
+  {
+   "palabra": "sale",
+   "inicio": 29.161,
+   "fin": 29.355
+  },
+  {
+   "palabra": "corriendo",
+   "inicio": 29.419,
+   "fin": 29.774
+  },
+  {
+   "palabra": "sin",
+   "inicio": 29.806,
+   "fin": 29.871
+  },
+  {
+   "palabra": "desayunar.",
+   "inicio": 29.935,
+   "fin": 30.387
+  },
+  {
+   "palabra": "Cambia",
+   "inicio": 30.645,
+   "fin": 30.839
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.871,
+   "fin": 30.903
+  },
+  {
+   "palabra": "fruta",
+   "inicio": 30.968,
+   "fin": 31.226
+  },
+  {
+   "palabra": "cada",
+   "inicio": 31.29,
+   "fin": 31.419
+  },
+  {
+   "palabra": "noche",
+   "inicio": 31.484,
+   "fin": 31.742
+  },
+  {
+   "palabra": "y",
+   "inicio": 31.871,
+   "fin": 31.935
+  },
+  {
+   "palabra": "cada",
+   "inicio": 32.0,
+   "fin": 32.129
+  },
+  {
+   "palabra": "desayuno",
+   "inicio": 32.194,
+   "fin": 32.581
+  },
+  {
+   "palabra": "será",
+   "inicio": 32.645,
+   "fin": 32.806
+  },
+  {
+   "palabra": "distinto.",
+   "inicio": 32.839,
+   "fin": 33.516
+  },
+  {
+   "palabra": "Son",
+   "inicio": 33.742,
+   "fin": 33.871
+  },
+  {
+   "palabra": "las",
+   "inicio": 33.935,
+   "fin": 34.0
+  },
+  {
+   "palabra": "nueve,",
+   "inicio": 34.065,
+   "fin": 34.452
+  },
+  {
+   "palabra": "abres",
+   "inicio": 34.516,
+   "fin": 34.71
+  },
+  {
+   "palabra": "la",
+   "inicio": 34.742,
+   "fin": 34.774
+  },
+  {
+   "palabra": "nevera",
+   "inicio": 34.903,
+   "fin": 35.097
+  },
+  {
+   "palabra": "y",
+   "inicio": 35.161,
+   "fin": 35.226
+  },
+  {
+   "palabra": "no",
+   "inicio": 35.29,
+   "fin": 35.355
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 35.419,
+   "fin": 35.677
+  },
+  {
+   "palabra": "qué",
+   "inicio": 35.742,
+   "fin": 35.806
+  },
+  {
+   "palabra": "cenar.",
+   "inicio": 35.903,
+   "fin": 36.323
+  },
+  {
+   "palabra": "Con",
+   "inicio": 36.387,
+   "fin": 36.452
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 36.548,
+   "fin": 36.774
+  },
+  {
+   "palabra": "la",
+   "inicio": 36.806,
+   "fin": 36.839
+  },
+  {
+   "palabra": "semana",
+   "inicio": 36.903,
+   "fin": 37.161
+  },
+  {
+   "palabra": "ya",
+   "inicio": 37.226,
+   "fin": 37.355
+  },
+  {
+   "palabra": "está",
+   "inicio": 37.452,
+   "fin": 37.613
+  },
+  {
+   "palabra": "decidida:",
+   "inicio": 37.677,
+   "fin": 38.258
+  },
+  {
+   "palabra": "abres,",
+   "inicio": 38.323,
+   "fin": 38.71
+  },
+  {
+   "palabra": "cocinas",
+   "inicio": 38.806,
+   "fin": 39.226
+  },
+  {
+   "palabra": "y",
+   "inicio": 39.258,
+   "fin": 39.29
+  },
+  {
+   "palabra": "listo.",
+   "inicio": 39.355,
+   "fin": 39.935
+  },
+  {
+   "palabra": "Si",
+   "inicio": 39.968,
+   "fin": 40.0
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 40.065,
+   "fin": 40.323
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 40.452,
+   "fin": 40.71
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 40.774,
+   "fin": 41.032
+  },
+  {
+   "palabra": "APP",
+   "inicio": 41.097,
+   "fin": 41.29
+  },
+  {
+   "palabra": "y",
+   "inicio": 41.355,
+   "fin": 41.419
+  },
+  {
+   "palabra": "te",
+   "inicio": 41.484,
+   "fin": 41.548
+  },
+  {
+   "palabra": "envío",
+   "inicio": 41.645,
+   "fin": 41.871
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 41.935,
+   "fin": 42.516
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
