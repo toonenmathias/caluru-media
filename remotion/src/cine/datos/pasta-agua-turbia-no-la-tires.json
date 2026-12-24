@@ -1,0 +1,825 @@
+{
+ "id": "pasta-agua-turbia-no-la-tires",
+ "fondo": "crema",
+ "audio": "audio/pasta-agua-turbia-no-la-tires.mp3",
+ "duracion": 40.25,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Echas aceite al agua de la pasta, pero eso es lo de menos.",
+   "muestra": "LUGAR: corte lateral de una olla enorme llena de agua turquesa hirviendo, burbujas subiendo, vapor blanco arriba y borde de cocina de azulejo crema detrás. ELEMENTOS: la olla ocupa todo el cuadro; Gota (una gota dorada de aceite con carita asustada, tamaño medio) cae desde arriba por el centro; una capa finita de aceite dorado se forma en la superficie; abajo, seis espaguetis con carita (Espagui, el del centro, lleva gorro de baño rojo) enredados en nudo; cuatro burbujas grandes con brillo; una botella de aceite pequeña y torcida en la esquina superior derecha. ACCIONES: al decir «aceite» la Gota cae y hace splash suave; en «pero eso es lo de menos» la gota flota y se encoge de hombros mientras los espaguetis de abajo siguen pegados y miran hacia arriba con cara de «¿y yo?». Un texto grande «ACEITE» aparece sobre la capa dorada con una pequeña cruz roja a «lo de menos». TRANSICIÓN: la cámara baja por el agua hacia el nudo de espaguetis.",
+   "inicio": 0.0,
+   "fin": 2.977
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Lo grave lo haces al final, y lo verás.",
+   "muestra": "LUGAR: de ras de la mesa de cocina, vista frontal de un escurridor metálico en el fregadero, con la ventana de la cocina de tarde al fondo y azulejos verdes. ELEMENTOS: el colador grande en el centro lleno de espaguetis cocidos humeantes con carita (Espagui con gorro de baño rojo asoma el primero), el grifo curvo arriba a la derecha con una gota colgando, una olla vacía a la izquierda inclinada con la última agua turbia cayendo por el desagüe, una flecha roja gruesa de «¡AL FINAL!» curva apuntando al grifo, un reloj pequeño de pared con las manecillas girando rápido. ACCIONES: en «al final» el grifo gira y empieza a abrirse con un chirrido; en «lo verás» un ojo grande se dibuja en la esquina y la gota del grifo tiembla. Los espaguetis tragan saliva y se miran entre ellos. TRANSICIÓN: el chorro del grifo se vuelve cortina blanca que cubre la pantalla y se abre sobre la siguiente escena.",
+   "inicio": 2.977,
+   "fin": 5.17
+  },
+  {
+   "tipo": "paso",
+   "voz": "El aceite flota; abajo, los espaguetis se pegan igual.",
+   "muestra": "LUGAR: corte lateral de la olla, más cerca que en el hook, mitad superior aire y vapor, mitad inferior agua turquesa. ELEMENTOS: una capa dorada de aceite flotando arriba como una tira de mantequilla fina que ocupa todo el ancho, con Gota arriba tumbada y relajada como en una hamaca con gafas de sol; debajo, cinco espaguetis con carita agarrados en nudo en el fondo de la olla (Espagui con gorro en el centro, cara de apuro); burbujas subiendo que se paran al chocar con la capa de aceite; una flecha de línea punteada entre la capa y los espaguetis con una gran «X» roja. ACCIONES: en «flota» la capa de aceite sube un poco y Gota se acomoda; en «abajo» la cámara baja y se ve el nudo; en «se pegan igual» los espaguetis se aprietan más y suben signos de exclamación. TRANSICIÓN: zoom hacia dentro del nudo, entre dos espaguetis.",
+   "inicio": 5.17,
+   "fin": 8.332
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Entonces quién es el pegamento? Ellos mismos.",
+   "muestra": "LUGAR: ampliación microscópica, un hueco entre dos espaguetis enormes cuya superficie ocupa el fondo, con tono turquesa lechoso y reflejos como de lupa dibujada con borde circular. ELEMENTOS: dos paredes curvas de espagueti arriba y abajo (de color amarillo mantequilla con textura de granitos), ocho Granitos de almidón blancos, redondos y con manitas pegajosas flotando en el medio; un cartel de «PEGAMENTO» con interrogación enorme arriba al centro; Espagui asoma por un lado con gorro, mirando de reojo; una lupa dibujada con borde rojo en una esquina. ACCIONES: en «quién es el pegamento» aparece un gran signo de interrogación sobre los granitos y se mueven nerviosos; en «Ellos mismos» una flecha curva sale de la superficie del espagueti hacia los granitos y los granitos se agarran de la mano uniendo las dos paredes en un puente blanco. TRANSICIÓN: los granitos hacen un plop y se hinchan, y la lupa se aleja.",
+   "inicio": 8.332,
+   "fin": 11.106
+  },
+  {
+   "tipo": "dato",
+   "voz": "Se hinchan y sueltan almidón: cien gramos secos pesan más del doble.",
+   "muestra": "PLANO A: dentro del agua, tres espaguetis largos con carita hinchándose como globos, cada uno con una burbuja de agua que entra por pequeñas flechas azules; los Granitos blancos se desprenden de la superficie y flotan como lluvia de nieve alrededor, brillantes. PLANO B (corte en «cien gramos»): fondo de mesa de madera, una balanza de cocina de lado, a la izquierda un montoncito pequeño de pasta seca con la etiqueta «100 g» y a la derecha un plato hondo con la pasta cocida, humeante y mucho más grande, con la etiqueta «más del doble». Entre ambos una flecha curva con una gota de agua. ACCIONES: en «se hinchan» los espaguetis crecen con un boing suave; en «sueltan almidón» los granitos salen volando; en «cien gramos secos» aparece la balanza con la aguja a 100 g y en «más del doble» el plato grande hace bajar la aguja con un golpe, el número cambia a un «2×» enorme. TRANSICIÓN: la balanza se hunde en el agua y se abre una vista cenital de la olla.",
+   "inicio": 11.106,
+   "fin": 14.622
+  },
+  {
+   "tipo": "paso",
+   "voz": "Por eso se remueve el primer minuto, como cacao en leche.",
+   "muestra": "LUGAR: vista cenital de la olla con agua turquesa, la cuchara de madera grande entrando desde la derecha; a la izquierda una taza blanca con leche y cacao, en pequeño, también remolinando. ELEMENTOS: la olla redonda ocupando casi todo el cuadro, el remolino en espiral del agua con flechas blancas curvas, siete espaguetis con carita (Espagui con gorro rojo) formando una estrella que empieza a girar, Granitos blancos dispersándose en espiral en vez de agruparse, un temporizador grande dibujado en la esquina superior con «1 min» y aguja rodando, la taza de cacao arriba a la izquierda con una cucharita removiendo los grumos marrones. ACCIONES: en «se remueve» la cuchara gira y los espaguetis se separan con un sonido de «shhh»; en «primer minuto» el temporizador arranca y el aro se llena de verde; en «cacao en la leche» un recuadro con la taza hace el mismo giro y los grumos se deshacen. Los granitos ya no pegan, cada espagueti aparece solo y feliz. TRANSICIÓN: el remolino se va y el agua se vuelve blanca y el plano cambia al fregadero.",
+   "inicio": 14.622,
+   "fin": 17.299
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y si la enjuagas? Ahí viene lo peor.",
+   "muestra": "LUGAR: fregadero visto de lado, con el grifo curvo arriba a la izquierda y el colador metálico lleno de pasta a la derecha, ventana nocturna al fondo con luna pequeña y luz cálida de lámpara de cocina. ELEMENTOS: el colador con muchos espaguetis con carita (Espagui con gorro rojo en el borde, con la cara de miedo), el chorro de agua clara del grifo, una nube de vapor, el desagüe oscuro al fondo con borde de metal brillante, unos Granitos blancos asustados agarrados a los espaguetis por las manitas, un cartel pequeño de peligro en rojo con «¡PELIGRO!» arriba a la derecha, la sombra de una mano abriendo el grifo a la izquierda. ACCIONES: en «grifo» la mano abre el chorro con un chorro sonoro; en «lo peor» el chorro se vuelve más fuerte y las caras de los espaguetis cambian a pánico; un trueno pequeño dibujado como zigzag amarillo. TRANSICIÓN: el chorro pasa por delante de la cámara y limpia la imagen.",
+   "inicio": 17.299,
+   "fin": 19.428
+  },
+  {
+   "tipo": "paso",
+   "voz": "El agua se lleva el almidón y la salsa resbala.",
+   "muestra": "PLANO A (hasta «se lleva el almidón»): primer plano del colador bajo el chorro: los Granitos blancos son arrastrados por el agua, saltan de los espaguetis, se deslizan por una rampa de acero y caen en espiral por el desagüe diciendo «¡aaaay!» con las manitas arriba; los espaguetis quedan lisos y brillantes, desnudos, con cara de resbalón. PLANO B (corte en «la salsa resbala»): plato hondo blanco visto desde arriba sobre mantel de cuadros crema y rojo, con espaguetis lisos en el centro y salsa de tomate con carita (Tomate, roja y simpática) que se desliza por el espagueti como una tobogán y se acumula en el borde del plato en un charco; un tenedor al lado con un espagueti que se escurre, signos de exclamación. ACCIONES: en «se lleva» los granitos se van; en «resbala» la salsa cae por los espaguetis y deja una mancha roja en el fondo del plato. TRANSICIÓN: el charco rojo del fondo se vuelve un círculo de iris que se cierra.",
+   "inicio": 19.428,
+   "fin": 21.794
+  },
+  {
+   "tipo": "giro",
+   "voz": "¡Un cucharón de esa agua y la salsa se agarra a cada espagueti!",
+   "muestra": "LUGAR: cocina de restaurante vista desde arriba, la sartén ancha en el centro con salsa de tomate, la olla blanca con agua turbia lechosa a la derecha, tabla de madera con albahaca a la izquierda, llama azul bajo la sartén, baldosas oscuras de fondo. ELEMENTOS: sartén grande con la salsa roja burbujeando, un cucharón metálico enorme que baja de la olla lleno de agua lechosa con granitos blancos sonrientes nadando dentro, ocho espaguetis con carita (Espagui con gorro rojo en el centro), Tomate la salsa con cara que se pone brillante, una estrella de brillo en la salsa, un cartel pequeño con «¡CREMOSA!» y un chef-cucharón dibujado con corona de oro sobre el cucharón. ACCIONES: en «cucharón» el cucharón vuelca el agua turbia en la salsa con un chorro blanco y la salsa cambia de aguada a espesa y cremosa; en «se agarra» los granitos de almidón dan la mano a la salsa y a cada espagueti, pegando una capa roja y brillante en cada uno; en «cada espagueti» un zoom a un espagueti completamente cubierto de salsa. Espagui sonríe con orgullo. TRANSICIÓN: la capa roja brillante del espagueti se abre y revela la siguiente escena.",
+   "inicio": 21.794,
+   "fin": 24.88
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien enjuaga la pasta en el grifo.",
+   "muestra": "LUGAR: cocina doméstica a la hora de cenar, vista frontal de la encimera con luz cálida, una mano que sostiene un móvil que ocupa la mitad derecha del cuadro con el reel en pantalla y el botón de enviar (avión de papel) brillante. ELEMENTOS: a la izquierda, una persona dibujada de espaldas (camiseta naranja) junto al fregadero, con un colador en las manos lleno de pasta y el grifo abierto, con una cara cómica de reojo; una olla humeante al fondo; Espagui asomando por el colador, con la cara de «no lo hagas»; el móvil con una pequeña lista de contactos y un corazón; un avioncito de papel dibujado. ACCIONES: en «Mándaselo» el avioncito sale volando del móvil hacia la persona; en «grifo» el chorro de agua se corta de golpe y la persona se queda quieta con la boca abierta. TRANSICIÓN: el avioncito atraviesa la pantalla.",
+   "inicio": 24.88,
+   "fin": 26.848
+  },
+  {
+   "tipo": "regla",
+   "voz": "Remueve al principio, no enjuagues y guarda una taza.",
+   "muestra": "LUGAR: encimera de cocina de madera cálida vista desde arriba, con tres casillas dibujadas como tarjetas grandes sobre la mesa. ELEMENTOS: tres tarjetas en fila: 1) cuchara de madera con remolino y «1 min» (aparece con un tic verde); 2) grifo con una gran cruz roja y la leyenda «no enjuagues»; 3) una taza de cerámica azul con agua turbia dentro, con una pequeña carita de granito blanco que sonríe y la leyenda «guarda una taza». Debajo, Espagui con su gorro rojo en un platito, haciendo gesto de aprobación. ACCIONES: en «Remueve» la primera tarjeta cae sobre la mesa con su tic; en «no enjuagues» cae la segunda con un golpe y una cruz; en «una taza» la tercera cae y la taza se llena de agua turbia con un plop. Las tres tarjetas se sacuden suavemente. TRANSICIÓN: las tarjetas se barajan y se apilan hasta quedar un montón, que sale volando fuera del plano.",
+   "inicio": 26.848,
+   "fin": 29.88
+  },
+  {
+   "tipo": "problema",
+   "voz": "Entre tantos trucos, cocinar parece un examen que siempre suspendes.",
+   "muestra": "LUGAR: cocina doméstica de noche, vista frontal con la ventana oscura al fondo y luz cálida de lámpara sobre la mesa. ELEMENTOS: una persona dibujada sentada en la mesa (sudadera verde, cara cansada con ojeras suaves, mano en la frente) frente a una olla humeante en la encimera y muchos papelitos de trucos que flotan a su alrededor, cada uno con una frase contradictoria («aceite», «grifo», «sal», «tapa»), un cuaderno con una nota grande en rojo «SUSPENSO 4/10» con un lápiz, un móvil apagado a un lado, un reloj de pared con las manecillas en las nueve, la olla con humo. ACCIONES: en «tantos trucos» los papelitos aparecen uno a uno y dan vueltas alrededor de la cabeza; en «examen» el cuaderno aparece con la nota roja y un sello rojo «SUSPENSO»; en «siempre suspendes» la persona suelta un suspiro largo y la cabeza cae sobre la mano. TRANSICIÓN: los papelitos se arrugan en una bola y desaparecen por arriba.",
+   "inicio": 29.88,
+   "fin": 33.041
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru sigues un paso, luego otro, y cocinar deja de darte miedo.",
+   "muestra": "LUGAR: la misma cocina de noche, ahora más luminosa y cálida, con la ventana dejando ver estrellas y la lámpara más viva. ELEMENTOS: la misma persona de sudadera verde, ahora sonriendo aliviada con los hombros relajados, sostiene un móvil muy grande y centrado que muestra el modo cocina de Caluru con un paso grande y un temporizador (texto de ejemplo «Paso 2: remueve 1 minuto»), una olla con pasta bien separada y humeante en la encimera, la cuchara de madera, Espagui con gorro rojo en el borde de la olla haciendo un pulgar arriba, una tarjeta pequeña con el logo de Caluru (brote verde con cabeza redonda) arriba a la derecha, un cuaderno cerrado a un lado con un sello verde «APROBADO». ACCIONES: en «un paso» el primer paso se ilumina en el móvil con un tic; en «luego otro» el siguiente paso sube y se ilumina; en «deja de darte miedo» el cuaderno se cierra, la persona sonríe de oreja a oreja y caen unas chispas verdes. TRANSICIÓN: el móvil crece hasta ocupar toda la pantalla y se funde con la tarjeta final.",
+   "inicio": 33.041,
+   "fin": 36.719
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "LUGAR: fondo liso crema cálido con un patrón suave de espaguetis y burbujas en esquina, centrado y limpio. ELEMENTOS: el logo de Caluru (brote verde con cabeza redonda) grande en el centro con halo suave, un iPhone dibujado con el modo cocina en la pantalla, una burbuja de comentario grande con la palabra «APP» en verde, Espagui con gorro rojo en una esquina saludando, un pequeño corazón y un avioncito de papel con rayas. ACCIONES: en «iPhone» el móvil aparece con un pequeño salto; en «comenta APP» la burbuja de comentario se infla con la palabra APP y rebota; en «te envío Caluru» el avioncito sale volando de la burbuja hacia el logo y el logo hace un destello. Espagui guiña un ojo. TRANSICIÓN: ninguna, final, se mantiene la imagen con un leve latido del logo.",
+   "inicio": 36.719,
+   "fin": 40.25
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Echas",
+   "inicio": 0.0,
+   "fin": 0.226
+  },
+  {
+   "palabra": "aceite",
+   "inicio": 0.258,
+   "fin": 0.538
+  },
+  {
+   "palabra": "al",
+   "inicio": 0.581,
+   "fin": 0.677
+  },
+  {
+   "palabra": "agua",
+   "inicio": 0.71,
+   "fin": 0.879
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.903,
+   "fin": 0.952
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.968,
+   "fin": 1.016
+  },
+  {
+   "palabra": "pasta,",
+   "inicio": 1.032,
+   "fin": 1.419
+  },
+  {
+   "palabra": "pero",
+   "inicio": 1.677,
+   "fin": 1.806
+  },
+  {
+   "palabra": "eso",
+   "inicio": 2.0,
+   "fin": 2.194
+  },
+  {
+   "palabra": "es",
+   "inicio": 2.226,
+   "fin": 2.258
+  },
+  {
+   "palabra": "lo",
+   "inicio": 2.323,
+   "fin": 2.355
+  },
+  {
+   "palabra": "de",
+   "inicio": 2.387,
+   "fin": 2.452
+  },
+  {
+   "palabra": "menos.",
+   "inicio": 2.548,
+   "fin": 3.032
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 3.097,
+   "fin": 3.161
+  },
+  {
+   "palabra": "grave",
+   "inicio": 3.29,
+   "fin": 3.419
+  },
+  {
+   "palabra": "lo",
+   "inicio": 3.484,
+   "fin": 3.548
+  },
+  {
+   "palabra": "haces",
+   "inicio": 3.581,
+   "fin": 3.742
+  },
+  {
+   "palabra": "al",
+   "inicio": 3.806,
+   "fin": 3.871
+  },
+  {
+   "palabra": "final,",
+   "inicio": 3.935,
+   "fin": 4.387
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.419,
+   "fin": 4.452
+  },
+  {
+   "palabra": "lo",
+   "inicio": 4.581,
+   "fin": 4.613
+  },
+  {
+   "palabra": "verás.",
+   "inicio": 4.645,
+   "fin": 5.226
+  },
+  {
+   "palabra": "El",
+   "inicio": 5.29,
+   "fin": 5.355
+  },
+  {
+   "palabra": "aceite",
+   "inicio": 5.452,
+   "fin": 5.742
+  },
+  {
+   "palabra": "flota;",
+   "inicio": 5.806,
+   "fin": 6.387
+  },
+  {
+   "palabra": "abajo,",
+   "inicio": 6.581,
+   "fin": 6.903
+  },
+  {
+   "palabra": "los",
+   "inicio": 6.935,
+   "fin": 6.968
+  },
+  {
+   "palabra": "espaguetis",
+   "inicio": 7.032,
+   "fin": 7.484
+  },
+  {
+   "palabra": "se",
+   "inicio": 7.548,
+   "fin": 7.613
+  },
+  {
+   "palabra": "pegan",
+   "inicio": 7.677,
+   "fin": 7.871
+  },
+  {
+   "palabra": "igual.",
+   "inicio": 7.903,
+   "fin": 8.29
+  },
+  {
+   "palabra": "¿Entonces",
+   "inicio": 8.452,
+   "fin": 8.903
+  },
+  {
+   "palabra": "quién",
+   "inicio": 9.032,
+   "fin": 9.161
+  },
+  {
+   "palabra": "es",
+   "inicio": 9.194,
+   "fin": 9.226
+  },
+  {
+   "palabra": "el",
+   "inicio": 9.29,
+   "fin": 9.323
+  },
+  {
+   "palabra": "pegamento?",
+   "inicio": 9.355,
+   "fin": 9.968
+  },
+  {
+   "palabra": "Ellos",
+   "inicio": 10.129,
+   "fin": 10.452
+  },
+  {
+   "palabra": "mismos.",
+   "inicio": 10.516,
+   "fin": 11.161
+  },
+  {
+   "palabra": "Se",
+   "inicio": 11.226,
+   "fin": 11.29
+  },
+  {
+   "palabra": "hinchan",
+   "inicio": 11.355,
+   "fin": 11.677
+  },
+  {
+   "palabra": "y",
+   "inicio": 11.71,
+   "fin": 11.742
+  },
+  {
+   "palabra": "sueltan",
+   "inicio": 11.806,
+   "fin": 12.065
+  },
+  {
+   "palabra": "almidón:",
+   "inicio": 12.129,
+   "fin": 12.71
+  },
+  {
+   "palabra": "cien",
+   "inicio": 12.774,
+   "fin": 12.903
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 12.968,
+   "fin": 13.226
+  },
+  {
+   "palabra": "secos",
+   "inicio": 13.323,
+   "fin": 13.484
+  },
+  {
+   "palabra": "pesan",
+   "inicio": 13.548,
+   "fin": 13.806
+  },
+  {
+   "palabra": "más",
+   "inicio": 13.935,
+   "fin": 14.065
+  },
+  {
+   "palabra": "del",
+   "inicio": 14.129,
+   "fin": 14.194
+  },
+  {
+   "palabra": "doble.",
+   "inicio": 14.258,
+   "fin": 14.71
+  },
+  {
+   "palabra": "Por",
+   "inicio": 14.742,
+   "fin": 14.774
+  },
+  {
+   "palabra": "eso",
+   "inicio": 14.839,
+   "fin": 14.968
+  },
+  {
+   "palabra": "se",
+   "inicio": 15.032,
+   "fin": 15.097
+  },
+  {
+   "palabra": "remueve",
+   "inicio": 15.161,
+   "fin": 15.419
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.452,
+   "fin": 15.484
+  },
+  {
+   "palabra": "primer",
+   "inicio": 15.548,
+   "fin": 15.742
+  },
+  {
+   "palabra": "minuto,",
+   "inicio": 15.806,
+   "fin": 16.258
+  },
+  {
+   "palabra": "como",
+   "inicio": 16.355,
+   "fin": 16.452
+  },
+  {
+   "palabra": "cacao",
+   "inicio": 16.516,
+   "fin": 16.774
+  },
+  {
+   "palabra": "en",
+   "inicio": 16.806,
+   "fin": 16.839
+  },
+  {
+   "palabra": "leche.",
+   "inicio": 16.903,
+   "fin": 17.29
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 17.419,
+   "fin": 17.484
+  },
+  {
+   "palabra": "si",
+   "inicio": 17.548,
+   "fin": 17.613
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.677,
+   "fin": 17.71
+  },
+  {
+   "palabra": "enjuagas?",
+   "inicio": 17.742,
+   "fin": 18.387
+  },
+  {
+   "palabra": "Ahí",
+   "inicio": 18.452,
+   "fin": 18.645
+  },
+  {
+   "palabra": "viene",
+   "inicio": 18.71,
+   "fin": 18.903
+  },
+  {
+   "palabra": "lo",
+   "inicio": 18.935,
+   "fin": 18.968
+  },
+  {
+   "palabra": "peor.",
+   "inicio": 19.032,
+   "fin": 19.419
+  },
+  {
+   "palabra": "El",
+   "inicio": 19.548,
+   "fin": 19.677
+  },
+  {
+   "palabra": "agua",
+   "inicio": 19.774,
+   "fin": 19.871
+  },
+  {
+   "palabra": "se",
+   "inicio": 19.935,
+   "fin": 20.0
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 20.032,
+   "fin": 20.215
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.236,
+   "fin": 20.258
+  },
+  {
+   "palabra": "almidón",
+   "inicio": 20.323,
+   "fin": 20.71
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.742,
+   "fin": 20.774
+  },
+  {
+   "palabra": "la",
+   "inicio": 20.806,
+   "fin": 20.839
+  },
+  {
+   "palabra": "salsa",
+   "inicio": 20.968,
+   "fin": 21.226
+  },
+  {
+   "palabra": "resbala.",
+   "inicio": 21.323,
+   "fin": 21.871
+  },
+  {
+   "palabra": "¡Un",
+   "inicio": 21.914,
+   "fin": 22.0
+  },
+  {
+   "palabra": "cucharón",
+   "inicio": 22.065,
+   "fin": 22.387
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.452,
+   "fin": 22.516
+  },
+  {
+   "palabra": "esa",
+   "inicio": 22.613,
+   "fin": 22.71
+  },
+  {
+   "palabra": "agua",
+   "inicio": 22.774,
+   "fin": 22.968
+  },
+  {
+   "palabra": "y",
+   "inicio": 23.032,
+   "fin": 23.097
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.129,
+   "fin": 23.161
+  },
+  {
+   "palabra": "salsa",
+   "inicio": 23.226,
+   "fin": 23.419
+  },
+  {
+   "palabra": "se",
+   "inicio": 23.484,
+   "fin": 23.548
+  },
+  {
+   "palabra": "agarra",
+   "inicio": 23.613,
+   "fin": 23.871
+  },
+  {
+   "palabra": "a",
+   "inicio": 23.935,
+   "fin": 24.0
+  },
+  {
+   "palabra": "cada",
+   "inicio": 24.065,
+   "fin": 24.258
+  },
+  {
+   "palabra": "espagueti!",
+   "inicio": 24.323,
+   "fin": 24.968
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 25.0,
+   "fin": 25.355
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.387,
+   "fin": 25.419
+  },
+  {
+   "palabra": "quien",
+   "inicio": 25.462,
+   "fin": 25.548
+  },
+  {
+   "palabra": "enjuaga",
+   "inicio": 25.613,
+   "fin": 25.871
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.903,
+   "fin": 25.935
+  },
+  {
+   "palabra": "pasta",
+   "inicio": 26.0,
+   "fin": 26.194
+  },
+  {
+   "palabra": "en",
+   "inicio": 26.226,
+   "fin": 26.258
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.323,
+   "fin": 26.355
+  },
+  {
+   "palabra": "grifo.",
+   "inicio": 26.387,
+   "fin": 26.903
+  },
+  {
+   "palabra": "Remueve",
+   "inicio": 26.968,
+   "fin": 27.355
+  },
+  {
+   "palabra": "al",
+   "inicio": 27.387,
+   "fin": 27.419
+  },
+  {
+   "palabra": "principio,",
+   "inicio": 27.484,
+   "fin": 28.129
+  },
+  {
+   "palabra": "no",
+   "inicio": 28.194,
+   "fin": 28.258
+  },
+  {
+   "palabra": "enjuagues",
+   "inicio": 28.323,
+   "fin": 28.71
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.774,
+   "fin": 28.839
+  },
+  {
+   "palabra": "guarda",
+   "inicio": 28.903,
+   "fin": 29.161
+  },
+  {
+   "palabra": "una",
+   "inicio": 29.226,
+   "fin": 29.29
+  },
+  {
+   "palabra": "taza.",
+   "inicio": 29.355,
+   "fin": 29.871
+  },
+  {
+   "palabra": "Entre",
+   "inicio": 30.0,
+   "fin": 30.129
+  },
+  {
+   "palabra": "tantos",
+   "inicio": 30.226,
+   "fin": 30.387
+  },
+  {
+   "palabra": "trucos,",
+   "inicio": 30.452,
+   "fin": 30.839
+  },
+  {
+   "palabra": "cocinar",
+   "inicio": 30.903,
+   "fin": 31.226
+  },
+  {
+   "palabra": "parece",
+   "inicio": 31.29,
+   "fin": 31.419
+  },
+  {
+   "palabra": "un",
+   "inicio": 31.452,
+   "fin": 31.484
+  },
+  {
+   "palabra": "examen",
+   "inicio": 31.548,
+   "fin": 31.871
+  },
+  {
+   "palabra": "que",
+   "inicio": 31.935,
+   "fin": 32.065
+  },
+  {
+   "palabra": "siempre",
+   "inicio": 32.129,
+   "fin": 32.387
+  },
+  {
+   "palabra": "suspendes.",
+   "inicio": 32.581,
+   "fin": 33.097
+  },
+  {
+   "palabra": "Con",
+   "inicio": 33.161,
+   "fin": 33.226
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 33.29,
+   "fin": 33.548
+  },
+  {
+   "palabra": "sigues",
+   "inicio": 33.613,
+   "fin": 33.806
+  },
+  {
+   "palabra": "un",
+   "inicio": 33.871,
+   "fin": 34.0
+  },
+  {
+   "palabra": "paso,",
+   "inicio": 34.086,
+   "fin": 34.452
+  },
+  {
+   "palabra": "luego",
+   "inicio": 34.484,
+   "fin": 34.71
+  },
+  {
+   "palabra": "otro,",
+   "inicio": 34.806,
+   "fin": 35.097
+  },
+  {
+   "palabra": "y",
+   "inicio": 35.129,
+   "fin": 35.161
+  },
+  {
+   "palabra": "cocinar",
+   "inicio": 35.226,
+   "fin": 35.613
+  },
+  {
+   "palabra": "deja",
+   "inicio": 35.677,
+   "fin": 35.935
+  },
+  {
+   "palabra": "de",
+   "inicio": 35.968,
+   "fin": 36.0
+  },
+  {
+   "palabra": "darte",
+   "inicio": 36.065,
+   "fin": 36.258
+  },
+  {
+   "palabra": "miedo.",
+   "inicio": 36.323,
+   "fin": 36.774
+  },
+  {
+   "palabra": "Si",
+   "inicio": 36.839,
+   "fin": 36.903
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 36.968,
+   "fin": 37.161
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 37.226,
+   "fin": 37.548
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 37.613,
+   "fin": 37.935
+  },
+  {
+   "palabra": "APP",
+   "inicio": 38.0,
+   "fin": 38.258
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.29,
+   "fin": 38.323
+  },
+  {
+   "palabra": "te",
+   "inicio": 38.387,
+   "fin": 38.452
+  },
+  {
+   "palabra": "envío",
+   "inicio": 38.548,
+   "fin": 38.71
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 38.774,
+   "fin": 39.355
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
