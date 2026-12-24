@@ -1,0 +1,854 @@
+{
+ "id": "panqueques-avena-tres-ingredientes",
+ "fondo": "crema",
+ "audio": "audio/panqueques-avena-tres-ingredientes.mp3",
+ "duracion": 44.25,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Tu desayuno dulce no necesita harina ni azúcar.",
+   "muestra": "LUGAR: encimera de cocina vista desde arriba, azulejo verde agua, mantel crema, luz cálida de ventana con motas de polvo brillando. ELEMENTOS: tres sillitas de casting en fila arriba (carteles colgados «HARINA», «AZÚCAR», «PEGAMENTO»), un plato blanco grande abajo con tenedor y cuchillo, una licuadora de vidrio al fondo a la izquierda, Manchas (plátano con pecas y carita pícara) asomando por el borde derecho, un montoncito de copos de avena con caritas a la izquierda, dos huevos gemelos con carita al centro-derecha. ACCIONES: al decir «harina» una X roja grande se dibuja sobre el cartel HARINA y la silla se aparta; al decir «azúcar» otra X tacha AZÚCAR; el plato vibra de hambre y sale vapor. PASO: el cartel PEGAMENTO parpadea y la cámara baja hacia las sillas.",
+   "inicio": 0.0,
+   "fin": 2.074
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Y lo dulce lo pone la que casi tiras.",
+   "muestra": "LUGAR: primer plano a ras de encimera, el frutero de madera con tres plátanos. ELEMENTOS: un plátano verde-amarillo liso, Manchas (grande, muy maduro, con pecas marrones y cara de presumido) en el centro, un cubo de basura pequeño a la derecha con la tapa abierta, una mano de dibujo que lo sostiene sobre el cubo, un cartel «¡AÚN NO!» que sale volando. ACCIONES: con «casi tiras» la mano mueve a Manchas hacia el cubo y él se agarra del borde con cara de susto; con «lo dulce» brilla una estrella y la mano lo devuelve a la mesa; Manchas se infla de orgullo y se pone una corona de pecas. PASO: Manchas salta a la silla del azúcar vacía, que se desliza hacia la licuadora.",
+   "inicio": 2.074,
+   "fin": 4.186
+  },
+  {
+   "tipo": "paso",
+   "voz": "Media taza de avena en la licuadora: ya es harina.",
+   "muestra": "PLANO 1 (hasta «licuadora»): vista de lado, dentro de la jarra de la licuadora transparente sobre su base; una taza medidora de media taza vuelca copos de avena con caritas; ELEMENTOS: copos grandes con cara, tapa, base con botón, cuchillas brillantes, mesa de fondo. PLANO 2 (con «ya es harina»): el botón se enciende, las cuchillas giran, los copos se vuelven polvo blanquecino con caritas diminutas mareadas y aparece un letrero «HARINA ✔»; en la silla de HARINA, ya sin X, se sienta la avena. ACCIONES: con «avena» caen los copos; con «harina» un remolino de polvo sube y el cartel se pone en verde. PASO: el polvo sube y tapa la pantalla de blanco.",
+   "inicio": 4.186,
+   "fin": 6.783
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero ¿de dónde sale lo dulce?",
+   "muestra": "LUGAR: la encimera cenital otra vez, tras la nube de harina. ELEMENTOS: un cartel grande «¿DULCE?» con signos de interrogación que rebotan, la jarra llena de harina al centro, azucarero vacío con una telaraña a la izquierda, un frasco de miel con X roja a la derecha, Manchas escondido detrás de la jarra con solo los ojos asomando, un reloj de arena pequeño. ACCIONES: con «dulce» el azucarero abre su tapa y está vacío; la harina se encoge de hombros; los ojos de Manchas se asoman con una sonrisa. PASO: Manchas sale a escena y la cámara se acerca a su piel.",
+   "inicio": 6.783,
+   "fin": 8.299
+  },
+  {
+   "tipo": "dato",
+   "voz": "¡Del plátano maduro! Su almidón se volvió azúcar.",
+   "muestra": "PLANO 1 (hasta «maduro»): zoom dentro de la pulpa de un plátano, vista de corte amplificada con un círculo de lupa. A la izquierda un plátano verde con gránulos de almidón como bolitas grises muy apretadas; a la derecha Manchas maduro con pecas. PLANO 2 (con «almidón se volvió azúcar»): las bolitas grises se rompen en cubitos blancos brillantes con cara feliz; una flecha curva con el texto «ALMIDÓN → AZÚCAR» y un reloj que pasa días; los cubitos le dan la mano a Manchas, que se pone dorado. ACCIONES: con «maduro» las pecas aparecen una a una; con «azúcar» los cubitos brillan; en la silla AZÚCAR se sienta Manchas con un cartel verde. PASO: Manchas salta a la jarra.",
+   "inicio": 8.299,
+   "fin": 11.235
+  },
+  {
+   "tipo": "paso",
+   "voz": "Súmale dos huevos, el pegamento, y licúa hasta que quede liso.",
+   "muestra": "PLANO 1 (hasta «pegamento»): vista de lado de la jarra; entra Manchas troceado en rodajas y caen dos huevos gemelos que se rompen con crack, cada uno suelta su yema con carita presumida que levanta el pulgar; ELEMENTOS: jarra, harina, rodajas de plátano, cáscara, yemas, claras, cartel PEGAMENTO en la silla que se ilumina. PLANO 2 (con «licúa»): botón, cuchillas, remolino amarillo y cremoso. ACCIONES: con «dos huevos» se ven dos cracks; con «licúa» la masa gira; con «liso» la masa se asienta y brilla como crema sin grumos, con un cucharón que la levanta y cae en cinta. PASO: la masa lisa sube y se convierte en la superficie de la sartén.",
+   "inicio": 11.235,
+   "fin": 14.59
+  },
+  {
+   "tipo": "giro",
+   "voz": "Ahora la sartén: ¿cuándo se voltea?",
+   "muestra": "LUGAR: vista cenital de una sartén antiaderente negra sobre un fuego azul pequeño en la placa, con una espátula de madera al lado. ELEMENTOS: la sartén grande al centro, unas gotas de aceite que brillan, un cucharón con masa, un gran signo de interrogación de vapor sobre la sartén, un reloj con dos manecillas, la espátula con ojos. ACCIONES: con «sartén» la llama azul parpadea; con «cuándo» el signo de vapor sube y el reloj gira; la espátula se rasca la cabeza. PASO: el cucharón se inclina y la masa cae.",
+   "inicio": 14.59,
+   "fin": 16.461
+  },
+  {
+   "tipo": "paso",
+   "voz": "Fuego medio, unas gotas de aceite, un cuarto de taza.",
+   "muestra": "PLANO 1 (hasta «aceite»): sartén desde arriba, la perilla de la estufa girada a un punto medio con letrero «MEDIO»; tres gotas de aceite que bailan y se deslizan sobre el metal. PLANO 2 (con «un cuarto de taza»): una taza medidora de un cuarto llena de masa amarilla clarita vuelca; la masa cae al centro y forma un círculo redondo y perfecto, y luego caen otros tres en las esquinas de la sartén, cada uno con carita dormilona. ELEMENTOS: perilla, llama, gotas, taza, cuatro círculos. ACCIONES: con «aceite» las gotas chispean; con «masa» el círculo se expande; aparecen números 1-2-3-4 sobre los círculos. PASO: el vapor sube y empaña la pantalla.",
+   "inicio": 16.461,
+   "fin": 19.332
+  },
+  {
+   "tipo": "paso",
+   "voz": "Burbujas y bordes firmes: ¡voltea!",
+   "muestra": "LUGAR: primer plano a ras de la sartén, mirando un panqueque de lado y de arriba a la vez. ELEMENTOS: un panqueque dorado claro con burbujitas que revientan una a una como puntos oscuros, bordes que se ponen firmes y mates (una lupa los señala), la espátula con ojos, un reloj que marca de 2 a 3 minutos, vapor, otro panqueque al fondo. ACCIONES: con «burbujas» las burbujas aparecen y estallan; con «bordes firmes» los bordes se ven mates y la lupa los recorre; con «voltea» la espátula se mete debajo y lanza el panqueque al aire con un giro, y aterriza con la cara dorada hacia arriba bajo un destello. PASO: el panqueque dorado cae y rebota hacia el plato.",
+   "inicio": 19.332,
+   "fin": 21.428
+  },
+  {
+   "tipo": "dato",
+   "voz": "Salen cuatro en quince minutos; dos por persona, unas 200 calorías sin fruta.",
+   "muestra": "PLANO 1 (hasta «quince minutos»): vista cenital de una mesa para dos con dos platos blancos; una pila de cuatro panqueques dorados se reparte con la espátula, dos y dos; un reloj grande que marca «15 min» con un cronómetro que corre. ELEMENTOS: dos platos, cuatro panqueques, dos manos de dibujo, taza, servilletas, un tenedor, un reloj. PLANO 2 (con «200 calorías sin fruta»): acercamiento a un plato con dos panqueques; sobre él, una etiqueta grande «≈ 200 kcal» como una pegatina y, a un lado, unas rodajas de fresa y plátano con un cartelito «(fruta aparte)». ACCIONES: con «cuatro» salen cuatro círculos numerados; con «dos por persona» se separan en dos platos; con «200» la etiqueta se pega con un clic. PASO: la etiqueta se desvanece y el plato queda en primer plano brillante.",
+   "inicio": 21.428,
+   "fin": 25.88
+  },
+  {
+   "tipo": "giro",
+   "voz": "Cero harina: el dulce lo puso el plátano que ibas a tirar.",
+   "muestra": "LUGAR: de vuelta a la encimera cenital del principio, con las tres sillas de casting en fila y ahora todas ocupadas. ELEMENTOS: las tres sillas con carteles verdes: avena en HARINA ✔, Manchas en AZÚCAR ✔ y los huevos gemelos en PEGAMENTO ✔; el plato de panqueques con vapor al centro, el cubo de basura cerrado a un lado, una cinta de ganador. ACCIONES: con «cero harina» las X rojas se transforman en tics verdes; con «el dulce» Manchas se levanta y saluda; con «que ibas a tirar» el cubo de basura se tapa de golpe y Manchas le saca la lengua. PASO: la cámara se aleja hasta ver todo el desayuno servido.",
+   "inicio": 25.88,
+   "fin": 28.896
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien tira los plátanos manchados.",
+   "muestra": "LUGAR: cocina a ras de mesa, una mano con móvil frente al frutero. ELEMENTOS: un plátano muy manchado con cara de ofendido, otra mano que lo sostiene sobre el cubo de basura con gesto culpable, un móvil con la flecha de «enviar» y un corazón, un bocadillo con «¡¿otra vez?!», un segundo plátano que se asoma. ACCIONES: con «mándaselo» la flecha de enviar sale volando del móvil; con «tira» la mano suelta el plátano y lo recoge en el aire; con «manchados» las pecas brillan. PASO: la flecha vuela hacia la derecha y se corta.",
+   "inicio": 28.896,
+   "fin": 30.912
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy, usa el plátano más manchado del frutero.",
+   "muestra": "LUGAR: el frutero de madera visto de frente, a ras de mesa, con luz de mañana. ELEMENTOS: cuatro plátanos en fila de menos a más manchado, Manchas el último, con corona de pecas; una mano de dibujo que pasa de largo los verdes y se detiene; una flecha amarilla que parpadea sobre el más manchado; una licuadora pequeña al fondo; un tic verde. ACCIONES: con «hoy» la mano entra; con «más manchado» los plátanos se ordenan y Manchas da un paso al frente; con «frutero» el tic verde salta sobre él y la mano lo coge. PASO: la mano lo lleva a la licuadora y se corta.",
+   "inicio": 30.912,
+   "fin": 33.299
+  },
+  {
+   "tipo": "problema",
+   "voz": "Quieres desayunar mejor, pero cada receta parece pedir diez ingredientes.",
+   "muestra": "LUGAR: una cocina doméstica por la mañana, plano medio de una persona de dibujo (pelo despeinado, pijama, cara de cansancio y duda) delante de la encimera con el móvil abierto. ELEMENTOS: el móvil con una lista de ingredientes larguísima que cae en cascada, la encimera llena de frascos y bolsas (harina, azúcar, polvo de hornear, leche, mantequilla, vainilla, sal), una sartén vacía, un reloj de pared que marca las 9, una taza de café enfriándose. ACCIONES: con «desayunar mejor» la persona sonríe esperanzada; con «cada receta» la lista de ingredientes baja en cascada y se enrolla por el suelo; con «diez ingredientes» la persona se rasca la cabeza y los frascos se apilan y tambalean. PASO: la persona deja caer los hombros y la cámara se acerca al móvil.",
+   "inicio": 33.299,
+   "fin": 36.615
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru sigues un paso, luego otro, y cocinar deja de darte miedo.",
+   "muestra": "LUGAR: la misma cocina, la misma persona de dibujo, ahora con luz cálida y sonrisa tranquila, en plano medio con el móvil grande en primer plano. ELEMENTOS: el móvil mostrando el modo cocina con un único paso grande («Paso 2: licúa hasta que quede liso») y un temporizador, la encimera ordenada con solo tres ingredientes (avena, plátano, huevos) y la licuadora, los frascos desaparecidos, la sartén lista, vapor suave, una cara de alivio. ACCIONES: con «un paso» el paso 1 se marca con un tic; con «luego otro» el paso 2 sube y se enciende; con «deja de darte miedo» la persona suspira, sonríe y levanta la espátula; el logo del brote de Caluru brilla en una esquina. PASO: fundido a fondo limpio con el logo.",
+   "inicio": 36.615,
+   "fin": 40.493
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "LUGAR: fondo crema liso con un patrón suave de pecas de plátano y copos de avena que flotan. ELEMENTOS: el logo del brote de Caluru grande al centro, un iPhone dibujado con la pantalla del modo cocina, una burbuja de comentario con la palabra «APP» que se escribe, una flecha que sale del comentario hacia el móvil, Manchas pequeño con carita guiñando en una esquina, un plato de panqueques en la otra. ACCIONES: con «iPhone» el móvil entra rebotando; con «comenta APP» la burbuja escribe APP letra a letra y pulsa; con «te envío Caluru» una flecha lleva el logo al móvil con un destello. PASO: queda el logo y la burbuja APP hasta el final.",
+   "inicio": 40.493,
+   "fin": 44.25
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Tu",
+   "inicio": 0.0,
+   "fin": 0.097
+  },
+  {
+   "palabra": "desayuno",
+   "inicio": 0.129,
+   "fin": 0.365
+  },
+  {
+   "palabra": "dulce",
+   "inicio": 0.365,
+   "fin": 0.581
+  },
+  {
+   "palabra": "no",
+   "inicio": 0.613,
+   "fin": 0.71
+  },
+  {
+   "palabra": "necesita",
+   "inicio": 0.774,
+   "fin": 1.161
+  },
+  {
+   "palabra": "harina",
+   "inicio": 1.226,
+   "fin": 1.506
+  },
+  {
+   "palabra": "ni",
+   "inicio": 1.548,
+   "fin": 1.677
+  },
+  {
+   "palabra": "azúcar.",
+   "inicio": 1.742,
+   "fin": 2.129
+  },
+  {
+   "palabra": "Y",
+   "inicio": 2.194,
+   "fin": 2.258
+  },
+  {
+   "palabra": "lo",
+   "inicio": 2.323,
+   "fin": 2.581
+  },
+  {
+   "palabra": "dulce",
+   "inicio": 2.645,
+   "fin": 2.839
+  },
+  {
+   "palabra": "lo",
+   "inicio": 2.903,
+   "fin": 3.032
+  },
+  {
+   "palabra": "pone",
+   "inicio": 3.097,
+   "fin": 3.226
+  },
+  {
+   "palabra": "la",
+   "inicio": 3.274,
+   "fin": 3.371
+  },
+  {
+   "palabra": "que",
+   "inicio": 3.419,
+   "fin": 3.548
+  },
+  {
+   "palabra": "casi",
+   "inicio": 3.613,
+   "fin": 3.742
+  },
+  {
+   "palabra": "tiras.",
+   "inicio": 3.871,
+   "fin": 4.266
+  },
+  {
+   "palabra": "Media",
+   "inicio": 4.306,
+   "fin": 4.761
+  },
+  {
+   "palabra": "taza",
+   "inicio": 4.813,
+   "fin": 5.032
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.097,
+   "fin": 5.14
+  },
+  {
+   "palabra": "avena",
+   "inicio": 5.161,
+   "fin": 5.339
+  },
+  {
+   "palabra": "en",
+   "inicio": 5.387,
+   "fin": 5.484
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.516,
+   "fin": 5.565
+  },
+  {
+   "palabra": "licuadora:",
+   "inicio": 5.581,
+   "fin": 5.987
+  },
+  {
+   "palabra": "ya",
+   "inicio": 6.013,
+   "fin": 6.065
+  },
+  {
+   "palabra": "es",
+   "inicio": 6.323,
+   "fin": 6.516
+  },
+  {
+   "palabra": "harina.",
+   "inicio": 6.581,
+   "fin": 6.839
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 6.903,
+   "fin": 7.29
+  },
+  {
+   "palabra": "¿de",
+   "inicio": 7.355,
+   "fin": 7.484
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 7.677,
+   "fin": 7.742
+  },
+  {
+   "palabra": "sale",
+   "inicio": 7.806,
+   "fin": 7.957
+  },
+  {
+   "palabra": "lo",
+   "inicio": 8.0,
+   "fin": 8.097
+  },
+  {
+   "palabra": "dulce?",
+   "inicio": 8.129,
+   "fin": 8.387
+  },
+  {
+   "palabra": "¡Del",
+   "inicio": 8.419,
+   "fin": 8.774
+  },
+  {
+   "palabra": "plátano",
+   "inicio": 8.903,
+   "fin": 9.226
+  },
+  {
+   "palabra": "maduro!",
+   "inicio": 9.29,
+   "fin": 9.635
+  },
+  {
+   "palabra": "Su",
+   "inicio": 9.677,
+   "fin": 9.849
+  },
+  {
+   "palabra": "almidón",
+   "inicio": 9.935,
+   "fin": 10.409
+  },
+  {
+   "palabra": "se",
+   "inicio": 10.452,
+   "fin": 10.516
+  },
+  {
+   "palabra": "volvió",
+   "inicio": 10.581,
+   "fin": 10.881
+  },
+  {
+   "palabra": "azúcar.",
+   "inicio": 10.925,
+   "fin": 11.226
+  },
+  {
+   "palabra": "Súmale",
+   "inicio": 11.355,
+   "fin": 11.839
+  },
+  {
+   "palabra": "dos",
+   "inicio": 11.871,
+   "fin": 12.016
+  },
+  {
+   "palabra": "huevos,",
+   "inicio": 12.065,
+   "fin": 12.409
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.452,
+   "fin": 12.581
+  },
+  {
+   "palabra": "pegamento,",
+   "inicio": 12.645,
+   "fin": 13.14
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.194,
+   "fin": 13.248
+  },
+  {
+   "palabra": "licúa",
+   "inicio": 13.301,
+   "fin": 13.645
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 13.677,
+   "fin": 13.968
+  },
+  {
+   "palabra": "que",
+   "inicio": 14.0,
+   "fin": 14.097
+  },
+  {
+   "palabra": "quede",
+   "inicio": 14.129,
+   "fin": 14.323
+  },
+  {
+   "palabra": "liso.",
+   "inicio": 14.355,
+   "fin": 14.581
+  },
+  {
+   "palabra": "Ahora",
+   "inicio": 14.71,
+   "fin": 15.161
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.226,
+   "fin": 15.333
+  },
+  {
+   "palabra": "sartén:",
+   "inicio": 15.377,
+   "fin": 15.656
+  },
+  {
+   "palabra": "¿cuándo",
+   "inicio": 15.699,
+   "fin": 16.183
+  },
+  {
+   "palabra": "se",
+   "inicio": 16.194,
+   "fin": 16.28
+  },
+  {
+   "palabra": "voltea?",
+   "inicio": 16.323,
+   "fin": 16.559
+  },
+  {
+   "palabra": "Fuego",
+   "inicio": 16.581,
+   "fin": 17.097
+  },
+  {
+   "palabra": "medio,",
+   "inicio": 17.194,
+   "fin": 17.398
+  },
+  {
+   "palabra": "unas",
+   "inicio": 17.441,
+   "fin": 17.742
+  },
+  {
+   "palabra": "gotas",
+   "inicio": 17.806,
+   "fin": 18.065
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.086,
+   "fin": 18.129
+  },
+  {
+   "palabra": "aceite,",
+   "inicio": 18.161,
+   "fin": 18.409
+  },
+  {
+   "palabra": "un",
+   "inicio": 18.452,
+   "fin": 18.581
+  },
+  {
+   "palabra": "cuarto",
+   "inicio": 18.645,
+   "fin": 19.0
+  },
+  {
+   "palabra": "de",
+   "inicio": 19.032,
+   "fin": 19.097
+  },
+  {
+   "palabra": "taza.",
+   "inicio": 19.129,
+   "fin": 19.355
+  },
+  {
+   "palabra": "Burbujas",
+   "inicio": 19.452,
+   "fin": 20.032
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.065,
+   "fin": 20.129
+  },
+  {
+   "palabra": "bordes",
+   "inicio": 20.194,
+   "fin": 20.645
+  },
+  {
+   "palabra": "firmes:",
+   "inicio": 20.671,
+   "fin": 20.935
+  },
+  {
+   "palabra": "¡voltea!",
+   "inicio": 20.984,
+   "fin": 21.527
+  },
+  {
+   "palabra": "Salen",
+   "inicio": 21.548,
+   "fin": 22.129
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 22.172,
+   "fin": 22.435
+  },
+  {
+   "palabra": "en",
+   "inicio": 22.452,
+   "fin": 22.548
+  },
+  {
+   "palabra": "quince",
+   "inicio": 22.597,
+   "fin": 22.887
+  },
+  {
+   "palabra": "minutos;",
+   "inicio": 22.903,
+   "fin": 23.226
+  },
+  {
+   "palabra": "dos",
+   "inicio": 23.29,
+   "fin": 23.484
+  },
+  {
+   "palabra": "por",
+   "inicio": 23.677,
+   "fin": 23.828
+  },
+  {
+   "palabra": "persona,",
+   "inicio": 23.871,
+   "fin": 24.202
+  },
+  {
+   "palabra": "unas",
+   "inicio": 24.249,
+   "fin": 24.581
+  },
+  {
+   "palabra": "200",
+   "inicio": 24.677,
+   "fin": 25.019
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 25.045,
+   "fin": 25.355
+  },
+  {
+   "palabra": "sin",
+   "inicio": 25.387,
+   "fin": 25.548
+  },
+  {
+   "palabra": "fruta.",
+   "inicio": 25.613,
+   "fin": 25.968
+  },
+  {
+   "palabra": "Cero",
+   "inicio": 26.0,
+   "fin": 26.516
+  },
+  {
+   "palabra": "harina:",
+   "inicio": 26.581,
+   "fin": 26.925
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.968,
+   "fin": 27.097
+  },
+  {
+   "palabra": "dulce",
+   "inicio": 27.161,
+   "fin": 27.548
+  },
+  {
+   "palabra": "lo",
+   "inicio": 27.613,
+   "fin": 27.677
+  },
+  {
+   "palabra": "puso",
+   "inicio": 27.742,
+   "fin": 27.935
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.0,
+   "fin": 28.043
+  },
+  {
+   "palabra": "plátano",
+   "inicio": 28.065,
+   "fin": 28.258
+  },
+  {
+   "palabra": "que",
+   "inicio": 28.323,
+   "fin": 28.473
+  },
+  {
+   "palabra": "ibas",
+   "inicio": 28.516,
+   "fin": 28.645
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.71,
+   "fin": 28.742
+  },
+  {
+   "palabra": "tirar.",
+   "inicio": 28.774,
+   "fin": 29.0
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 29.016,
+   "fin": 29.613
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.677,
+   "fin": 29.742
+  },
+  {
+   "palabra": "quien",
+   "inicio": 29.785,
+   "fin": 29.935
+  },
+  {
+   "palabra": "tira",
+   "inicio": 29.968,
+   "fin": 30.065
+  },
+  {
+   "palabra": "los",
+   "inicio": 30.129,
+   "fin": 30.236
+  },
+  {
+   "palabra": "plátanos",
+   "inicio": 30.258,
+   "fin": 30.548
+  },
+  {
+   "palabra": "manchados.",
+   "inicio": 30.581,
+   "fin": 30.968
+  },
+  {
+   "palabra": "Hoy,",
+   "inicio": 31.032,
+   "fin": 31.355
+  },
+  {
+   "palabra": "usa",
+   "inicio": 31.484,
+   "fin": 31.677
+  },
+  {
+   "palabra": "el",
+   "inicio": 31.806,
+   "fin": 31.935
+  },
+  {
+   "palabra": "plátano",
+   "inicio": 31.968,
+   "fin": 32.194
+  },
+  {
+   "palabra": "más",
+   "inicio": 32.226,
+   "fin": 32.387
+  },
+  {
+   "palabra": "manchado",
+   "inicio": 32.452,
+   "fin": 32.903
+  },
+  {
+   "palabra": "del",
+   "inicio": 32.935,
+   "fin": 33.054
+  },
+  {
+   "palabra": "frutero.",
+   "inicio": 33.097,
+   "fin": 33.355
+  },
+  {
+   "palabra": "Quieres",
+   "inicio": 33.419,
+   "fin": 34.032
+  },
+  {
+   "palabra": "desayunar",
+   "inicio": 34.052,
+   "fin": 34.29
+  },
+  {
+   "palabra": "mejor,",
+   "inicio": 34.323,
+   "fin": 34.645
+  },
+  {
+   "palabra": "pero",
+   "inicio": 34.71,
+   "fin": 34.968
+  },
+  {
+   "palabra": "cada",
+   "inicio": 35.032,
+   "fin": 35.161
+  },
+  {
+   "palabra": "receta",
+   "inicio": 35.226,
+   "fin": 35.355
+  },
+  {
+   "palabra": "parece",
+   "inicio": 35.355,
+   "fin": 35.613
+  },
+  {
+   "palabra": "pedir",
+   "inicio": 35.677,
+   "fin": 35.911
+  },
+  {
+   "palabra": "diez",
+   "inicio": 35.935,
+   "fin": 36.107
+  },
+  {
+   "palabra": "ingredientes.",
+   "inicio": 36.151,
+   "fin": 36.697
+  },
+  {
+   "palabra": "Con",
+   "inicio": 36.735,
+   "fin": 36.852
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 36.89,
+   "fin": 37.355
+  },
+  {
+   "palabra": "sigues",
+   "inicio": 37.398,
+   "fin": 37.677
+  },
+  {
+   "palabra": "un",
+   "inicio": 37.742,
+   "fin": 37.871
+  },
+  {
+   "palabra": "paso,",
+   "inicio": 37.935,
+   "fin": 38.129
+  },
+  {
+   "palabra": "luego",
+   "inicio": 38.194,
+   "fin": 38.452
+  },
+  {
+   "palabra": "otro,",
+   "inicio": 38.516,
+   "fin": 39.032
+  },
+  {
+   "palabra": "y",
+   "inicio": 39.065,
+   "fin": 39.097
+  },
+  {
+   "palabra": "cocinar",
+   "inicio": 39.129,
+   "fin": 39.548
+  },
+  {
+   "palabra": "deja",
+   "inicio": 39.581,
+   "fin": 39.764
+  },
+  {
+   "palabra": "de",
+   "inicio": 39.806,
+   "fin": 39.935
+  },
+  {
+   "palabra": "darte",
+   "inicio": 40.0,
+   "fin": 40.29
+  },
+  {
+   "palabra": "miedo.",
+   "inicio": 40.323,
+   "fin": 40.565
+  },
+  {
+   "palabra": "Si",
+   "inicio": 40.613,
+   "fin": 40.71
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 40.774,
+   "fin": 41.226
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 41.29,
+   "fin": 41.574
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 41.594,
+   "fin": 41.893
+  },
+  {
+   "palabra": "APP",
+   "inicio": 41.935,
+   "fin": 42.151
+  },
+  {
+   "palabra": "y",
+   "inicio": 42.172,
+   "fin": 42.194
+  },
+  {
+   "palabra": "te",
+   "inicio": 42.258,
+   "fin": 42.387
+  },
+  {
+   "palabra": "envío",
+   "inicio": 42.452,
+   "fin": 42.839
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 42.935,
+   "fin": 43.355
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
