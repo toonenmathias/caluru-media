@@ -1,0 +1,849 @@
+{
+ "id": "tu-numero-de-calorias-en-un-minuto",
+ "fondo": "crema",
+ "audio": "audio/tu-numero-de-calorias-en-un-minuto.mp3",
+ "duracion": 47.22,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Comes poco y no bajas. ¿Tu número está mal?",
+   "muestra": "Cocina cálida de frente, a ras de mostrador. Elementos: una báscula de baño enorme en el centro-izquierda con la aguja temblando y clavada en el mismo número; un plato diminuto en el centro con tres hojas de lechuga y una carita triste en una hoja; Tomás (hombre de dibujo, camiseta azul, 30 años) a la derecha con brazos cruzados y cara de no entender; un globo de pensamiento sobre él con «¿?» que late; un calendario de pared con las hojas pasando; ventana con luz de mañana. Acciones: al decir «Comes poco» el plato se encoge con un temblor; con «no bajas» la aguja de la báscula tiembla y se queda quieta; con «número» el «¿?» se transforma en un «?» sobre un cartelito de «kcal» que parpadea. Pase: la cámara se acerca al cartelito de «kcal» y este se abre como una puerta.",
+   "inicio": 0.0,
+   "fin": 2.461
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Se calcula en un minuto, con ejemplo.",
+   "muestra": "Mesa de relojero vista desde arriba, madera miel con lupa, destornilladores y una libreta. Elementos: un reloj de engranajes grande al centro con una carita en la esfera (el gasto de Tomás); tres engranajes dorados alrededor, sin número aún; un cronómetro de cocina a la izquierda que marca 60 s y empieza a bajar; Tomás pequeño de pie sobre la esfera saludando; una pizarra pequeña a la derecha con «¿?». Acciones: con «minuto» el cronómetro arranca y suena un tic; con «ejemplo real» Tomás da un saludo y un cartelito dice «Tomás: hombre, 30 años». Pase: los engranajes giran y se cierra el plano sobre el primero, que se desliza hacia la izquierda.",
+   "inicio": 2.461,
+   "fin": 4.59
+  },
+  {
+   "tipo": "paso",
+   "voz": "Uno: gasto en reposo. Diez por tus kilos.",
+   "muestra": "Taller de relojero, plano medio desde delante. Elementos: Tomás a la izquierda subido en una báscula de platillos con el cartel «80 kg»; el primer engranaje dorado grande en el centro con el número 10 que gira; una pila de diez pequeñas pesas de latón a la derecha; un cartel superior «lo que gastas sin moverte»; un sofá dibujado al fondo con una almohada. Acciones: con «sin moverte» Tomás se tumba en el sofá del fondo y la esfera del reloj late despacio; con «Diez» el engranaje del 10 encaja con un clic; con «kilos» las diez pesas saltan una a una sobre su platillo y se lee «800». Pase: el engranaje 10 empuja al siguiente, que entra desde la derecha.",
+   "inicio": 4.59,
+   "fin": 7.267
+  },
+  {
+   "tipo": "paso",
+   "voz": "Más seis coma veinticinco por altura, menos cinco por edad.",
+   "muestra": "Plano medio frente a una pared con regla de altura de modista. Elementos: Tomás de pie junto a una regla vertical enorme con «175 cm»; el segundo engranaje dorado «6,25» que se engancha al primero y gira; el tercer engranaje «5», más pequeño, que gira al revés con un calendario de 30 hojas; una cinta métrica que sube por la regla; un cuaderno con la cuenta «800 + 1.094 − 150» que se escribe solo; una pila de regletas junto a él. Acciones: con «altura» la cinta métrica sube hasta la cabeza de Tomás y se lee «175 cm» y aparece «+1.094»; con «centímetros» el engranaje 6,25 encaja; con «menos cinco por tu edad» el engranaje 5 gira al revés, el calendario deja caer hojas y se lee «−150». Pase: la regla se enrolla y el cuaderno se centra.",
+   "inicio": 7.267,
+   "fin": 10.203
+  },
+  {
+   "tipo": "dato",
+   "voz": "Hombre, sumas cinco. Mujer, restas ciento sesenta y uno.",
+   "muestra": "Fondo de pizarra verde menta, plano frontal dividido en dos puertas tipo vestuario. Elementos: a la izquierda una silueta de Tomás con cartel «hombre» y un «+5» grande en dorado; a la derecha una silueta de mujer de dibujo (Marta, pelo recogido, camiseta coral) con cartel «mujer» y «−161» en azul acero; el cuaderno en el centro con una línea de suma abierta; dos pequeñas flechas que se cruzan; un engranajito de ajuste al centro. Acciones: con «hombre» la puerta izquierda se ilumina y el «+5» salta al cuaderno; con «mujer» se ilumina la derecha y el «−161» cae una vez al cuaderno con un golpecito; con «ciento sesenta y uno» el engranajito de ajuste gira. Pase: la puerta izquierda se cierra y Tomás vuelve a ocupar toda la pantalla.",
+   "inicio": 10.203,
+   "fin": 13.622
+  },
+  {
+   "tipo": "dato",
+   "voz": "Tomás: ochenta kilos, uno setenta y cinco: mil setecientas cincuenta.",
+   "muestra": "Cuaderno gigante visto desde arriba sobre la mesa del relojero. Elementos: la cuenta escrita a mano «800 + 1.094 − 150 + 5» con una raya final; el resultado «≈ 1.750 kcal» que se dibuja en grande en dorado; Tomás tumbado en una hamaca diminuta a un lado con la esfera del reloj latiendo sobre su pecho; tres monedas-kcal que caen al reloj; un cartel «solo por estar vivo». Acciones: con «treinta años», «ochenta kilos» y «uno setenta y cinco» tres etiquetas pequeñas saltan al cuaderno; con «mil setecientas cincuenta» el resultado se dibuja y el reloj late; con «quieto» Tomás bosteza y se tapa los ojos. Pase: la hamaca se mueve y Tomás sale corriendo hacia la izquierda.",
+   "inicio": 13.622,
+   "fin": 17.686
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero nadie vive quieto. Aquí viene el multiplicador.",
+   "muestra": "Gimnasio de barrio desde un lado, suelo de goma verde y espejo. Elementos: Tomás corriendo en una cinta con sudor en gotas; un dial grande de velocímetro al fondo con tres zonas «1,2», «1,55», «1,7» y aguja en cero; una pesa rusa y una esterilla; un cartel «cuánto te mueves»; un reloj de pared; una botella de agua con carita. Acciones: con «nadie vive quieto» Tomás acelera y la aguja del dial sube; con «multiplicador» el dial se agranda y aparece una «×» dorada que gira. Pase: la aguja avanza hasta el centro y el dial llena la pantalla.",
+   "inicio": 17.686,
+   "fin": 20.525
+  },
+  {
+   "tipo": "paso",
+   "voz": "Dos: multiplica por cuánto te mueves. Entrenando cuatro días, uno cincuenta y cinco.",
+   "muestra": "Dial de actividad a pantalla completa con fondo de gimnasio desenfocado. Elementos: tres zonas pintadas «1,2 casi no te mueves» (sofá), «1,55 de tres a cinco días» (pesa y calendario con cinco marcas), «1,7 casi diario» (calendario lleno); la aguja gruesa; Tomás pequeño abajo con una pesa; un cuaderno al costado con «1.749 × 1,55»; confeti de chispas doradas. Acciones: con «multiplícalo» la aguja barre las tres zonas; con «tres a cinco días» se marcan cinco casillas en el calendario y la aguja para en 1,55 con un clic; con «cincuenta y cinco» el número se agranda y se copia al cuaderno. Pase: el cuaderno sube y el número 1,55 se une al resultado.",
+   "inicio": 20.525,
+   "fin": 25.149
+  },
+  {
+   "tipo": "giro",
+   "voz": "¡Dos mil setecientas! Pero aún no es tu número.",
+   "muestra": "Cocina de Tomás, mostrador a ras de mesa con luz cálida. Elementos: Tomás con una pesa en una mano y un plato grande en la otra; un reloj de engranajes grande ahora con las ruedas girando rápido y la esfera brillando; un cartel «≈ 2.700 kcal» en dorado; cuatro marcas de entrenamiento en un calendario pegado a la nevera; una pila de monedas-kcal más alta que antes; una nevera con carita sorprendida. Acciones: con «cuatro días» se marcan cuatro casillas con un check; con «dos mil setecientas» el cartel crece y la pila de monedas sube con un boing; con «al día» el reloj late fuerte. Pase: una hamburguesa diminuta entra rodando desde la derecha.",
+   "inicio": 25.149,
+   "fin": 27.815
+  },
+  {
+   "tipo": "giro",
+   "voz": "Falta el paso que casi nadie hace.",
+   "muestra": "Mostrador de cocina visto de frente con una balanza de platillos grande. Elementos: platillo izquierdo con el cartel «2.700» y monedas; platillo derecho vacío con un signo «?» que parpadea; un cartel «paso 3» que cae del techo y se balancea; una hamburguesa diminuta con carita nerviosa que asoma por la esquina; Tomás con una ceja alzada; una libreta con tres casillas, dos marcadas y una vacía. Acciones: con «paso tres» el cartel cae con un golpe y se bambolea; con «casi nadie» la hamburguesa se asoma tímida; con «hace» la balanza se inclina hacia la derecha y se queda temblando. Pase: la hamburguesa salta al platillo derecho.",
+   "inicio": 27.815,
+   "fin": 29.837
+  },
+  {
+   "tipo": "paso",
+   "voz": "Tres: réstale quinientas, una hamburguesa. Quedan dos mil doscientas.",
+   "muestra": "Balanza de platillos a pantalla completa sobre la mesa de madera. Elementos: la hamburguesa diminuta con carita resignada en el platillo derecho con el cartel «−500»; el cartel «2.700» en el izquierdo; un cartel «2.200 kcal» que se forma en el centro en dorado; Tomás sonriendo a un lado con el pulgar arriba; un cuchillo de cocina que corta el «2.700» en dos trozos, 500 y 2.200; una bandeja de monedas que se reparte. Acciones: con «Réstale quinientas» el trozo de 500 cae al platillo y la hamburguesa se despide con la mano; con «hamburguesa menos al día» la hamburguesa sale de la escena caminando; con «dos mil doscientas» la balanza se equilibra con un ding y el cartel brilla. Pase: la balanza se hace pequeña y el cartel «2.200» sube a una libreta.",
+   "inicio": 29.837,
+   "fin": 33.729
+  },
+  {
+   "tipo": "regla",
+   "voz": "Pésate cada semana y ajusta.",
+   "muestra": "Pared de cocina con un calendario grande de cuatro semanas, vista de frente. Elementos: una báscula de baño pequeña en el suelo, con Tomás subiéndose en pijama; una libreta con una línea de números por semana que se escribe sola; un lápiz con carita; una flecha curva «ajusta» en verde menta; un reloj de pared a las ocho; el cartel «punto de partida» pegado en la pared. Acciones: con «punto de partida» el cartel se despega y se queda flotando; con «pésate» Tomás se sube a la báscula y la aguja se mueve; con «cada semana» las cuatro hojas del calendario pasan; con «ajusta» el lápiz corrige el número en la libreta. Pase: las hojas del calendario vuelan hacia la izquierda.",
+   "inicio": 33.729,
+   "fin": 35.396
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien come poco y no baja.",
+   "muestra": "Sofá de salón visto desde arriba con luz de tarde. Elementos: Dani, un amigo de dibujo (sudadera naranja) sentado con un plato diminuto de lechuga y una báscula a sus pies; un móvil grande en primer plano con el reel abierto; un avioncito de papel que despega de la pantalla; un cojín con carita; un corazón que late; una lámpara. Acciones: con «Mándaselo» el avioncito sale del móvil hacia Dani; con «come poco» Dani levanta la lechuga con orgullo; con «no baja» la aguja de la báscula tiembla sin moverse. Pase: el avioncito se pliega sobre la pantalla y desaparece dentro del móvil.",
+   "inicio": 35.396,
+   "fin": 37.396
+  },
+  {
+   "tipo": "problema",
+   "voz": "Apuntas todo a mano y a la semana te rindes.",
+   "muestra": "Cocina de noche, a ras de mesa, luz fría de la nevera. Elementos: Marta (mujer de dibujo, camiseta coral) con cara de cansancio sentada ante una libreta llena de tachones y números; una calculadora con carita que echa humo; un plato de pasta a medio comer; un bolígrafo mordido; la libreta con «¿cuánto era?» y una pila de papeles arrugados; un reloj de pared a las once. Acciones: con «cada comida» los números aparecen y se amontonan en la libreta; con «a mano» la calculadora echa humo; con «te rindes» Marta cierra la libreta y apoya la cabeza en la mesa. Pase: el móvil de la mesa se ilumina.",
+   "inicio": 37.396,
+   "fin": 39.88
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru las calorías ya vienen contadas, y comer deja de ser cuenta.",
+   "muestra": "La misma cocina ya de mañana, luz cálida. Elementos: Marta sonriendo con un móvil grande en la mano, en la pantalla un plato con «kcal» y «proteína» ya anotadas; la libreta cerrada y la calculadora dormida a un lado; un plato de pasta bien servido con carita feliz; la nevera con una nota «hoy» marcada; un vaho de café. Acciones: con «Caluru» el móvil se ilumina y los números aparecen ya hechos; con «ya vienen contadas» la libreta se cierra sola; con «deja de ser una cuenta» Marta suspira aliviada y se sienta a comer. Pase: el móvil crece hasta llenar la pantalla.",
+   "inicio": 39.88,
+   "fin": 43.59
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Pantalla final cálida con el móvil grande en el centro, el logo de Caluru en la pantalla, Tomás, Marta y Dani alrededor saludando, el engranaje dorado girando detrás como un sol, y un globo de comentario «APP» que se escribe letra a letra. Acciones: con «iPhone» el móvil gira un poco y brilla; con «comenta APP» el globo aparece y late; con «Caluru» el logo da un destello.",
+   "inicio": 43.59,
+   "fin": 47.22
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Comes",
+   "inicio": 0.0,
+   "fin": 0.194
+  },
+  {
+   "palabra": "poco",
+   "inicio": 0.258,
+   "fin": 0.516
+  },
+  {
+   "palabra": "y",
+   "inicio": 0.581,
+   "fin": 0.645
+  },
+  {
+   "palabra": "no",
+   "inicio": 0.71,
+   "fin": 0.806
+  },
+  {
+   "palabra": "bajas.",
+   "inicio": 0.839,
+   "fin": 1.419
+  },
+  {
+   "palabra": "¿Tu",
+   "inicio": 1.548,
+   "fin": 1.613
+  },
+  {
+   "palabra": "número",
+   "inicio": 1.677,
+   "fin": 1.871
+  },
+  {
+   "palabra": "está",
+   "inicio": 1.935,
+   "fin": 2.065
+  },
+  {
+   "palabra": "mal?",
+   "inicio": 2.129,
+   "fin": 2.323
+  },
+  {
+   "palabra": "Se",
+   "inicio": 2.581,
+   "fin": 2.645
+  },
+  {
+   "palabra": "calcula",
+   "inicio": 2.71,
+   "fin": 3.032
+  },
+  {
+   "palabra": "en",
+   "inicio": 3.097,
+   "fin": 3.161
+  },
+  {
+   "palabra": "un",
+   "inicio": 3.194,
+   "fin": 3.226
+  },
+  {
+   "palabra": "minuto,",
+   "inicio": 3.29,
+   "fin": 3.806
+  },
+  {
+   "palabra": "con",
+   "inicio": 3.871,
+   "fin": 3.935
+  },
+  {
+   "palabra": "ejemplo.",
+   "inicio": 4.0,
+   "fin": 4.516
+  },
+  {
+   "palabra": "Uno:",
+   "inicio": 4.71,
+   "fin": 5.161
+  },
+  {
+   "palabra": "gasto",
+   "inicio": 5.194,
+   "fin": 5.419
+  },
+  {
+   "palabra": "en",
+   "inicio": 5.452,
+   "fin": 5.484
+  },
+  {
+   "palabra": "reposo.",
+   "inicio": 5.548,
+   "fin": 6.097
+  },
+  {
+   "palabra": "Diez",
+   "inicio": 6.258,
+   "fin": 6.452
+  },
+  {
+   "palabra": "por",
+   "inicio": 6.516,
+   "fin": 6.581
+  },
+  {
+   "palabra": "tus",
+   "inicio": 6.645,
+   "fin": 6.774
+  },
+  {
+   "palabra": "kilos.",
+   "inicio": 6.871,
+   "fin": 7.355
+  },
+  {
+   "palabra": "Más",
+   "inicio": 7.387,
+   "fin": 7.548
+  },
+  {
+   "palabra": "seis",
+   "inicio": 7.581,
+   "fin": 7.677
+  },
+  {
+   "palabra": "coma",
+   "inicio": 7.742,
+   "fin": 7.871
+  },
+  {
+   "palabra": "veinticinco",
+   "inicio": 7.935,
+   "fin": 8.323
+  },
+  {
+   "palabra": "por",
+   "inicio": 8.452,
+   "fin": 8.516
+  },
+  {
+   "palabra": "altura,",
+   "inicio": 8.581,
+   "fin": 9.097
+  },
+  {
+   "palabra": "menos",
+   "inicio": 9.161,
+   "fin": 9.29
+  },
+  {
+   "palabra": "cinco",
+   "inicio": 9.355,
+   "fin": 9.548
+  },
+  {
+   "palabra": "por",
+   "inicio": 9.677,
+   "fin": 9.742
+  },
+  {
+   "palabra": "edad.",
+   "inicio": 9.806,
+   "fin": 10.194
+  },
+  {
+   "palabra": "Hombre,",
+   "inicio": 10.323,
+   "fin": 10.71
+  },
+  {
+   "palabra": "sumas",
+   "inicio": 10.774,
+   "fin": 11.032
+  },
+  {
+   "palabra": "cinco.",
+   "inicio": 11.097,
+   "fin": 11.613
+  },
+  {
+   "palabra": "Mujer,",
+   "inicio": 11.656,
+   "fin": 12.065
+  },
+  {
+   "palabra": "restas",
+   "inicio": 12.129,
+   "fin": 12.452
+  },
+  {
+   "palabra": "ciento",
+   "inicio": 12.516,
+   "fin": 12.774
+  },
+  {
+   "palabra": "sesenta",
+   "inicio": 12.839,
+   "fin": 13.097
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.161,
+   "fin": 13.226
+  },
+  {
+   "palabra": "uno.",
+   "inicio": 13.29,
+   "fin": 13.677
+  },
+  {
+   "palabra": "Tomás:",
+   "inicio": 13.742,
+   "fin": 14.258
+  },
+  {
+   "palabra": "ochenta",
+   "inicio": 14.355,
+   "fin": 14.581
+  },
+  {
+   "palabra": "kilos,",
+   "inicio": 14.71,
+   "fin": 15.226
+  },
+  {
+   "palabra": "uno",
+   "inicio": 15.29,
+   "fin": 15.355
+  },
+  {
+   "palabra": "setenta",
+   "inicio": 15.419,
+   "fin": 15.677
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.742,
+   "fin": 15.806
+  },
+  {
+   "palabra": "cinco:",
+   "inicio": 15.871,
+   "fin": 16.323
+  },
+  {
+   "palabra": "mil",
+   "inicio": 16.387,
+   "fin": 16.452
+  },
+  {
+   "palabra": "setecientas",
+   "inicio": 16.516,
+   "fin": 17.032
+  },
+  {
+   "palabra": "cincuenta.",
+   "inicio": 17.075,
+   "fin": 17.742
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 17.806,
+   "fin": 17.935
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 18.0,
+   "fin": 18.258
+  },
+  {
+   "palabra": "vive",
+   "inicio": 18.323,
+   "fin": 18.452
+  },
+  {
+   "palabra": "quieto.",
+   "inicio": 18.516,
+   "fin": 19.032
+  },
+  {
+   "palabra": "Aquí",
+   "inicio": 19.129,
+   "fin": 19.29
+  },
+  {
+   "palabra": "viene",
+   "inicio": 19.355,
+   "fin": 19.484
+  },
+  {
+   "palabra": "el",
+   "inicio": 19.548,
+   "fin": 19.613
+  },
+  {
+   "palabra": "multiplicador.",
+   "inicio": 19.742,
+   "fin": 20.452
+  },
+  {
+   "palabra": "Dos:",
+   "inicio": 20.645,
+   "fin": 21.097
+  },
+  {
+   "palabra": "multiplica",
+   "inicio": 21.226,
+   "fin": 21.548
+  },
+  {
+   "palabra": "por",
+   "inicio": 21.613,
+   "fin": 21.742
+  },
+  {
+   "palabra": "cuánto",
+   "inicio": 21.806,
+   "fin": 22.065
+  },
+  {
+   "palabra": "te",
+   "inicio": 22.129,
+   "fin": 22.194
+  },
+  {
+   "palabra": "mueves.",
+   "inicio": 22.258,
+   "fin": 22.71
+  },
+  {
+   "palabra": "Entrenando",
+   "inicio": 22.839,
+   "fin": 23.29
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 23.355,
+   "fin": 23.548
+  },
+  {
+   "palabra": "días,",
+   "inicio": 23.613,
+   "fin": 24.065
+  },
+  {
+   "palabra": "uno",
+   "inicio": 24.129,
+   "fin": 24.194
+  },
+  {
+   "palabra": "cincuenta",
+   "inicio": 24.323,
+   "fin": 24.581
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.645,
+   "fin": 24.71
+  },
+  {
+   "palabra": "cinco.",
+   "inicio": 24.774,
+   "fin": 25.226
+  },
+  {
+   "palabra": "¡Dos",
+   "inicio": 25.269,
+   "fin": 25.355
+  },
+  {
+   "palabra": "mil",
+   "inicio": 25.484,
+   "fin": 25.548
+  },
+  {
+   "palabra": "setecientas!",
+   "inicio": 25.613,
+   "fin": 26.516
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 26.559,
+   "fin": 26.645
+  },
+  {
+   "palabra": "aún",
+   "inicio": 26.71,
+   "fin": 26.903
+  },
+  {
+   "palabra": "no",
+   "inicio": 26.968,
+   "fin": 27.032
+  },
+  {
+   "palabra": "es",
+   "inicio": 27.097,
+   "fin": 27.226
+  },
+  {
+   "palabra": "tu",
+   "inicio": 27.258,
+   "fin": 27.29
+  },
+  {
+   "palabra": "número.",
+   "inicio": 27.355,
+   "fin": 27.871
+  },
+  {
+   "palabra": "Falta",
+   "inicio": 27.935,
+   "fin": 28.065
+  },
+  {
+   "palabra": "el",
+   "inicio": 28.129,
+   "fin": 28.194
+  },
+  {
+   "palabra": "paso",
+   "inicio": 28.258,
+   "fin": 28.387
+  },
+  {
+   "palabra": "que",
+   "inicio": 28.452,
+   "fin": 28.516
+  },
+  {
+   "palabra": "casi",
+   "inicio": 28.645,
+   "fin": 28.903
+  },
+  {
+   "palabra": "nadie",
+   "inicio": 28.968,
+   "fin": 29.29
+  },
+  {
+   "palabra": "hace.",
+   "inicio": 29.323,
+   "fin": 29.871
+  },
+  {
+   "palabra": "Tres:",
+   "inicio": 29.957,
+   "fin": 30.387
+  },
+  {
+   "palabra": "réstale",
+   "inicio": 30.452,
+   "fin": 30.774
+  },
+  {
+   "palabra": "quinientas,",
+   "inicio": 30.839,
+   "fin": 31.484
+  },
+  {
+   "palabra": "una",
+   "inicio": 31.548,
+   "fin": 31.613
+  },
+  {
+   "palabra": "hamburguesa.",
+   "inicio": 31.677,
+   "fin": 32.387
+  },
+  {
+   "palabra": "Quedan",
+   "inicio": 32.43,
+   "fin": 32.645
+  },
+  {
+   "palabra": "dos",
+   "inicio": 32.71,
+   "fin": 32.774
+  },
+  {
+   "palabra": "mil",
+   "inicio": 32.903,
+   "fin": 32.968
+  },
+  {
+   "palabra": "doscientas.",
+   "inicio": 33.032,
+   "fin": 33.806
+  },
+  {
+   "palabra": "Pésate",
+   "inicio": 33.849,
+   "fin": 34.129
+  },
+  {
+   "palabra": "cada",
+   "inicio": 34.194,
+   "fin": 34.323
+  },
+  {
+   "palabra": "semana",
+   "inicio": 34.387,
+   "fin": 34.71
+  },
+  {
+   "palabra": "y",
+   "inicio": 34.742,
+   "fin": 34.774
+  },
+  {
+   "palabra": "ajusta.",
+   "inicio": 34.839,
+   "fin": 35.484
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 35.516,
+   "fin": 35.871
+  },
+  {
+   "palabra": "a",
+   "inicio": 35.903,
+   "fin": 35.935
+  },
+  {
+   "palabra": "quien",
+   "inicio": 35.968,
+   "fin": 36.065
+  },
+  {
+   "palabra": "come",
+   "inicio": 36.129,
+   "fin": 36.323
+  },
+  {
+   "palabra": "poco",
+   "inicio": 36.387,
+   "fin": 36.645
+  },
+  {
+   "palabra": "y",
+   "inicio": 36.677,
+   "fin": 36.71
+  },
+  {
+   "palabra": "no",
+   "inicio": 36.774,
+   "fin": 36.839
+  },
+  {
+   "palabra": "baja.",
+   "inicio": 36.903,
+   "fin": 37.419
+  },
+  {
+   "palabra": "Apuntas",
+   "inicio": 37.516,
+   "fin": 37.871
+  },
+  {
+   "palabra": "todo",
+   "inicio": 37.935,
+   "fin": 38.129
+  },
+  {
+   "palabra": "a",
+   "inicio": 38.161,
+   "fin": 38.194
+  },
+  {
+   "palabra": "mano",
+   "inicio": 38.258,
+   "fin": 38.452
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.581,
+   "fin": 38.645
+  },
+  {
+   "palabra": "a",
+   "inicio": 38.667,
+   "fin": 38.688
+  },
+  {
+   "palabra": "la",
+   "inicio": 38.71,
+   "fin": 38.774
+  },
+  {
+   "palabra": "semana",
+   "inicio": 38.839,
+   "fin": 39.097
+  },
+  {
+   "palabra": "te",
+   "inicio": 39.226,
+   "fin": 39.29
+  },
+  {
+   "palabra": "rindes.",
+   "inicio": 39.355,
+   "fin": 39.935
+  },
+  {
+   "palabra": "Con",
+   "inicio": 40.0,
+   "fin": 40.065
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 40.129,
+   "fin": 40.387
+  },
+  {
+   "palabra": "las",
+   "inicio": 40.452,
+   "fin": 40.516
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 40.581,
+   "fin": 40.903
+  },
+  {
+   "palabra": "ya",
+   "inicio": 40.968,
+   "fin": 41.032
+  },
+  {
+   "palabra": "vienen",
+   "inicio": 41.097,
+   "fin": 41.355
+  },
+  {
+   "palabra": "contadas,",
+   "inicio": 41.484,
+   "fin": 42.0
+  },
+  {
+   "palabra": "y",
+   "inicio": 42.032,
+   "fin": 42.065
+  },
+  {
+   "palabra": "comer",
+   "inicio": 42.129,
+   "fin": 42.387
+  },
+  {
+   "palabra": "deja",
+   "inicio": 42.581,
+   "fin": 42.839
+  },
+  {
+   "palabra": "de",
+   "inicio": 42.871,
+   "fin": 42.903
+  },
+  {
+   "palabra": "ser",
+   "inicio": 42.968,
+   "fin": 43.097
+  },
+  {
+   "palabra": "cuenta.",
+   "inicio": 43.161,
+   "fin": 43.677
+  },
+  {
+   "palabra": "Si",
+   "inicio": 43.71,
+   "fin": 43.742
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 43.871,
+   "fin": 44.065
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 44.129,
+   "fin": 44.516
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 44.581,
+   "fin": 44.839
+  },
+  {
+   "palabra": "APP",
+   "inicio": 44.903,
+   "fin": 45.097
+  },
+  {
+   "palabra": "y",
+   "inicio": 45.226,
+   "fin": 45.258
+  },
+  {
+   "palabra": "te",
+   "inicio": 45.29,
+   "fin": 45.355
+  },
+  {
+   "palabra": "envío",
+   "inicio": 45.419,
+   "fin": 45.677
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 45.742,
+   "fin": 46.323
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
