@@ -1,0 +1,830 @@
+{
+ "id": "freidora-de-aire-no-frie",
+ "fondo": "crema",
+ "audio": "audio/freidora-de-aire-no-frie.mp3",
+ "duracion": 40.96,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Tu freidora de aire no fríe absolutamente nada.",
+   "muestra": "Lugar: dentro del cesto de una freidora de aire, visto desde arriba, metal gris con rejilla, la resistencia roja brillando arriba. Elementos: Papo (papa bastón amarilla grande, centro, mojadita y con sonrisa de confianza), dos papas bastón más a los lados, tres gotitas azules asustadas en su piel, la hélice Ventu arriba a la izquierda girando, la resistencia roja arriba como brasa, flechas de aire en espiral cayendo. Fotograma 0 ya en movimiento: las flechas bajan, las gotitas tiemblan. Acción: un cartel rosa 'FRÍE' está sobre el cesto; en la palabra 'no' se tacha con un trazo rápido y cae del plano; en 'nada' Papo parpadea sorprendido. Paso: la cámara desciende por el cesto y se abre un corte lateral.",
+   "inicio": 0.0,
+   "fin": 2.654
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Mira qué le pasa a tu papa. El final sorprende.",
+   "muestra": "Lugar: la cocina de noche, encimera de madera, la freidora cerrada en el centro con luz naranja saliendo por el cesto; a ras de mesa. Elementos: la freidora (grande, centro), una bolsa de papas bastón abierta a la izquierda, un cartel que dice 'EL FINAL' brillando arriba, una persona (dibujo estilizado, sin cara realista) con las manos sobre el cesto a la derecha, un reloj de pared que marca la noche, vapor sutil. Acciones: en 'papa' la cámara se acerca y una papa bastón con carita sale de la bolsa y salta al cesto; en 'final' el cartel 'EL FINAL' parpadea. Paso: la tapa se desliza y se hace corte por dentro.",
+   "inicio": 2.654,
+   "fin": 5.299
+  },
+  {
+   "tipo": "dato",
+   "voz": "Es un horno pequeñito: resistencia arriba, ventilador empujando aire caliente.",
+   "muestra": "Lugar: corte lateral de la freidora como una casita abierta, fondo gris azulado con tornillos. Elementos: arriba la resistencia roja grande que brilla (zigzag naranja-rojo), debajo Ventu, la hélice con carita y cejas de esfuerzo, abajo el cesto con tres papas con carita pequeñas, flechas de aire naranja en espiral, un letrero 'HORNO' con un diminuto gorro de chef. Acciones: en 'horno' el letrero 'HORNO' aparece con un sello; en 'resistencia' el zigzag se pone al rojo y brilla; en 'ventilador' la hélice gira más rápido y las flechas salen disparadas hacia las papas. Paso: la cámara se mete en la papa de la izquierda.",
+   "inicio": 5.299,
+   "fin": 9.364
+  },
+  {
+   "tipo": "dato",
+   "voz": "Ocho de cada diez gramos de una papa cruda son agua.",
+   "muestra": "Lugar: zoom a una papa bastón cortada por dentro, a pantalla completa, como un pasillo amarillo claro con piel marrón a los lados. Elementos: Papo gigante al centro con una gran mancha azul de agua dentro, diez cuadritos de agua tipo cubitos alineados arriba (ocho se rellenan de azul, dos quedan amarillos), diminutas gotas con carita asustada en la piel, un pequeño medidor en forma de vaso a la derecha que se llena, flechas pequeñas desde el aire. Acciones: en 'ocho' los ocho cuadritos se tiñen de azul uno a uno; en 'diez' aparece el contorno completo de diez; en 'agua' el vaso se llena. Paso: una gota se escurre por la piel y el plano baja a la superficie.",
+   "inicio": 9.364,
+   "fin": 11.945
+  },
+  {
+   "tipo": "giro",
+   "voz": "Mientras haya agua fuera, la papa no pasa de cien grados.",
+   "muestra": "Lugar: la superficie de la papa vista de cerca a ras, como un campo mojado con charcos y gotas, cielo gris de metal arriba con el calor y las flechas del aire. Elementos: la superficie de la papa (ancha, marrón claro), una película de agua brillante azul sobre ella, un termómetro grande a la izquierda con la columna roja subiendo y topando con la marca '100', cuatro gotitas con carita sudando, flechas de aire naranja pasando rápido, burbujitas de vapor subiendo, un pequeño cartel 'AÚN MOJADA'. Acciones: en 'agua' la película brilla; en 'cien' la columna del termómetro llega a la marca 100 y rebota con un 'ding' visual; en 'grados' un tope blanco bloquea el termómetro. Paso: las gotas miran hacia arriba al sentir el viento.",
+   "inicio": 11.945,
+   "fin": 14.783
+  },
+  {
+   "tipo": "giro",
+   "voz": "El aire rápido se la va quitando. ¿Y luego?",
+   "muestra": "Lugar: la misma superficie en plano medio, ahora con viento fuerte desde la derecha, la hélice Ventu enorme al fondo soplando. Elementos: la superficie de la papa con charcos que se encogen, siete gotitas con carita asustada que son empujadas y se evaporan en vapor, Ventu soplando con mejillas infladas, flechas de viento rápidas con líneas, un charquito grande que se reduce, un reloj pequeño con un símbolo de interrogación arriba a la derecha. Acciones: en 'aire' el viento golpea y las gotas se aplastan; en 'quitando' tres gotas se vuelven vapor y suben; en 'luego' el último charco queda pequeño y aparece una interrogación grande. Paso: se corta con el último charco secándose.",
+   "inicio": 14.783,
+   "fin": 17.041
+  },
+  {
+   "tipo": "dato",
+   "voz": "¡Seca la superficie, por fin sube y se dora!",
+   "muestra": "Lugar: la superficie de la papa vista de cerca, ahora seca, mate y cálida, bajo el brillo rojo de la resistencia, fondo naranja intenso. Elementos: la superficie amarilla que se oscurece a dorado, el termómetro a la izquierda con la columna que supera 100 y sube hasta un nivel más alto, Papo grande (una cara con sonrisa de alivio y mejillas rojas), pequeñas chispas doradas, flechas de aire de calor, un sello 'SECA' verde. Acciones: en 'seca' el sello aparece y la superficie pasa de brillante a mate; en 'sube' el termómetro rompe la marca de 100 y avanza; en 'dora' el color cambia de amarillo a dorado con un destello. Paso: zoom hacia los granitos dorados de la superficie.",
+   "inicio": 17.041,
+   "fin": 19.622
+  },
+  {
+   "tipo": "paso",
+   "voz": "Azúcares y proteínas se tuestan: Maillard, como la corteza del pan.",
+   "muestra": "Lugar: microzoom a la superficie dorada, como un tablero cálido naranja de azúcares y proteínas, con una barra de pan rústico apareciendo abajo a la derecha. Elementos: ocho azúcares (cuadritos amarillos con ojitos), siete proteínas (hilos naranjas enrollados con carita), una gran flecha circular 'MAILLARD' en el centro, abajo a la derecha una barra de pan crujiente con carita, un letrero con la corteza dorada y un mini termómetro, chispas. Acciones: en 'azúcares' los cuadritos saltan; en 'proteínas' los hilos aparecen y se abrazan con ellos; en 'tuestan' todos se oscurecen a dorado con un destello; en 'pan' el pan aparece y mueve su corteza como saludo. Paso: se abre una cortinilla naranja y la cámara sube.",
+   "inicio": 19.622,
+   "fin": 22.977
+  },
+  {
+   "tipo": "giro",
+   "voz": "Lo crujiente no lo pone el aceite: lo pone el aire.",
+   "muestra": "Lugar: cesto de la freidora visto desde arriba otra vez, ahora con papas bastón doradas y crujientes, luz cálida de remate, fondo gris con destellos. Elementos: cinco papas bastón doradas con carita satisfecha, Ventu la hélice arriba con la medalla 'MVP', una botellita de aceite pequeña con carita a la derecha que mira hacia otro lado y se encoge con gesto de 'yo no fui', flechas de aire en espiral doradas, un mini cartel 'AIRE' con chispas. Acciones: en 'aceite' la botellita se pone tímida; en 'aire' la medalla brilla y Ventu sonríe; las papas hacen un 'crack' de crujido visual con estrellitas. Paso: la botellita sale del plano y la cámara se aleja a la cocina.",
+   "inicio": 22.977,
+   "fin": 25.945
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien compró la freidora para cenar ligero.",
+   "muestra": "Lugar: cocina de casa, encimera de madera con la freidora de aire nueva a medio abrir y su caja de cartón a un lado, desde un encuadre frontal. Elementos: la freidora grande al centro con una cinta roja encima, una persona estilizada (dibujo sin cara realista, camiseta verde) a la derecha, abriendo la caja, un móvil en la mano con una flecha de 'enviar', un corazón, un plato de papas doradas, una etiqueta 'LIGERO' pegada en la caja. Acciones: en 'mándaselo' el móvil lanza un avioncito de papel hacia la persona; en 'freidora' la cinta se desata; en 'ligero' la etiqueta brilla con un pequeño signo de interrogación. Paso: el avioncito vuela a la derecha.",
+   "inicio": 25.945,
+   "fin": 28.267
+  },
+  {
+   "tipo": "regla",
+   "voz": "Seca bien tus papas y no amontones el cesto.",
+   "muestra": "Lugar: la encimera vista desde arriba, tabla de madera con un paño de cocina a cuadros. Elementos: un montón de papas bastón con carita sobre el paño (con las manos de la persona dándoles palmaditas), el cesto de la freidora a la derecha con dos filas ordenadas, una segunda cesta amontonada y sudando a la izquierda con un tache rojo, vapor, un letrero 'ESPACIO' con flechas hacia fuera. Acciones: en 'seca' las manos secan las papas con el paño y las gotas desaparecen; en 'amontones' el cesto de la izquierda se llena y suda con vapor y un tache rojo; en 'cesto' las papas se reparten ordenadas en el cesto de la derecha con un check verde. Paso: el cesto se desliza hacia la freidora y se cierra.",
+   "inicio": 28.267,
+   "fin": 30.751
+  },
+  {
+   "tipo": "problema",
+   "voz": "Cenas en la freidora, no ves cambios y no sabes qué falla.",
+   "muestra": "Lugar: cocina de noche, mesa pequeña con luz amarilla de una lámpara, ventana oscura detrás. Elementos: una persona estilizada (dibujo con cara cansada, ceño fruncido, mano en la barbilla, camiseta gris) sentada, un plato casi vacío con tres papas, la freidora apagada al fondo con un brillo mortecino, un papel con rayas de calorías tachadas, un reloj marcando las nueve, una pequeña nube gris de duda con interrogaciones sobre su cabeza, una báscula a un lado con un número borroso. Acciones: en 'freidora' la freidora del fondo parpadea apagándose; en 'cambios' el papel se arruga; en 'falla' aparece una gran interrogación sobre la persona. Paso: la persona suspira y su móvil sobre la mesa se enciende.",
+   "inicio": 30.751,
+   "fin": 33.686
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru las calorías y la proteína ya vienen contadas, y dejas de adivinar.",
+   "muestra": "Lugar: la misma mesa de cocina, ahora con luz cálida y un ambiente tranquilo. Elementos: la persona estilizada (misma camiseta gris, ahora con una sonrisa de alivio), un móvil grande en primer plano, centrado, con la pantalla de Caluru mostrando una comida con 'kcal' y 'g de proteína' ya escritos, el plato con papas doradas y pollo, la freidora a un lado con un brillo agradable, el brote verde de Caluru en la pantalla, estrellitas de alivio, la nube de dudas que se desvanece. Acciones: en 'Caluru' el móvil sube de tamaño con el brote verde; en 'contadas' los números kcal y proteína aparecen uno a uno con un check; en 'adivinar' la nube con interrogaciones se desvanece y la persona suelta los hombros. Paso: el móvil ocupa toda la pantalla.",
+   "inicio": 33.686,
+   "fin": 37.525
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Lugar: fondo crema liso cálido con un patrón suave de hojas verdes, plano de cartel final. Elementos: el logo de Caluru (brote verde con cabeza redonda) grande al centro, un iPhone estilizado con una burbuja de comentario 'APP' saliendo, un pequeño plato de papas doradas abajo a la izquierda, la hélice Ventu pequeña saludando abajo a la derecha, un corazón y estrellitas, el texto 'Comenta APP'. Acciones: en 'iPhone' el teléfono aparece con un rebote; en 'APP' la burbuja 'APP' crece y parpadea; en 'Caluru' el logo brilla con un destello verde. Paso: fundido final.",
+   "inicio": 37.525,
+   "fin": 40.96
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Tu",
+   "inicio": 0.0,
+   "fin": 0.097
+  },
+  {
+   "palabra": "freidora",
+   "inicio": 0.129,
+   "fin": 0.409
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.452,
+   "fin": 0.532
+  },
+  {
+   "palabra": "aire",
+   "inicio": 0.548,
+   "fin": 0.726
+  },
+  {
+   "palabra": "no",
+   "inicio": 0.774,
+   "fin": 0.903
+  },
+  {
+   "palabra": "fríe",
+   "inicio": 0.968,
+   "fin": 1.226
+  },
+  {
+   "palabra": "absolutamente",
+   "inicio": 1.323,
+   "fin": 2.065
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 2.194,
+   "fin": 2.613
+  },
+  {
+   "palabra": "Mira",
+   "inicio": 2.774,
+   "fin": 2.903
+  },
+  {
+   "palabra": "qué",
+   "inicio": 2.968,
+   "fin": 3.032
+  },
+  {
+   "palabra": "le",
+   "inicio": 3.097,
+   "fin": 3.161
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 3.204,
+   "fin": 3.29
+  },
+  {
+   "palabra": "a",
+   "inicio": 3.355,
+   "fin": 3.387
+  },
+  {
+   "palabra": "tu",
+   "inicio": 3.419,
+   "fin": 3.484
+  },
+  {
+   "palabra": "papa.",
+   "inicio": 3.548,
+   "fin": 3.935
+  },
+  {
+   "palabra": "El",
+   "inicio": 4.065,
+   "fin": 4.194
+  },
+  {
+   "palabra": "final",
+   "inicio": 4.258,
+   "fin": 4.516
+  },
+  {
+   "palabra": "sorprende.",
+   "inicio": 4.581,
+   "fin": 5.258
+  },
+  {
+   "palabra": "Es",
+   "inicio": 5.419,
+   "fin": 5.548
+  },
+  {
+   "palabra": "un",
+   "inicio": 5.581,
+   "fin": 5.613
+  },
+  {
+   "palabra": "horno",
+   "inicio": 5.677,
+   "fin": 5.871
+  },
+  {
+   "palabra": "pequeñito:",
+   "inicio": 5.935,
+   "fin": 6.645
+  },
+  {
+   "palabra": "resistencia",
+   "inicio": 6.71,
+   "fin": 7.161
+  },
+  {
+   "palabra": "arriba,",
+   "inicio": 7.226,
+   "fin": 7.613
+  },
+  {
+   "palabra": "ventilador",
+   "inicio": 7.677,
+   "fin": 8.065
+  },
+  {
+   "palabra": "empujando",
+   "inicio": 8.129,
+   "fin": 8.516
+  },
+  {
+   "palabra": "aire",
+   "inicio": 8.581,
+   "fin": 8.774
+  },
+  {
+   "palabra": "caliente.",
+   "inicio": 8.839,
+   "fin": 9.226
+  },
+  {
+   "palabra": "Ocho",
+   "inicio": 9.484,
+   "fin": 9.613
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.677,
+   "fin": 9.806
+  },
+  {
+   "palabra": "cada",
+   "inicio": 9.871,
+   "fin": 10.0
+  },
+  {
+   "palabra": "diez",
+   "inicio": 10.065,
+   "fin": 10.226
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 10.258,
+   "fin": 10.516
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.548,
+   "fin": 10.581
+  },
+  {
+   "palabra": "una",
+   "inicio": 10.645,
+   "fin": 10.774
+  },
+  {
+   "palabra": "papa",
+   "inicio": 10.839,
+   "fin": 10.968
+  },
+  {
+   "palabra": "cruda",
+   "inicio": 11.032,
+   "fin": 11.29
+  },
+  {
+   "palabra": "son",
+   "inicio": 11.355,
+   "fin": 11.548
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 11.677,
+   "fin": 11.935
+  },
+  {
+   "palabra": "Mientras",
+   "inicio": 12.065,
+   "fin": 12.323
+  },
+  {
+   "palabra": "haya",
+   "inicio": 12.387,
+   "fin": 12.581
+  },
+  {
+   "palabra": "agua",
+   "inicio": 12.677,
+   "fin": 12.774
+  },
+  {
+   "palabra": "fuera,",
+   "inicio": 12.839,
+   "fin": 13.226
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.258,
+   "fin": 13.29
+  },
+  {
+   "palabra": "papa",
+   "inicio": 13.355,
+   "fin": 13.613
+  },
+  {
+   "palabra": "no",
+   "inicio": 13.677,
+   "fin": 13.742
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 13.871,
+   "fin": 14.065
+  },
+  {
+   "palabra": "de",
+   "inicio": 14.129,
+   "fin": 14.194
+  },
+  {
+   "palabra": "cien",
+   "inicio": 14.226,
+   "fin": 14.323
+  },
+  {
+   "palabra": "grados.",
+   "inicio": 14.387,
+   "fin": 14.806
+  },
+  {
+   "palabra": "El",
+   "inicio": 14.903,
+   "fin": 15.032
+  },
+  {
+   "palabra": "aire",
+   "inicio": 15.129,
+   "fin": 15.226
+  },
+  {
+   "palabra": "rápido",
+   "inicio": 15.29,
+   "fin": 15.548
+  },
+  {
+   "palabra": "se",
+   "inicio": 15.613,
+   "fin": 15.677
+  },
+  {
+   "palabra": "la",
+   "inicio": 15.742,
+   "fin": 15.806
+  },
+  {
+   "palabra": "va",
+   "inicio": 15.839,
+   "fin": 15.871
+  },
+  {
+   "palabra": "quitando.",
+   "inicio": 15.935,
+   "fin": 16.323
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 16.516,
+   "fin": 16.581
+  },
+  {
+   "palabra": "luego?",
+   "inicio": 16.645,
+   "fin": 17.032
+  },
+  {
+   "palabra": "¡Seca",
+   "inicio": 17.161,
+   "fin": 17.452
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.484,
+   "fin": 17.548
+  },
+  {
+   "palabra": "superficie,",
+   "inicio": 17.677,
+   "fin": 18.258
+  },
+  {
+   "palabra": "por",
+   "inicio": 18.323,
+   "fin": 18.387
+  },
+  {
+   "palabra": "fin",
+   "inicio": 18.452,
+   "fin": 18.581
+  },
+  {
+   "palabra": "sube",
+   "inicio": 18.645,
+   "fin": 18.903
+  },
+  {
+   "palabra": "y",
+   "inicio": 18.968,
+   "fin": 19.032
+  },
+  {
+   "palabra": "se",
+   "inicio": 19.097,
+   "fin": 19.226
+  },
+  {
+   "palabra": "dora!",
+   "inicio": 19.258,
+   "fin": 19.548
+  },
+  {
+   "palabra": "Azúcares",
+   "inicio": 19.742,
+   "fin": 20.194
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.215,
+   "fin": 20.236
+  },
+  {
+   "palabra": "proteínas",
+   "inicio": 20.258,
+   "fin": 20.71
+  },
+  {
+   "palabra": "se",
+   "inicio": 20.774,
+   "fin": 20.839
+  },
+  {
+   "palabra": "tuestan:",
+   "inicio": 20.871,
+   "fin": 21.419
+  },
+  {
+   "palabra": "Maillard,",
+   "inicio": 21.484,
+   "fin": 21.935
+  },
+  {
+   "palabra": "como",
+   "inicio": 22.0,
+   "fin": 22.065
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.129,
+   "fin": 22.194
+  },
+  {
+   "palabra": "corteza",
+   "inicio": 22.258,
+   "fin": 22.516
+  },
+  {
+   "palabra": "del",
+   "inicio": 22.581,
+   "fin": 22.645
+  },
+  {
+   "palabra": "pan.",
+   "inicio": 22.71,
+   "fin": 22.903
+  },
+  {
+   "palabra": "Lo",
+   "inicio": 23.097,
+   "fin": 23.161
+  },
+  {
+   "palabra": "crujiente",
+   "inicio": 23.226,
+   "fin": 23.613
+  },
+  {
+   "palabra": "no",
+   "inicio": 23.677,
+   "fin": 23.742
+  },
+  {
+   "palabra": "lo",
+   "inicio": 23.774,
+   "fin": 23.806
+  },
+  {
+   "palabra": "pone",
+   "inicio": 23.935,
+   "fin": 24.065
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.129,
+   "fin": 24.194
+  },
+  {
+   "palabra": "aceite:",
+   "inicio": 24.29,
+   "fin": 24.774
+  },
+  {
+   "palabra": "lo",
+   "inicio": 24.806,
+   "fin": 24.839
+  },
+  {
+   "palabra": "pone",
+   "inicio": 24.968,
+   "fin": 25.161
+  },
+  {
+   "palabra": "el",
+   "inicio": 25.29,
+   "fin": 25.419
+  },
+  {
+   "palabra": "aire.",
+   "inicio": 25.484,
+   "fin": 25.806
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 26.065,
+   "fin": 26.387
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.419,
+   "fin": 26.452
+  },
+  {
+   "palabra": "quien",
+   "inicio": 26.484,
+   "fin": 26.581
+  },
+  {
+   "palabra": "compró",
+   "inicio": 26.645,
+   "fin": 26.839
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.871,
+   "fin": 26.903
+  },
+  {
+   "palabra": "freidora",
+   "inicio": 26.968,
+   "fin": 27.226
+  },
+  {
+   "palabra": "para",
+   "inicio": 27.29,
+   "fin": 27.419
+  },
+  {
+   "palabra": "cenar",
+   "inicio": 27.516,
+   "fin": 27.677
+  },
+  {
+   "palabra": "ligero.",
+   "inicio": 27.742,
+   "fin": 28.226
+  },
+  {
+   "palabra": "Seca",
+   "inicio": 28.387,
+   "fin": 28.645
+  },
+  {
+   "palabra": "bien",
+   "inicio": 28.71,
+   "fin": 28.903
+  },
+  {
+   "palabra": "tus",
+   "inicio": 28.968,
+   "fin": 29.097
+  },
+  {
+   "palabra": "papas",
+   "inicio": 29.161,
+   "fin": 29.484
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.516,
+   "fin": 29.548
+  },
+  {
+   "palabra": "no",
+   "inicio": 29.613,
+   "fin": 29.677
+  },
+  {
+   "palabra": "amontones",
+   "inicio": 29.742,
+   "fin": 30.194
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.226,
+   "fin": 30.258
+  },
+  {
+   "palabra": "cesto.",
+   "inicio": 30.323,
+   "fin": 30.839
+  },
+  {
+   "palabra": "Cenas",
+   "inicio": 30.871,
+   "fin": 31.097
+  },
+  {
+   "palabra": "en",
+   "inicio": 31.161,
+   "fin": 31.194
+  },
+  {
+   "palabra": "la",
+   "inicio": 31.226,
+   "fin": 31.29
+  },
+  {
+   "palabra": "freidora,",
+   "inicio": 31.355,
+   "fin": 31.871
+  },
+  {
+   "palabra": "no",
+   "inicio": 31.935,
+   "fin": 32.0
+  },
+  {
+   "palabra": "ves",
+   "inicio": 32.097,
+   "fin": 32.194
+  },
+  {
+   "palabra": "cambios",
+   "inicio": 32.258,
+   "fin": 32.581
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.613,
+   "fin": 32.645
+  },
+  {
+   "palabra": "no",
+   "inicio": 32.71,
+   "fin": 32.774
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 32.839,
+   "fin": 33.097
+  },
+  {
+   "palabra": "qué",
+   "inicio": 33.161,
+   "fin": 33.29
+  },
+  {
+   "palabra": "falla.",
+   "inicio": 33.355,
+   "fin": 33.742
+  },
+  {
+   "palabra": "Con",
+   "inicio": 33.806,
+   "fin": 33.871
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 33.935,
+   "fin": 34.194
+  },
+  {
+   "palabra": "las",
+   "inicio": 34.258,
+   "fin": 34.323
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 34.387,
+   "fin": 34.71
+  },
+  {
+   "palabra": "y",
+   "inicio": 34.742,
+   "fin": 34.774
+  },
+  {
+   "palabra": "la",
+   "inicio": 34.806,
+   "fin": 34.839
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 34.903,
+   "fin": 35.355
+  },
+  {
+   "palabra": "ya",
+   "inicio": 35.419,
+   "fin": 35.484
+  },
+  {
+   "palabra": "vienen",
+   "inicio": 35.548,
+   "fin": 35.806
+  },
+  {
+   "palabra": "contadas,",
+   "inicio": 35.903,
+   "fin": 36.387
+  },
+  {
+   "palabra": "y",
+   "inicio": 36.452,
+   "fin": 36.516
+  },
+  {
+   "palabra": "dejas",
+   "inicio": 36.581,
+   "fin": 36.839
+  },
+  {
+   "palabra": "de",
+   "inicio": 36.871,
+   "fin": 36.903
+  },
+  {
+   "palabra": "adivinar.",
+   "inicio": 36.968,
+   "fin": 37.613
+  },
+  {
+   "palabra": "Si",
+   "inicio": 37.645,
+   "fin": 37.677
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 37.742,
+   "fin": 37.935
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 38.0,
+   "fin": 38.387
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 38.452,
+   "fin": 38.71
+  },
+  {
+   "palabra": "APP",
+   "inicio": 38.774,
+   "fin": 39.032
+  },
+  {
+   "palabra": "y",
+   "inicio": 39.065,
+   "fin": 39.097
+  },
+  {
+   "palabra": "te",
+   "inicio": 39.161,
+   "fin": 39.226
+  },
+  {
+   "palabra": "envío",
+   "inicio": 39.323,
+   "fin": 39.484
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 39.548,
+   "fin": 40.065
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
