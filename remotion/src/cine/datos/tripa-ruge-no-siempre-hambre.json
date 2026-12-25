@@ -1,0 +1,830 @@
+{
+ "id": "tripa-ruge-no-siempre-hambre",
+ "fondo": "crema",
+ "audio": "audio/tripa-ruge-no-siempre-hambre.mp3",
+ "duracion": 40.32,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Tu tripa ruge a las once, ¿y no es hambre?",
+   "muestra": "Mesa de reunión vista desde arriba, luz fría de oficina: cuatro tazas de café grandes en esquinas, una libreta y un portátil. En el centro, un recorte circular de una barriga con un estómago rosa vacío, con carita avergonzada y ojos grandes. Letras enormes «GRRR» saltan y las tazas tiritan. Con la palabra «hambre» el estómago pone cara de duda y aparece un signo de interrogación gigante. Corte rápido con zoom hacia dentro del estómago.",
+   "inicio": 0.0,
+   "fin": 2.299
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Mira la escoba que hay dentro de tu barriga.",
+   "muestra": "Interior del estómago como un salón de fiesta vacío tras Nochebuena: guirnaldas ámbar colgando, migas como confeti en el suelo rosa, cinco migas grandes y un reloj de pared con aguja girando. Con «escoba» entra deslizándose Barri, una ola dorada con carita, casco de barrendero y escoba de dos metros; guiña un ojo a cámara. Con «barriga» la cámara baja a ras de suelo. Transición: la ola barre las migas fuera de cuadro y arrastra la imagen.",
+   "inicio": 2.299,
+   "fin": 4.267
+  },
+  {
+   "tipo": "dato",
+   "voz": "Pasadas unas horas sin comer, arranca una ola de contracciones.",
+   "muestra": "Corte lateral del estómago vacío visto de frente, paredes rosa que respiran. Reloj grande arriba a la izquierda con la aguja saltando de cifra en cifra sin números. Con «horas» el reloj gira rápido y suena un tic. Con «arranca» una ola dorada con carita (Barri) se forma en la entrada y avanza por la pared en una onda visible. Con «contracciones» el estómago se aprieta como un puño y una flecha curva marca la onda. Transición: la ola sale del estómago empujando hacia el tubo.",
+   "inicio": 4.267,
+   "fin": 7.428
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero ¿qué es lo que suena?",
+   "muestra": "Plano de misterio: el tubo oscurece a azul noche, solo se ve la luz ámbar de una linterna que sostiene Barri. Seis puntos de interrogación flotan como luciérnagas y rebotan por las paredes. Con «suena» un «¡GRRR!» tenue vibra en el aire y la cámara tiembla. Transición: oscuridad que se abre en un zoom dentro del tubo.",
+   "inicio": 7.428,
+   "fin": 8.848
+  },
+  {
+   "tipo": "giro",
+   "voz": "La ola empuja restos y bacterias… ¿pero adónde?",
+   "muestra": "Dentro del intestino, túnel rosa visto desde arriba con luz ámbar. Barri en el centro grande con escoba; delante, cuatro migas pequeñas con carita de susto y tres bacterias verde menta con carita asustada. Con «restos» las migas ruedan; con «bacterias» las bacterias se agarran a la pared y salen despedidas; con «final» una flecha grande señala una puerta luminosa al fondo con cartel de salida. Transición: las migas pasan la puerta y se cierra con un golpe suave.",
+   "inicio": 8.848,
+   "fin": 11.751
+  },
+  {
+   "tipo": "paso",
+   "voz": "Hacia el final del intestino. Y vacío, el aire y el líquido retumban.",
+   "muestra": "Corte del tubo estilizado como una gran caja de resonancia vista lateral: tres burbujas de aire azul claro con carita y cuatro gotas de líquido transparente con carita rebotan dentro. Con «vacío» no hay migas: todo el tubo está despejado y se ve eco en ondas concéntricas. Con «retumban» las burbujas y gotas golpean las paredes como si fueran un tambor y salen letras «GRR» enormes; la pared vibra. Transición: las ondas de sonido se expanden hasta llenar la pantalla.",
+   "inicio": 11.751,
+   "fin": 15.686
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y por qué entonces te entran ganas de comer?",
+   "muestra": "Cocina de noche vista desde la puerta, luz azul de nevera. Una cabeza estilizada sin cara realista, silueta con pelo y gesto de duda, mira hacia la nevera con signo de interrogación sobre la cabeza. Dentro de su cabeza (burbuja de pensamiento) aparece un cerebro-cocina con un timbre naranja que vibra pero aún no suena. Con «ganas» el timbre empieza a temblar. Transición: el timbre se agranda hasta ocupar la pantalla.",
+   "inicio": 15.686,
+   "fin": 17.815
+  },
+  {
+   "tipo": "dato",
+   "voz": "Porque la grelina, una hormona, suele subir justo a tus horas de comer.",
+   "muestra": "Interior de un cerebro como cocina rústica: azulejos, un reloj gigante con la aguja marcando comida, y Grelina, una hormona naranja en forma de campana con carita, colgada de un timbre. Con «grelina» entra con zoom y letrero con su nombre. Con «hormona» salen pequeñas flechas rojas hacia el estómago. Con «horas de comer» el reloj suena y Grelina toca el timbre con fuerza; ondas anaranjadas salen hacia fuera. Transición: las ondas se unen con el GRRR del plano anterior.",
+   "inicio": 17.815,
+   "fin": 21.299
+  },
+  {
+   "tipo": "paso",
+   "voz": "Muchas veces tu tripa no te pide comida: te está limpiando la casa.",
+   "muestra": "Salón del estómago otra vez, ahora impecable: suelo rosa brillando con destellos, guirnaldas ámbar, Barri apoyada en la escoba con cara de satisfecha y una mano con delantal, sin cara, recogiendo un trapo. Con «no te pide comida» una cruz roja sobre un plato de comida; con «limpiando la casa» la escoba barre y salen chispas y estrellitas; un cartel «LIMPIO» se enciende. Transición: Barri hace una reverencia y la cámara retrocede.",
+   "inicio": 21.299,
+   "fin": 24.783
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien dice «mi tripa me habla» en cada reunión.",
+   "muestra": "Mesa de reunión de nuevo desde arriba pero ahora con cuatro personajes de silueta: uno en el centro con un recorte de barriga con sonrisa y bocadillo «GRRR», los demás tapan la boca para reírse. Con «reunión» las tazas saltan; con «habla» sale un bocadillo con una tripa que dice «hola». Transición: un dedo toca el botón de enviar con avioncito de papel que despega.",
+   "inicio": 24.783,
+   "fin": 27.88
+  },
+  {
+   "tipo": "regla",
+   "voz": "Si ruge y no es hora, bebe agua y espera.",
+   "muestra": "Mesa de cocina vista a ras, luz de tarde cálida. Un vaso grande de agua se llena con chorro y burbujas; a la derecha un reloj de pared con la aguja saltando y un galletero cerrado con candado de broma. Con «agua» el vaso se llena y brilla; con «espera» el reloj avanza y la ola dorada pequeña se tranquiliza y se duerme encima del vaso. Transición: el vaso se desliza hacia fuera de cuadro.",
+   "inicio": 27.88,
+   "fin": 30.59
+  },
+  {
+   "tipo": "problema",
+   "voz": "Son las nueve, la tripa ruge y no sabes qué cenar.",
+   "muestra": "Cocina de noche con nevera abierta vista de frente, luz fría que ilumina a una persona estilizada de espaldas en pijama, con cabeza redonda sin rasgos realistas y hombros caídos, rodeada de estantes con medio limón, yogur, tupper, huevos, bolsa de espinacas. Un reloj marca las 21:00. Con «ruge» letras GRRR salen de su barriga; con «no sabes» aparecen tres signos de interrogación en el aire sobre la nevera. Transición: la puerta de la nevera se cierra con un golpe.",
+   "inicio": 30.59,
+   "fin": 33.299
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru la cena ya está decidida: abres, cocinas y listo.",
+   "muestra": "La misma cocina por la noche pero con luz cálida ámbar. La persona estilizada de frente, con sonrisa de alivio, sostiene un móvil grande con la app abierta mostrando el plan semanal: siete casillas de cena con platos de comida real (lentejas, tortilla, pollo con arroz). La tripa tiene una carita feliz y ronronea con un corazoncito. Con «decidida» la casilla de hoy se marca con una palomita verde; con «abres, cocinas» se ven una olla y una sartén humeando; con «listo» salen estrellitas. Transición: el móvil queda en primer plano y se funde al texto final.",
+   "inicio": 33.299,
+   "fin": 36.751
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Fondo verde Caluru liso con luz suave y el brote-logo con cabeza redonda en el centro, grande; alrededor flotan lentamente un móvil, una olla, una taza y una escoba pequeña de Barri. Con «iPhone» el móvil se ilumina; con «APP» aparece un bocadillo de comentario con la palabra APP escrita; con «Caluru» el logo late una vez. Cierre con texto grande del CTA centrado.",
+   "inicio": 36.751,
+   "fin": 40.32
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Tu",
+   "inicio": 0.0,
+   "fin": 0.097
+  },
+  {
+   "palabra": "tripa",
+   "inicio": 0.129,
+   "fin": 0.323
+  },
+  {
+   "palabra": "ruge",
+   "inicio": 0.387,
+   "fin": 0.645
+  },
+  {
+   "palabra": "a",
+   "inicio": 0.71,
+   "fin": 0.731
+  },
+  {
+   "palabra": "las",
+   "inicio": 0.752,
+   "fin": 0.86
+  },
+  {
+   "palabra": "once,",
+   "inicio": 0.903,
+   "fin": 1.484
+  },
+  {
+   "palabra": "¿y",
+   "inicio": 1.506,
+   "fin": 1.548
+  },
+  {
+   "palabra": "no",
+   "inicio": 1.613,
+   "fin": 1.677
+  },
+  {
+   "palabra": "es",
+   "inicio": 1.742,
+   "fin": 1.806
+  },
+  {
+   "palabra": "hambre?",
+   "inicio": 1.839,
+   "fin": 2.387
+  },
+  {
+   "palabra": "Mira",
+   "inicio": 2.419,
+   "fin": 2.516
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.581,
+   "fin": 2.645
+  },
+  {
+   "palabra": "escoba",
+   "inicio": 2.71,
+   "fin": 2.903
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.968,
+   "fin": 3.032
+  },
+  {
+   "palabra": "hay",
+   "inicio": 3.097,
+   "fin": 3.161
+  },
+  {
+   "palabra": "dentro",
+   "inicio": 3.258,
+   "fin": 3.419
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.452,
+   "fin": 3.484
+  },
+  {
+   "palabra": "tu",
+   "inicio": 3.548,
+   "fin": 3.613
+  },
+  {
+   "palabra": "barriga.",
+   "inicio": 3.656,
+   "fin": 4.0
+  },
+  {
+   "palabra": "Pasadas",
+   "inicio": 4.387,
+   "fin": 4.71
+  },
+  {
+   "palabra": "unas",
+   "inicio": 4.806,
+   "fin": 4.903
+  },
+  {
+   "palabra": "horas",
+   "inicio": 4.935,
+   "fin": 5.097
+  },
+  {
+   "palabra": "sin",
+   "inicio": 5.161,
+   "fin": 5.226
+  },
+  {
+   "palabra": "comer,",
+   "inicio": 5.29,
+   "fin": 5.677
+  },
+  {
+   "palabra": "arranca",
+   "inicio": 5.774,
+   "fin": 6.065
+  },
+  {
+   "palabra": "una",
+   "inicio": 6.161,
+   "fin": 6.258
+  },
+  {
+   "palabra": "ola",
+   "inicio": 6.323,
+   "fin": 6.452
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.516,
+   "fin": 6.581
+  },
+  {
+   "palabra": "contracciones.",
+   "inicio": 6.645,
+   "fin": 7.484
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 7.548,
+   "fin": 7.677
+  },
+  {
+   "palabra": "¿qué",
+   "inicio": 7.871,
+   "fin": 8.0
+  },
+  {
+   "palabra": "es",
+   "inicio": 8.065,
+   "fin": 8.129
+  },
+  {
+   "palabra": "lo",
+   "inicio": 8.194,
+   "fin": 8.226
+  },
+  {
+   "palabra": "que",
+   "inicio": 8.258,
+   "fin": 8.323
+  },
+  {
+   "palabra": "suena?",
+   "inicio": 8.387,
+   "fin": 8.71
+  },
+  {
+   "palabra": "La",
+   "inicio": 8.968,
+   "fin": 9.097
+  },
+  {
+   "palabra": "ola",
+   "inicio": 9.194,
+   "fin": 9.29
+  },
+  {
+   "palabra": "empuja",
+   "inicio": 9.387,
+   "fin": 9.677
+  },
+  {
+   "palabra": "restos",
+   "inicio": 9.806,
+   "fin": 10.065
+  },
+  {
+   "palabra": "y",
+   "inicio": 10.097,
+   "fin": 10.129
+  },
+  {
+   "palabra": "bacterias…",
+   "inicio": 10.161,
+   "fin": 11.032
+  },
+  {
+   "palabra": "¿pero",
+   "inicio": 11.054,
+   "fin": 11.161
+  },
+  {
+   "palabra": "adónde?",
+   "inicio": 11.226,
+   "fin": 11.71
+  },
+  {
+   "palabra": "Hacia",
+   "inicio": 11.871,
+   "fin": 12.065
+  },
+  {
+   "palabra": "el",
+   "inicio": 12.097,
+   "fin": 12.129
+  },
+  {
+   "palabra": "final",
+   "inicio": 12.194,
+   "fin": 12.452
+  },
+  {
+   "palabra": "del",
+   "inicio": 12.516,
+   "fin": 12.581
+  },
+  {
+   "palabra": "intestino.",
+   "inicio": 12.645,
+   "fin": 13.161
+  },
+  {
+   "palabra": "Y",
+   "inicio": 13.355,
+   "fin": 13.419
+  },
+  {
+   "palabra": "vacío,",
+   "inicio": 13.516,
+   "fin": 14.0
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.065,
+   "fin": 14.129
+  },
+  {
+   "palabra": "aire",
+   "inicio": 14.194,
+   "fin": 14.387
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.452,
+   "fin": 14.484
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.516,
+   "fin": 14.581
+  },
+  {
+   "palabra": "líquido",
+   "inicio": 14.645,
+   "fin": 14.968
+  },
+  {
+   "palabra": "retumban.",
+   "inicio": 15.032,
+   "fin": 15.677
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 15.806,
+   "fin": 15.871
+  },
+  {
+   "palabra": "por",
+   "inicio": 15.935,
+   "fin": 16.0
+  },
+  {
+   "palabra": "qué",
+   "inicio": 16.065,
+   "fin": 16.129
+  },
+  {
+   "palabra": "entonces",
+   "inicio": 16.194,
+   "fin": 16.581
+  },
+  {
+   "palabra": "te",
+   "inicio": 16.645,
+   "fin": 16.71
+  },
+  {
+   "palabra": "entran",
+   "inicio": 16.774,
+   "fin": 16.968
+  },
+  {
+   "palabra": "ganas",
+   "inicio": 17.032,
+   "fin": 17.226
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.258,
+   "fin": 17.29
+  },
+  {
+   "palabra": "comer?",
+   "inicio": 17.355,
+   "fin": 17.871
+  },
+  {
+   "palabra": "Porque",
+   "inicio": 17.935,
+   "fin": 18.065
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.129,
+   "fin": 18.194
+  },
+  {
+   "palabra": "grelina,",
+   "inicio": 18.226,
+   "fin": 18.774
+  },
+  {
+   "palabra": "una",
+   "inicio": 18.839,
+   "fin": 18.903
+  },
+  {
+   "palabra": "hormona,",
+   "inicio": 18.968,
+   "fin": 19.484
+  },
+  {
+   "palabra": "suele",
+   "inicio": 19.516,
+   "fin": 19.677
+  },
+  {
+   "palabra": "subir",
+   "inicio": 19.742,
+   "fin": 19.935
+  },
+  {
+   "palabra": "justo",
+   "inicio": 20.0,
+   "fin": 20.258
+  },
+  {
+   "palabra": "a",
+   "inicio": 20.29,
+   "fin": 20.323
+  },
+  {
+   "palabra": "tus",
+   "inicio": 20.355,
+   "fin": 20.516
+  },
+  {
+   "palabra": "horas",
+   "inicio": 20.548,
+   "fin": 20.71
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.742,
+   "fin": 20.774
+  },
+  {
+   "palabra": "comer.",
+   "inicio": 20.839,
+   "fin": 21.355
+  },
+  {
+   "palabra": "Muchas",
+   "inicio": 21.419,
+   "fin": 21.613
+  },
+  {
+   "palabra": "veces",
+   "inicio": 21.677,
+   "fin": 21.871
+  },
+  {
+   "palabra": "tu",
+   "inicio": 21.935,
+   "fin": 22.0
+  },
+  {
+   "palabra": "tripa",
+   "inicio": 22.097,
+   "fin": 22.258
+  },
+  {
+   "palabra": "no",
+   "inicio": 22.323,
+   "fin": 22.387
+  },
+  {
+   "palabra": "te",
+   "inicio": 22.452,
+   "fin": 22.516
+  },
+  {
+   "palabra": "pide",
+   "inicio": 22.581,
+   "fin": 22.71
+  },
+  {
+   "palabra": "comida:",
+   "inicio": 22.774,
+   "fin": 23.29
+  },
+  {
+   "palabra": "te",
+   "inicio": 23.323,
+   "fin": 23.355
+  },
+  {
+   "palabra": "está",
+   "inicio": 23.419,
+   "fin": 23.613
+  },
+  {
+   "palabra": "limpiando",
+   "inicio": 23.677,
+   "fin": 24.129
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.194,
+   "fin": 24.258
+  },
+  {
+   "palabra": "casa.",
+   "inicio": 24.323,
+   "fin": 24.581
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 24.903,
+   "fin": 25.29
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.323,
+   "fin": 25.355
+  },
+  {
+   "palabra": "quien",
+   "inicio": 25.387,
+   "fin": 25.484
+  },
+  {
+   "palabra": "dice",
+   "inicio": 25.548,
+   "fin": 25.806
+  },
+  {
+   "palabra": "«mi",
+   "inicio": 25.935,
+   "fin": 26.0
+  },
+  {
+   "palabra": "tripa",
+   "inicio": 26.065,
+   "fin": 26.323
+  },
+  {
+   "palabra": "me",
+   "inicio": 26.387,
+   "fin": 26.452
+  },
+  {
+   "palabra": "habla»",
+   "inicio": 26.516,
+   "fin": 26.839
+  },
+  {
+   "palabra": "en",
+   "inicio": 26.935,
+   "fin": 27.032
+  },
+  {
+   "palabra": "cada",
+   "inicio": 27.097,
+   "fin": 27.226
+  },
+  {
+   "palabra": "reunión.",
+   "inicio": 27.29,
+   "fin": 27.935
+  },
+  {
+   "palabra": "Si",
+   "inicio": 28.0,
+   "fin": 28.065
+  },
+  {
+   "palabra": "ruge",
+   "inicio": 28.129,
+   "fin": 28.452
+  },
+  {
+   "palabra": "y",
+   "inicio": 28.484,
+   "fin": 28.516
+  },
+  {
+   "palabra": "no",
+   "inicio": 28.581,
+   "fin": 28.645
+  },
+  {
+   "palabra": "es",
+   "inicio": 28.71,
+   "fin": 28.774
+  },
+  {
+   "palabra": "hora,",
+   "inicio": 28.839,
+   "fin": 29.161
+  },
+  {
+   "palabra": "bebe",
+   "inicio": 29.226,
+   "fin": 29.419
+  },
+  {
+   "palabra": "agua",
+   "inicio": 29.484,
+   "fin": 29.742
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.806,
+   "fin": 29.839
+  },
+  {
+   "palabra": "espera.",
+   "inicio": 29.871,
+   "fin": 30.645
+  },
+  {
+   "palabra": "Son",
+   "inicio": 30.71,
+   "fin": 30.774
+  },
+  {
+   "palabra": "las",
+   "inicio": 30.839,
+   "fin": 30.968
+  },
+  {
+   "palabra": "nueve,",
+   "inicio": 31.0,
+   "fin": 31.419
+  },
+  {
+   "palabra": "la",
+   "inicio": 31.452,
+   "fin": 31.484
+  },
+  {
+   "palabra": "tripa",
+   "inicio": 31.548,
+   "fin": 31.806
+  },
+  {
+   "palabra": "ruge",
+   "inicio": 31.871,
+   "fin": 32.194
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.226,
+   "fin": 32.258
+  },
+  {
+   "palabra": "no",
+   "inicio": 32.323,
+   "fin": 32.452
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 32.516,
+   "fin": 32.774
+  },
+  {
+   "palabra": "qué",
+   "inicio": 32.806,
+   "fin": 32.839
+  },
+  {
+   "palabra": "cenar.",
+   "inicio": 32.903,
+   "fin": 33.355
+  },
+  {
+   "palabra": "Con",
+   "inicio": 33.419,
+   "fin": 33.484
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 33.548,
+   "fin": 33.871
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.903,
+   "fin": 33.935
+  },
+  {
+   "palabra": "cena",
+   "inicio": 34.0,
+   "fin": 34.194
+  },
+  {
+   "palabra": "ya",
+   "inicio": 34.258,
+   "fin": 34.387
+  },
+  {
+   "palabra": "está",
+   "inicio": 34.452,
+   "fin": 34.581
+  },
+  {
+   "palabra": "decidida:",
+   "inicio": 34.645,
+   "fin": 35.226
+  },
+  {
+   "palabra": "abres,",
+   "inicio": 35.323,
+   "fin": 35.677
+  },
+  {
+   "palabra": "cocinas",
+   "inicio": 35.774,
+   "fin": 36.194
+  },
+  {
+   "palabra": "y",
+   "inicio": 36.226,
+   "fin": 36.258
+  },
+  {
+   "palabra": "listo.",
+   "inicio": 36.323,
+   "fin": 36.839
+  },
+  {
+   "palabra": "Si",
+   "inicio": 36.871,
+   "fin": 36.903
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 36.968,
+   "fin": 37.226
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 37.29,
+   "fin": 37.613
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 37.677,
+   "fin": 38.0
+  },
+  {
+   "palabra": "APP",
+   "inicio": 38.129,
+   "fin": 38.258
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.323,
+   "fin": 38.387
+  },
+  {
+   "palabra": "te",
+   "inicio": 38.452,
+   "fin": 38.516
+  },
+  {
+   "palabra": "envío",
+   "inicio": 38.613,
+   "fin": 38.774
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 38.903,
+   "fin": 39.419
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
