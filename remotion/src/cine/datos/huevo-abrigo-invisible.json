@@ -1,0 +1,849 @@
+{
+ "id": "huevo-abrigo-invisible",
+ "fondo": "crema",
+ "audio": "audio/huevo-abrigo-invisible.mp3",
+ "duracion": 41.22,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¡Tu huevo lleva un abrigo invisible!",
+   "muestra": "Cocina de azulejos blancos y verde agua con luz de ventana, vista a ras de encimera. Un huevo marrón enorme (60 % de la altura) en el centro, con carita de sorpresa. A la izquierda una caja de huevos abierta, al fondo una sartén con vapor, una taza y un trapo colgado. Una mano de dibujo señala el huevo. Al decir «abrigo» un brillo transparente en forma de abrigo se cierra sobre la cáscara con un destello; al decir «invisible» el brillo se vuelve casi transparente y el huevo se mira sorprendido. Corte con zoom hacia la cáscara.",
+   "inicio": 0.0,
+   "fin": 1.88
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Un país lo lava, otro no. Los dos tienen razón.",
+   "muestra": "Pantalla partida en vertical con una grieta dorada en medio. Izquierda: cocina cálida de mañana, Pepa (huevo marrón con abrigo brillante, sonrisa orgullosa, cartelito «sin lavar»). Derecha: baño turquesa, Sam (huevo gemelo con gorro de ducha, toalla y pompas de jabón, cartelito «lavado»). Los dos salen del mismo nido de paja dibujado abajo en el centro, con una gallina pequeña de fondo. Con «lavan» Sam estornuda pompas; con «Los dos» se miran y levantan las cejas. Corte con un wipe por la grieta.",
+   "inicio": 1.88,
+   "fin": 4.977
+  },
+  {
+   "tipo": "dato",
+   "voz": "La cáscara parece pared, pero está llena de poros.",
+   "muestra": "Zoom microscópico en corte lateral de la cáscara: muros anchos de caliza beige con textura de grano, y ocho túneles estrechos (los poros) como ventanitas verticales por las que entra luz amarilla. Pepa, diminuta, asoma arriba con una lupa y carita curiosa. Sobre la superficie, bacterias pequeñas moradas con ojos husmean. Etiquetas «cáscara» y «poros». Con «pared» el muro se ve sólido; con «poros» se ilumina cada túnel, uno a uno. Transición: la cámara baja por un túnel.",
+   "inicio": 4.977,
+   "fin": 7.59
+  },
+  {
+   "tipo": "paso",
+   "voz": "La gallina los tapa con una capa: la cutícula.",
+   "muestra": "Una gallina grande y paciente, de perfil (naranja y crema), en un nido de paja, con cara tranquila, poniendo un huevo que sale mojado y brillante. En un recuadro de zoom a la derecha, la cáscara en corte: una cortina de gelatina transparente cae sobre los túneles y los cierra como persianas. Etiqueta «cutícula» con flecha. Pepa, con brillo de impermeable, sonríe. Con «gallina» entra la gallina; con «cutícula» se cierran los poros uno a uno. Corte con fundido blanco.",
+   "inicio": 7.59,
+   "fin": 10.138
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y si la lavas con agua caliente?",
+   "muestra": "Estación de lavado vista desde arriba: cinta metálica gris con huevos en fila, chorros azules de agua caliente con vapor, cepillos redondos de colores y espuma. Sam, en primer plano, con cara de «oh, no», agarrado a la cinta; cinco huevos más en fila con caritas contentas. Con «lavas» los chorros se encienden; con «caliente» llega el vapor y un termómetro dibujado sube. Un «¿?» parpadea sobre la cinta. Corte con vapor que tapa la pantalla.",
+   "inicio": 10.138,
+   "fin": 11.751
+  },
+  {
+   "tipo": "dato",
+   "voz": "En EE. UU. se hace, y puede llevarse la cutícula.",
+   "muestra": "Zoom a la cáscara de Sam bajo la ducha: la cortina brillante se despega en tiras y se va por el desagüe en espiral, junto con motas de suciedad marrón; los túneles quedan abiertos y oscuros. Un letrero «EE. UU.» con rayas y estrellas sencillas cuelga arriba. Sam mira su cáscara desnuda con cara de frío y se abraza. Con «llevarse» el brillo desaparece del todo. Corte hacia un camión azul.",
+   "inicio": 11.751,
+   "fin": 14.332
+  },
+  {
+   "tipo": "dato",
+   "voz": "Por eso van siempre en frío: siete grados o menos.",
+   "muestra": "Corte lateral de un camión frigorífico azul hielo en una carretera nocturna, con escarcha en las paredes y cajas de huevos apiladas; Sam dentro, tiritando con bufanda. En el centro, un termómetro grande marca «7 °C» con una flecha «máximo». Debajo, un mapa de línea punteada va de la granja (granero rojo) a una nevera, sin interrupciones. Con «siempre» el trayecto se dibuja completo; con «siete» el termómetro sube a 7 y se queda. Corte con deslizamiento lateral.",
+   "inicio": 14.332,
+   "fin": 17.041
+  },
+  {
+   "tipo": "giro",
+   "voz": "En Europa, al revés: ni lavan ni enfrían en tienda.",
+   "muestra": "Súper europeo en corte: estantes de madera clara con luz cálida. Pepa, con su abrigo brillante y sombrero de paja, está sobre un estante abierto al aire. Al lado, una vitrina fría con cartel «frío antes de vender» tachado en rojo. Un cliente de dibujo (gorro, gafas, cesta con pan) mira sorprendido. Cartel «temperatura ambiente» sobre Pepa. Con «Europa» aparece la silueta del continente junto al cartel; con «al revés» todo el cuadro da media vuelta. Transición: Pepa baja del estante con una gota en la frente.",
+   "inicio": 17.041,
+   "fin": 20.009
+  },
+  {
+   "tipo": "paso",
+   "voz": "Un huevo frío que pasa al calor, suda.",
+   "muestra": "Primer plano de un huevo azulado y frío con bufanda que sale de una nevera abierta (luz fría a la izquierda) hacia la cocina cálida (luz naranja a la derecha); una frontera de color separa ambos mundos. Empieza a sudar gotitas que le corren por la cara asustada. Un termómetro pequeño pasa de azul a naranja y un reloj de pared avanza unos minutos. Con «frío» el huevo tirita; con «suda» salen las gotas y se pone rosado. Corte con zoom a una gota.",
+   "inicio": 20.009,
+   "fin": 22.074
+  },
+  {
+   "tipo": "dato",
+   "voz": "Esas gotas pueden guiar bacterias por los poros.",
+   "muestra": "Zoom microscópico: una gota gigante de agua con carita preocupada sobre la superficie rugosa de la cáscara; bacterias moradas con ojos suben a la gota como en un tobogán y resbalan hacia un poro abierto. Dentro del túnel, una cortina de cutícula a medio abrir. Pepa, en el borde, con un cartel de «¡alto!», se queda con la boca abierta. Etiquetas «gota», «bacterias», «poro». Con «guiar» las bacterias se deslizan; con «poros» se iluminan los túneles. Corte a pantalla con los dos huevos.",
+   "inicio": 22.074,
+   "fin": 24.428
+  },
+  {
+   "tipo": "giro",
+   "voz": "Uno, sin lavarse; el otro, lavado y siempre en frío.",
+   "muestra": "Pepa y Sam, los gemelos, uno junto al otro sobre una mesa de madera, cada uno con su protección: Pepa con su abrigo brillante y cartel «sin lavar»; Sam con bufanda y un cubito de hielo, cartel «lavado + frío». Entre ellos, una balanza equilibrada con una cáscara en cada plato y un escudo verde encima. Los dos se chocan los puños con un destello. Con «sin lavarse» Pepa brilla; con «siempre en frío» Sam tirita feliz. Fondo cálido con confeti diminuto. Corte con zoom hacia una mano que sostiene un huevo.",
+   "inicio": 24.428,
+   "fin": 27.525
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien lava los huevos.",
+   "muestra": "Cocina doméstica a ras de fregadero: una mano de dibujo (con pulsera) lava un huevo marrón con esponja, agua y jabón; sobre el fregadero flota un móvil con el icono de enviar (avión de papel) que vuela hacia un contacto con un corazón. Alrededor: escurridor, cuenco con otros huevos, paño a cuadros, ventana soleada. El huevo en el agua pone cara de «¡no, por favor!». Con «Mándaselo» sale el avión de papel; con «lava» salen burbujas. Corte con las burbujas llenando la pantalla.",
+   "inicio": 27.525,
+   "fin": 29.041
+  },
+  {
+   "tipo": "regla",
+   "voz": "En casa, mejor en un estante que en la puerta.",
+   "muestra": "Nevera abierta vista de frente, en corte: estantes de vidrio y cajones, luz blanca fría. En el estante central, Pepa y Sam en una hilera dentro de una caja, tranquilos con mantita. En la puerta, un huevero con un huevo tembloroso y una flecha circular «abre y cierra» que lo sacude; un termómetro en la puerta oscila. Alrededor: leche, tomates, un tupper. Con «estante» aparece un check verde en el estante; con «puerta» una cruz roja y la puerta se abre y se cierra. Corte con la puerta cerrándose.",
+   "inicio": 29.041,
+   "fin": 31.364
+  },
+  {
+   "tipo": "problema",
+   "voz": "Son las nueve, abres la nevera y no sabes qué cenar.",
+   "muestra": "Cocina de noche con la luz de la nevera abierta: una persona de dibujo, cansada, en pijama, con una mano en la frente, ojeras y mirada perdida, ante la nevera con huevos, un limón, medio pimiento y un tupper. Reloj de pared: 21:00. Un signo de interrogación gris flota sobre su cabeza. Con «nueve» el reloj marca las 9; con «qué cenar» la persona suspira y los huevos la miran con cara de «¿otra vez nosotros?». Corte a un móvil encendido.",
+   "inicio": 31.364,
+   "fin": 34.074
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru la semana ya está decidida: abres, cocinas y listo.",
+   "muestra": "La misma cocina nocturna, ahora cálida y con luz amarilla: la persona sonríe relajada, hombros bajos, y sostiene un iPhone grande con una pantalla verde (el plan semanal de Caluru, lunes a domingo con platos). Los huevos descansan en el estante y hay una sartén al fuego con vapor. El reloj sigue marcando las 21:00, pero la cena ya está en marcha. Con «semana» los siete días del plan se encienden uno a uno; con «cocinas» sube el vapor. Corte al texto final.",
+   "inicio": 34.074,
+   "fin": 37.686
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Fondo verde Caluru con el logo (brote verde con cabeza redonda) grande en el centro y un iPhone con el plan semanal. Debajo, un globo de comentario grande con la palabra «APP» que se escribe letra a letra con un cursor; un avión de papel sale del globo hacia el móvil. A los lados, Pepa y Sam asoman por los bordes con carita sonriente. Con «comenta» aparece el globo; con «APP» se resalta en blanco; con «envío» el avión vuela al móvil. Cierre con un pulso suave del logo.",
+   "inicio": 37.686,
+   "fin": 41.22
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¡Tu",
+   "inicio": 0.0,
+   "fin": 0.129
+  },
+  {
+   "palabra": "huevo",
+   "inicio": 0.161,
+   "fin": 0.387
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 0.452,
+   "fin": 0.613
+  },
+  {
+   "palabra": "un",
+   "inicio": 0.645,
+   "fin": 0.71
+  },
+  {
+   "palabra": "abrigo",
+   "inicio": 0.774,
+   "fin": 0.968
+  },
+  {
+   "palabra": "invisible!",
+   "inicio": 1.258,
+   "fin": 1.613
+  },
+  {
+   "palabra": "Un",
+   "inicio": 2.0,
+   "fin": 2.065
+  },
+  {
+   "palabra": "país",
+   "inicio": 2.129,
+   "fin": 2.387
+  },
+  {
+   "palabra": "lo",
+   "inicio": 2.419,
+   "fin": 2.452
+  },
+  {
+   "palabra": "lava,",
+   "inicio": 2.516,
+   "fin": 2.968
+  },
+  {
+   "palabra": "otro",
+   "inicio": 3.032,
+   "fin": 3.226
+  },
+  {
+   "palabra": "no.",
+   "inicio": 3.29,
+   "fin": 3.581
+  },
+  {
+   "palabra": "Los",
+   "inicio": 3.742,
+   "fin": 3.871
+  },
+  {
+   "palabra": "dos",
+   "inicio": 3.935,
+   "fin": 4.129
+  },
+  {
+   "palabra": "tienen",
+   "inicio": 4.194,
+   "fin": 4.452
+  },
+  {
+   "palabra": "razón.",
+   "inicio": 4.548,
+   "fin": 4.935
+  },
+  {
+   "palabra": "La",
+   "inicio": 5.097,
+   "fin": 5.161
+  },
+  {
+   "palabra": "cáscara",
+   "inicio": 5.226,
+   "fin": 5.548
+  },
+  {
+   "palabra": "parece",
+   "inicio": 5.645,
+   "fin": 5.871
+  },
+  {
+   "palabra": "pared,",
+   "inicio": 6.032,
+   "fin": 6.323
+  },
+  {
+   "palabra": "pero",
+   "inicio": 6.387,
+   "fin": 6.516
+  },
+  {
+   "palabra": "está",
+   "inicio": 6.581,
+   "fin": 6.71
+  },
+  {
+   "palabra": "llena",
+   "inicio": 6.774,
+   "fin": 7.032
+  },
+  {
+   "palabra": "de",
+   "inicio": 7.097,
+   "fin": 7.161
+  },
+  {
+   "palabra": "poros.",
+   "inicio": 7.258,
+   "fin": 7.677
+  },
+  {
+   "palabra": "La",
+   "inicio": 7.71,
+   "fin": 7.742
+  },
+  {
+   "palabra": "gallina",
+   "inicio": 7.806,
+   "fin": 8.065
+  },
+  {
+   "palabra": "los",
+   "inicio": 8.129,
+   "fin": 8.194
+  },
+  {
+   "palabra": "tapa",
+   "inicio": 8.258,
+   "fin": 8.452
+  },
+  {
+   "palabra": "con",
+   "inicio": 8.516,
+   "fin": 8.581
+  },
+  {
+   "palabra": "una",
+   "inicio": 8.645,
+   "fin": 8.71
+  },
+  {
+   "palabra": "capa:",
+   "inicio": 8.774,
+   "fin": 9.29
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.355,
+   "fin": 9.419
+  },
+  {
+   "palabra": "cutícula.",
+   "inicio": 9.484,
+   "fin": 10.0
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 10.258,
+   "fin": 10.387
+  },
+  {
+   "palabra": "si",
+   "inicio": 10.452,
+   "fin": 10.516
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.581,
+   "fin": 10.645
+  },
+  {
+   "palabra": "lavas",
+   "inicio": 10.71,
+   "fin": 10.903
+  },
+  {
+   "palabra": "con",
+   "inicio": 10.968,
+   "fin": 11.032
+  },
+  {
+   "palabra": "agua",
+   "inicio": 11.097,
+   "fin": 11.161
+  },
+  {
+   "palabra": "caliente?",
+   "inicio": 11.226,
+   "fin": 11.613
+  },
+  {
+   "palabra": "En",
+   "inicio": 11.871,
+   "fin": 11.935
+  },
+  {
+   "palabra": "EE.",
+   "inicio": 12.0,
+   "fin": 12.194
+  },
+  {
+   "palabra": "UU.",
+   "inicio": 12.258,
+   "fin": 12.516
+  },
+  {
+   "palabra": "se",
+   "inicio": 12.581,
+   "fin": 12.645
+  },
+  {
+   "palabra": "hace,",
+   "inicio": 12.71,
+   "fin": 13.032
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.065,
+   "fin": 13.097
+  },
+  {
+   "palabra": "puede",
+   "inicio": 13.161,
+   "fin": 13.355
+  },
+  {
+   "palabra": "llevarse",
+   "inicio": 13.419,
+   "fin": 13.677
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.742,
+   "fin": 13.806
+  },
+  {
+   "palabra": "cutícula.",
+   "inicio": 13.871,
+   "fin": 14.355
+  },
+  {
+   "palabra": "Por",
+   "inicio": 14.452,
+   "fin": 14.581
+  },
+  {
+   "palabra": "eso",
+   "inicio": 14.677,
+   "fin": 14.774
+  },
+  {
+   "palabra": "van",
+   "inicio": 14.839,
+   "fin": 14.903
+  },
+  {
+   "palabra": "siempre",
+   "inicio": 14.968,
+   "fin": 15.29
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.355,
+   "fin": 15.419
+  },
+  {
+   "palabra": "frío:",
+   "inicio": 15.452,
+   "fin": 15.806
+  },
+  {
+   "palabra": "siete",
+   "inicio": 15.871,
+   "fin": 16.065
+  },
+  {
+   "palabra": "grados",
+   "inicio": 16.129,
+   "fin": 16.452
+  },
+  {
+   "palabra": "o",
+   "inicio": 16.516,
+   "fin": 16.581
+  },
+  {
+   "palabra": "menos.",
+   "inicio": 16.645,
+   "fin": 16.968
+  },
+  {
+   "palabra": "En",
+   "inicio": 17.161,
+   "fin": 17.29
+  },
+  {
+   "palabra": "Europa,",
+   "inicio": 17.355,
+   "fin": 17.742
+  },
+  {
+   "palabra": "al",
+   "inicio": 17.806,
+   "fin": 17.871
+  },
+  {
+   "palabra": "revés:",
+   "inicio": 17.968,
+   "fin": 18.387
+  },
+  {
+   "palabra": "ni",
+   "inicio": 18.452,
+   "fin": 18.516
+  },
+  {
+   "palabra": "lavan",
+   "inicio": 18.548,
+   "fin": 18.839
+  },
+  {
+   "palabra": "ni",
+   "inicio": 18.968,
+   "fin": 19.032
+  },
+  {
+   "palabra": "enfrían",
+   "inicio": 19.097,
+   "fin": 19.484
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.516,
+   "fin": 19.548
+  },
+  {
+   "palabra": "tienda.",
+   "inicio": 19.613,
+   "fin": 20.0
+  },
+  {
+   "palabra": "Un",
+   "inicio": 20.129,
+   "fin": 20.194
+  },
+  {
+   "palabra": "huevo",
+   "inicio": 20.258,
+   "fin": 20.452
+  },
+  {
+   "palabra": "frío",
+   "inicio": 20.516,
+   "fin": 20.71
+  },
+  {
+   "palabra": "que",
+   "inicio": 20.774,
+   "fin": 20.903
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 20.968,
+   "fin": 21.097
+  },
+  {
+   "palabra": "al",
+   "inicio": 21.161,
+   "fin": 21.226
+  },
+  {
+   "palabra": "calor,",
+   "inicio": 21.323,
+   "fin": 21.613
+  },
+  {
+   "palabra": "suda.",
+   "inicio": 21.677,
+   "fin": 22.097
+  },
+  {
+   "palabra": "Esas",
+   "inicio": 22.194,
+   "fin": 22.387
+  },
+  {
+   "palabra": "gotas",
+   "inicio": 22.452,
+   "fin": 22.71
+  },
+  {
+   "palabra": "pueden",
+   "inicio": 22.774,
+   "fin": 22.968
+  },
+  {
+   "palabra": "guiar",
+   "inicio": 23.032,
+   "fin": 23.161
+  },
+  {
+   "palabra": "bacterias",
+   "inicio": 23.226,
+   "fin": 23.613
+  },
+  {
+   "palabra": "por",
+   "inicio": 23.677,
+   "fin": 23.742
+  },
+  {
+   "palabra": "los",
+   "inicio": 23.806,
+   "fin": 23.871
+  },
+  {
+   "palabra": "poros.",
+   "inicio": 23.935,
+   "fin": 24.452
+  },
+  {
+   "palabra": "Uno,",
+   "inicio": 24.548,
+   "fin": 24.774
+  },
+  {
+   "palabra": "sin",
+   "inicio": 24.839,
+   "fin": 24.903
+  },
+  {
+   "palabra": "lavarse;",
+   "inicio": 24.968,
+   "fin": 25.484
+  },
+  {
+   "palabra": "el",
+   "inicio": 25.548,
+   "fin": 25.613
+  },
+  {
+   "palabra": "otro,",
+   "inicio": 25.677,
+   "fin": 26.0
+  },
+  {
+   "palabra": "lavado",
+   "inicio": 26.097,
+   "fin": 26.387
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.452,
+   "fin": 26.581
+  },
+  {
+   "palabra": "siempre",
+   "inicio": 26.645,
+   "fin": 26.968
+  },
+  {
+   "palabra": "en",
+   "inicio": 27.032,
+   "fin": 27.097
+  },
+  {
+   "palabra": "frío.",
+   "inicio": 27.161,
+   "fin": 27.613
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 27.645,
+   "fin": 28.0
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.032,
+   "fin": 28.065
+  },
+  {
+   "palabra": "quien",
+   "inicio": 28.097,
+   "fin": 28.194
+  },
+  {
+   "palabra": "lava",
+   "inicio": 28.258,
+   "fin": 28.387
+  },
+  {
+   "palabra": "los",
+   "inicio": 28.452,
+   "fin": 28.516
+  },
+  {
+   "palabra": "huevos.",
+   "inicio": 28.581,
+   "fin": 29.097
+  },
+  {
+   "palabra": "En",
+   "inicio": 29.161,
+   "fin": 29.226
+  },
+  {
+   "palabra": "casa,",
+   "inicio": 29.29,
+   "fin": 29.613
+  },
+  {
+   "palabra": "mejor",
+   "inicio": 29.677,
+   "fin": 29.871
+  },
+  {
+   "palabra": "en",
+   "inicio": 29.903,
+   "fin": 29.935
+  },
+  {
+   "palabra": "un",
+   "inicio": 30.0,
+   "fin": 30.032
+  },
+  {
+   "palabra": "estante",
+   "inicio": 30.065,
+   "fin": 30.387
+  },
+  {
+   "palabra": "que",
+   "inicio": 30.452,
+   "fin": 30.516
+  },
+  {
+   "palabra": "en",
+   "inicio": 30.548,
+   "fin": 30.581
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.613,
+   "fin": 30.645
+  },
+  {
+   "palabra": "puerta.",
+   "inicio": 30.71,
+   "fin": 31.419
+  },
+  {
+   "palabra": "Son",
+   "inicio": 31.484,
+   "fin": 31.548
+  },
+  {
+   "palabra": "las",
+   "inicio": 31.613,
+   "fin": 31.677
+  },
+  {
+   "palabra": "nueve,",
+   "inicio": 31.742,
+   "fin": 32.194
+  },
+  {
+   "palabra": "abres",
+   "inicio": 32.258,
+   "fin": 32.452
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.484,
+   "fin": 32.516
+  },
+  {
+   "palabra": "nevera",
+   "inicio": 32.581,
+   "fin": 32.903
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.935,
+   "fin": 32.968
+  },
+  {
+   "palabra": "no",
+   "inicio": 33.097,
+   "fin": 33.161
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 33.29,
+   "fin": 33.548
+  },
+  {
+   "palabra": "qué",
+   "inicio": 33.581,
+   "fin": 33.613
+  },
+  {
+   "palabra": "cenar.",
+   "inicio": 33.677,
+   "fin": 34.129
+  },
+  {
+   "palabra": "Con",
+   "inicio": 34.194,
+   "fin": 34.258
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 34.323,
+   "fin": 34.581
+  },
+  {
+   "palabra": "la",
+   "inicio": 34.613,
+   "fin": 34.645
+  },
+  {
+   "palabra": "semana",
+   "inicio": 34.71,
+   "fin": 35.032
+  },
+  {
+   "palabra": "ya",
+   "inicio": 35.097,
+   "fin": 35.161
+  },
+  {
+   "palabra": "está",
+   "inicio": 35.226,
+   "fin": 35.419
+  },
+  {
+   "palabra": "decidida:",
+   "inicio": 35.516,
+   "fin": 36.065
+  },
+  {
+   "palabra": "abres,",
+   "inicio": 36.161,
+   "fin": 36.516
+  },
+  {
+   "palabra": "cocinas",
+   "inicio": 36.613,
+   "fin": 37.097
+  },
+  {
+   "palabra": "y",
+   "inicio": 37.129,
+   "fin": 37.161
+  },
+  {
+   "palabra": "listo.",
+   "inicio": 37.226,
+   "fin": 37.742
+  },
+  {
+   "palabra": "Si",
+   "inicio": 37.806,
+   "fin": 37.871
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 37.935,
+   "fin": 38.129
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 38.194,
+   "fin": 38.516
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 38.581,
+   "fin": 38.903
+  },
+  {
+   "palabra": "APP",
+   "inicio": 38.968,
+   "fin": 39.226
+  },
+  {
+   "palabra": "y",
+   "inicio": 39.29,
+   "fin": 39.323
+  },
+  {
+   "palabra": "te",
+   "inicio": 39.355,
+   "fin": 39.419
+  },
+  {
+   "palabra": "envío",
+   "inicio": 39.484,
+   "fin": 39.742
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 39.806,
+   "fin": 40.323
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
