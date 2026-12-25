@@ -1,0 +1,830 @@
+{
+ "id": "yogur-griego-de-las-cinco",
+ "fondo": "crema",
+ "audio": "audio/yogur-griego-de-las-cinco.mp3",
+ "duracion": 40.71,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Tu yogur de las cinco te llena o solo te distrae?",
+   "muestra": "Lugar: cocina a las cinco de la tarde, luz dorada de ventana, a ras de mesa. Elementos: reloj de pared grande en 5:00 al fondo; yogur griego (vaso blanco y azul con carita seria y corona de laurel) grande en el centro; cucharilla a su derecha; un huevo con carita escéptica a la izquierda; una manzana pequeña; migas de galleta en el mantel; una taza humeante. Acciones: el reloj tictaquea desde el primer fotograma; con la palabra «llena» el yogur se hincha de orgullo y el vapor de la taza se mueve; con «distrae» una galleta cruza rodando y el yogur la mira de lado. Paso: zoom hacia el vaso y corte seco al siguiente plano.",
+   "inicio": 0.0,
+   "fin": 2.59
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Verás qué hace por dentro, y lo de los huevos.",
+   "muestra": "Lugar: corte transparente del vaso, visto de frente, como una vitrina. Elementos: el yogur blanco denso ocupando el vaso; bloques azules pequeños (proteína) flotando dentro; el huevo escéptico asomando por la derecha; tres huevos con carita en una huevera arriba; una lupa grande; sombra de signos de pregunta. Acciones: con «por dentro» la lupa baja y los bloques azules brillan; con «huevos» los tres huevos de la huevera se giran y miran al yogur. Paso: la lupa se desliza hacia la izquierda y arrastra la escena al siguiente plano.",
+   "inicio": 2.59,
+   "fin": 4.977
+  },
+  {
+   "tipo": "giro",
+   "voz": "Cuelgan el yogur en una tela. ¿Y qué gotea?",
+   "muestra": "Lugar: encimera de cocina, plano lateral del bol con una tela de queso atada a un grifo o gancho. Elementos: tela blanca en bolsa colgando con yogur dentro (carita de Griego asomando); bol de vidrio debajo; gotas de suero amarillo-verdoso cayendo; una cuchara de madera; el reloj de pared de fondo; un cartelito «suero». Acciones: con «cuelgan» la tela sube y se tensa; con «gotea» caen tres gotas, cada una con plop y rizos en el bol; Griego suda aliviado. Paso: una gota gorda cae y su círculo se abre hasta llenar la pantalla.",
+   "inicio": 4.977,
+   "fin": 7.493
+  },
+  {
+   "tipo": "dato",
+   "voz": "Suero, y se queda la proteína: unos diecisiete gramos en un vaso.",
+   "muestra": "Lugar: balanza de cocina, vista de frente a ras de mesa, luz cálida. Elementos: balanza digital con pantalla que marca 170 g; el vaso de Griego grande encima; 17 bloques azules pequeños (cada uno 1 g) que saltan fuera del vaso y se colocan en una bandeja a la derecha formando una pila; etiqueta «17 g proteína» con fuente «USDA»; el huevo escéptico mirando desde el borde. Acciones: con «diecisiete» los bloques saltan uno a uno y la pila crece hasta 17; con «ciento setenta» la pantalla de la balanza marca 170 g. Paso: la bandeja de bloques se desliza a la izquierda para dejar sitio al huevo.",
+   "inicio": 7.493,
+   "fin": 10.848
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Es mucho? Ponlo junto a un huevo: seis gramos.",
+   "muestra": "Lugar: la misma mesa, vista desde arriba, dividida con una cinta de medir. Elementos: a la izquierda un huevo con carita y 6 bloques azules debajo; a la derecha la pila de 17 bloques del yogur; cinta métrica de cocina entre ambos; un gran signo «¿?»; una manzana espectadora con carita sorprendida; mantel de cuadros. Acciones: con «huevo» los 6 bloques se alinean bajo el huevo; con «seis gramos» una etiqueta «6 g» aparece sobre el huevo y la pila de 17 se queda esperando con un signo de interrogación encima. Paso: la cámara sube y corta a la entrada de un túnel rosado.",
+   "inicio": 10.848,
+   "fin": 13.622
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y tu estómago? Ahí viene lo lento.",
+   "muestra": "Lugar: dentro del estómago, visto como una cueva rosada con pliegues, cámara desde dentro hacia abajo; luz cálida. Elementos: pared rosada con pliegues; una cucharada de yogur entrando por arriba con carita de Griego asustado; gotas de jugo gástrico (puntos naranja) cayendo; un reloj de arena grande al fondo; bloques azules sueltos; una flecha lenta hacia abajo. Acciones: con «estómago» la cueva se abre y Griego cae suave; con «lento» el reloj de arena empieza a vaciarse y todo el movimiento se ralentiza. Paso: el yogur se pone blanco y espeso al tocar el jugo.",
+   "inicio": 13.622,
+   "fin": 15.686
+  },
+  {
+   "tipo": "paso",
+   "voz": "El ácido la apelmaza en grumos blandos; puede llenarte más rato.",
+   "muestra": "Lugar: el mismo estómago-cueva, ahora plano más cercano de la masa de yogur. Elementos: gotas naranjas de ácido cayendo; grumos blancos y blandos que se forman como nubecitas; bloques azules atrapados dentro de cada grumo; reloj de arena grande; pared rosada que respira; un cartelito «sensación de llenura» con un termómetro que sube despacio. Acciones: con «apelmaza» las gotas hacen que el yogur forme grumos con un plop; con «llenarte» el termómetro sube lentamente y la pared rosada se relaja; los grumos se deslizan muy despacio hacia el fondo. Paso: un grumo cae por un pasadizo pequeño y se abre al plano del cuerpo.",
+   "inicio": 15.686,
+   "fin": 18.977
+  },
+  {
+   "tipo": "paso",
+   "voz": "Luego viaja en piezas diminutas hasta tus músculos.",
+   "muestra": "Lugar: silueta estilizada del cuerpo, sin cara, vista de frente, sobre fondo azul griego claro con tramos de venas en rojo suave. Elementos: silueta del cuerpo; bloques azules pequeños (piezas de proteína) bajando por una vía hacia el brazo; bíceps grande con etiqueta «músculo»; cabello con etiqueta «pelo»; mano con etiqueta «piel»; tres estaciones con puertas abiertas; Griego en miniatura saludando desde el estómago. Acciones: con «piezas» los bloques azules salen del estómago en fila; con «músculos» llegan al bíceps y este late; luego saltan hacia pelo y piel con chispas pequeñas. Paso: los bloques se ordenan formando la forma del vaso.",
+   "inicio": 18.977,
+   "fin": 21.428
+  },
+  {
+   "tipo": "dato",
+   "voz": "Casi tres huevos de proteína en un vaso, sin encender la sartén.",
+   "muestra": "Lugar: mesa de la cocina, plano frontal a ras, luz dorada de la tarde. Elementos: el vaso de Griego grande en el centro, con corona; tres huevos con caritas orgullosas a la derecha; sartén apagada con una pegatina de «cerrado» a la izquierda; la pila de 17 bloques azules sobre el vaso; una balanza con equilibrio que se inclina hasta quedar pareja; etiqueta «casi 3 huevos». Acciones: con «tres huevos» los tres huevos se mueven al plato de la balanza y quedan parejos con el vaso; con «sartén» la sartén apagada se tapa con una tapa y los huevos se miran desilusionados. Paso: un flash blanco de cocina y se baja la luz hacia la noche.",
+   "inicio": 21.428,
+   "fin": 24.654
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien merienda galletas y luego pide cena.",
+   "muestra": "Lugar: oficina vista desde arriba, escritorio con luz de tarde. Elementos: persona estilizada sin cara dibujada, de espaldas, con auriculares; paquete de galletas abierto; taza; teléfono con burbuja de chat y el icono de enviar; reloj de pared marcando las 7; un yogur pequeño con carita guiñando que se asoma por el borde del escritorio. Acciones: con «galletas» el paquete se vacía de migas; con «siete» el reloj salta a las 7:00 y suena una campanita; con «Mándaselo» el teléfono muestra un mensaje que sale volando. Paso: el mensaje sale volando y la cámara lo sigue hacia la nevera.",
+   "inicio": 24.654,
+   "fin": 27.17
+  },
+  {
+   "tipo": "regla",
+   "voz": "Mañana mira la etiqueta: natural, sin azúcar, y fruta encima.",
+   "muestra": "Lugar: pasillo del supermercado visto de frente, nevera de lácteos iluminada. Elementos: estantes con yogures; una mano estilizada sosteniendo un vaso y mirando la etiqueta ampliada con lupa; etiqueta con «natural» y «sin azúcar» en verde; bol de yogur con trozos de manzana y fresa; carrito de compra; cartel «proteína» pequeño. Acciones: con «etiqueta» la lupa agranda la etiqueta y aparecen dos tics verdes; con «fruta» caen trocitos de fruta en el bol con plop. Paso: la mano cierra la nevera y sale la noche en la ventana.",
+   "inicio": 27.17,
+   "fin": 30.815
+  },
+  {
+   "tipo": "problema",
+   "voz": "A las siete abres la nevera con hambre y no sabes qué cenar.",
+   "muestra": "Lugar: cocina de noche, frente a la nevera abierta, luz fría y blanca de la nevera sobre la cara de la persona. Elementos: persona estilizada con cara cansada y mirada perdida, en primer plano; nevera abierta con estantes casi vacíos, un limón, medio pimiento y una caja de huevos; reloj de pared con las 7; luz blanca de nevera; signo de interrogación flotando sobre su cabeza; estómago que ruge con onomatopeya. Acciones: con «siete» el reloj marca las 7:00 y la luz de la nevera parpadea; con «no sabes» la persona inclina la cabeza y aparecen tres signos de interrogación sobre ella. Paso: la nevera se cierra con un golpe y la pantalla queda en luz tenue.",
+   "inicio": 30.815,
+   "fin": 33.622
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru la semana ya está decidida, y esa hora se vuelve tranquila.",
+   "muestra": "Lugar: la misma cocina, ahora cálida, luz ámbar de lámpara. Elementos: la misma persona con sonrisa de alivio sosteniendo un móvil grande con el plan semanal de Caluru en pantalla (días de lunes a domingo con comidas); nevera cerrada; olla sobre el fuego con vapor; mesa puesta; reloj en las 7; logo de Caluru (brote verde) sobre la pantalla; flores o planta en la ventana. Acciones: con «Caluru» el móvil se ilumina y el brote verde aparece sobre la pantalla; con «decidida» la semana se rellena día a día con tics; con «tranquila» los hombros de la persona bajan y el vapor sube. Paso: la cámara sube hasta el logo de Caluru en grande.",
+   "inicio": 33.622,
+   "fin": 37.203
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Lugar: fondo liso cálido con el logo del brote de Caluru en grande y, de fondo, el vaso de Griego guiñando. Elementos: móvil iPhone grande con burbuja de comentario «APP»; logo Caluru; botón de comentario dibujado; Griego pequeño con corona; el huevo saludando; texto «Comenta APP». Acciones: con «comenta APP» aparece la burbuja con APP en el móvil y se lanza una chispa de confeti; con «te envío» un sobre vuela hacia el móvil. Paso: final con el logo quieto.",
+   "inicio": 37.203,
+   "fin": 40.71
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Tu",
+   "inicio": 0.0,
+   "fin": 0.054
+  },
+  {
+   "palabra": "yogur",
+   "inicio": 0.065,
+   "fin": 0.29
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.323,
+   "fin": 0.371
+  },
+  {
+   "palabra": "las",
+   "inicio": 0.387,
+   "fin": 0.494
+  },
+  {
+   "palabra": "cinco",
+   "inicio": 0.516,
+   "fin": 0.839
+  },
+  {
+   "palabra": "te",
+   "inicio": 0.903,
+   "fin": 0.968
+  },
+  {
+   "palabra": "llena",
+   "inicio": 1.032,
+   "fin": 1.29
+  },
+  {
+   "palabra": "o",
+   "inicio": 1.419,
+   "fin": 1.548
+  },
+  {
+   "palabra": "solo",
+   "inicio": 1.613,
+   "fin": 1.806
+  },
+  {
+   "palabra": "te",
+   "inicio": 1.871,
+   "fin": 1.935
+  },
+  {
+   "palabra": "distrae?",
+   "inicio": 2.032,
+   "fin": 2.387
+  },
+  {
+   "palabra": "Verás",
+   "inicio": 2.71,
+   "fin": 2.968
+  },
+  {
+   "palabra": "qué",
+   "inicio": 3.032,
+   "fin": 3.097
+  },
+  {
+   "palabra": "hace",
+   "inicio": 3.129,
+   "fin": 3.29
+  },
+  {
+   "palabra": "por",
+   "inicio": 3.355,
+   "fin": 3.419
+  },
+  {
+   "palabra": "dentro,",
+   "inicio": 3.484,
+   "fin": 4.0
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.065,
+   "fin": 4.129
+  },
+  {
+   "palabra": "lo",
+   "inicio": 4.194,
+   "fin": 4.258
+  },
+  {
+   "palabra": "de",
+   "inicio": 4.29,
+   "fin": 4.323
+  },
+  {
+   "palabra": "los",
+   "inicio": 4.387,
+   "fin": 4.452
+  },
+  {
+   "palabra": "huevos.",
+   "inicio": 4.516,
+   "fin": 4.839
+  },
+  {
+   "palabra": "Cuelgan",
+   "inicio": 5.097,
+   "fin": 5.355
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.419,
+   "fin": 5.452
+  },
+  {
+   "palabra": "yogur",
+   "inicio": 5.484,
+   "fin": 5.742
+  },
+  {
+   "palabra": "en",
+   "inicio": 5.774,
+   "fin": 5.806
+  },
+  {
+   "palabra": "una",
+   "inicio": 5.871,
+   "fin": 6.0
+  },
+  {
+   "palabra": "tela.",
+   "inicio": 6.065,
+   "fin": 6.323
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 6.581,
+   "fin": 6.71
+  },
+  {
+   "palabra": "qué",
+   "inicio": 6.774,
+   "fin": 6.903
+  },
+  {
+   "palabra": "gotea?",
+   "inicio": 6.935,
+   "fin": 7.29
+  },
+  {
+   "palabra": "Suero,",
+   "inicio": 7.613,
+   "fin": 8.065
+  },
+  {
+   "palabra": "y",
+   "inicio": 8.097,
+   "fin": 8.129
+  },
+  {
+   "palabra": "se",
+   "inicio": 8.194,
+   "fin": 8.258
+  },
+  {
+   "palabra": "queda",
+   "inicio": 8.323,
+   "fin": 8.452
+  },
+  {
+   "palabra": "la",
+   "inicio": 8.484,
+   "fin": 8.516
+  },
+  {
+   "palabra": "proteína:",
+   "inicio": 8.581,
+   "fin": 9.161
+  },
+  {
+   "palabra": "unos",
+   "inicio": 9.226,
+   "fin": 9.419
+  },
+  {
+   "palabra": "diecisiete",
+   "inicio": 9.484,
+   "fin": 9.871
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 9.935,
+   "fin": 10.194
+  },
+  {
+   "palabra": "en",
+   "inicio": 10.258,
+   "fin": 10.323
+  },
+  {
+   "palabra": "un",
+   "inicio": 10.387,
+   "fin": 10.419
+  },
+  {
+   "palabra": "vaso.",
+   "inicio": 10.452,
+   "fin": 10.839
+  },
+  {
+   "palabra": "¿Es",
+   "inicio": 10.968,
+   "fin": 11.097
+  },
+  {
+   "palabra": "mucho?",
+   "inicio": 11.161,
+   "fin": 11.548
+  },
+  {
+   "palabra": "Ponlo",
+   "inicio": 11.677,
+   "fin": 11.871
+  },
+  {
+   "palabra": "junto",
+   "inicio": 11.935,
+   "fin": 12.129
+  },
+  {
+   "palabra": "a",
+   "inicio": 12.161,
+   "fin": 12.194
+  },
+  {
+   "palabra": "un",
+   "inicio": 12.258,
+   "fin": 12.323
+  },
+  {
+   "palabra": "huevo:",
+   "inicio": 12.355,
+   "fin": 12.839
+  },
+  {
+   "palabra": "seis",
+   "inicio": 12.903,
+   "fin": 13.032
+  },
+  {
+   "palabra": "gramos.",
+   "inicio": 13.161,
+   "fin": 13.613
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 13.742,
+   "fin": 13.806
+  },
+  {
+   "palabra": "tu",
+   "inicio": 13.871,
+   "fin": 13.935
+  },
+  {
+   "palabra": "estómago?",
+   "inicio": 14.0,
+   "fin": 14.452
+  },
+  {
+   "palabra": "Ahí",
+   "inicio": 14.581,
+   "fin": 14.774
+  },
+  {
+   "palabra": "viene",
+   "inicio": 14.839,
+   "fin": 15.097
+  },
+  {
+   "palabra": "lo",
+   "inicio": 15.161,
+   "fin": 15.226
+  },
+  {
+   "palabra": "lento.",
+   "inicio": 15.258,
+   "fin": 15.677
+  },
+  {
+   "palabra": "El",
+   "inicio": 15.806,
+   "fin": 15.871
+  },
+  {
+   "palabra": "ácido",
+   "inicio": 15.935,
+   "fin": 16.129
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.194,
+   "fin": 16.258
+  },
+  {
+   "palabra": "apelmaza",
+   "inicio": 16.323,
+   "fin": 16.71
+  },
+  {
+   "palabra": "en",
+   "inicio": 16.742,
+   "fin": 16.774
+  },
+  {
+   "palabra": "grumos",
+   "inicio": 16.839,
+   "fin": 17.097
+  },
+  {
+   "palabra": "blandos;",
+   "inicio": 17.161,
+   "fin": 17.677
+  },
+  {
+   "palabra": "puede",
+   "inicio": 17.71,
+   "fin": 17.871
+  },
+  {
+   "palabra": "llenarte",
+   "inicio": 17.935,
+   "fin": 18.258
+  },
+  {
+   "palabra": "más",
+   "inicio": 18.323,
+   "fin": 18.516
+  },
+  {
+   "palabra": "rato.",
+   "inicio": 18.581,
+   "fin": 18.968
+  },
+  {
+   "palabra": "Luego",
+   "inicio": 19.097,
+   "fin": 19.355
+  },
+  {
+   "palabra": "viaja",
+   "inicio": 19.452,
+   "fin": 19.613
+  },
+  {
+   "palabra": "en",
+   "inicio": 19.677,
+   "fin": 19.742
+  },
+  {
+   "palabra": "piezas",
+   "inicio": 19.806,
+   "fin": 20.0
+  },
+  {
+   "palabra": "diminutas",
+   "inicio": 20.065,
+   "fin": 20.452
+  },
+  {
+   "palabra": "hasta",
+   "inicio": 20.516,
+   "fin": 20.645
+  },
+  {
+   "palabra": "tus",
+   "inicio": 20.71,
+   "fin": 20.839
+  },
+  {
+   "palabra": "músculos.",
+   "inicio": 20.903,
+   "fin": 21.419
+  },
+  {
+   "palabra": "Casi",
+   "inicio": 21.548,
+   "fin": 21.742
+  },
+  {
+   "palabra": "tres",
+   "inicio": 21.871,
+   "fin": 22.0
+  },
+  {
+   "palabra": "huevos",
+   "inicio": 22.065,
+   "fin": 22.323
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.355,
+   "fin": 22.387
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 22.452,
+   "fin": 22.774
+  },
+  {
+   "palabra": "en",
+   "inicio": 22.839,
+   "fin": 22.903
+  },
+  {
+   "palabra": "un",
+   "inicio": 22.968,
+   "fin": 23.032
+  },
+  {
+   "palabra": "vaso,",
+   "inicio": 23.097,
+   "fin": 23.484
+  },
+  {
+   "palabra": "sin",
+   "inicio": 23.548,
+   "fin": 23.613
+  },
+  {
+   "palabra": "encender",
+   "inicio": 23.677,
+   "fin": 24.0
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.065,
+   "fin": 24.129
+  },
+  {
+   "palabra": "sartén.",
+   "inicio": 24.161,
+   "fin": 24.613
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 24.774,
+   "fin": 25.097
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.129,
+   "fin": 25.161
+  },
+  {
+   "palabra": "quien",
+   "inicio": 25.194,
+   "fin": 25.29
+  },
+  {
+   "palabra": "merienda",
+   "inicio": 25.355,
+   "fin": 25.613
+  },
+  {
+   "palabra": "galletas",
+   "inicio": 25.677,
+   "fin": 26.065
+  },
+  {
+   "palabra": "y",
+   "inicio": 26.129,
+   "fin": 26.194
+  },
+  {
+   "palabra": "luego",
+   "inicio": 26.258,
+   "fin": 26.452
+  },
+  {
+   "palabra": "pide",
+   "inicio": 26.516,
+   "fin": 26.71
+  },
+  {
+   "palabra": "cena.",
+   "inicio": 26.774,
+   "fin": 27.032
+  },
+  {
+   "palabra": "Mañana",
+   "inicio": 27.29,
+   "fin": 27.613
+  },
+  {
+   "palabra": "mira",
+   "inicio": 27.677,
+   "fin": 27.806
+  },
+  {
+   "palabra": "la",
+   "inicio": 27.871,
+   "fin": 27.903
+  },
+  {
+   "palabra": "etiqueta:",
+   "inicio": 27.935,
+   "fin": 28.581
+  },
+  {
+   "palabra": "natural,",
+   "inicio": 28.806,
+   "fin": 29.161
+  },
+  {
+   "palabra": "sin",
+   "inicio": 29.226,
+   "fin": 29.355
+  },
+  {
+   "palabra": "azúcar,",
+   "inicio": 29.419,
+   "fin": 29.871
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.903,
+   "fin": 29.935
+  },
+  {
+   "palabra": "fruta",
+   "inicio": 30.065,
+   "fin": 30.323
+  },
+  {
+   "palabra": "encima.",
+   "inicio": 30.419,
+   "fin": 30.903
+  },
+  {
+   "palabra": "A",
+   "inicio": 30.935,
+   "fin": 30.968
+  },
+  {
+   "palabra": "las",
+   "inicio": 31.032,
+   "fin": 31.097
+  },
+  {
+   "palabra": "siete",
+   "inicio": 31.161,
+   "fin": 31.355
+  },
+  {
+   "palabra": "abres",
+   "inicio": 31.419,
+   "fin": 31.613
+  },
+  {
+   "palabra": "la",
+   "inicio": 31.645,
+   "fin": 31.677
+  },
+  {
+   "palabra": "nevera",
+   "inicio": 31.742,
+   "fin": 32.0
+  },
+  {
+   "palabra": "con",
+   "inicio": 32.065,
+   "fin": 32.129
+  },
+  {
+   "palabra": "hambre",
+   "inicio": 32.194,
+   "fin": 32.452
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.484,
+   "fin": 32.516
+  },
+  {
+   "palabra": "no",
+   "inicio": 32.645,
+   "fin": 32.71
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 32.839,
+   "fin": 33.097
+  },
+  {
+   "palabra": "qué",
+   "inicio": 33.129,
+   "fin": 33.161
+  },
+  {
+   "palabra": "cenar.",
+   "inicio": 33.226,
+   "fin": 33.677
+  },
+  {
+   "palabra": "Con",
+   "inicio": 33.742,
+   "fin": 33.806
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 33.871,
+   "fin": 34.194
+  },
+  {
+   "palabra": "la",
+   "inicio": 34.226,
+   "fin": 34.258
+  },
+  {
+   "palabra": "semana",
+   "inicio": 34.323,
+   "fin": 34.645
+  },
+  {
+   "palabra": "ya",
+   "inicio": 34.71,
+   "fin": 34.839
+  },
+  {
+   "palabra": "está",
+   "inicio": 34.903,
+   "fin": 35.032
+  },
+  {
+   "palabra": "decidida,",
+   "inicio": 35.097,
+   "fin": 35.677
+  },
+  {
+   "palabra": "y",
+   "inicio": 35.71,
+   "fin": 35.742
+  },
+  {
+   "palabra": "esa",
+   "inicio": 35.806,
+   "fin": 35.935
+  },
+  {
+   "palabra": "hora",
+   "inicio": 36.0,
+   "fin": 36.194
+  },
+  {
+   "palabra": "se",
+   "inicio": 36.258,
+   "fin": 36.323
+  },
+  {
+   "palabra": "vuelve",
+   "inicio": 36.387,
+   "fin": 36.581
+  },
+  {
+   "palabra": "tranquila.",
+   "inicio": 36.645,
+   "fin": 37.29
+  },
+  {
+   "palabra": "Si",
+   "inicio": 37.323,
+   "fin": 37.355
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 37.419,
+   "fin": 37.677
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 37.806,
+   "fin": 38.065
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 38.129,
+   "fin": 38.387
+  },
+  {
+   "palabra": "APP",
+   "inicio": 38.452,
+   "fin": 38.645
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.774,
+   "fin": 38.806
+  },
+  {
+   "palabra": "te",
+   "inicio": 38.839,
+   "fin": 38.903
+  },
+  {
+   "palabra": "envío",
+   "inicio": 38.968,
+   "fin": 39.161
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 39.29,
+   "fin": 39.806
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
