@@ -1,0 +1,825 @@
+{
+ "id": "tu-cena-cobra-comision-digerir",
+ "fondo": "crema",
+ "audio": "audio/tu-cena-cobra-comision-digerir.mp3",
+ "duracion": 44.0,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¡Tu cuerpo cobra una comisión por digerir tu cena!",
+   "muestra": "Lugar: cocina cálida (azulejo verde agua, madera, luz de ventana) vista desde arriba a ras de mesa. Elementos: un plato de cena grande al centro (pollo, arroz, un chorrito de aceite brillante) con caritas; una flecha curva que baja desde el plato hacia una barriga-corte dibujada abajo, que se abre como ventana; dentro, Enzi (enzima turquesa con visera) con su caja registradora y un cartel 'COMISIÓN'; tres moneditas doradas 'kcal' sueltas; vapor del plato; cubiertos. Acciones: con 'cobra' el cartel COMISIÓN cae con un golpe y Enzi levanta la caja; con 'cena' el plato tiembla. Pasa al siguiente plano con un zoom hacia dentro de la barriga.",
+   "inicio": 0.0,
+   "fin": 2.525
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Verás qué plato paga más y cuál casi nada.",
+   "muestra": "Lugar: corte lateral de la barriga como pasillo largo, coral cálido, con una cinta transportadora de izquierda a derecha. Elementos: Enzi pequeño arriba a la izquierda con su caja; tres cajas de cobro (ventanillas) rotuladas con iconos (gota, grano, huevo) alineadas; moneditas doradas apiladas; Gota (aceite) en la cinta; Grano (arroz); Pollo/Huevo/Yogur en fila con mochilas; flechas de vapor. Acciones: con 'más' la ventanilla del trío se ilumina y lanza monedas; con 'nada' la ventanilla de la gota se queda en silencio y un grillo cruza. Pasa al siguiente plano con un barrido de la cinta hacia la derecha.",
+   "inicio": 2.525,
+   "fin": 5.041
+  },
+  {
+   "tipo": "dato",
+   "voz": "Digerir es trabajo: romper, mover, absorber.",
+   "muestra": "Lugar: zoom a un trozo de pared del intestino, visto de cerca, tonos rosados con vellosidades como alfombra. Elementos: un trozo de pollo grande en el centro; tres Enzis diminutos con cascos y tijeras que lo cortan en cubitos; flechas circulares que muestran la mezcla (movimiento del intestino como ola); moneditas doradas 'kcal' que saltan de un pequeño contador de energía a una hucha; gotitas de jugo; una vellosidad que absorbe un cubito. Acciones: con 'romper' las tijeras cortan el pollo en cubitos; con 'mover' la pared ondula como ola; con 'absorber' una vellosidad se traga un cubito; con 'gasta' salen monedas de la hucha. Pasa al siguiente plano con la ola de la pared empujándonos hacia la izquierda.",
+   "inicio": 5.041,
+   "fin": 8.267
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero no todos pagan igual. ¿Quién se libra casi gratis?",
+   "muestra": "Lugar: la sala de las ventanillas, vista de frente como un banco con cortina de teatro a medio abrir. Elementos: tres ventanillas con cartel de interrogación; frente a ellas, una cola de tres siluetas tapadas por sábanas (grasa, carbohidrato, proteína) con solo los pies visibles; Enzi con lupa y libreta; un reloj de pared; monedas en una bandeja. Acciones: con 'igual' las tres ventanillas se encienden a la vez con el mismo brillo; con 'gratis' una moneda grande aparece con un candado y se abre un poco. Pasa al siguiente plano retirando la sábana de la primera silueta.",
+   "inicio": 8.267,
+   "fin": 11.299
+  },
+  {
+   "tipo": "dato",
+   "voz": "La grasa. Cien calorías de aceite: gasta tres, como mucho.",
+   "muestra": "Lugar: ventanilla número uno, tonos dorado miel, con un mostrador casi vacío. Elementos: Gota, una gota gigante de aceite dorada con carita perezosa, de pie en el mostrador con una toalla al hombro; Enzi cansado con la caja; apenas tres moneditas en la bandeja, enormes contra el vacío; una pila grande de cien puntos dorados (las calorías de la gota) detrás de Gota; cartel 'TARIFA' casi borrado; una cuerda de cola sin gente. Acciones: con 'tres' tres monedas caen en la bandeja con un tintineo mientras el resto de puntos queda intacto; con 'mucho' Gota bosteza y sonríe (se salvó). Pasa al siguiente plano con Gota deslizándose por el mostrador hacia la derecha.",
+   "inicio": 11.299,
+   "fin": 14.719
+  },
+  {
+   "tipo": "giro",
+   "voz": "El arroz y el pan pagan de cinco a diez. ¿Y la proteína?",
+   "muestra": "Lugar: ventanilla número dos, tonos crema y turquesa, con un mostrador de madera y más movimiento. Elementos: Grano (grano de arroz con carita tranquila) y una rebanada de pan con carita; un montón de cien puntos dorados detrás de cada uno; una bandeja con un puñado de monedas (de cinco a diez); Enzi sacando cuentas en un ábaco; una cola corta de dos personajes tipo grano; vapor; un letrero 'PAGAN UN POCO'. Acciones: con 'cinco' caen cinco monedas y con 'diez' otras cinco más; con 'cien' el montón de puntos se ilumina y se ve que casi todo se queda. Pasa al siguiente plano con un zoom hacia el cartel del fondo, que se enciende en rojo.",
+   "inicio": 14.719,
+   "fin": 17.88
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pista: paga la tarifa más alta, y te llena.",
+   "muestra": "Lugar: la última ventanilla vista desde lejos, en penumbra con un foco rojo que parpadea. Elementos: una ventanilla enorme con un cartel 'TARIFA ALTA' que parpadea; una cola muy larga que se pierde al fondo con siluetas de huevo, pollo y yogur (solo formas); una barra de moneditas que sube; Enzi tapándose la boca con asombro; una cámara que se acerca. Acciones: con 'tarifa' el cartel parpadea; con 'llena' una silueta de estómago lleno aparece sobre la ventanilla y se infla un poco. Pasa al siguiente plano con un destello blanco.",
+   "inicio": 17.88,
+   "fin": 20.719
+  },
+  {
+   "tipo": "paso",
+   "voz": "¡Pollo, huevo, yogur griego! De cien calorías, gasta entre veinte y treinta.",
+   "muestra": "Lugar: ventanilla número tres, tonos coral intenso y dorado, con luces de feria. Elementos: tres personajes con carita seria en fila (Pollo grande, Huevo mediano, Yogur griego en su vasito) con mochilas pesadas; Enzi encaramado en una escalera junto a la caja, repartiendo recibos; un montón de monedas doradas en la bandeja que se hace grande; letrero 'COMISIÓN MÁS ALTA' con corona; confeti; flechas de vapor. Acciones: con 'pollo' Pollo da un paso al frente y suena la caja; con 'huevo' y 'yogur' hacen lo mismo en cadena; con 'más alta' la corona cae sobre el letrero y las monedas se disparan. Pasa al siguiente plano con una cortinilla de monedas.",
+   "inicio": 20.719,
+   "fin": 24.945
+  },
+  {
+   "tipo": "paso",
+   "voz": "Cien calorías de proteína te dejan unas setenta; de aceite, casi las cien.",
+   "muestra": "Lugar: mesa de madera vista de frente, a ras de mesa, con tres montoncitos de monedas doradas lado a lado como comparativa y luz cálida. Elementos: montón de proteína (altura menor, unas setenta monedas), montón de carbohidrato (altura media, unas noventa y cinco), montón de grasa (altura casi completa, casi cien) con una línea de 'cien' atravesando; sobre cada montón, su personaje (Pollo, Grano, Gota) con carita; Enzi en medio con regla y cara de «¿lo ves?»; una cinta métrica. Acciones: con 'proteína' el montón de Pollo baja a setenta mientras le salen treinta monedas flotando hacia la hucha; con 'aceite' el montón de Gota queda casi al tope y Gota guiña; con 'casi' una moneda pequeña se escapa hacia la hucha. Pasa al siguiente plano con los montones desvaneciéndose en fundido.",
+   "inicio": 24.945,
+   "fin": 28.686
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien cuenta calorías con calculadora.",
+   "muestra": "Lugar: sofá de salón visto de frente, con luz de lámpara cálida y una manta. Elementos: una persona estilizada (silueta con camiseta, sin cara realista, forma de muñeco de tela) sentada con un móvil y calculadora; una libreta con cifras; un mensaje con sobre y corazón que sale del móvil volando hacia otro móvil lejano; Enzi saludando desde la pantalla; una taza de té; la nevera al fondo. Acciones: con 'calculadora' sus dedos teclean y salen números sobre la cabeza; con 'Mándaselo' el sobre sale volando con un ¡fiu!. Pasa al siguiente plano con el sobre cruzando la pantalla.",
+   "inicio": 28.686,
+   "fin": 30.848
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy, pon una proteína en cada plato: gasta más al digerirse.",
+   "muestra": "Lugar: encimera de cocina vista desde arriba, madera con tabla y luz de la mañana. Elementos: un plato vacío grande al centro; alrededor, una pechuga, un huevo con carita, un vasito de yogur griego, un puñado de lentejas, una cuchara; una mano estilizada que coloca uno por uno; flechas hacia el plato; una moneda dorada pequeña brillando junto a cada alimento. Acciones: con 'proteína' se colocan el pollo y el huevo en el plato con un plop; con 'plato' un círculo verde resalta el plato; con 'gasta' una moneda dorada salta del plato a la hucha. Pasa al siguiente plano con un volteo de plato.",
+   "inicio": 30.848,
+   "fin": 34.106
+  },
+  {
+   "tipo": "problema",
+   "voz": "Apuntas cada gramo a mano y a la tercera noche lo dejas.",
+   "muestra": "Lugar: mesa de cocina de noche, luz de bombilla amarilla y ventana oscura con luna, vista desde delante. Elementos: una persona estilizada (muñeco de tela, hombros caídos, ojeras, cara cansada) con la cabeza en una mano; una libreta llena de tachones y cifras; una báscula de cocina con un pedazo de pollo; una calculadora; un lápiz mordido; un plato frío; un reloj marcando las diez; un montón de papeles arrugados. Acciones: con 'cada gramo' el lápiz escribe sin parar y los números se amontonan; con 'tercera noche' la libreta se cierra de golpe con un golpe y la persona suspira. Pasa al siguiente plano con la luz bajando.",
+   "inicio": 34.106,
+   "fin": 36.912
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru calorías y proteína ya vienen contadas, y tú solo comes.",
+   "muestra": "Lugar: la misma mesa de cocina, ahora con luz cálida de mañana y ventana abierta con sol. Elementos: la misma persona estilizada, ahora relajada y sonriendo, con una cuchara en la mano; un móvil grande en primer plano con la pantalla de Caluru (comida con etiquetas de calorías y proteína ya puestas); la libreta cerrada y apartada; el mismo plato ahora humeante; una planta; Enzi saludando desde el borde del móvil. Acciones: con 'ya vienen contadas' las etiquetas de calorías y proteína aparecen en el plato con un ding; con 'solo comes' la persona da un bocado y sonríe. Pasa al siguiente plano con un fundido a blanco.",
+   "inicio": 36.912,
+   "fin": 40.428
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Lugar: fondo liso cálido (crema con salpicaduras de color coral y turquesa) con una cuadrícula de moneditas doradas de fondo. Elementos: un iPhone grande al centro con el logo de Caluru (brote verde) en la pantalla; una burbuja de comentario con la palabra APP que sube; Enzi saludando con la caja registradora; el texto exacto 'Comenta APP' bajo el móvil; confeti de monedas. Acciones: con 'iPhone' el móvil entra desde abajo con un rebote; con 'APP' la burbuja de comentario sube y se ilumina; con 'envío' sale volando un sobre con el logo hacia la cámara. Termina con la pantalla quieta unos instantes.",
+   "inicio": 40.428,
+   "fin": 44.0
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¡Tu",
+   "inicio": 0.0,
+   "fin": 0.129
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 0.194,
+   "fin": 0.452
+  },
+  {
+   "palabra": "cobra",
+   "inicio": 0.581,
+   "fin": 0.71
+  },
+  {
+   "palabra": "una",
+   "inicio": 0.774,
+   "fin": 0.839
+  },
+  {
+   "palabra": "comisión",
+   "inicio": 0.903,
+   "fin": 1.29
+  },
+  {
+   "palabra": "por",
+   "inicio": 1.355,
+   "fin": 1.419
+  },
+  {
+   "palabra": "digerir",
+   "inicio": 1.484,
+   "fin": 1.806
+  },
+  {
+   "palabra": "tu",
+   "inicio": 1.871,
+   "fin": 1.935
+  },
+  {
+   "palabra": "cena!",
+   "inicio": 2.0,
+   "fin": 2.484
+  },
+  {
+   "palabra": "Verás",
+   "inicio": 2.645,
+   "fin": 2.839
+  },
+  {
+   "palabra": "qué",
+   "inicio": 2.903,
+   "fin": 2.968
+  },
+  {
+   "palabra": "plato",
+   "inicio": 3.032,
+   "fin": 3.226
+  },
+  {
+   "palabra": "paga",
+   "inicio": 3.29,
+   "fin": 3.419
+  },
+  {
+   "palabra": "más",
+   "inicio": 3.484,
+   "fin": 3.742
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.806,
+   "fin": 3.871
+  },
+  {
+   "palabra": "cuál",
+   "inicio": 3.935,
+   "fin": 4.129
+  },
+  {
+   "palabra": "casi",
+   "inicio": 4.194,
+   "fin": 4.452
+  },
+  {
+   "palabra": "nada.",
+   "inicio": 4.516,
+   "fin": 4.968
+  },
+  {
+   "palabra": "Digerir",
+   "inicio": 5.161,
+   "fin": 5.613
+  },
+  {
+   "palabra": "es",
+   "inicio": 5.71,
+   "fin": 5.806
+  },
+  {
+   "palabra": "trabajo:",
+   "inicio": 5.839,
+   "fin": 6.452
+  },
+  {
+   "palabra": "romper,",
+   "inicio": 6.548,
+   "fin": 7.097
+  },
+  {
+   "palabra": "mover,",
+   "inicio": 7.129,
+   "fin": 7.613
+  },
+  {
+   "palabra": "absorber.",
+   "inicio": 7.71,
+   "fin": 8.258
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 8.387,
+   "fin": 8.581
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.71,
+   "fin": 8.774
+  },
+  {
+   "palabra": "todos",
+   "inicio": 8.839,
+   "fin": 9.097
+  },
+  {
+   "palabra": "pagan",
+   "inicio": 9.129,
+   "fin": 9.29
+  },
+  {
+   "palabra": "igual.",
+   "inicio": 9.355,
+   "fin": 9.742
+  },
+  {
+   "palabra": "¿Quién",
+   "inicio": 9.871,
+   "fin": 10.0
+  },
+  {
+   "palabra": "se",
+   "inicio": 10.065,
+   "fin": 10.129
+  },
+  {
+   "palabra": "libra",
+   "inicio": 10.194,
+   "fin": 10.387
+  },
+  {
+   "palabra": "casi",
+   "inicio": 10.452,
+   "fin": 10.645
+  },
+  {
+   "palabra": "gratis?",
+   "inicio": 10.71,
+   "fin": 11.097
+  },
+  {
+   "palabra": "La",
+   "inicio": 11.419,
+   "fin": 11.484
+  },
+  {
+   "palabra": "grasa.",
+   "inicio": 11.548,
+   "fin": 11.935
+  },
+  {
+   "palabra": "Cien",
+   "inicio": 12.194,
+   "fin": 12.323
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 12.387,
+   "fin": 12.774
+  },
+  {
+   "palabra": "de",
+   "inicio": 12.806,
+   "fin": 12.839
+  },
+  {
+   "palabra": "aceite:",
+   "inicio": 12.935,
+   "fin": 13.419
+  },
+  {
+   "palabra": "gasta",
+   "inicio": 13.484,
+   "fin": 13.742
+  },
+  {
+   "palabra": "tres,",
+   "inicio": 13.806,
+   "fin": 14.129
+  },
+  {
+   "palabra": "como",
+   "inicio": 14.226,
+   "fin": 14.323
+  },
+  {
+   "palabra": "mucho.",
+   "inicio": 14.387,
+   "fin": 14.645
+  },
+  {
+   "palabra": "El",
+   "inicio": 14.839,
+   "fin": 14.968
+  },
+  {
+   "palabra": "arroz",
+   "inicio": 15.032,
+   "fin": 15.226
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.258,
+   "fin": 15.29
+  },
+  {
+   "palabra": "el",
+   "inicio": 15.355,
+   "fin": 15.387
+  },
+  {
+   "palabra": "pan",
+   "inicio": 15.419,
+   "fin": 15.613
+  },
+  {
+   "palabra": "pagan",
+   "inicio": 15.677,
+   "fin": 15.871
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.935,
+   "fin": 16.0
+  },
+  {
+   "palabra": "cinco",
+   "inicio": 16.065,
+   "fin": 16.323
+  },
+  {
+   "palabra": "a",
+   "inicio": 16.452,
+   "fin": 16.516
+  },
+  {
+   "palabra": "diez.",
+   "inicio": 16.613,
+   "fin": 17.097
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 17.119,
+   "fin": 17.161
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.226,
+   "fin": 17.258
+  },
+  {
+   "palabra": "proteína?",
+   "inicio": 17.29,
+   "fin": 17.871
+  },
+  {
+   "palabra": "Pista:",
+   "inicio": 18.0,
+   "fin": 18.581
+  },
+  {
+   "palabra": "paga",
+   "inicio": 18.613,
+   "fin": 18.774
+  },
+  {
+   "palabra": "la",
+   "inicio": 18.806,
+   "fin": 18.839
+  },
+  {
+   "palabra": "tarifa",
+   "inicio": 18.903,
+   "fin": 19.226
+  },
+  {
+   "palabra": "más",
+   "inicio": 19.355,
+   "fin": 19.548
+  },
+  {
+   "palabra": "alta,",
+   "inicio": 19.677,
+   "fin": 20.065
+  },
+  {
+   "palabra": "y",
+   "inicio": 20.097,
+   "fin": 20.129
+  },
+  {
+   "palabra": "te",
+   "inicio": 20.194,
+   "fin": 20.258
+  },
+  {
+   "palabra": "llena.",
+   "inicio": 20.323,
+   "fin": 20.71
+  },
+  {
+   "palabra": "¡Pollo,",
+   "inicio": 20.839,
+   "fin": 21.226
+  },
+  {
+   "palabra": "huevo,",
+   "inicio": 21.29,
+   "fin": 21.677
+  },
+  {
+   "palabra": "yogur",
+   "inicio": 21.71,
+   "fin": 22.0
+  },
+  {
+   "palabra": "griego!",
+   "inicio": 22.065,
+   "fin": 22.452
+  },
+  {
+   "palabra": "De",
+   "inicio": 22.645,
+   "fin": 22.71
+  },
+  {
+   "palabra": "cien",
+   "inicio": 22.774,
+   "fin": 22.903
+  },
+  {
+   "palabra": "calorías,",
+   "inicio": 22.968,
+   "fin": 23.419
+  },
+  {
+   "palabra": "gasta",
+   "inicio": 23.452,
+   "fin": 23.677
+  },
+  {
+   "palabra": "entre",
+   "inicio": 23.774,
+   "fin": 23.871
+  },
+  {
+   "palabra": "veinte",
+   "inicio": 23.935,
+   "fin": 24.194
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.323,
+   "fin": 24.452
+  },
+  {
+   "palabra": "treinta.",
+   "inicio": 24.484,
+   "fin": 25.032
+  },
+  {
+   "palabra": "Cien",
+   "inicio": 25.065,
+   "fin": 25.161
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 25.226,
+   "fin": 25.548
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.581,
+   "fin": 25.613
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 25.677,
+   "fin": 26.065
+  },
+  {
+   "palabra": "te",
+   "inicio": 26.129,
+   "fin": 26.194
+  },
+  {
+   "palabra": "dejan",
+   "inicio": 26.226,
+   "fin": 26.452
+  },
+  {
+   "palabra": "unas",
+   "inicio": 26.548,
+   "fin": 26.645
+  },
+  {
+   "palabra": "setenta;",
+   "inicio": 26.742,
+   "fin": 27.29
+  },
+  {
+   "palabra": "de",
+   "inicio": 27.323,
+   "fin": 27.355
+  },
+  {
+   "palabra": "aceite,",
+   "inicio": 27.419,
+   "fin": 27.871
+  },
+  {
+   "palabra": "casi",
+   "inicio": 27.903,
+   "fin": 28.129
+  },
+  {
+   "palabra": "las",
+   "inicio": 28.194,
+   "fin": 28.323
+  },
+  {
+   "palabra": "cien.",
+   "inicio": 28.355,
+   "fin": 28.774
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 28.806,
+   "fin": 29.161
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.183,
+   "fin": 29.204
+  },
+  {
+   "palabra": "quien",
+   "inicio": 29.226,
+   "fin": 29.355
+  },
+  {
+   "palabra": "cuenta",
+   "inicio": 29.419,
+   "fin": 29.613
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 29.677,
+   "fin": 30.0
+  },
+  {
+   "palabra": "con",
+   "inicio": 30.065,
+   "fin": 30.129
+  },
+  {
+   "palabra": "calculadora.",
+   "inicio": 30.258,
+   "fin": 30.806
+  },
+  {
+   "palabra": "Hoy,",
+   "inicio": 30.968,
+   "fin": 31.29
+  },
+  {
+   "palabra": "pon",
+   "inicio": 31.355,
+   "fin": 31.419
+  },
+  {
+   "palabra": "una",
+   "inicio": 31.484,
+   "fin": 31.548
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 31.613,
+   "fin": 31.935
+  },
+  {
+   "palabra": "en",
+   "inicio": 32.0,
+   "fin": 32.065
+  },
+  {
+   "palabra": "cada",
+   "inicio": 32.129,
+   "fin": 32.258
+  },
+  {
+   "palabra": "plato:",
+   "inicio": 32.323,
+   "fin": 32.839
+  },
+  {
+   "palabra": "gasta",
+   "inicio": 32.871,
+   "fin": 33.097
+  },
+  {
+   "palabra": "más",
+   "inicio": 33.226,
+   "fin": 33.355
+  },
+  {
+   "palabra": "al",
+   "inicio": 33.419,
+   "fin": 33.484
+  },
+  {
+   "palabra": "digerirse.",
+   "inicio": 33.548,
+   "fin": 34.129
+  },
+  {
+   "palabra": "Apuntas",
+   "inicio": 34.226,
+   "fin": 34.581
+  },
+  {
+   "palabra": "cada",
+   "inicio": 34.645,
+   "fin": 34.774
+  },
+  {
+   "palabra": "gramo",
+   "inicio": 34.839,
+   "fin": 35.065
+  },
+  {
+   "palabra": "a",
+   "inicio": 35.097,
+   "fin": 35.129
+  },
+  {
+   "palabra": "mano",
+   "inicio": 35.161,
+   "fin": 35.419
+  },
+  {
+   "palabra": "y",
+   "inicio": 35.452,
+   "fin": 35.484
+  },
+  {
+   "palabra": "a",
+   "inicio": 35.516,
+   "fin": 35.548
+  },
+  {
+   "palabra": "la",
+   "inicio": 35.581,
+   "fin": 35.613
+  },
+  {
+   "palabra": "tercera",
+   "inicio": 35.677,
+   "fin": 35.935
+  },
+  {
+   "palabra": "noche",
+   "inicio": 36.0,
+   "fin": 36.258
+  },
+  {
+   "palabra": "lo",
+   "inicio": 36.387,
+   "fin": 36.452
+  },
+  {
+   "palabra": "dejas.",
+   "inicio": 36.516,
+   "fin": 36.968
+  },
+  {
+   "palabra": "Con",
+   "inicio": 37.032,
+   "fin": 37.097
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 37.161,
+   "fin": 37.419
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 37.484,
+   "fin": 37.806
+  },
+  {
+   "palabra": "y",
+   "inicio": 37.828,
+   "fin": 37.849
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 37.871,
+   "fin": 38.323
+  },
+  {
+   "palabra": "ya",
+   "inicio": 38.387,
+   "fin": 38.452
+  },
+  {
+   "palabra": "vienen",
+   "inicio": 38.484,
+   "fin": 38.71
+  },
+  {
+   "palabra": "contadas,",
+   "inicio": 38.839,
+   "fin": 39.29
+  },
+  {
+   "palabra": "y",
+   "inicio": 39.323,
+   "fin": 39.355
+  },
+  {
+   "palabra": "tú",
+   "inicio": 39.419,
+   "fin": 39.548
+  },
+  {
+   "palabra": "solo",
+   "inicio": 39.742,
+   "fin": 39.935
+  },
+  {
+   "palabra": "comes.",
+   "inicio": 40.0,
+   "fin": 40.516
+  },
+  {
+   "palabra": "Si",
+   "inicio": 40.548,
+   "fin": 40.581
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 40.645,
+   "fin": 40.839
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 40.903,
+   "fin": 41.29
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 41.355,
+   "fin": 41.677
+  },
+  {
+   "palabra": "APP",
+   "inicio": 41.806,
+   "fin": 41.935
+  },
+  {
+   "palabra": "y",
+   "inicio": 42.0,
+   "fin": 42.032
+  },
+  {
+   "palabra": "te",
+   "inicio": 42.065,
+   "fin": 42.129
+  },
+  {
+   "palabra": "envío",
+   "inicio": 42.194,
+   "fin": 42.452
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 42.516,
+   "fin": 43.097
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
