@@ -1,0 +1,847 @@
+{
+ "id": "aceituna-agua-que-tiras",
+ "fondo": "crema",
+ "audio": "audio/aceituna-agua-que-tiras.mp3",
+ "duracion": 41.29,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Tu aceituna aliñada sabe rica gracias al agua que alguien tiró.",
+   "muestra": "Mesa de cocina rústica con luz cálida de tarde navideña, mirada a ras de mesa. Frasco de cristal enorme en el centro (dos tercios de pantalla) lleno de aceitunas verdes partidas con carita sonriente y agua marrón té; a la izquierda un grifo con gotas, a la derecha un fregadero. Con «tiró» una mano grande vuelca el frasco y el agua marrón cae en cascada al fregadero con vapor. Alrededor: ramita de tomillo, un ajo, trapo a cuadros. Corte con un zoom rápido hacia la cascada.",
+   "inicio": 0.0,
+   "fin": 3.009
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Y verás para qué sirve un huevo en el frasco.",
+   "muestra": "Mismo frasco, ahora con agua clara, visto de frente con la mesa de fondo. Con «huevo» un huevo blanco con gafas de sol y gorro de socorrista entra desde arriba por la boca del frasco, baja y se queda flotando en la superficie moviendo las cejas; a los lados las aceitunas lo miran con ojos grandes; sobre el frasco un cartel pequeño con «?». Corte con un barrido horizontal del frasco.",
+   "inicio": 3.009,
+   "fin": 5.235
+  },
+  {
+   "tipo": "dato",
+   "voz": "Del árbol, la aceituna amarga muchísimo. ¿Cómo se arregla?",
+   "muestra": "Olivar al atardecer, plano abierto: rama de olivo de lado con 5-6 aceitunas verdes de distintos tamaños, hojas plateadas, cielo naranja claro y colinas al fondo. La aceituna protagonista (Olivia, grande al centro) recibe un mordisquito imaginario: con «amarga» arruga toda la cara, se pone verde-amarilla y saca la lengua; las demás aceitunas se tapan la boca. Un letrero pequeño «AMARGO» tiembla. Corte con zoom hacia su boca.",
+   "inicio": 5.235,
+   "fin": 8.396
+  },
+  {
+   "tipo": "giro",
+   "voz": "Primero, ¡golpe! Se parte para que el amargo tenga salida.",
+   "muestra": "Tabla de madera vista desde arriba con luz clara. A la izquierda un mazo de cocina de madera y a la derecha un cuenco con aceitunas. Con «golpe» el mazo cae sobre Olivia, flash blanco y estrellitas, y queda con una grieta en zigzag. Con «salida» corte por dentro de la grieta: gotitas marrones con carita se asoman y saludan. Elementos: mazo, tabla, cuenco, aceitunas, gotitas, grieta. Pasa al siguiente con las gotitas saltando hacia el frasco.",
+   "inicio": 8.396,
+   "fin": 11.751
+  },
+  {
+   "tipo": "paso",
+   "voz": "Al frasco con agua: en un día se pone marrón.",
+   "muestra": "Corte lateral del frasco grande sobre la mesa, agua azul clara transparente. Las aceitunas partidas caen una a una con «frasco» (plop), suben burbujas. Con «marrón» las gotitas salen de cada grieta como humo de té y el agua se tiñe de marrón de arriba a abajo; un reloj de pared al lado pasa de la mañana a la noche con luna. Elementos: frasco, 6 aceitunas con cara, burbujas, reloj, gotitas, luna. Corte con barrido del color marrón.",
+   "inicio": 11.751,
+   "fin": 14.138
+  },
+  {
+   "tipo": "giro",
+   "voz": "Ese marrón es el amargo escapando.",
+   "muestra": "Zoom dentro del agua marrón, luz ámbar. Las gotitas marrones con carita (oleuropeína) nadan alegres hacia arriba, alejándose de una aceituna grande al centro que respira aliviada. Una flecha de humo marrón sube a la superficie. Con «¿Y ahora qué?» todas las gotitas se paran, se miran y cae desde arriba un gran signo de pregunta. Elementos: aceituna grande, 8 gotitas, burbujas, flechas, signo de pregunta. Corte seco al fregadero.",
+   "inicio": 14.138,
+   "fin": 15.977
+  },
+  {
+   "tipo": "paso",
+   "voz": "Se tira, se rellena, y así una semana o más.",
+   "muestra": "Fregadero visto desde arriba con azulejo verde agua. Tres frascos en fila de izquierda a derecha: el primero con agua marrón oscura, el segundo marrón claro, el tercero casi transparente. Con «tira» una mano vuelca el frasco al sumidero; con «rellena» el grifo llena otra vez con un chorro; con «semana» un calendario con hojas que se arrancan vuela encima, siete hojitas pasando. Elementos: fregadero, 3 frascos, grifo, mano, calendario, remolino. Corte con la hoja del calendario llenando la pantalla.",
+   "inicio": 15.977,
+   "fin": 18.654
+  },
+  {
+   "tipo": "giro",
+   "voz": "Cuando ya no amarga, entra el huevo. ¿Para qué?",
+   "muestra": "Mesa de cocina, plano frontal, el frasco con aceitunas ya dulces y agua clara. Con «no amarga» Olivia prueba un bocado y sonríe con mejillas rosas y un destello. Con «huevo» entra rodando desde la derecha el huevo socorrista con gafas, se detiene junto al frasco y choca el puño con una aceituna; sobre su cabeza aparece una interrogación. Elementos: frasco, aceitunas, huevo, salero grande, estrellitas. Corte con el salero llenando la pantalla.",
+   "inicio": 18.654,
+   "fin": 21.17
+  },
+  {
+   "tipo": "paso",
+   "voz": "Mide la sal: si flota, el agua está bien salada.",
+   "muestra": "Corte lateral de dos frascos con agua, pantalla dividida. A la izquierda, con poca sal (unos granos), el huevo se hunde al fondo asustado. A la derecha con «sal» cae una lluvia de granitos del salero, el agua se vuelve turquesa más intenso y con «flota» el huevo sube lento a la superficie con una sonrisa y pulgares arriba. Elementos: dos frascos, salero, granitos, huevo, burbujas, aceitunas. Corte con el huevo subiendo fuera de cuadro.",
+   "inicio": 21.17,
+   "fin": 23.88
+  },
+  {
+   "tipo": "giro",
+   "voz": "El secreto no está en el aliño: está en el agua que tiraste.",
+   "muestra": "Mesa de fiesta navideña, vista cenital. Plato de aceitunas aliñadas con ajo, tomillo, hinojo y pimiento rojo, guirnalda cálida al fondo y una copa. Las aceitunas, con carita feliz, miran al fregadero del fondo donde una gotita marrón se despide con un pañuelo. Con «aliño» el ajo y el tomillo hacen una reverencia; con «tiraste» un foco cálido ilumina la gotita; con «secreto» aparece una llave dorada sobre el frasco. Corte con zoom desde la gotita hacia la pantalla del móvil.",
+   "inicio": 23.88,
+   "fin": 26.977
+  },
+  {
+   "tipo": "regla",
+   "voz": "Prueba una cada día; cuando no amargue, aliña.",
+   "muestra": "Encimera de cocina vista desde arriba con luz de mañana. Un plato pequeño con una aceituna partida y un tenedor, el frasco al lado y un calendario de pared con casillas tachadas. Una mano estilizada pincha la aceituna; con «cada día» el calendario tacha una casilla con un trazo rojo; con «no amargue» la aceituna sonríe y brilla; con «escurre» un colador recibe las aceitunas y el agua cae. Elementos: plato, tenedor, frasco, calendario, colador, mano. Corte con el colador escurriendo hacia el plato de aliño.",
+   "inicio": 26.977,
+   "fin": 29.654
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien aliña aceitunas en Navidad.",
+   "muestra": "Salón de Navidad con árbol de luces, mesa vista a ras de suelo. Un móvil grande en primer plano en una mano con el chat abierto: burbuja de mensaje con el dibujo del frasco y la aceituna con carita; al fondo una persona de espaldas con delantal aliñando aceitunas. Con «Mándaselo» el mensaje sale volando con un whoosh; con «Navidad» las luces del árbol parpadean. Elementos: móvil, burbuja, árbol, mesa, frasco, delantal. Corte con la burbuja volando hacia la nevera.",
+   "inicio": 29.654,
+   "fin": 31.751
+  },
+  {
+   "tipo": "problema",
+   "voz": "Abres la nevera y tiras otra vez comida que nunca usaste.",
+   "muestra": "Cocina de noche, nevera abierta, luz fría sobre una persona de dibujo estilizado (silueta sencilla, gesto cansado, hombros caídos). Dentro: lechuga marchita con cara triste, tomates arrugados, un yogur, medio limón seco, una bolsa. Con «tiras» la persona deja caer todo en un cubo de basura grande abierto a su lado; con «nunca usaste» las cosas se ponen una etiqueta «sin usar» y suspiran. Corte con el cubo cerrándose.",
+   "inicio": 31.751,
+   "fin": 34.783
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru la compra sale sola y compras solo lo que comerás.",
+   "muestra": "La misma cocina de día, luz cálida, nevera con pocas cosas bien ordenadas. La misma persona estilizada sonríe aliviada y sostiene un móvil grande en primer plano que muestra la lista de la compra de Caluru con casillas verdes; un carrito de supermercado con verduras felices al lado. Con «sale sola» las casillas se marcan una a una con ticks; con «vas a comer» la lechuga, los tomates y el yogur se acomodan en la nevera con caritas contentas y el cubo queda vacío. Cierre con el logo brote verde de Caluru.",
+   "inicio": 34.783,
+   "fin": 37.783
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Fondo crema cálido: un iPhone grande al centro con el logo brote verde de Caluru brillando y comentarios flotando con la palabra «APP» en burbujas; alrededor, el frasco con aceitunas, el huevo socorrista y la persona estilizada saludando. Con «comenta APP» las burbujas suben desde abajo; con «Caluru» el logo pulsa. Final con un último destello.",
+   "inicio": 37.783,
+   "fin": 41.29
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Tu",
+   "inicio": 0.0,
+   "fin": 0.048
+  },
+  {
+   "palabra": "aceituna",
+   "inicio": 0.065,
+   "fin": 0.409
+  },
+  {
+   "palabra": "aliñada",
+   "inicio": 0.452,
+   "fin": 0.903
+  },
+  {
+   "palabra": "sabe",
+   "inicio": 0.968,
+   "fin": 1.161
+  },
+  {
+   "palabra": "rica",
+   "inicio": 1.29,
+   "fin": 1.548
+  },
+  {
+   "palabra": "gracias",
+   "inicio": 1.613,
+   "fin": 1.871
+  },
+  {
+   "palabra": "al",
+   "inicio": 1.935,
+   "fin": 2.0
+  },
+  {
+   "palabra": "agua",
+   "inicio": 2.097,
+   "fin": 2.194
+  },
+  {
+   "palabra": "que",
+   "inicio": 2.258,
+   "fin": 2.323
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 2.387,
+   "fin": 2.581
+  },
+  {
+   "palabra": "tiró.",
+   "inicio": 2.645,
+   "fin": 3.097
+  },
+  {
+   "palabra": "Y",
+   "inicio": 3.129,
+   "fin": 3.161
+  },
+  {
+   "palabra": "verás",
+   "inicio": 3.226,
+   "fin": 3.484
+  },
+  {
+   "palabra": "para",
+   "inicio": 3.548,
+   "fin": 3.613
+  },
+  {
+   "palabra": "qué",
+   "inicio": 3.677,
+   "fin": 3.742
+  },
+  {
+   "palabra": "sirve",
+   "inicio": 3.806,
+   "fin": 4.0
+  },
+  {
+   "palabra": "un",
+   "inicio": 4.065,
+   "fin": 4.129
+  },
+  {
+   "palabra": "huevo",
+   "inicio": 4.194,
+   "fin": 4.387
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.419,
+   "fin": 4.452
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.516,
+   "fin": 4.548
+  },
+  {
+   "palabra": "frasco.",
+   "inicio": 4.581,
+   "fin": 5.29
+  },
+  {
+   "palabra": "Del",
+   "inicio": 5.355,
+   "fin": 5.419
+  },
+  {
+   "palabra": "árbol,",
+   "inicio": 5.484,
+   "fin": 5.871
+  },
+  {
+   "palabra": "la",
+   "inicio": 5.903,
+   "fin": 5.935
+  },
+  {
+   "palabra": "aceituna",
+   "inicio": 6.032,
+   "fin": 6.387
+  },
+  {
+   "palabra": "amarga",
+   "inicio": 6.452,
+   "fin": 6.774
+  },
+  {
+   "palabra": "muchísimo.",
+   "inicio": 6.903,
+   "fin": 7.484
+  },
+  {
+   "palabra": "¿Cómo",
+   "inicio": 7.613,
+   "fin": 7.806
+  },
+  {
+   "palabra": "se",
+   "inicio": 7.839,
+   "fin": 7.871
+  },
+  {
+   "palabra": "arregla?",
+   "inicio": 7.935,
+   "fin": 8.258
+  },
+  {
+   "palabra": "Primero,",
+   "inicio": 8.516,
+   "fin": 8.968
+  },
+  {
+   "palabra": "¡golpe!",
+   "inicio": 9.097,
+   "fin": 9.548
+  },
+  {
+   "palabra": "Se",
+   "inicio": 9.742,
+   "fin": 9.871
+  },
+  {
+   "palabra": "parte",
+   "inicio": 9.935,
+   "fin": 10.194
+  },
+  {
+   "palabra": "para",
+   "inicio": 10.258,
+   "fin": 10.387
+  },
+  {
+   "palabra": "que",
+   "inicio": 10.419,
+   "fin": 10.452
+  },
+  {
+   "palabra": "el",
+   "inicio": 10.516,
+   "fin": 10.581
+  },
+  {
+   "palabra": "amargo",
+   "inicio": 10.645,
+   "fin": 10.903
+  },
+  {
+   "palabra": "tenga",
+   "inicio": 10.968,
+   "fin": 11.161
+  },
+  {
+   "palabra": "salida.",
+   "inicio": 11.226,
+   "fin": 11.71
+  },
+  {
+   "palabra": "Al",
+   "inicio": 11.871,
+   "fin": 11.935
+  },
+  {
+   "palabra": "frasco",
+   "inicio": 12.0,
+   "fin": 12.258
+  },
+  {
+   "palabra": "con",
+   "inicio": 12.323,
+   "fin": 12.387
+  },
+  {
+   "palabra": "agua:",
+   "inicio": 12.452,
+   "fin": 12.903
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.968,
+   "fin": 13.032
+  },
+  {
+   "palabra": "un",
+   "inicio": 13.065,
+   "fin": 13.097
+  },
+  {
+   "palabra": "día",
+   "inicio": 13.161,
+   "fin": 13.355
+  },
+  {
+   "palabra": "se",
+   "inicio": 13.419,
+   "fin": 13.484
+  },
+  {
+   "palabra": "pone",
+   "inicio": 13.548,
+   "fin": 13.677
+  },
+  {
+   "palabra": "marrón.",
+   "inicio": 13.742,
+   "fin": 14.065
+  },
+  {
+   "palabra": "Ese",
+   "inicio": 14.258,
+   "fin": 14.387
+  },
+  {
+   "palabra": "marrón",
+   "inicio": 14.452,
+   "fin": 14.71
+  },
+  {
+   "palabra": "es",
+   "inicio": 14.774,
+   "fin": 14.903
+  },
+  {
+   "palabra": "el",
+   "inicio": 14.935,
+   "fin": 14.968
+  },
+  {
+   "palabra": "amargo",
+   "inicio": 15.032,
+   "fin": 15.355
+  },
+  {
+   "palabra": "escapando.",
+   "inicio": 15.419,
+   "fin": 16.065
+  },
+  {
+   "palabra": "Se",
+   "inicio": 16.097,
+   "fin": 16.129
+  },
+  {
+   "palabra": "tira,",
+   "inicio": 16.258,
+   "fin": 16.645
+  },
+  {
+   "palabra": "se",
+   "inicio": 16.677,
+   "fin": 16.71
+  },
+  {
+   "palabra": "rellena,",
+   "inicio": 16.774,
+   "fin": 17.29
+  },
+  {
+   "palabra": "y",
+   "inicio": 17.323,
+   "fin": 17.355
+  },
+  {
+   "palabra": "así",
+   "inicio": 17.419,
+   "fin": 17.613
+  },
+  {
+   "palabra": "una",
+   "inicio": 17.742,
+   "fin": 17.871
+  },
+  {
+   "palabra": "semana",
+   "inicio": 17.935,
+   "fin": 18.258
+  },
+  {
+   "palabra": "o",
+   "inicio": 18.29,
+   "fin": 18.323
+  },
+  {
+   "palabra": "más.",
+   "inicio": 18.387,
+   "fin": 18.677
+  },
+  {
+   "palabra": "Cuando",
+   "inicio": 18.774,
+   "fin": 18.968
+  },
+  {
+   "palabra": "ya",
+   "inicio": 19.032,
+   "fin": 19.097
+  },
+  {
+   "palabra": "no",
+   "inicio": 19.161,
+   "fin": 19.226
+  },
+  {
+   "palabra": "amarga,",
+   "inicio": 19.29,
+   "fin": 19.742
+  },
+  {
+   "palabra": "entra",
+   "inicio": 19.806,
+   "fin": 20.0
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.032,
+   "fin": 20.065
+  },
+  {
+   "palabra": "huevo.",
+   "inicio": 20.129,
+   "fin": 20.387
+  },
+  {
+   "palabra": "¿Para",
+   "inicio": 20.645,
+   "fin": 20.774
+  },
+  {
+   "palabra": "qué?",
+   "inicio": 20.839,
+   "fin": 21.129
+  },
+  {
+   "palabra": "Mide",
+   "inicio": 21.29,
+   "fin": 21.484
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.548,
+   "fin": 21.613
+  },
+  {
+   "palabra": "sal:",
+   "inicio": 21.677,
+   "fin": 22.065
+  },
+  {
+   "palabra": "si",
+   "inicio": 22.129,
+   "fin": 22.194
+  },
+  {
+   "palabra": "flota,",
+   "inicio": 22.258,
+   "fin": 22.645
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.71,
+   "fin": 22.774
+  },
+  {
+   "palabra": "agua",
+   "inicio": 22.871,
+   "fin": 22.968
+  },
+  {
+   "palabra": "está",
+   "inicio": 23.032,
+   "fin": 23.161
+  },
+  {
+   "palabra": "bien",
+   "inicio": 23.226,
+   "fin": 23.355
+  },
+  {
+   "palabra": "salada.",
+   "inicio": 23.419,
+   "fin": 23.871
+  },
+  {
+   "palabra": "El",
+   "inicio": 24.0,
+   "fin": 24.065
+  },
+  {
+   "palabra": "secreto",
+   "inicio": 24.129,
+   "fin": 24.452
+  },
+  {
+   "palabra": "no",
+   "inicio": 24.516,
+   "fin": 24.581
+  },
+  {
+   "palabra": "está",
+   "inicio": 24.645,
+   "fin": 24.806
+  },
+  {
+   "palabra": "en",
+   "inicio": 24.839,
+   "fin": 24.903
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.935,
+   "fin": 24.968
+  },
+  {
+   "palabra": "aliño:",
+   "inicio": 25.032,
+   "fin": 25.548
+  },
+  {
+   "palabra": "está",
+   "inicio": 25.613,
+   "fin": 25.806
+  },
+  {
+   "palabra": "en",
+   "inicio": 25.871,
+   "fin": 25.935
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.0,
+   "fin": 26.065
+  },
+  {
+   "palabra": "agua",
+   "inicio": 26.129,
+   "fin": 26.323
+  },
+  {
+   "palabra": "que",
+   "inicio": 26.387,
+   "fin": 26.452
+  },
+  {
+   "palabra": "tiraste.",
+   "inicio": 26.484,
+   "fin": 26.968
+  },
+  {
+   "palabra": "Prueba",
+   "inicio": 27.097,
+   "fin": 27.355
+  },
+  {
+   "palabra": "una",
+   "inicio": 27.419,
+   "fin": 27.548
+  },
+  {
+   "palabra": "cada",
+   "inicio": 27.677,
+   "fin": 27.871
+  },
+  {
+   "palabra": "día;",
+   "inicio": 27.935,
+   "fin": 28.323
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 28.355,
+   "fin": 28.516
+  },
+  {
+   "palabra": "no",
+   "inicio": 28.581,
+   "fin": 28.645
+  },
+  {
+   "palabra": "amargue,",
+   "inicio": 28.71,
+   "fin": 29.161
+  },
+  {
+   "palabra": "aliña.",
+   "inicio": 29.258,
+   "fin": 29.742
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 29.774,
+   "fin": 30.129
+  },
+  {
+   "palabra": "a",
+   "inicio": 30.161,
+   "fin": 30.194
+  },
+  {
+   "palabra": "quien",
+   "inicio": 30.226,
+   "fin": 30.323
+  },
+  {
+   "palabra": "aliña",
+   "inicio": 30.419,
+   "fin": 30.581
+  },
+  {
+   "palabra": "aceitunas",
+   "inicio": 30.677,
+   "fin": 31.097
+  },
+  {
+   "palabra": "en",
+   "inicio": 31.129,
+   "fin": 31.161
+  },
+  {
+   "palabra": "Navidad.",
+   "inicio": 31.226,
+   "fin": 31.806
+  },
+  {
+   "palabra": "Abres",
+   "inicio": 31.871,
+   "fin": 32.065
+  },
+  {
+   "palabra": "la",
+   "inicio": 32.097,
+   "fin": 32.129
+  },
+  {
+   "palabra": "nevera",
+   "inicio": 32.194,
+   "fin": 32.516
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.548,
+   "fin": 32.581
+  },
+  {
+   "palabra": "tiras",
+   "inicio": 32.645,
+   "fin": 32.968
+  },
+  {
+   "palabra": "otra",
+   "inicio": 33.032,
+   "fin": 33.161
+  },
+  {
+   "palabra": "vez",
+   "inicio": 33.226,
+   "fin": 33.355
+  },
+  {
+   "palabra": "comida",
+   "inicio": 33.419,
+   "fin": 33.742
+  },
+  {
+   "palabra": "que",
+   "inicio": 33.806,
+   "fin": 33.871
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 34.0,
+   "fin": 34.194
+  },
+  {
+   "palabra": "usaste.",
+   "inicio": 34.258,
+   "fin": 34.839
+  },
+  {
+   "palabra": "Con",
+   "inicio": 34.903,
+   "fin": 34.968
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 35.032,
+   "fin": 35.29
+  },
+  {
+   "palabra": "la",
+   "inicio": 35.355,
+   "fin": 35.419
+  },
+  {
+   "palabra": "compra",
+   "inicio": 35.484,
+   "fin": 35.677
+  },
+  {
+   "palabra": "sale",
+   "inicio": 35.742,
+   "fin": 35.935
+  },
+  {
+   "palabra": "sola",
+   "inicio": 36.0,
+   "fin": 36.194
+  },
+  {
+   "palabra": "y",
+   "inicio": 36.387,
+   "fin": 36.452
+  },
+  {
+   "palabra": "compras",
+   "inicio": 36.516,
+   "fin": 36.839
+  },
+  {
+   "palabra": "solo",
+   "inicio": 36.903,
+   "fin": 37.032
+  },
+  {
+   "palabra": "lo",
+   "inicio": 37.097,
+   "fin": 37.129
+  },
+  {
+   "palabra": "que",
+   "inicio": 37.161,
+   "fin": 37.226
+  },
+  {
+   "palabra": "comerás.",
+   "inicio": 37.29,
+   "fin": 37.871
+  },
+  {
+   "palabra": "Si",
+   "inicio": 37.903,
+   "fin": 37.935
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 38.0,
+   "fin": 38.194
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 38.258,
+   "fin": 38.645
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 38.71,
+   "fin": 39.032
+  },
+  {
+   "palabra": "APP",
+   "inicio": 39.161,
+   "fin": 39.29
+  },
+  {
+   "palabra": "y",
+   "inicio": 39.355,
+   "fin": 39.387
+  },
+  {
+   "palabra": "te",
+   "inicio": 39.419,
+   "fin": 39.484
+  },
+  {
+   "palabra": "envío",
+   "inicio": 39.548,
+   "fin": 39.806
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 39.871,
+   "fin": 40.387
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
