@@ -1,0 +1,837 @@
+{
+ "id": "omelette-solo-claras-la-yema-guarda-proteina",
+ "fondo": "crema",
+ "audio": "audio/omelette-solo-claras-la-yema-guarda-proteina.mp3",
+ "duracion": 43.48,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Desayunas solo claras? Ojo: ¡tiras proteína con la yema!",
+   "muestra": "Mostrador de una desayunería con luz de mañana, plano frontal. En el centro, un huevo grande con gafas de sol y cara de listo se parte a cámara lenta: la clara cae como una piscina turquesa brillante con dos flotadores y la yema, un solecito presumido con gafas, rebota encima. A los lados: tostadas con mantequilla, taza con vapor en espiral, sartén humeante, tenedor y un cartel rojo 'OMELETTE SOLO CLARAS' colgado al fondo. Con 'solo claras' el cartel se ilumina; con 'tiras' el huevo mira de reojo la yema que sonríe desde el plato; con 'yema' la yema guiña y hace un brillo. Corte: zoom hacia el plato hondo, que se convierte en el corte lateral del siguiente plano.",
+   "inicio": 0.0,
+   "fin": 3.493
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Pesamos clara y yema: el ganador sorprende.",
+   "muestra": "Corte lateral del huevo abierto en un plato hondo blanco, fondo crema con puntitos de luz. A la izquierda, la clara: una piscina grande turquesa transparente con flotador amarillo; a la derecha, la yema: una isla redonda pequeña. Encima de cada una aparece una etiqueta redonda con una interrogación; entre las dos, un cartel de metas con una corona vacía. Con 'Pesamos' las dos etiquetas tiemblan y se enfocan; con 'ganador' la corona gira sobre las dos y se detiene en medio; con 'no es el que crees' la clara sonríe segura y la yema se hace la distraída. Transición: un barrido de vapor lleva al primer dato.",
+   "inicio": 3.493,
+   "fin": 6.396
+  },
+  {
+   "tipo": "dato",
+   "voz": "Un huevo grande trae unos seis gramos de proteína.",
+   "muestra": "Vista cenital sobre la encimera de madera clara con un huevo grande entero al centro (cara sonriente, grande) y seis bolitas amarillas de proteína con ojitos rodeándolo, como un reloj. Alrededor: cáscara abierta, caja de huevos con cuatro huevos más, tenedor. Con 'seis' las bolitas aparecen una a una con un 'pop' y un contador '6 g' sube sobre el huevo; con 'proteína' las bolitas se acomodan en fila y saludan. Transición: el huevo se abre y las bolitas salen volando hacia el plato hondo.",
+   "inicio": 6.396,
+   "fin": 8.848
+  },
+  {
+   "tipo": "dato",
+   "voz": "La clara pesa treinta y tres gramos; la yema, diecisiete.",
+   "muestra": "Corte lateral del plato hondo de nuevo, ahora con dos paneles superpuestos con la misma luz: a la izquierda una piscina turquesa enorme con dos flotadores, a la derecha una islita-sol pequeñita. Encima de la piscina un chip grande '33 g' y encima de la yema un chip pequeño '17 g'; una cinta métrica sencilla recorre ambos anchos. Con 'treinta y tres' la piscina crece un poco y el chip rebota; con 'diecisiete' la yema se encoge con cara de modesta y el chip pequeño se acerca. Transición: la cámara cae dentro de la piscina.",
+   "inicio": 8.848,
+   "fin": 11.945
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Gana la clara? Falta mirar dentro.",
+   "muestra": "Plano a ras de agua en la piscina de clara, luz azul que se mueve por las ondas. La Clara (un rostro tranquilo en la superficie, ojos cerrados, relajada con gafas de piscina en la frente) flota con un flotador amarillo y levanta un pulgar triunfal. Al fondo, la islita de yema se ve pequeña y seria. Con '¿Gana la clara?' un trofeo dorado baja desde arriba sobre la piscina y se tambalea; con 'dentro' una lupa grande entra en pantalla y el agua se ilumina por debajo. Transición: la lupa se acerca y todo se sumerge.",
+   "inicio": 11.945,
+   "fin": 14.074
+  },
+  {
+   "tipo": "dato",
+   "voz": "La clara es casi toda agua, con tres gramos y medio de proteína.",
+   "muestra": "Bajo el agua de la piscina de clara, tomada de frente, luz turquesa con rayos que bajan. Mucha agua transparente con burbujitas, y solo unas pocas bolitas amarillas de proteína con ojitos flotando separadas, como pelotas de playa en una piscina enorme: tres bolitas enteras y media bolita partida. Los peces-burbuja de agua se mueven por el fondo; una burbuja con cara bosteza. Con 'casi toda agua' el azul se llena de más agua en oleadas y las burbujas se agrandan; con 'tres gramos y medio' las bolitas se cuentan una a una con un contador '3,5 g' en la esquina; con 'proteína' las bolitas saludan perdidas en tanta agua. Transición: las bolitas se encogen y una burbuja las empuja hacia la isla de yema.",
+   "inicio": 14.074,
+   "fin": 17.235
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y la yema, tan chiquita? ¡Ahí está lo raro!",
+   "muestra": "Primer plano de la yema vista desde arriba del plato hondo: un solecito redondo con gafas de sol y sonrisa pícara, rodeado por el agua de la piscina que se ve más abajo. Cerca, la Clara asoma levantando una ceja. Con '¿Y la yema?' el sol sube sus gafas y mira de lado; con 'chiquita' la yema se encoge a la mitad de tamaño con gesto de falsa humildad; con 'raro' un signo de exclamación dorado aparece sobre su cabeza y su brillo palpita. Transición: un zoom entra en la yema y la pantalla se vuelve de color miel.",
+   "inicio": 17.235,
+   "fin": 19.751
+  },
+  {
+   "tipo": "dato",
+   "voz": "¡La yema guarda casi tres gramos en solo diecisiete!",
+   "muestra": "Dentro de la yema, interior naranja miel como una cueva redonda. Un montón de bolitas amarillas de proteína con ojitos, apretadas como en un autobús lleno, casi tres bolitas enteras destacadas con brillo y muchas gotitas de grasa alrededor. Un chip '2,7 g' sobre ellas y otro '17 g' en una esquina. Una bolita asoma hartándose de apretujones y otra saluda. Con 'casi tres' tres bolitas se iluminan; con 'solo diecisiete' las paredes de la yema se estrechan y las bolitas se aprietan aún más con caras agobiadas; con 'diecisiete' un chip '17 g' rebota. Transición: la pared se abre hacia el plato de comparación.",
+   "inicio": 19.751,
+   "fin": 22.461
+  },
+  {
+   "tipo": "paso",
+   "voz": "Gramo a gramo, la yema lleva más proteína que la clara.",
+   "muestra": "Pantalla dividida en dos mitades iguales sobre mantel de cuadros: a la izquierda un vaso transparente con 10 gramos de clara (agua turquesa con pocas bolitas), a la derecha un vaso idéntico con 10 gramos de yema (naranja, lleno de bolitas apretadas). Un cartel '¡el mismo peso!' en el medio y una flecha curva. Con 'Gramo a gramo' los dos vasos se igualan en altura con un 'clic'; con 'yema' las bolitas de la derecha saltan celebrando y superan el borde del vaso con una sonrisa; con 'más' un contador de bolitas de la derecha sube por encima del de la izquierda. Transición: los vasos se funden en el plato hondo con el huevo roto.",
+   "inicio": 22.461,
+   "fin": 25.235
+  },
+  {
+   "tipo": "giro",
+   "voz": "Las claras son la piscina; la yema, el tesoro que tiras.",
+   "muestra": "Cocina cálida, vista desde atrás de un hombro: un plato con un omelette de claras blanco y triste al lado de un cubo de cocina donde la yema cae con su gafas y su sonrisa, mirando hacia atrás con una mano de despedida. Al fondo, la piscina de clara brilla con flotadores y el sol de la ventana. Con 'piscina' el omelette se llena de agua brillante y flotadores; con 'tesoro' un cofre dorado pequeñito se abre alrededor de la yema que cae, lanzando destellos; con 'tiras' la yema cae por la boca del cubo con un 'plop' y asoma un pulgar. Transición: una cuchara limpia deja el cubo y entra la mano de una persona.",
+   "inicio": 25.235,
+   "fin": 28.299
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien pide el omelette de solo claras.",
+   "muestra": "Desayunería con luz cálida, plano medio de una amiga con camiseta de rayas y una taza, sentada en el mostrador, delante de su plato de omelette de claras con cara de orgullosa; a su lado un móvil en la mano de otra persona que escribe un mensaje. Un globo de mensaje cruza hacia ella con una yema sonriente adentro. Con 'Mándaselo' el móvil muestra una flecha de enviar y el globo vuela; con 'omelette' el omelette brilla y la yema saluda desde el globo. Transición: el globo se vuelve un círculo que se cierra sobre la cocina.",
+   "inicio": 28.299,
+   "fin": 30.493
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy, ponle una yema a tus claras.",
+   "muestra": "Encimera de cocina con luz de mañana, plano cenital. Un bol con tres claras cremosas al centro, y una mano que deja caer una yema entera encima: la yema cae con gafas y un guiño, salpicando brillo. Alrededor: sartén, tenedor, plato, tostada. Con 'una yema' la yema se posa en el bol y salta un destello; con 'claras' las claras ondulan alrededor como una piscina que le da la bienvenida. Transición: el bol sale hacia abajo y entra la mañana siguiente.",
+   "inicio": 30.493,
+   "fin": 32.525
+  },
+  {
+   "tipo": "problema",
+   "voz": "Son las ocho, pesas claras y yemas, sumas a mano y te rindes.",
+   "muestra": "Cocina a las ocho de la mañana con luz fría de ventana y un reloj de pared grande marcando las 8. Una persona despeinada con pijama (el personaje recurrente de Caluru, en pijama, sin camiseta Caluru todavía), con cara de sueño y ojeras, sostiene una libreta con números tachados y un lápiz, ante una balanza de cocina con un plato, varias cáscaras de huevo y una calculadora. Taza de café frío y tostada olvidada. Con 'ocho' el reloj salta a las 8:00 con un tic; con 'pesas' la balanza sube y baja un número sobre el plato; con 'sumas a mano' los números de la libreta se tachan uno a uno; con 'te rindes' la persona suelta el lápiz, deja caer los hombros y la libreta se cierra sola. Transición: un destello suave limpia el color y aparece el móvil.",
+   "inicio": 32.525,
+   "fin": 36.074
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru fotografías tu plato, ves calorías estimadas, y desayunas tranquilo.",
+   "muestra": "La misma cocina ya resuelta, ahora con luz dorada de mañana: la persona del personaje recurrente de Caluru ahora con camiseta que dice 'Caluru', pelo peinado, sonrisa de alivio, sostiene el móvil enorme sobre un plato con huevo y tostada. En la pantalla del móvil se ve la cámara con un marco verde sobre el plato y debajo un chip de calorías estimadas y proteína con un check. Atrás, la libreta y la calculadora guardadas en un cajón. Con 'fotografías' un flash blanco sale del móvil; con 'calorías estimadas' los chips suben a la pantalla con un 'ding'; con 'tranquilo' la persona da un sorbo a su café y suspira de alivio. Transición: el móvil crece hasta llenar la pantalla con el fondo verde de Caluru.",
+   "inicio": 36.074,
+   "fin": 40.041
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Fondo verde Caluru liso con ligeros destellos, centro: la mano de la persona con camiseta Caluru sostiene un iPhone grande que muestra el logo del brote verde de Caluru. Encima, un globo de comentarios con la palabra 'APP' en grande que sube desde abajo y un corazón. A un lado la yema sonriente con gafas saluda y a otro la Clara con su flotador. Con 'iPhone' el móvil gira y brilla; con 'comenta APP' el globo 'APP' aparece con un rebote y suben pequeños corazones; con 'Caluru' el brote del logo florece con un destello. Final: la imagen se mantiene un segundo con el texto 'Comenta APP'.",
+   "inicio": 40.041,
+   "fin": 43.48
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Desayunas",
+   "inicio": 0.0,
+   "fin": 0.468
+  },
+  {
+   "palabra": "solo",
+   "inicio": 0.516,
+   "fin": 0.667
+  },
+  {
+   "palabra": "claras?",
+   "inicio": 0.71,
+   "fin": 1.29
+  },
+  {
+   "palabra": "Ojo:",
+   "inicio": 1.419,
+   "fin": 1.806
+  },
+  {
+   "palabra": "¡tiras",
+   "inicio": 1.935,
+   "fin": 2.194
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 2.258,
+   "fin": 2.71
+  },
+  {
+   "palabra": "con",
+   "inicio": 2.774,
+   "fin": 2.839
+  },
+  {
+   "palabra": "la",
+   "inicio": 2.903,
+   "fin": 2.935
+  },
+  {
+   "palabra": "yema!",
+   "inicio": 2.968,
+   "fin": 3.452
+  },
+  {
+   "palabra": "Pesamos",
+   "inicio": 3.613,
+   "fin": 4.0
+  },
+  {
+   "palabra": "clara",
+   "inicio": 4.065,
+   "fin": 4.323
+  },
+  {
+   "palabra": "y",
+   "inicio": 4.355,
+   "fin": 4.387
+  },
+  {
+   "palabra": "yema:",
+   "inicio": 4.452,
+   "fin": 4.968
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.032,
+   "fin": 5.097
+  },
+  {
+   "palabra": "ganador",
+   "inicio": 5.161,
+   "fin": 5.484
+  },
+  {
+   "palabra": "sorprende.",
+   "inicio": 5.613,
+   "fin": 6.323
+  },
+  {
+   "palabra": "Un",
+   "inicio": 6.516,
+   "fin": 6.645
+  },
+  {
+   "palabra": "huevo",
+   "inicio": 6.677,
+   "fin": 6.839
+  },
+  {
+   "palabra": "grande",
+   "inicio": 6.903,
+   "fin": 7.161
+  },
+  {
+   "palabra": "trae",
+   "inicio": 7.226,
+   "fin": 7.419
+  },
+  {
+   "palabra": "unos",
+   "inicio": 7.516,
+   "fin": 7.613
+  },
+  {
+   "palabra": "seis",
+   "inicio": 7.677,
+   "fin": 7.806
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 7.871,
+   "fin": 8.129
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.161,
+   "fin": 8.194
+  },
+  {
+   "palabra": "proteína.",
+   "inicio": 8.258,
+   "fin": 8.806
+  },
+  {
+   "palabra": "La",
+   "inicio": 8.968,
+   "fin": 9.032
+  },
+  {
+   "palabra": "clara",
+   "inicio": 9.097,
+   "fin": 9.355
+  },
+  {
+   "palabra": "pesa",
+   "inicio": 9.452,
+   "fin": 9.581
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 9.613,
+   "fin": 9.871
+  },
+  {
+   "palabra": "y",
+   "inicio": 9.903,
+   "fin": 9.935
+  },
+  {
+   "palabra": "tres",
+   "inicio": 10.0,
+   "fin": 10.065
+  },
+  {
+   "palabra": "gramos;",
+   "inicio": 10.129,
+   "fin": 10.645
+  },
+  {
+   "palabra": "la",
+   "inicio": 10.71,
+   "fin": 10.774
+  },
+  {
+   "palabra": "yema,",
+   "inicio": 10.839,
+   "fin": 11.161
+  },
+  {
+   "palabra": "diecisiete.",
+   "inicio": 11.258,
+   "fin": 11.806
+  },
+  {
+   "palabra": "¿Gana",
+   "inicio": 12.065,
+   "fin": 12.258
+  },
+  {
+   "palabra": "la",
+   "inicio": 12.323,
+   "fin": 12.387
+  },
+  {
+   "palabra": "clara?",
+   "inicio": 12.452,
+   "fin": 12.806
+  },
+  {
+   "palabra": "Falta",
+   "inicio": 12.968,
+   "fin": 13.226
+  },
+  {
+   "palabra": "mirar",
+   "inicio": 13.29,
+   "fin": 13.484
+  },
+  {
+   "palabra": "dentro.",
+   "inicio": 13.548,
+   "fin": 14.032
+  },
+  {
+   "palabra": "La",
+   "inicio": 14.194,
+   "fin": 14.258
+  },
+  {
+   "palabra": "clara",
+   "inicio": 14.323,
+   "fin": 14.516
+  },
+  {
+   "palabra": "es",
+   "inicio": 14.581,
+   "fin": 14.645
+  },
+  {
+   "palabra": "casi",
+   "inicio": 14.71,
+   "fin": 14.903
+  },
+  {
+   "palabra": "toda",
+   "inicio": 15.032,
+   "fin": 15.226
+  },
+  {
+   "palabra": "agua,",
+   "inicio": 15.29,
+   "fin": 15.613
+  },
+  {
+   "palabra": "con",
+   "inicio": 15.677,
+   "fin": 15.742
+  },
+  {
+   "palabra": "tres",
+   "inicio": 15.806,
+   "fin": 15.935
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 16.0,
+   "fin": 16.258
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.323,
+   "fin": 16.355
+  },
+  {
+   "palabra": "medio",
+   "inicio": 16.387,
+   "fin": 16.581
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.613,
+   "fin": 16.645
+  },
+  {
+   "palabra": "proteína.",
+   "inicio": 16.71,
+   "fin": 17.161
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 17.355,
+   "fin": 17.419
+  },
+  {
+   "palabra": "la",
+   "inicio": 17.484,
+   "fin": 17.548
+  },
+  {
+   "palabra": "yema,",
+   "inicio": 17.613,
+   "fin": 17.935
+  },
+  {
+   "palabra": "tan",
+   "inicio": 18.0,
+   "fin": 18.065
+  },
+  {
+   "palabra": "chiquita?",
+   "inicio": 18.129,
+   "fin": 18.645
+  },
+  {
+   "palabra": "¡Ahí",
+   "inicio": 18.774,
+   "fin": 19.032
+  },
+  {
+   "palabra": "está",
+   "inicio": 19.097,
+   "fin": 19.29
+  },
+  {
+   "palabra": "lo",
+   "inicio": 19.355,
+   "fin": 19.419
+  },
+  {
+   "palabra": "raro!",
+   "inicio": 19.452,
+   "fin": 19.774
+  },
+  {
+   "palabra": "¡La",
+   "inicio": 19.871,
+   "fin": 19.935
+  },
+  {
+   "palabra": "yema",
+   "inicio": 20.0,
+   "fin": 20.194
+  },
+  {
+   "palabra": "guarda",
+   "inicio": 20.258,
+   "fin": 20.452
+  },
+  {
+   "palabra": "casi",
+   "inicio": 20.516,
+   "fin": 20.71
+  },
+  {
+   "palabra": "tres",
+   "inicio": 20.774,
+   "fin": 20.903
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 20.968,
+   "fin": 21.226
+  },
+  {
+   "palabra": "en",
+   "inicio": 21.29,
+   "fin": 21.355
+  },
+  {
+   "palabra": "solo",
+   "inicio": 21.484,
+   "fin": 21.613
+  },
+  {
+   "palabra": "diecisiete!",
+   "inicio": 21.677,
+   "fin": 22.323
+  },
+  {
+   "palabra": "Gramo",
+   "inicio": 22.581,
+   "fin": 22.871
+  },
+  {
+   "palabra": "a",
+   "inicio": 22.903,
+   "fin": 22.968
+  },
+  {
+   "palabra": "gramo,",
+   "inicio": 23.065,
+   "fin": 23.355
+  },
+  {
+   "palabra": "la",
+   "inicio": 23.387,
+   "fin": 23.419
+  },
+  {
+   "palabra": "yema",
+   "inicio": 23.484,
+   "fin": 23.677
+  },
+  {
+   "palabra": "lleva",
+   "inicio": 23.742,
+   "fin": 23.935
+  },
+  {
+   "palabra": "más",
+   "inicio": 24.0,
+   "fin": 24.129
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 24.194,
+   "fin": 24.581
+  },
+  {
+   "palabra": "que",
+   "inicio": 24.645,
+   "fin": 24.71
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.742,
+   "fin": 24.774
+  },
+  {
+   "palabra": "clara.",
+   "inicio": 24.839,
+   "fin": 25.097
+  },
+  {
+   "palabra": "Las",
+   "inicio": 25.355,
+   "fin": 25.484
+  },
+  {
+   "palabra": "claras",
+   "inicio": 25.548,
+   "fin": 25.742
+  },
+  {
+   "palabra": "son",
+   "inicio": 25.806,
+   "fin": 25.935
+  },
+  {
+   "palabra": "la",
+   "inicio": 25.968,
+   "fin": 26.0
+  },
+  {
+   "palabra": "piscina;",
+   "inicio": 26.065,
+   "fin": 26.645
+  },
+  {
+   "palabra": "la",
+   "inicio": 26.677,
+   "fin": 26.71
+  },
+  {
+   "palabra": "yema,",
+   "inicio": 26.839,
+   "fin": 27.161
+  },
+  {
+   "palabra": "el",
+   "inicio": 27.226,
+   "fin": 27.29
+  },
+  {
+   "palabra": "tesoro",
+   "inicio": 27.355,
+   "fin": 27.677
+  },
+  {
+   "palabra": "que",
+   "inicio": 27.742,
+   "fin": 27.806
+  },
+  {
+   "palabra": "tiras.",
+   "inicio": 27.871,
+   "fin": 28.387
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 28.419,
+   "fin": 28.774
+  },
+  {
+   "palabra": "a",
+   "inicio": 28.806,
+   "fin": 28.839
+  },
+  {
+   "palabra": "quien",
+   "inicio": 28.871,
+   "fin": 28.968
+  },
+  {
+   "palabra": "pide",
+   "inicio": 29.032,
+   "fin": 29.161
+  },
+  {
+   "palabra": "el",
+   "inicio": 29.194,
+   "fin": 29.226
+  },
+  {
+   "palabra": "omelette",
+   "inicio": 29.29,
+   "fin": 29.548
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.581,
+   "fin": 29.613
+  },
+  {
+   "palabra": "solo",
+   "inicio": 29.742,
+   "fin": 29.935
+  },
+  {
+   "palabra": "claras.",
+   "inicio": 30.0,
+   "fin": 30.581
+  },
+  {
+   "palabra": "Hoy,",
+   "inicio": 30.613,
+   "fin": 30.903
+  },
+  {
+   "palabra": "ponle",
+   "inicio": 30.968,
+   "fin": 31.161
+  },
+  {
+   "palabra": "una",
+   "inicio": 31.226,
+   "fin": 31.355
+  },
+  {
+   "palabra": "yema",
+   "inicio": 31.419,
+   "fin": 31.677
+  },
+  {
+   "palabra": "a",
+   "inicio": 31.699,
+   "fin": 31.72
+  },
+  {
+   "palabra": "tus",
+   "inicio": 31.742,
+   "fin": 31.871
+  },
+  {
+   "palabra": "claras.",
+   "inicio": 31.935,
+   "fin": 32.419
+  },
+  {
+   "palabra": "Son",
+   "inicio": 32.645,
+   "fin": 32.774
+  },
+  {
+   "palabra": "las",
+   "inicio": 32.839,
+   "fin": 32.968
+  },
+  {
+   "palabra": "ocho,",
+   "inicio": 33.0,
+   "fin": 33.355
+  },
+  {
+   "palabra": "pesas",
+   "inicio": 33.452,
+   "fin": 33.613
+  },
+  {
+   "palabra": "claras",
+   "inicio": 33.677,
+   "fin": 33.935
+  },
+  {
+   "palabra": "y",
+   "inicio": 34.0,
+   "fin": 34.032
+  },
+  {
+   "palabra": "yemas,",
+   "inicio": 34.065,
+   "fin": 34.516
+  },
+  {
+   "palabra": "sumas",
+   "inicio": 34.613,
+   "fin": 34.839
+  },
+  {
+   "palabra": "a",
+   "inicio": 34.871,
+   "fin": 34.903
+  },
+  {
+   "palabra": "mano",
+   "inicio": 35.0,
+   "fin": 35.29
+  },
+  {
+   "palabra": "y",
+   "inicio": 35.323,
+   "fin": 35.355
+  },
+  {
+   "palabra": "te",
+   "inicio": 35.419,
+   "fin": 35.548
+  },
+  {
+   "palabra": "rindes.",
+   "inicio": 35.581,
+   "fin": 36.129
+  },
+  {
+   "palabra": "Con",
+   "inicio": 36.194,
+   "fin": 36.258
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 36.323,
+   "fin": 36.581
+  },
+  {
+   "palabra": "fotografías",
+   "inicio": 36.613,
+   "fin": 37.161
+  },
+  {
+   "palabra": "tu",
+   "inicio": 37.226,
+   "fin": 37.29
+  },
+  {
+   "palabra": "plato,",
+   "inicio": 37.323,
+   "fin": 37.677
+  },
+  {
+   "palabra": "ves",
+   "inicio": 37.742,
+   "fin": 37.871
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 37.935,
+   "fin": 38.258
+  },
+  {
+   "palabra": "estimadas,",
+   "inicio": 38.323,
+   "fin": 38.839
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.903,
+   "fin": 38.935
+  },
+  {
+   "palabra": "desayunas",
+   "inicio": 38.968,
+   "fin": 39.419
+  },
+  {
+   "palabra": "tranquilo.",
+   "inicio": 39.484,
+   "fin": 40.129
+  },
+  {
+   "palabra": "Si",
+   "inicio": 40.161,
+   "fin": 40.194
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 40.323,
+   "fin": 40.516
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 40.581,
+   "fin": 40.903
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 40.968,
+   "fin": 41.226
+  },
+  {
+   "palabra": "APP",
+   "inicio": 41.29,
+   "fin": 41.548
+  },
+  {
+   "palabra": "y",
+   "inicio": 41.581,
+   "fin": 41.613
+  },
+  {
+   "palabra": "te",
+   "inicio": 41.677,
+   "fin": 41.742
+  },
+  {
+   "palabra": "envío",
+   "inicio": 41.839,
+   "fin": 42.065
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 42.129,
+   "fin": 42.581
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
