@@ -1,0 +1,840 @@
+{
+ "id": "ensalada-sin-aceite-colores",
+ "fondo": "crema",
+ "audio": "audio/ensalada-sin-aceite-colores.mp3",
+ "duracion": 42.19,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¡Tu ensalada sin aceite casi no te da sus colores!",
+   "muestra": "Mesa de cocina de madera clara, luz de mediodía, vista desde arriba. Plato grande de ensalada en el centro, partido por una línea en dos mitades: izquierda seca y pálida, derecha brillante con un hilo de aceite dorado cayendo desde arriba. Alrededor, rodajas de zanahoria con carita, un tomate cherry y hojas de espinaca flotando como confeti. En la mitad seca, la zanahoria mira de reojo con ceja arqueada; en la derecha, la zanahoria sonríe orgullosa. Con «colores» los tonos naranja y rojo de la mitad seca se apagan un poco y la de la derecha brilla. Un tenedor entra desde un lado. Se pasa al siguiente con un zoom hacia la línea divisoria.",
+   "inicio": 0.0,
+   "fin": 2.332
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Verás dónde se quedan, y el arreglo es un chorrito.",
+   "muestra": "A ras de la línea divisoria, vista de frente, como un corte del plato: una gotita naranja con carita y maleta (Zani) en el lado seco, en una parada de autobús dibujada, mirando un reloj sin que llegue nadie. Detrás, el borde del plato como una calle. Con «dónde se quedan» Zani suspira y una nubecita ¿? sale sobre su cabeza; con «chorrito» una gota de aceite dorada entra por arriba y Zani se anima. A los lados, un tomate pequeño (Tomi) y una hoja de espinaca esperando también. Transición: la cámara se mete por dentro de la zanahoria.",
+   "inicio": 2.332,
+   "fin": 5.235
+  },
+  {
+   "tipo": "dato",
+   "voz": "Zanahoria y tomate guardan pigmentos que se disuelven en grasa, no en agua.",
+   "muestra": "Corte por dentro de una zanahoria gigante en el centro, tamaño casi pantalla, con fibras naranjas. A su izquierda un tomate cortado con pepitas y a su derecha una hoja de espinaca; de cada uno brotan puntitos de colores (naranja, rojo, verde oscuro) con carita. Debajo, dos vasos: uno de agua, donde los puntitos rebotan sin mezclarse y se quedan flotando en la superficie con cara de asco; otro con aceite dorado, donde se disuelven felices. Con «grasa» el vaso de aceite brilla y los puntitos saltan dentro; con «agua» los del agua se quedan arriba. Transición: los puntos se deslizan hacia abajo como por un tobogán.",
+   "inicio": 5.235,
+   "fin": 8.848
+  },
+  {
+   "tipo": "giro",
+   "voz": "Entonces, ¿cómo cruzan tu intestino sin ella?",
+   "muestra": "Corte lateral del intestino, estilizado en rosa cálido, con una pared ondulada abajo (vellosidades como pequeñas alfombras) y un túnel iluminado arriba. Zani, la gotita naranja con maleta, llega deslizándose por el túnel y se frena frente a la pared, que parece un muro alto con un cartel de «parada» sin autobús. Zani mira la pared con ojos grandes; con «cruzan» un signo de interrogación grande crece sobre él y suena un golpe seco; con «sin ella» una ráfaga de aire le mueve la maleta. A los lados, un puntito rojo (Tomi) y uno verde con la misma cara de duda. Transición: entra por la derecha una gota amarillo-verdosa con gorrito de chef.",
+   "inicio": 8.848,
+   "fin": 11.17
+  },
+  {
+   "tipo": "paso",
+   "voz": "La bilis parte la grasa en burbujas diminutas.",
+   "muestra": "Mismo corte de intestino, ahora con una gota grande de aceite dorado en el centro del túnel. La bilis (gotitas amarillo-verdosas con gorrito de chef y carita seria, de unos tres tamaños) rodea la gota como un equipo de cocina. Con «parte» una de las gotitas de bilis hace tijeretazo, un destello, y la gota grande se rompe en diez burbujas pequeñas, transparentes y brillantes, con un «pop» visual. Con «burbujas» las burbujas flotan hacia arriba y se alinean como autobuses pequeños frente a la parada. Zani mira boquiabierto desde un lado. Transición: las burbujas se acercan a la cámara.",
+   "inicio": 11.17,
+   "fin": 13.364
+  },
+  {
+   "tipo": "paso",
+   "voz": "Los pigmentos se suben a ellas como a un autobús.",
+   "muestra": "Primer plano de la parada de autobús en la pared del intestino: un cartel con una pequeña zanahoria dibujada, y tres burbujas transparentes con puertas y ventanas hechas de reflejos, abiertas. Zani con su maleta sube de un salto a la primera burbuja, Tomi (puntito rojo) a la segunda, el puntito verde a la tercera; cada uno se sienta dentro con cara satisfecha y las burbujas se llenan de color naranja, rojo y verde. Con «autobús» se enciende un faro amarillo en cada burbuja y arrancan hacia la pared, que se abre un poco como una entrada. Un puntito naranja se queda corriendo detrás sin poder subir, con carita de «¡espérame!». Transición: las burbujas pasan a través de la pared hacia abajo.",
+   "inicio": 13.364,
+   "fin": 15.751
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y si no hay autobús? En un estudio pequeño, casi no entraron.",
+   "muestra": "Plano partido, mitad y mitad, en una cocina de azulejos cálidos. Izquierda: un bol de ensalada con un frasco de aderezo etiquetado «sin grasa» y una parada de autobús vacía con un cartel de «sin servicio»; los pigmentos naranja y rojo, con carita triste, hacen cola y miran pasar la nada. Derecha, más pequeña y tenue como recuerdo: la parada llena, para contrastar. Arriba, la bata de un investigador sin cara, una libreta con siete monigotes (siete personas en el estudio) y una lupa. Con «sin grasa» la parada vacía parpadea y se llena de polvo; con «casi no entraron» un solo pigmento valiente cruza la pared y los demás se quedan fuera. Transición: la lupa recorre al plano de la derecha.",
+   "inicio": 15.751,
+   "fin": 19.299
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y cuánta grasa hace falta? Con más aceite, el betacaroteno subió unas dos veces.",
+   "muestra": "Tres botellas de aceite de distinto tamaño en fila sobre la encimera: ninguna gota, un chorrito, una ración completa, cada una con una gráfica de columnas simple al lado (sin números) que crece. Primer plano: vista de frente de tres paradas de autobús alineadas, con más y más pasajeros naranja subiendo según la cantidad de aceite que cae encima. Con «cuánta grasa» una mano sostiene la botella pequeña y duda con una gotita de sudor; con «dos veces» la columna del medio y la de la derecha se duplican y la gotita naranja Zani levanta dos dedos. Como primer plano, un autobús lleno de pasajeros naranja con carita feliz pasa a toda velocidad. Transición: las columnas se encogen hasta dejar un solo chorrito sobre la mesa.",
+   "inicio": 19.299,
+   "fin": 23.493
+  },
+  {
+   "tipo": "paso",
+   "voz": "O sea: tu chorrito de aceite no sobra. Es el billete.",
+   "muestra": "Mesa de cocina de madera clara con luz cálida, vista de tres cuartos. Un plato de ensalada brillante en el centro; sobre él, una botella de aceite inclina un chorrito dorado, y una mano sin cara lo gira como quien estampa un billete. Zani, Tomi y el puntito verde sentados dentro del plato, como pasajeros con maleta, sosteniendo un billete naranja con forma de gota de aceite. Con «no sobra» el chorrito brilla y suenan campanillas; con «billete» un sello de billete aparece sobre cada pasajero y ellos se abrazan. Alrededor, el plato anterior sin aceite, pálido, al fondo desenfocado. Transición: la cámara se aleja hasta mostrar toda la mesa.",
+   "inicio": 23.493,
+   "fin": 26.654
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien aliña su ensalada solo con limón.",
+   "muestra": "Sobremesa vista desde arriba con luz cálida: un plato de ensalada pálida, un limón partido a la mitad con una gotita brillante sobre él y un móvil apoyado con un mensaje que se envía (burbujita con una zanahoria). Alguien con gesto concentrado exprime el limón sobre el plato mientras su pareja, a su lado, le da un golpecito con el codo. Con «Mándaselo» una burbuja de mensaje sale volando del móvil hacia la persona del limón; con «limón» el limón sonríe con orgullo. Alrededor: una cucharita, un salero, una botellita de aceite medio escondida detrás. Transición: barrido hacia una encimera con la botella de aceite.",
+   "inicio": 26.654,
+   "fin": 28.912
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy, ponle a tu ensalada un chorrito de aceite.",
+   "muestra": "Primer plano a ras de encimera: una mano sostiene una botella de aceite sobre un plato de ensalada con zanahoria rallada, tomate y espinaca; el aceite cae en un hilo dorado que se ve de lado. Con «chorrito» el hilo se corta justo a tiempo y una gota queda colgando; un aguacate partido, con carita contenta, espera en una tabla junto al plato como alternativa. Con «ensalada» las verduras se encienden en colores intensos y suena un ding. Detrás, ventana con luz de mediodía y una maceta de albahaca. Transición: la cámara retrocede y se oscurece a noche.",
+   "inicio": 28.912,
+   "fin": 31.299
+  },
+  {
+   "tipo": "problema",
+   "voz": "Echas aceite a ojo, dudas, y comer bien parece un examen.",
+   "muestra": "Cocina de noche con luz amarilla de una sola lámpara. Una persona estilizada, sin rasgos de IA (dibujo plano, cara sencilla con ojos cansados y ceja arqueada), vista de medio cuerpo, sostiene una botella de aceite sobre un plato de ensalada y duda con el chorro en el aire, con una gotita de sudor. A su alrededor, burbujas de pensamiento con signos de interrogación: «¿una cucharada?», «¿un chorro?» y un lápiz con una hoja de examen que flota con una calificación en blanco. En la mesa, una libreta de apuntes arrugada y un tomate que la mira con pena. Con «a ojo» el chorro se hace más grande que lo previsto y la persona se tapa la cara; con «examen» aparece la hoja con una nota rojo suave que se desvanece. Transición: un golpe de luz azul del móvil encendiéndose desde abajo.",
+   "inicio": 31.299,
+   "fin": 34.59
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru, cada receta trae sus cantidades exactas, y cocinas con calma.",
+   "muestra": "La misma cocina, ahora con la luz cálida encendida y el móvil grande sobre un soporte, mostrando una receta de ensalada con una lista de ingredientes y cantidades (sin cifras legibles, solo líneas ordenadas, una gotita de aceite dibujada en la línea del aceite). La misma persona estilizada sonríe aliviada con los hombros bajados, sosteniendo la botella con calma. El plato de ensalada brilla en colores vivos; Zani, Tomi y el puntito verde saludan desde dentro del plato con carita feliz. Con «Caluru» el móvil pulsa suave con un brillo verde; con «cantidades exactas» las líneas de la receta se iluminan una a una; con «calma» un suspiro de vapor sube del plato. Transición: el móvil crece hasta llenar la pantalla.",
+   "inicio": 34.59,
+   "fin": 38.622
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Fondo crema liso con un toque de verde: el móvil grande en el centro con el logo de Caluru (un brote verde con una cabeza redonda) y alrededor, pequeños, Zani, Tomi y el puntito verde saludando con una maleta cada uno. Con «comenta APP» aparece una burbuja de comentario con la palabra APP que sube desde abajo; con «te envío» una flechita sale del móvil hacia fuera de la pantalla. Final: el plato de ensalada brillante en una esquina y el texto del CTA escrito debajo.",
+   "inicio": 38.622,
+   "fin": 42.19
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¡Tu",
+   "inicio": 0.0,
+   "fin": 0.065
+  },
+  {
+   "palabra": "ensalada",
+   "inicio": 0.129,
+   "fin": 0.387
+  },
+  {
+   "palabra": "sin",
+   "inicio": 0.452,
+   "fin": 0.516
+  },
+  {
+   "palabra": "aceite",
+   "inicio": 0.581,
+   "fin": 0.903
+  },
+  {
+   "palabra": "casi",
+   "inicio": 0.935,
+   "fin": 1.161
+  },
+  {
+   "palabra": "no",
+   "inicio": 1.226,
+   "fin": 1.29
+  },
+  {
+   "palabra": "te",
+   "inicio": 1.355,
+   "fin": 1.419
+  },
+  {
+   "palabra": "da",
+   "inicio": 1.484,
+   "fin": 1.548
+  },
+  {
+   "palabra": "sus",
+   "inicio": 1.613,
+   "fin": 1.677
+  },
+  {
+   "palabra": "colores!",
+   "inicio": 1.742,
+   "fin": 2.323
+  },
+  {
+   "palabra": "Verás",
+   "inicio": 2.452,
+   "fin": 2.774
+  },
+  {
+   "palabra": "dónde",
+   "inicio": 2.839,
+   "fin": 3.097
+  },
+  {
+   "palabra": "se",
+   "inicio": 3.161,
+   "fin": 3.226
+  },
+  {
+   "palabra": "quedan,",
+   "inicio": 3.29,
+   "fin": 3.677
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.742,
+   "fin": 3.774
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.806,
+   "fin": 3.871
+  },
+  {
+   "palabra": "arreglo",
+   "inicio": 3.903,
+   "fin": 4.194
+  },
+  {
+   "palabra": "es",
+   "inicio": 4.323,
+   "fin": 4.452
+  },
+  {
+   "palabra": "un",
+   "inicio": 4.484,
+   "fin": 4.516
+  },
+  {
+   "palabra": "chorrito.",
+   "inicio": 4.581,
+   "fin": 5.161
+  },
+  {
+   "palabra": "Zanahoria",
+   "inicio": 5.355,
+   "fin": 5.742
+  },
+  {
+   "palabra": "y",
+   "inicio": 5.764,
+   "fin": 5.785
+  },
+  {
+   "palabra": "tomate",
+   "inicio": 5.806,
+   "fin": 6.129
+  },
+  {
+   "palabra": "guardan",
+   "inicio": 6.194,
+   "fin": 6.387
+  },
+  {
+   "palabra": "pigmentos",
+   "inicio": 6.452,
+   "fin": 6.903
+  },
+  {
+   "palabra": "que",
+   "inicio": 6.935,
+   "fin": 6.968
+  },
+  {
+   "palabra": "se",
+   "inicio": 7.032,
+   "fin": 7.097
+  },
+  {
+   "palabra": "disuelven",
+   "inicio": 7.161,
+   "fin": 7.484
+  },
+  {
+   "palabra": "en",
+   "inicio": 7.548,
+   "fin": 7.613
+  },
+  {
+   "palabra": "grasa,",
+   "inicio": 7.677,
+   "fin": 8.129
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.194,
+   "fin": 8.323
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.387,
+   "fin": 8.452
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 8.581,
+   "fin": 8.839
+  },
+  {
+   "palabra": "Entonces,",
+   "inicio": 8.968,
+   "fin": 9.516
+  },
+  {
+   "palabra": "¿cómo",
+   "inicio": 9.613,
+   "fin": 9.742
+  },
+  {
+   "palabra": "cruzan",
+   "inicio": 9.806,
+   "fin": 10.065
+  },
+  {
+   "palabra": "tu",
+   "inicio": 10.097,
+   "fin": 10.129
+  },
+  {
+   "palabra": "intestino",
+   "inicio": 10.194,
+   "fin": 10.581
+  },
+  {
+   "palabra": "sin",
+   "inicio": 10.645,
+   "fin": 10.71
+  },
+  {
+   "palabra": "ella?",
+   "inicio": 10.774,
+   "fin": 11.129
+  },
+  {
+   "palabra": "La",
+   "inicio": 11.29,
+   "fin": 11.355
+  },
+  {
+   "palabra": "bilis",
+   "inicio": 11.419,
+   "fin": 11.677
+  },
+  {
+   "palabra": "parte",
+   "inicio": 11.742,
+   "fin": 11.935
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.968,
+   "fin": 12.0
+  },
+  {
+   "palabra": "grasa",
+   "inicio": 12.065,
+   "fin": 12.258
+  },
+  {
+   "palabra": "en",
+   "inicio": 12.323,
+   "fin": 12.387
+  },
+  {
+   "palabra": "burbujas",
+   "inicio": 12.452,
+   "fin": 12.774
+  },
+  {
+   "palabra": "diminutas.",
+   "inicio": 12.839,
+   "fin": 13.387
+  },
+  {
+   "palabra": "Los",
+   "inicio": 13.484,
+   "fin": 13.613
+  },
+  {
+   "palabra": "pigmentos",
+   "inicio": 13.677,
+   "fin": 14.0
+  },
+  {
+   "palabra": "se",
+   "inicio": 14.065,
+   "fin": 14.129
+  },
+  {
+   "palabra": "suben",
+   "inicio": 14.194,
+   "fin": 14.323
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.387,
+   "fin": 14.419
+  },
+  {
+   "palabra": "ellas",
+   "inicio": 14.452,
+   "fin": 14.71
+  },
+  {
+   "palabra": "como",
+   "inicio": 14.806,
+   "fin": 14.903
+  },
+  {
+   "palabra": "a",
+   "inicio": 14.935,
+   "fin": 14.968
+  },
+  {
+   "palabra": "un",
+   "inicio": 15.032,
+   "fin": 15.097
+  },
+  {
+   "palabra": "autobús.",
+   "inicio": 15.161,
+   "fin": 15.71
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 15.871,
+   "fin": 16.0
+  },
+  {
+   "palabra": "si",
+   "inicio": 16.065,
+   "fin": 16.129
+  },
+  {
+   "palabra": "no",
+   "inicio": 16.258,
+   "fin": 16.323
+  },
+  {
+   "palabra": "hay",
+   "inicio": 16.387,
+   "fin": 16.452
+  },
+  {
+   "palabra": "autobús?",
+   "inicio": 16.548,
+   "fin": 17.065
+  },
+  {
+   "palabra": "En",
+   "inicio": 17.226,
+   "fin": 17.355
+  },
+  {
+   "palabra": "un",
+   "inicio": 17.387,
+   "fin": 17.419
+  },
+  {
+   "palabra": "estudio",
+   "inicio": 17.484,
+   "fin": 17.742
+  },
+  {
+   "palabra": "pequeño,",
+   "inicio": 17.806,
+   "fin": 18.258
+  },
+  {
+   "palabra": "casi",
+   "inicio": 18.29,
+   "fin": 18.516
+  },
+  {
+   "palabra": "no",
+   "inicio": 18.581,
+   "fin": 18.645
+  },
+  {
+   "palabra": "entraron.",
+   "inicio": 18.742,
+   "fin": 19.226
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 19.419,
+   "fin": 19.484
+  },
+  {
+   "palabra": "cuánta",
+   "inicio": 19.548,
+   "fin": 19.774
+  },
+  {
+   "palabra": "grasa",
+   "inicio": 19.806,
+   "fin": 20.065
+  },
+  {
+   "palabra": "hace",
+   "inicio": 20.097,
+   "fin": 20.258
+  },
+  {
+   "palabra": "falta?",
+   "inicio": 20.323,
+   "fin": 20.71
+  },
+  {
+   "palabra": "Con",
+   "inicio": 20.839,
+   "fin": 20.968
+  },
+  {
+   "palabra": "más",
+   "inicio": 21.032,
+   "fin": 21.097
+  },
+  {
+   "palabra": "aceite,",
+   "inicio": 21.161,
+   "fin": 21.613
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.645,
+   "fin": 21.677
+  },
+  {
+   "palabra": "betacaroteno",
+   "inicio": 21.742,
+   "fin": 22.258
+  },
+  {
+   "palabra": "subió",
+   "inicio": 22.355,
+   "fin": 22.516
+  },
+  {
+   "palabra": "unas",
+   "inicio": 22.581,
+   "fin": 22.774
+  },
+  {
+   "palabra": "dos",
+   "inicio": 22.839,
+   "fin": 22.968
+  },
+  {
+   "palabra": "veces.",
+   "inicio": 23.032,
+   "fin": 23.484
+  },
+  {
+   "palabra": "O",
+   "inicio": 23.613,
+   "fin": 23.645
+  },
+  {
+   "palabra": "sea:",
+   "inicio": 23.677,
+   "fin": 23.968
+  },
+  {
+   "palabra": "tu",
+   "inicio": 24.065,
+   "fin": 24.129
+  },
+  {
+   "palabra": "chorrito",
+   "inicio": 24.194,
+   "fin": 24.452
+  },
+  {
+   "palabra": "de",
+   "inicio": 24.516,
+   "fin": 24.548
+  },
+  {
+   "palabra": "aceite",
+   "inicio": 24.581,
+   "fin": 24.968
+  },
+  {
+   "palabra": "no",
+   "inicio": 25.097,
+   "fin": 25.161
+  },
+  {
+   "palabra": "sobra.",
+   "inicio": 25.226,
+   "fin": 25.645
+  },
+  {
+   "palabra": "Es",
+   "inicio": 25.742,
+   "fin": 25.871
+  },
+  {
+   "palabra": "el",
+   "inicio": 25.935,
+   "fin": 26.0
+  },
+  {
+   "palabra": "billete.",
+   "inicio": 26.065,
+   "fin": 26.645
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 26.774,
+   "fin": 27.097
+  },
+  {
+   "palabra": "a",
+   "inicio": 27.129,
+   "fin": 27.161
+  },
+  {
+   "palabra": "quien",
+   "inicio": 27.194,
+   "fin": 27.29
+  },
+  {
+   "palabra": "aliña",
+   "inicio": 27.387,
+   "fin": 27.548
+  },
+  {
+   "palabra": "su",
+   "inicio": 27.613,
+   "fin": 27.677
+  },
+  {
+   "palabra": "ensalada",
+   "inicio": 27.71,
+   "fin": 28.0
+  },
+  {
+   "palabra": "solo",
+   "inicio": 28.065,
+   "fin": 28.258
+  },
+  {
+   "palabra": "con",
+   "inicio": 28.323,
+   "fin": 28.387
+  },
+  {
+   "palabra": "limón.",
+   "inicio": 28.452,
+   "fin": 28.871
+  },
+  {
+   "palabra": "Hoy,",
+   "inicio": 29.032,
+   "fin": 29.355
+  },
+  {
+   "palabra": "ponle",
+   "inicio": 29.419,
+   "fin": 29.548
+  },
+  {
+   "palabra": "a",
+   "inicio": 29.581,
+   "fin": 29.613
+  },
+  {
+   "palabra": "tu",
+   "inicio": 29.645,
+   "fin": 29.677
+  },
+  {
+   "palabra": "ensalada",
+   "inicio": 29.742,
+   "fin": 30.065
+  },
+  {
+   "palabra": "un",
+   "inicio": 30.129,
+   "fin": 30.194
+  },
+  {
+   "palabra": "chorrito",
+   "inicio": 30.29,
+   "fin": 30.581
+  },
+  {
+   "palabra": "de",
+   "inicio": 30.645,
+   "fin": 30.677
+  },
+  {
+   "palabra": "aceite.",
+   "inicio": 30.71,
+   "fin": 31.226
+  },
+  {
+   "palabra": "Echas",
+   "inicio": 31.419,
+   "fin": 31.677
+  },
+  {
+   "palabra": "aceite",
+   "inicio": 31.742,
+   "fin": 32.0
+  },
+  {
+   "palabra": "a",
+   "inicio": 32.032,
+   "fin": 32.065
+  },
+  {
+   "palabra": "ojo,",
+   "inicio": 32.129,
+   "fin": 32.516
+  },
+  {
+   "palabra": "dudas,",
+   "inicio": 32.581,
+   "fin": 33.097
+  },
+  {
+   "palabra": "y",
+   "inicio": 33.161,
+   "fin": 33.226
+  },
+  {
+   "palabra": "comer",
+   "inicio": 33.29,
+   "fin": 33.484
+  },
+  {
+   "palabra": "bien",
+   "inicio": 33.548,
+   "fin": 33.677
+  },
+  {
+   "palabra": "parece",
+   "inicio": 33.742,
+   "fin": 34.0
+  },
+  {
+   "palabra": "un",
+   "inicio": 34.065,
+   "fin": 34.129
+  },
+  {
+   "palabra": "examen.",
+   "inicio": 34.226,
+   "fin": 34.613
+  },
+  {
+   "palabra": "Con",
+   "inicio": 34.71,
+   "fin": 34.839
+  },
+  {
+   "palabra": "Caluru,",
+   "inicio": 34.903,
+   "fin": 35.29
+  },
+  {
+   "palabra": "cada",
+   "inicio": 35.323,
+   "fin": 35.484
+  },
+  {
+   "palabra": "receta",
+   "inicio": 35.548,
+   "fin": 35.871
+  },
+  {
+   "palabra": "trae",
+   "inicio": 35.935,
+   "fin": 36.065
+  },
+  {
+   "palabra": "sus",
+   "inicio": 36.161,
+   "fin": 36.258
+  },
+  {
+   "palabra": "cantidades",
+   "inicio": 36.355,
+   "fin": 36.71
+  },
+  {
+   "palabra": "exactas,",
+   "inicio": 36.774,
+   "fin": 37.355
+  },
+  {
+   "palabra": "y",
+   "inicio": 37.387,
+   "fin": 37.419
+  },
+  {
+   "palabra": "cocinas",
+   "inicio": 37.484,
+   "fin": 37.935
+  },
+  {
+   "palabra": "con",
+   "inicio": 38.0,
+   "fin": 38.129
+  },
+  {
+   "palabra": "calma.",
+   "inicio": 38.194,
+   "fin": 38.71
+  },
+  {
+   "palabra": "Si",
+   "inicio": 38.742,
+   "fin": 38.774
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 38.839,
+   "fin": 39.032
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 39.097,
+   "fin": 39.484
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 39.548,
+   "fin": 39.806
+  },
+  {
+   "palabra": "APP",
+   "inicio": 39.871,
+   "fin": 40.129
+  },
+  {
+   "palabra": "y",
+   "inicio": 40.194,
+   "fin": 40.258
+  },
+  {
+   "palabra": "te",
+   "inicio": 40.323,
+   "fin": 40.355
+  },
+  {
+   "palabra": "envío",
+   "inicio": 40.387,
+   "fin": 40.645
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 40.71,
+   "fin": 41.29
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
