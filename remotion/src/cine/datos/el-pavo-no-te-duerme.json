@@ -1,0 +1,840 @@
+{
+ "id": "el-pavo-no-te-duerme",
+ "fondo": "crema",
+ "audio": "audio/el-pavo-no-te-duerme.mp3",
+ "duracion": 41.8,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Te duermes tras el pavo de Navidad? ¡El pavo es inocente!",
+   "muestra": "Lugar: sofá de un salón navideño visto de frente a ras de sofá, luces ámbar parpadeando al fondo y árbol con guirnaldas. Elementos: 1) el primo de dibujo, grande en el centro-izquierda, con gorro de Papá Noel, ojos entrecerrados, cabeza cabeceando y una barriga redonda con servilleta al cuello; 2) el pavo asado dorado, grande a la derecha, con carita inocente y alas levantadas como manos; 3) una Z gigante que sube del primo; 4) dos Z pequeñas; 5) copos de purpurina cayendo; 6) árbol de Navidad al fondo con luces; 7) mesita con una copa. Acciones: con «pavo» la cabeza del primo cae y el dedo de él señala al pavo; con «inocente» el pavo levanta las alas, parpadea y le sale una aureola dorada sobre la cabeza. Transición: el pavo salta a la mesa y la cámara cae a la vista desde arriba.",
+   "inicio": 0.0,
+   "fin": 2.912
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Te enseño quién es el verdadero responsable.",
+   "muestra": "Lugar: la mesa de Navidad vista desde arriba (plano cenital), mantel rojo y vajilla, convertida en rueda de sospechosos. Elementos: pavo al centro grande, pollo asado más pequeño, cuenco de puré, copa de vino, plato de pan y postre, un reloj de pared en un círculo, todos en fila con una línea de altura detrás como en una ronda policial. Cada uno con carita nerviosa. Acciones: con «por dentro» una lupa grande entra desde un lado y pasa sobre los sospechosos; con «responsable» un signo de interrogación enorme sale sobre ellos y la copa y el reloj tiemblan. Transición: la lupa se agranda y llena la pantalla hacia la balanza.",
+   "inicio": 2.912,
+   "fin": 5.041
+  },
+  {
+   "tipo": "dato",
+   "voz": "Dicen que es el triptófano. Pero el pollo asado trae más.",
+   "muestra": "Lugar: una balanza de cocina de dos platos sobre el mantel navideño, a ras de mesa. Elementos: a la izquierda el pavo con una barrita lila de triptófano de altura media rotulada «0,287 g», a la derecha el pollo con una barrita más alta rotulada «0,362 g», ambos rotulados «por 100 g»; el triptófano, una bolita lila con gorro de elfo, cuelga en cada barra; fondo de guirnaldas; etiqueta de fuente «USDA». Acciones: con «pollo» el plato del pollo baja de golpe y su barra crece; con «más» la carita del pavo suspira de alivio y el pollo se pone rojo sorprendido; el pavo le dice con un globo «¿lo ves?». Transición: la balanza se desploma y el pollo se desliza fuera.",
+   "inicio": 5.041,
+   "fin": 8.138
+  },
+  {
+   "tipo": "giro",
+   "voz": "Y el pollo del martes no te tumba. ¿Qué cambia?",
+   "muestra": "Lugar: dos escenas divididas en pantalla partida, un martes frente a un domingo de Navidad. Izquierda (martes): cocina sencilla de luz blanca, un plato pequeño con pechuga de pollo y arroz y un hombre de dibujo con cara despierta y los ojos abiertos, con taza y una carita de energía. Derecha (Navidad): mesa enorme con luces cálidas y el mismo hombre con cara dormida y manos en la barriga. Una interrogación enorme en medio. Acciones: con «martes» el lado izquierdo brilla y aparece un sol; con «cambia» una interrogación dorada late en el centro y las dos mitades se estiran hacia la mesa de la derecha. Transición: la cámara se queda con la mesa de Navidad y los platos se multiplican.",
+   "inicio": 8.138,
+   "fin": 10.59
+  },
+  {
+   "tipo": "dato",
+   "voz": "Con mucha proteína, el triptófano hace cola para entrar al cerebro.",
+   "muestra": "Lugar: plano rápido de un plato enorme de pavo, puré, pan y postre que cae en la barriga del primo (corte desde arriba de la mesa), y enseguida corte dentro de la cabeza, en una entrada estilizada al cerebro, con una puerta de barrotes dorados y letrero «cerebro», paredes rosadas y luz suave. Elementos: la puerta grande a la derecha; una fila larga de aminoácidos pequeños de colores (naranja, verde, azul) con caritas, apretados y empujándose; el triptófano, bolita lila con gorro de elfo, pequeño y casi al final de la cola; un portero de dibujo con chaleco que deja pasar de uno en uno; una flecha de sangre en la parte inferior. Acciones: con «proteína» llueven más aminoácidos desde el plato y la fila se alarga; con «cola» el triptófano se pone de puntillas, nervioso, y mira el reloj. Transición: el triptófano se sienta resignado y la cámara sale por la ventana hacia el comedor.",
+   "inicio": 10.59,
+   "fin": 13.622
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero falta alguien más en la mesa. ¿Quién?",
+   "muestra": "Lugar: la mesa de Navidad a ras de mantel, en la penumbra, con velas. Elementos: platos vacíos y servilletas arrugadas, el pavo y el pollo ya sin nada y con cara de alivio, una silla vacía al fondo con una sombra, un sombrero de Papá Noel, y una copa de vino sin dueño que brilla. Acciones: con «siesta» el cuello de una persona sombra cae; con «falta alguien» la luz recorre la mesa y deja una silla en sombra con una sombra de una copa que asoma lentamente al borde de la pantalla. Transición: la copa se acerca hasta ocupar el cuadro.",
+   "inicio": 13.622,
+   "fin": 15.945
+  },
+  {
+   "tipo": "paso",
+   "voz": "La copa de vino y la sobremesa: el alcohol adormece.",
+   "muestra": "Lugar: primer plano de una copa de vino tinto sobre el mantel, con velas desenfocadas y guirnaldas al fondo, a ras de mesa. Elementos: la copa grande al centro con carita relajada y bigotito de vino, un hilo de vapor de las velas, una segunda copa más atrás, una mano que levanta un brindis, un cojín de sofá apareciendo, tres Z suaves y notas de villancico. Acciones: con «copa» el vino se mece en la copa y la copa bosteza; con «sobremesa» las velas se alargan y los ojos de la copa se cierran; con «adormece» sale una nube de sueño morada y una luna pequeña. Transición: la nube cubre la pantalla y se convierte en la pared del reloj.",
+   "inicio": 15.945,
+   "fin": 18.848
+  },
+  {
+   "tipo": "giro",
+   "voz": "Y uno invisible: a las tres, tu cuerpo baja el ritmo.",
+   "muestra": "Lugar: pared de un comedor con un gran reloj de pared redondo que marca las tres, visto de frente, con ventana al fondo de luz de tarde dorada. Elementos: el reloj grande en el centro con carita bostezando y manecillas; debajo, una línea de onda grande que baja suave en medio de la tarde con un punto que sigue la curva; un plato vacío y limpio al lado con un tenedor; una persona de dibujo en silueta sentada con la cabeza en la mano; etiqueta «ritmo del cuerpo»; una pequeña fuente «Monk, 2005». Acciones: con «tarde» las manecillas giran hasta las tres y la luz se vuelve naranja; con «baja el ritmo» el punto cae por la onda; con «aunque no comas» el plato vacío tiembla y se ve que no había comida. Transición: el punto sale de la onda y aterriza en el sofá.",
+   "inicio": 18.848,
+   "fin": 21.815
+  },
+  {
+   "tipo": "paso",
+   "voz": "El responsable no es el pavo: es el banquete, la copa y la hora.",
+   "muestra": "Lugar: vuelta al sofá, plano medio como en el comienzo, con luz cálida, ahora con una barra de balance de tres sospechosos. Elementos: el primo dormido feliz y tranquilo en el sofá, tres carteles grandes sobre su cabeza con dibujos (un plato enorme, una copa, un reloj) y una flecha de sospechosos señalando; el pavo libre con una medalla de inocente y una sonrisa, con las alas arriba; el pollo aplaudiendo; el árbol al fondo con guirnaldas y estrellitas; un sello rojo «RESPONSABLES» sobre los tres carteles. Acciones: con «banquete» cae el plato, con «copa» la copa, con «hora» el reloj; con «no es el pavo» el pavo recibe la medalla y se limpia una lagrimita, y salta confeti. Transición: el confeti cubre la pantalla y baja hacia el móvil del primo.",
+   "inicio": 21.815,
+   "fin": 25.461
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo al primo que jura que el pavo lo duerme.",
+   "muestra": "Lugar: pantalla del móvil, vista de frente con fondo navideño festivo, desde arriba de un sofá. Elementos: un móvil grande al centro con una conversación; una burbuja de mensaje con el reel enviándose; el primo dormido en el sofá detrás, con un móvil en la mano y el pavo guiñándole un ojo; un corazón y dos emojis de pavo sin texto; manos, cojines, serpentina. Acciones: con «Mándaselo» el botón de enviar se pulsa y la burbuja vuela al móvil; con «jura» el primo duerme y le suena el móvil y abre un ojo. Transición: la burbuja se convierte en la nevera abierta.",
+   "inicio": 25.461,
+   "fin": 27.686
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy: un plato, agua y paseo antes del postre.",
+   "muestra": "Lugar: calle de barrio por la tarde de invierno, con luces de Navidad en balcones, vista de lado como en un plano de paseo. Elementos: dos personas de dibujo con abrigos y bufandas caminando con un perro, un plato con una ración normal (pavo, puré, verdura) en una burbuja a la izquierda, un vaso de agua en otra burbuja, y al fondo una ventana con el postre esperando en la mesa (un turrón); farolillos y copos de nieve. Acciones: con «un plato» aparece el plato en su burbuja con un check; con «agua» el vaso con un check; con «paseo» las dos personas empiezan a caminar y el perro salta; con «postre» el turrón se enciende en la ventana. Transición: la ventana se abre y la cámara entra a la cocina oscura.",
+   "inicio": 27.686,
+   "fin": 30.59
+  },
+  {
+   "tipo": "problema",
+   "voz": "Mañana, nevera abierta: pavo para tres días, la mitad, tirado.",
+   "muestra": "Lugar: cocina de noche con la puerta de la nevera abierta, luz fría de la nevera sobre una persona de dibujo en pijama, plano medio de cara y gesto. Elementos: la persona con cara de cansancio y agobio, mirando; la nevera llena de fiambreras de pavo, bandejas con film, un bol de puré, un plato de turrón; una bolsa de basura abierta en primer plano, con dos tuppers lanzados; un calendario con tres días marcados; el reloj de la cocina; una bombilla de la nevera parpadeando. Acciones: con «nevera abierta» la luz fría baña la cara; con «pavo para tres días» se marcan tres días en el calendario; con «tirado» la mano deja caer un tupper a la bolsa y se oye el golpe. Transición: se cierra la nevera y aparece el móvil con luz cálida.",
+   "inicio": 30.59,
+   "fin": 34.396
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru la lista del súper sale sola: compras lo justo y respiras tranquilo.",
+   "muestra": "Lugar: la misma cocina, ahora con luz cálida de mañana y la nevera ordenada, plano medio con la persona que ahora sonríe aliviada con el móvil grande en la mano. Elementos: el móvil enorme con la pantalla mostrando una lista de la compra con casillas marcadas (pavo, patatas, verduras, fruta, pan), la nevera con solo cuatro fiambreras bien colocadas y verduras frescas, una bolsa de tela de compra vacía con un tomate, la persona respirando hondo con una nube de aire, un sol por la ventana y una planta; la bolsa de basura vacía al fondo. Acciones: con «lista» las casillas se marcan una a una; con «lo justo» las fiambreras se ordenan solas en la nevera; con «respiras tranquilo» la persona suspira, los hombros bajan y salen brillos verdes. Transición: el móvil crece hasta ocupar la pantalla y se ve el logo de Caluru.",
+   "inicio": 34.396,
+   "fin": 38.332
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Lugar: fondo verde cálido suave de cocina, plano frontal de logo y botón. Elementos: logo de Caluru (brote verde con cabeza redonda) grande en el centro, un iPhone dibujado con la app, un globo de comentario con la palabra APP, serpentinas navideñas pequeñas y el pavo y el pollo sonriendo a los lados, la frase del CTA en grande legible. Acciones: con «iPhone» el móvil gira y aparece el logo; con «APP» el globo escribe APP letra a letra y salta un corazón; con «Caluru» el brote verde se abre y cae confeti. Cierre limpio al final.",
+   "inicio": 38.332,
+   "fin": 41.8
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Te",
+   "inicio": 0.0,
+   "fin": 0.054
+  },
+  {
+   "palabra": "duermes",
+   "inicio": 0.065,
+   "fin": 0.355
+  },
+  {
+   "palabra": "tras",
+   "inicio": 0.387,
+   "fin": 0.548
+  },
+  {
+   "palabra": "el",
+   "inicio": 0.581,
+   "fin": 0.677
+  },
+  {
+   "palabra": "pavo",
+   "inicio": 0.71,
+   "fin": 0.935
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.968,
+   "fin": 1.016
+  },
+  {
+   "palabra": "Navidad?",
+   "inicio": 1.032,
+   "fin": 1.581
+  },
+  {
+   "palabra": "¡El",
+   "inicio": 1.677,
+   "fin": 1.806
+  },
+  {
+   "palabra": "pavo",
+   "inicio": 1.871,
+   "fin": 2.065
+  },
+  {
+   "palabra": "es",
+   "inicio": 2.097,
+   "fin": 2.129
+  },
+  {
+   "palabra": "inocente!",
+   "inicio": 2.194,
+   "fin": 2.774
+  },
+  {
+   "palabra": "Te",
+   "inicio": 3.032,
+   "fin": 3.065
+  },
+  {
+   "palabra": "enseño",
+   "inicio": 3.097,
+   "fin": 3.355
+  },
+  {
+   "palabra": "quién",
+   "inicio": 3.484,
+   "fin": 3.677
+  },
+  {
+   "palabra": "es",
+   "inicio": 3.742,
+   "fin": 3.806
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.839,
+   "fin": 3.871
+  },
+  {
+   "palabra": "verdadero",
+   "inicio": 3.935,
+   "fin": 4.258
+  },
+  {
+   "palabra": "responsable.",
+   "inicio": 4.419,
+   "fin": 5.0
+  },
+  {
+   "palabra": "Dicen",
+   "inicio": 5.161,
+   "fin": 5.419
+  },
+  {
+   "palabra": "que",
+   "inicio": 5.484,
+   "fin": 5.613
+  },
+  {
+   "palabra": "es",
+   "inicio": 5.677,
+   "fin": 5.742
+  },
+  {
+   "palabra": "el",
+   "inicio": 5.774,
+   "fin": 5.806
+  },
+  {
+   "palabra": "triptófano.",
+   "inicio": 5.871,
+   "fin": 6.581
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 6.71,
+   "fin": 6.839
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.871,
+   "fin": 6.903
+  },
+  {
+   "palabra": "pollo",
+   "inicio": 6.968,
+   "fin": 7.161
+  },
+  {
+   "palabra": "asado",
+   "inicio": 7.226,
+   "fin": 7.484
+  },
+  {
+   "palabra": "trae",
+   "inicio": 7.548,
+   "fin": 7.742
+  },
+  {
+   "palabra": "más.",
+   "inicio": 7.806,
+   "fin": 8.161
+  },
+  {
+   "palabra": "Y",
+   "inicio": 8.258,
+   "fin": 8.323
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.355,
+   "fin": 8.387
+  },
+  {
+   "palabra": "pollo",
+   "inicio": 8.452,
+   "fin": 8.645
+  },
+  {
+   "palabra": "del",
+   "inicio": 8.71,
+   "fin": 8.774
+  },
+  {
+   "palabra": "martes",
+   "inicio": 8.871,
+   "fin": 9.161
+  },
+  {
+   "palabra": "no",
+   "inicio": 9.226,
+   "fin": 9.29
+  },
+  {
+   "palabra": "te",
+   "inicio": 9.355,
+   "fin": 9.419
+  },
+  {
+   "palabra": "tumba.",
+   "inicio": 9.484,
+   "fin": 9.871
+  },
+  {
+   "palabra": "¿Qué",
+   "inicio": 10.0,
+   "fin": 10.129
+  },
+  {
+   "palabra": "cambia?",
+   "inicio": 10.236,
+   "fin": 10.581
+  },
+  {
+   "palabra": "Con",
+   "inicio": 10.71,
+   "fin": 10.774
+  },
+  {
+   "palabra": "mucha",
+   "inicio": 10.839,
+   "fin": 11.032
+  },
+  {
+   "palabra": "proteína,",
+   "inicio": 11.097,
+   "fin": 11.548
+  },
+  {
+   "palabra": "el",
+   "inicio": 11.613,
+   "fin": 11.677
+  },
+  {
+   "palabra": "triptófano",
+   "inicio": 11.71,
+   "fin": 12.194
+  },
+  {
+   "palabra": "hace",
+   "inicio": 12.258,
+   "fin": 12.387
+  },
+  {
+   "palabra": "cola",
+   "inicio": 12.452,
+   "fin": 12.645
+  },
+  {
+   "palabra": "para",
+   "inicio": 12.71,
+   "fin": 12.774
+  },
+  {
+   "palabra": "entrar",
+   "inicio": 12.839,
+   "fin": 13.032
+  },
+  {
+   "palabra": "al",
+   "inicio": 13.097,
+   "fin": 13.161
+  },
+  {
+   "palabra": "cerebro.",
+   "inicio": 13.194,
+   "fin": 13.645
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 13.742,
+   "fin": 13.935
+  },
+  {
+   "palabra": "falta",
+   "inicio": 14.0,
+   "fin": 14.258
+  },
+  {
+   "palabra": "alguien",
+   "inicio": 14.323,
+   "fin": 14.516
+  },
+  {
+   "palabra": "más",
+   "inicio": 14.581,
+   "fin": 14.71
+  },
+  {
+   "palabra": "en",
+   "inicio": 14.774,
+   "fin": 14.839
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.871,
+   "fin": 14.903
+  },
+  {
+   "palabra": "mesa.",
+   "inicio": 14.968,
+   "fin": 15.226
+  },
+  {
+   "palabra": "¿Quién?",
+   "inicio": 15.484,
+   "fin": 15.903
+  },
+  {
+   "palabra": "La",
+   "inicio": 16.065,
+   "fin": 16.129
+  },
+  {
+   "palabra": "copa",
+   "inicio": 16.194,
+   "fin": 16.387
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.419,
+   "fin": 16.452
+  },
+  {
+   "palabra": "vino",
+   "inicio": 16.516,
+   "fin": 16.71
+  },
+  {
+   "palabra": "y",
+   "inicio": 16.742,
+   "fin": 16.774
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.806,
+   "fin": 16.839
+  },
+  {
+   "palabra": "sobremesa:",
+   "inicio": 16.903,
+   "fin": 17.613
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.677,
+   "fin": 17.742
+  },
+  {
+   "palabra": "alcohol",
+   "inicio": 17.806,
+   "fin": 18.065
+  },
+  {
+   "palabra": "adormece.",
+   "inicio": 18.194,
+   "fin": 18.839
+  },
+  {
+   "palabra": "Y",
+   "inicio": 18.968,
+   "fin": 19.032
+  },
+  {
+   "palabra": "uno",
+   "inicio": 19.097,
+   "fin": 19.226
+  },
+  {
+   "palabra": "invisible:",
+   "inicio": 19.452,
+   "fin": 19.935
+  },
+  {
+   "palabra": "a",
+   "inicio": 19.968,
+   "fin": 20.0
+  },
+  {
+   "palabra": "las",
+   "inicio": 20.065,
+   "fin": 20.129
+  },
+  {
+   "palabra": "tres,",
+   "inicio": 20.194,
+   "fin": 20.516
+  },
+  {
+   "palabra": "tu",
+   "inicio": 20.581,
+   "fin": 20.645
+  },
+  {
+   "palabra": "cuerpo",
+   "inicio": 20.71,
+   "fin": 20.968
+  },
+  {
+   "palabra": "baja",
+   "inicio": 21.032,
+   "fin": 21.29
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.323,
+   "fin": 21.355
+  },
+  {
+   "palabra": "ritmo.",
+   "inicio": 21.419,
+   "fin": 21.806
+  },
+  {
+   "palabra": "El",
+   "inicio": 21.935,
+   "fin": 22.0
+  },
+  {
+   "palabra": "responsable",
+   "inicio": 22.065,
+   "fin": 22.581
+  },
+  {
+   "palabra": "no",
+   "inicio": 22.645,
+   "fin": 22.774
+  },
+  {
+   "palabra": "es",
+   "inicio": 22.839,
+   "fin": 22.903
+  },
+  {
+   "palabra": "el",
+   "inicio": 22.968,
+   "fin": 23.032
+  },
+  {
+   "palabra": "pavo:",
+   "inicio": 23.097,
+   "fin": 23.484
+  },
+  {
+   "palabra": "es",
+   "inicio": 23.548,
+   "fin": 23.613
+  },
+  {
+   "palabra": "el",
+   "inicio": 23.677,
+   "fin": 23.742
+  },
+  {
+   "palabra": "banquete,",
+   "inicio": 23.839,
+   "fin": 24.323
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.355,
+   "fin": 24.387
+  },
+  {
+   "palabra": "copa",
+   "inicio": 24.516,
+   "fin": 24.839
+  },
+  {
+   "palabra": "y",
+   "inicio": 24.871,
+   "fin": 24.903
+  },
+  {
+   "palabra": "la",
+   "inicio": 24.968,
+   "fin": 25.032
+  },
+  {
+   "palabra": "hora.",
+   "inicio": 25.161,
+   "fin": 25.548
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 25.581,
+   "fin": 25.871
+  },
+  {
+   "palabra": "al",
+   "inicio": 25.935,
+   "fin": 26.0
+  },
+  {
+   "palabra": "primo",
+   "inicio": 26.032,
+   "fin": 26.194
+  },
+  {
+   "palabra": "que",
+   "inicio": 26.258,
+   "fin": 26.323
+  },
+  {
+   "palabra": "jura",
+   "inicio": 26.452,
+   "fin": 26.645
+  },
+  {
+   "palabra": "que",
+   "inicio": 26.71,
+   "fin": 26.742
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.774,
+   "fin": 26.839
+  },
+  {
+   "palabra": "pavo",
+   "inicio": 26.903,
+   "fin": 27.032
+  },
+  {
+   "palabra": "lo",
+   "inicio": 27.097,
+   "fin": 27.161
+  },
+  {
+   "palabra": "duerme.",
+   "inicio": 27.226,
+   "fin": 27.742
+  },
+  {
+   "palabra": "Hoy:",
+   "inicio": 27.806,
+   "fin": 28.194
+  },
+  {
+   "palabra": "un",
+   "inicio": 28.226,
+   "fin": 28.258
+  },
+  {
+   "palabra": "plato,",
+   "inicio": 28.387,
+   "fin": 28.839
+  },
+  {
+   "palabra": "agua",
+   "inicio": 29.0,
+   "fin": 29.161
+  },
+  {
+   "palabra": "y",
+   "inicio": 29.194,
+   "fin": 29.226
+  },
+  {
+   "palabra": "paseo",
+   "inicio": 29.29,
+   "fin": 29.613
+  },
+  {
+   "palabra": "antes",
+   "inicio": 29.677,
+   "fin": 29.935
+  },
+  {
+   "palabra": "del",
+   "inicio": 30.0,
+   "fin": 30.065
+  },
+  {
+   "palabra": "postre.",
+   "inicio": 30.161,
+   "fin": 30.645
+  },
+  {
+   "palabra": "Mañana,",
+   "inicio": 30.71,
+   "fin": 31.161
+  },
+  {
+   "palabra": "nevera",
+   "inicio": 31.226,
+   "fin": 31.548
+  },
+  {
+   "palabra": "abierta:",
+   "inicio": 31.613,
+   "fin": 32.129
+  },
+  {
+   "palabra": "pavo",
+   "inicio": 32.194,
+   "fin": 32.323
+  },
+  {
+   "palabra": "para",
+   "inicio": 32.387,
+   "fin": 32.516
+  },
+  {
+   "palabra": "tres",
+   "inicio": 32.581,
+   "fin": 32.774
+  },
+  {
+   "palabra": "días,",
+   "inicio": 32.839,
+   "fin": 33.226
+  },
+  {
+   "palabra": "la",
+   "inicio": 33.258,
+   "fin": 33.29
+  },
+  {
+   "palabra": "mitad,",
+   "inicio": 33.355,
+   "fin": 33.806
+  },
+  {
+   "palabra": "tirado.",
+   "inicio": 33.839,
+   "fin": 34.452
+  },
+  {
+   "palabra": "Con",
+   "inicio": 34.516,
+   "fin": 34.581
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 34.645,
+   "fin": 34.903
+  },
+  {
+   "palabra": "la",
+   "inicio": 34.935,
+   "fin": 34.968
+  },
+  {
+   "palabra": "lista",
+   "inicio": 35.032,
+   "fin": 35.226
+  },
+  {
+   "palabra": "del",
+   "inicio": 35.29,
+   "fin": 35.355
+  },
+  {
+   "palabra": "súper",
+   "inicio": 35.387,
+   "fin": 35.677
+  },
+  {
+   "palabra": "sale",
+   "inicio": 35.774,
+   "fin": 35.871
+  },
+  {
+   "palabra": "sola:",
+   "inicio": 36.0,
+   "fin": 36.387
+  },
+  {
+   "palabra": "compras",
+   "inicio": 36.452,
+   "fin": 36.645
+  },
+  {
+   "palabra": "lo",
+   "inicio": 36.71,
+   "fin": 36.774
+  },
+  {
+   "palabra": "justo",
+   "inicio": 36.839,
+   "fin": 37.161
+  },
+  {
+   "palabra": "y",
+   "inicio": 37.194,
+   "fin": 37.226
+  },
+  {
+   "palabra": "respiras",
+   "inicio": 37.29,
+   "fin": 37.742
+  },
+  {
+   "palabra": "tranquilo.",
+   "inicio": 37.839,
+   "fin": 38.387
+  },
+  {
+   "palabra": "Si",
+   "inicio": 38.452,
+   "fin": 38.516
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 38.581,
+   "fin": 38.774
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 38.839,
+   "fin": 39.161
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 39.226,
+   "fin": 39.548
+  },
+  {
+   "palabra": "APP",
+   "inicio": 39.613,
+   "fin": 39.806
+  },
+  {
+   "palabra": "y",
+   "inicio": 39.871,
+   "fin": 39.903
+  },
+  {
+   "palabra": "te",
+   "inicio": 39.935,
+   "fin": 40.0
+  },
+  {
+   "palabra": "envío",
+   "inicio": 40.065,
+   "fin": 40.323
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 40.387,
+   "fin": 40.903
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
