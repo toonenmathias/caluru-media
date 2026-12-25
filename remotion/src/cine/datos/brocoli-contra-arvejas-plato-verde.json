@@ -1,0 +1,800 @@
+{
+ "id": "brocoli-contra-arvejas-plato-verde",
+ "fondo": "crema",
+ "audio": "audio/brocoli-contra-arvejas-plato-verde.mp3",
+ "duracion": 40.45,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Tu plato verde de la cena: ¿cuánta proteína te da?",
+   "muestra": "Cocina de noche con luz ámbar de la lámpara, vista desde arriba sobre la encimera de madera. Una balanza digital gigante ocupa el centro, con un plato blanco encima. Brocolino, un brócoli con carita presumida y bíceps de tallo, está de pie en el plato con los brazos cruzados; a su izquierda cinco arvejas con carita ruedan nerviosas hacia él; el display parpadea «100 g»; al fondo una cuchara de madera y una pila de platos. Con «plato verde» el brócoli saca pecho; con «proteína» aparece un signo de interrogación grande sobre el display que late. Corte: un golpe de balanza (el plato rebota) lleva al siguiente plano.",
+   "inicio": 0.0,
+   "fin": 2.59
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Pesaremos dos verdes, y uno gana.",
+   "muestra": "Ring de pesaje: la balanza se convierte en un ring con cuerdas de cinta métrica y un cartel de boxeo con «100 g contra 100 g». Brocolino a la izquierda con bata de boxeador verde, las cinco arvejas a la derecha con guantes diminutos. Una campana pequeña sobre el display. Con «dos verdes» cada uno recibe su foco de luz; con «uno gana» aparece un trofeo dorado que oscila entre ambos sin decidirse (se resuelve al final). Transición: el display hace un parpadeo blanco y zoom al brócoli.",
+   "inicio": 2.59,
+   "fin": 4.719
+  },
+  {
+   "tipo": "dato",
+   "voz": "Cien gramos de brócoli: casi tres gramos de proteína.",
+   "muestra": "Primer plano de la balanza con 100 g de brócoli (tres arbolitos grandes con carita) sobre el plato. Un marcador grande arriba, tipo pantalla de arcade, con un vaso transparente al lado. Del brócoli salen tres bolitas azules pequeñas con carita (proteína) que flotan hacia el vaso y caen: tres bolitas y ya está, el vaso queda casi vacío. Brocolino mira el vaso y se encoge de hombros. Con «casi tres gramos» una etiqueta «2,8 g» sube sobre el vaso. Transición: el vaso se desliza a la derecha y entra un segundo vaso.",
+   "inicio": 4.719,
+   "fin": 7.557
+  },
+  {
+   "tipo": "dato",
+   "voz": "Cien gramos de arvejas: más de cinco.",
+   "muestra": "Misma balanza, ahora con un montoncito de arvejas (muchas bolitas verdes con carita, apiladas en un cuenco) pesando 100 g. Dentro de cada arveja se ve, como rayos X, una o dos bolitas azules de proteína. Un segundo vaso transparente aparece al lado del primero; las bolitas azules saltan del cuenco al vaso, una tras otra, hasta pasar la raya de cinco; el primer vaso queda al lado, claramente más bajo. Con «más de cinco» la etiqueta «5,4 g» sube con un rebote; las arvejas levantan los brazos. Transición: una flecha curva une los dos vasos y la imagen se acerca.",
+   "inicio": 7.557,
+   "fin": 9.88
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Ganan las arvejas? Espera, falta la letra pequeña.",
+   "muestra": "Los dos vasos lado a lado con el cartel «x2» sobre el de las arvejas. Brocolino rueda los ojos y señala con un palito una letra diminuta que aparece pegada al borde de la balanza (un asterisco gigante con lupa). Una lupa grande se acerca al asterisco; con «letra pequeña» el asterisco se abre como un papel doblado dejando ver un dibujo borroso de un termómetro-báscula sin que se lea nada. Las arvejas dejan de celebrar y se miran entre ellas. Transición: el papel se despliega y se vuelve la nueva pantalla de la balanza.",
+   "inicio": 9.88,
+   "fin": 12.654
+  },
+  {
+   "tipo": "giro",
+   "voz": "Traen más del doble de calorías: ochenta y una contra treinta y cuatro.",
+   "muestra": "Segunda balanza, esta vez de «energía»: dos platillos con llamitas pequeñas con carita. Platillo izquierdo: brócoli con 34 llamitas diminutas; platillo derecho: arvejas con 81, el platillo baja más. Un número grande «34» al lado de Brocolino sonriendo y «81» sobre las arvejas con una gota de sudor. Con «ochenta y una» las llamitas se multiplican con un chisporroteo; con «treinta y cuatro» las llamitas del brócoli apenas parpadean. Transición: el platillo del brócoli sube y de la balanza cae una gran cuchara.",
+   "inicio": 12.654,
+   "fin": 16.17
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero mira lo que pasa con el plato entero.",
+   "muestra": "Zoom hacia atrás: la mesa de cena vista a ras de encimera con un plato hondo gigante, mucho más grande que antes, y Brocolino con muchos hermanos brócoli que lo llenan hasta arriba como un bosquecito. Al lado, una botellita de aceite de oliva y una cuchara de madera lista. La luz de lámpara se enciende más cálida. Con «plato entero» el plato se llena de brócoli con un efecto de lluvia de arbolitos; la botella de aceite hace un guiño. Transición: la cuchara de aceite sube hacia el centro y el plano se corta a una balanza doble.",
+   "inicio": 16.17,
+   "fin": 18.17
+  },
+  {
+   "tipo": "dato",
+   "voz": "Doscientos gramos de brócoli cuentan menos que una cucharada de aceite.",
+   "muestra": "Balanza doble de platillos a ras de mesa: a la izquierda el plato enorme de brócoli (200 g) lleno hasta arriba; a la derecha una sola cucharada de aceite dorado. Las flechas de calorías: sobre el brócoli una etiqueta «68 kcal», sobre la cucharada «119 kcal»; el platillo de la cuchara baja de golpe aunque es diminuta, y el plato enorme sube. Brocolino y sus hermanos se quedan con la boca abierta; la cucharada tiene gafas de sol. Con «cucharada de aceite» la cuchara brilla con un destello; con «menos» el plato de brócoli se infla de orgullo. Transición: el aceite escurre por el borde y entra el plato mixto.",
+   "inicio": 18.17,
+   "fin": 21.428
+  },
+  {
+   "tipo": "paso",
+   "voz": "El brócoli llena, las arvejas dan proteína: no compiten, se juntan.",
+   "muestra": "Plato de cena visto desde arriba, sobre mantel de cuadros cálido con luz ámbar: la mitad del plato con brócoli (muchos arbolitos con carita), la otra mitad con un puñado de arvejas rodando para entrar en su sitio. Flechas pequeñas curvas salen de cada lado: del brócoli un cartel «volumen», de las arvejas un cartel «proteína». Con «llena» el brócoli se infla de orgullo; con «dan proteína» las bolitas azules brillan sobre las arvejas; con «se juntan» Brocolino y las arvejas chocan los puños y el trofeo dorado del ring (que oscilaba desde el golpe) se parte en dos mitades, «volumen» y «proteína»: empate, el uno gana en una cosa y el otro en otra. Transición: el plato se aleja y queda pequeño sobre el mantel.",
+   "inicio": 21.428,
+   "fin": 25.428
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien cena solo brócoli y se queda con hambre.",
+   "muestra": "Primer plano de unos dedos con el móvil: pantalla con chat; un plato de brócoli solitario en la encimera con una cuchara y una carita cansada. Un globo de mensaje sale volando del móvil hacia un amigo dibujado en silueta con un plato idéntico. Con «mándaselo» el mensaje vuela con una flechita de papel; con «con hambre» sale un rugido en forma de onda del estómago del amigo. Fondo: cocina con luz cálida. Transición: el avión de papel cruza la pantalla y se convierte en una mano que abre la nevera.",
+   "inicio": 25.428,
+   "fin": 28.074
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy, pon un puñado de arvejas junto al brócoli.",
+   "muestra": "Mano real de cocina (sin cara) sosteniendo un puñado de arvejas verdes sobre un plato de brócoli hervido; las arvejas caen en cámara lenta como lluvia sobre el plato. Mesa de madera, luz cálida, un cuenco de arvejas congeladas a un lado y un paño de cocina con rayas. Con «puñado» la mano sacude el cuenco; con «junto a tu brócoli» el plato queda completo con un pequeño destello. Transición: el plato se aleja y se ve la nevera abierta con luz fría de noche.",
+   "inicio": 28.074,
+   "fin": 30.267
+  },
+  {
+   "tipo": "problema",
+   "voz": "Cenas solo verde, te levantas con hambre y no sabes qué faltó.",
+   "muestra": "Cocina de madrugada, 1:07 en el reloj de pared, luz azul fría de la nevera abierta. Una persona estilizada (sin rasgos realistas, solo gesto: hombros caídos, pijama arrugada) mira dentro de la nevera con la mano en la barriga; en la encimera, un plato vacío de brócoli con restos y un tenedor. Sobre su cabeza un signo de interrogación gigante y un estómago en bocadillo que gruñe. Con «con hambre» el estómago hace «grrr» con ondas; con «no sabes qué faltó» el interrogante cambia a una lista tachada. Transición: la puerta de la nevera se cierra y la luz se vuelve ámbar.",
+   "inicio": 30.267,
+   "fin": 33.396
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru ves calorías y proteína ya contadas, y dejas de adivinar.",
+   "muestra": "La misma cocina por la mañana, luz ámbar de amanecer: la persona estilizada sentada a la mesa con un plato mixto de brócoli y arvejas y el móvil grande en la mano, con la pantalla de Caluru mostrando la comida del día con calorías y proteína ya contadas. Cara de alivio, sonrisa tranquila, hombros relajados; el reloj marca las 20:30 en un fondo de cena. Con «ya contadas» los números del móvil hacen un destello verde; con «dejas de adivinar» el interrogante de antes se desinfla como un globo. Transición: el móvil crece hasta llenar la pantalla y aparece el fondo de la llamada final.",
+   "inicio": 33.396,
+   "fin": 36.88
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Fondo verde cálido liso con textura suave y el logo de Caluru (brote verde con cabeza redonda) grande al centro. Un iPhone dibujado sostenido por una mano, con la pantalla de Caluru. Un bocadillo de comentario con «APP» que late y una manita de pulgar arriba. Brocolino y las arvejas asoman por abajo saludando. Con «comenta APP» el bocadillo se enciende y sube; con «te envío Caluru» una flecha lleva el logo al móvil. Texto grande: «Si tienes iPhone, comenta APP y te envío Caluru.»",
+   "inicio": 36.88,
+   "fin": 40.45
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Tu",
+   "inicio": 0.0,
+   "fin": 0.097
+  },
+  {
+   "palabra": "plato",
+   "inicio": 0.129,
+   "fin": 0.323
+  },
+  {
+   "palabra": "verde",
+   "inicio": 0.387,
+   "fin": 0.613
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.645,
+   "fin": 0.694
+  },
+  {
+   "palabra": "la",
+   "inicio": 0.71,
+   "fin": 0.806
+  },
+  {
+   "palabra": "cena:",
+   "inicio": 0.839,
+   "fin": 1.419
+  },
+  {
+   "palabra": "¿cuánta",
+   "inicio": 1.441,
+   "fin": 1.645
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 1.677,
+   "fin": 2.065
+  },
+  {
+   "palabra": "te",
+   "inicio": 2.097,
+   "fin": 2.129
+  },
+  {
+   "palabra": "da?",
+   "inicio": 2.194,
+   "fin": 2.516
+  },
+  {
+   "palabra": "Pesaremos",
+   "inicio": 2.71,
+   "fin": 3.161
+  },
+  {
+   "palabra": "dos",
+   "inicio": 3.226,
+   "fin": 3.355
+  },
+  {
+   "palabra": "verdes,",
+   "inicio": 3.419,
+   "fin": 3.871
+  },
+  {
+   "palabra": "y",
+   "inicio": 3.903,
+   "fin": 3.935
+  },
+  {
+   "palabra": "uno",
+   "inicio": 4.0,
+   "fin": 4.194
+  },
+  {
+   "palabra": "gana.",
+   "inicio": 4.226,
+   "fin": 4.645
+  },
+  {
+   "palabra": "Cien",
+   "inicio": 4.839,
+   "fin": 4.968
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 5.032,
+   "fin": 5.29
+  },
+  {
+   "palabra": "de",
+   "inicio": 5.323,
+   "fin": 5.355
+  },
+  {
+   "palabra": "brócoli:",
+   "inicio": 5.419,
+   "fin": 5.935
+  },
+  {
+   "palabra": "casi",
+   "inicio": 5.968,
+   "fin": 6.194
+  },
+  {
+   "palabra": "tres",
+   "inicio": 6.258,
+   "fin": 6.452
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 6.516,
+   "fin": 6.774
+  },
+  {
+   "palabra": "de",
+   "inicio": 6.806,
+   "fin": 6.839
+  },
+  {
+   "palabra": "proteína.",
+   "inicio": 6.903,
+   "fin": 7.355
+  },
+  {
+   "palabra": "Cien",
+   "inicio": 7.677,
+   "fin": 7.871
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 7.935,
+   "fin": 8.129
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.194,
+   "fin": 8.258
+  },
+  {
+   "palabra": "arvejas:",
+   "inicio": 8.29,
+   "fin": 8.903
+  },
+  {
+   "palabra": "más",
+   "inicio": 8.968,
+   "fin": 9.097
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.161,
+   "fin": 9.226
+  },
+  {
+   "palabra": "cinco.",
+   "inicio": 9.29,
+   "fin": 9.806
+  },
+  {
+   "palabra": "¿Ganan",
+   "inicio": 10.0,
+   "fin": 10.258
+  },
+  {
+   "palabra": "las",
+   "inicio": 10.323,
+   "fin": 10.387
+  },
+  {
+   "palabra": "arvejas?",
+   "inicio": 10.452,
+   "fin": 10.935
+  },
+  {
+   "palabra": "Espera,",
+   "inicio": 11.097,
+   "fin": 11.613
+  },
+  {
+   "palabra": "falta",
+   "inicio": 11.677,
+   "fin": 11.871
+  },
+  {
+   "palabra": "la",
+   "inicio": 11.903,
+   "fin": 11.935
+  },
+  {
+   "palabra": "letra",
+   "inicio": 12.0,
+   "fin": 12.129
+  },
+  {
+   "palabra": "pequeña.",
+   "inicio": 12.194,
+   "fin": 12.645
+  },
+  {
+   "palabra": "Traen",
+   "inicio": 12.774,
+   "fin": 13.032
+  },
+  {
+   "palabra": "más",
+   "inicio": 13.097,
+   "fin": 13.226
+  },
+  {
+   "palabra": "del",
+   "inicio": 13.29,
+   "fin": 13.419
+  },
+  {
+   "palabra": "doble",
+   "inicio": 13.484,
+   "fin": 13.677
+  },
+  {
+   "palabra": "de",
+   "inicio": 13.742,
+   "fin": 13.806
+  },
+  {
+   "palabra": "calorías:",
+   "inicio": 13.871,
+   "fin": 14.452
+  },
+  {
+   "palabra": "ochenta",
+   "inicio": 14.516,
+   "fin": 14.774
+  },
+  {
+   "palabra": "y",
+   "inicio": 14.839,
+   "fin": 14.871
+  },
+  {
+   "palabra": "una",
+   "inicio": 14.903,
+   "fin": 15.032
+  },
+  {
+   "palabra": "contra",
+   "inicio": 15.161,
+   "fin": 15.355
+  },
+  {
+   "palabra": "treinta",
+   "inicio": 15.419,
+   "fin": 15.613
+  },
+  {
+   "palabra": "y",
+   "inicio": 15.645,
+   "fin": 15.677
+  },
+  {
+   "palabra": "cuatro.",
+   "inicio": 15.742,
+   "fin": 16.258
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 16.29,
+   "fin": 16.452
+  },
+  {
+   "palabra": "mira",
+   "inicio": 16.581,
+   "fin": 16.71
+  },
+  {
+   "palabra": "lo",
+   "inicio": 16.742,
+   "fin": 16.774
+  },
+  {
+   "palabra": "que",
+   "inicio": 16.839,
+   "fin": 16.903
+  },
+  {
+   "palabra": "pasa",
+   "inicio": 16.968,
+   "fin": 17.097
+  },
+  {
+   "palabra": "con",
+   "inicio": 17.161,
+   "fin": 17.226
+  },
+  {
+   "palabra": "el",
+   "inicio": 17.29,
+   "fin": 17.355
+  },
+  {
+   "palabra": "plato",
+   "inicio": 17.419,
+   "fin": 17.613
+  },
+  {
+   "palabra": "entero.",
+   "inicio": 17.742,
+   "fin": 18.194
+  },
+  {
+   "palabra": "Doscientos",
+   "inicio": 18.29,
+   "fin": 18.645
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 18.71,
+   "fin": 18.903
+  },
+  {
+   "palabra": "de",
+   "inicio": 18.935,
+   "fin": 18.968
+  },
+  {
+   "palabra": "brócoli",
+   "inicio": 19.032,
+   "fin": 19.355
+  },
+  {
+   "palabra": "cuentan",
+   "inicio": 19.419,
+   "fin": 19.677
+  },
+  {
+   "palabra": "menos",
+   "inicio": 19.806,
+   "fin": 20.0
+  },
+  {
+   "palabra": "que",
+   "inicio": 20.065,
+   "fin": 20.129
+  },
+  {
+   "palabra": "una",
+   "inicio": 20.194,
+   "fin": 20.323
+  },
+  {
+   "palabra": "cucharada",
+   "inicio": 20.387,
+   "fin": 20.774
+  },
+  {
+   "palabra": "de",
+   "inicio": 20.839,
+   "fin": 20.871
+  },
+  {
+   "palabra": "aceite.",
+   "inicio": 20.903,
+   "fin": 21.419
+  },
+  {
+   "palabra": "El",
+   "inicio": 21.548,
+   "fin": 21.677
+  },
+  {
+   "palabra": "brócoli",
+   "inicio": 21.71,
+   "fin": 22.065
+  },
+  {
+   "palabra": "llena,",
+   "inicio": 22.097,
+   "fin": 22.516
+  },
+  {
+   "palabra": "las",
+   "inicio": 22.581,
+   "fin": 22.645
+  },
+  {
+   "palabra": "arvejas",
+   "inicio": 22.71,
+   "fin": 23.097
+  },
+  {
+   "palabra": "dan",
+   "inicio": 23.161,
+   "fin": 23.226
+  },
+  {
+   "palabra": "proteína:",
+   "inicio": 23.29,
+   "fin": 23.935
+  },
+  {
+   "palabra": "no",
+   "inicio": 23.968,
+   "fin": 24.0
+  },
+  {
+   "palabra": "compiten,",
+   "inicio": 24.065,
+   "fin": 24.645
+  },
+  {
+   "palabra": "se",
+   "inicio": 24.71,
+   "fin": 24.839
+  },
+  {
+   "palabra": "juntan.",
+   "inicio": 24.871,
+   "fin": 25.387
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 25.548,
+   "fin": 25.871
+  },
+  {
+   "palabra": "a",
+   "inicio": 25.903,
+   "fin": 25.935
+  },
+  {
+   "palabra": "quien",
+   "inicio": 25.968,
+   "fin": 26.129
+  },
+  {
+   "palabra": "cena",
+   "inicio": 26.161,
+   "fin": 26.323
+  },
+  {
+   "palabra": "solo",
+   "inicio": 26.387,
+   "fin": 26.581
+  },
+  {
+   "palabra": "brócoli",
+   "inicio": 26.613,
+   "fin": 26.968
+  },
+  {
+   "palabra": "y",
+   "inicio": 27.032,
+   "fin": 27.097
+  },
+  {
+   "palabra": "se",
+   "inicio": 27.161,
+   "fin": 27.226
+  },
+  {
+   "palabra": "queda",
+   "inicio": 27.29,
+   "fin": 27.484
+  },
+  {
+   "palabra": "con",
+   "inicio": 27.548,
+   "fin": 27.613
+  },
+  {
+   "palabra": "hambre.",
+   "inicio": 27.677,
+   "fin": 27.935
+  },
+  {
+   "palabra": "Hoy,",
+   "inicio": 28.194,
+   "fin": 28.516
+  },
+  {
+   "palabra": "pon",
+   "inicio": 28.581,
+   "fin": 28.645
+  },
+  {
+   "palabra": "un",
+   "inicio": 28.677,
+   "fin": 28.71
+  },
+  {
+   "palabra": "puñado",
+   "inicio": 28.774,
+   "fin": 29.032
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.065,
+   "fin": 29.097
+  },
+  {
+   "palabra": "arvejas",
+   "inicio": 29.161,
+   "fin": 29.484
+  },
+  {
+   "palabra": "junto",
+   "inicio": 29.516,
+   "fin": 29.677
+  },
+  {
+   "palabra": "al",
+   "inicio": 29.71,
+   "fin": 29.742
+  },
+  {
+   "palabra": "brócoli.",
+   "inicio": 29.806,
+   "fin": 30.194
+  },
+  {
+   "palabra": "Cenas",
+   "inicio": 30.387,
+   "fin": 30.71
+  },
+  {
+   "palabra": "solo",
+   "inicio": 30.742,
+   "fin": 30.903
+  },
+  {
+   "palabra": "verde,",
+   "inicio": 30.968,
+   "fin": 31.355
+  },
+  {
+   "palabra": "te",
+   "inicio": 31.387,
+   "fin": 31.419
+  },
+  {
+   "palabra": "levantas",
+   "inicio": 31.581,
+   "fin": 31.806
+  },
+  {
+   "palabra": "con",
+   "inicio": 31.871,
+   "fin": 31.935
+  },
+  {
+   "palabra": "hambre",
+   "inicio": 32.0,
+   "fin": 32.194
+  },
+  {
+   "palabra": "y",
+   "inicio": 32.258,
+   "fin": 32.323
+  },
+  {
+   "palabra": "no",
+   "inicio": 32.387,
+   "fin": 32.452
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 32.516,
+   "fin": 32.774
+  },
+  {
+   "palabra": "qué",
+   "inicio": 32.839,
+   "fin": 32.903
+  },
+  {
+   "palabra": "faltó.",
+   "inicio": 32.968,
+   "fin": 33.484
+  },
+  {
+   "palabra": "Con",
+   "inicio": 33.516,
+   "fin": 33.548
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 33.613,
+   "fin": 33.935
+  },
+  {
+   "palabra": "ves",
+   "inicio": 34.0,
+   "fin": 34.129
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 34.194,
+   "fin": 34.516
+  },
+  {
+   "palabra": "y",
+   "inicio": 34.548,
+   "fin": 34.581
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 34.645,
+   "fin": 35.032
+  },
+  {
+   "palabra": "ya",
+   "inicio": 35.097,
+   "fin": 35.226
+  },
+  {
+   "palabra": "contadas,",
+   "inicio": 35.29,
+   "fin": 35.806
+  },
+  {
+   "palabra": "y",
+   "inicio": 35.871,
+   "fin": 35.935
+  },
+  {
+   "palabra": "dejas",
+   "inicio": 36.0,
+   "fin": 36.258
+  },
+  {
+   "palabra": "de",
+   "inicio": 36.29,
+   "fin": 36.323
+  },
+  {
+   "palabra": "adivinar.",
+   "inicio": 36.355,
+   "fin": 36.968
+  },
+  {
+   "palabra": "Si",
+   "inicio": 37.0,
+   "fin": 37.032
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 37.097,
+   "fin": 37.29
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 37.355,
+   "fin": 37.742
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 37.806,
+   "fin": 38.129
+  },
+  {
+   "palabra": "APP",
+   "inicio": 38.258,
+   "fin": 38.387
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.452,
+   "fin": 38.516
+  },
+  {
+   "palabra": "te",
+   "inicio": 38.581,
+   "fin": 38.645
+  },
+  {
+   "palabra": "envío",
+   "inicio": 38.742,
+   "fin": 38.903
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 38.968,
+   "fin": 39.548
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
