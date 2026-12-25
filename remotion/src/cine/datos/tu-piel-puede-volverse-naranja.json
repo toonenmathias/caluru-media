@@ -1,0 +1,847 @@
+{
+ "id": "tu-piel-puede-volverse-naranja",
+ "fondo": "crema",
+ "audio": "audio/tu-piel-puede-volverse-naranja.mp3",
+ "duracion": 43.74,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Tu piel puede volverse naranja por comer zanahorias?",
+   "muestra": "LUGAR: a ras de mesa, mantel crema con luz de mañana, desde un lado. Una mano abierta enorme en el centro (60 % del cuadro) con la palma naranja brillante; Zana, la zanahoria con carita y gafas de sol, apoyada en el pulgar. A los lados: un jugo de zanahoria, un plato de palitos y un frasco de zanahorias baby, todos con ojitos que miran la mano. Gotitas naranjas caen sobre la palma. PALABRAS: en «piel» la palma pulsa en naranja y Zana se quita las gafas con sorpresa; en «zanahorias» los objetos saltan una vez. Cartel grande: «¿NARANJA?». Pasa al siguiente con un zoom hacia la palma.",
+   "inicio": 0.0,
+   "fin": 2.461
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Verás adónde viaja el color de tu zanahoria.",
+   "muestra": "LUGAR: cocina desde arriba, tabla de madera. Zana grande en el centro y de ella sale una flecha curva punteada naranja que pasa por un plato, un estómago pequeño dibujado, una vena turquesa y acaba en una mano diminuta: mapa del viaje con 4 paradas numeradas que se dibujan una a una. PALABRAS: «viaja» hace correr un puntito naranja por la flecha; «color» tiñe de naranja el borde de toda la escena. Zana guiña el ojo. Corte con barrido hacia el plato.",
+   "inicio": 2.461,
+   "fin": 4.719
+  },
+  {
+   "tipo": "dato",
+   "voz": "La zanahoria trae betacaroteno, su pigmento naranja.",
+   "muestra": "LUGAR: primer plano de una zanahoria cortada por la mitad, vista desde arriba sobre fondo turquesa. Dentro del corte, como un campo: decenas de Gotas naranjas con ojitos, y cuatro más grandes en primer plano. Etiqueta que se dibuja: «BETACAROTENO = pigmento naranja». Zana de fondo orgullosa con las manos en la cintura. PALABRAS: en «betacaroteno» las Gotas dan un salto y brillan; en «naranja» el corte entero se enciende. Transición: una Gota se sale del corte y cae a un plato.",
+   "inicio": 4.719,
+   "fin": 7.557
+  },
+  {
+   "tipo": "dato",
+   "voz": "Con un poco de grasa en el plato, entra mucho mejor.",
+   "muestra": "LUGAR: plato de ensalada desde arriba con zanahoria rallada, hojas, tomate y un chorrito de aceite de oliva. Dos platos lado a lado: izquierda SIN aceite, las Gotas intentan entrar por una puerta pequeña cerrada y se quedan fuera con cara triste; derecha CON aceite dorado, la puerta se abre y las Gotas entran de la mano del aceite (una gota de aceite dorada con carita alegre las guía). Etiqueta: «en un estudio con ensaladas». PALABRAS: en «grasa» cae el chorro de aceite; en «mejor» la puerta de la derecha se abre y las Gotas pasan. Corte con una Gota que se mete por un tubo.",
+   "inicio": 7.557,
+   "fin": 10.074
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero ¿adónde van después? Ahí viene lo raro.",
+   "muestra": "LUGAR: corte del intestino desde dentro, paredes rosadas con pliegues y vellosidades, vaso sanguíneo turquesa que cruza la parte alta del cuadro. Seis Gotas flotan en el tubo del intestino mirando hacia arriba, con signos de interrogación sobre sus cabezas; un letrero luminoso en forma de flecha con «?» apunta a la vena. Se oye el suspense: la luz baja. PALABRAS: en «raro» todas las Gotas se giran a la vez hacia la cámara con ojos grandes. Transición: la vena se abre como un túnel y la cámara entra.",
+   "inicio": 10.074,
+   "fin": 12.719
+  },
+  {
+   "tipo": "paso",
+   "voz": "Viajan por la sangre y se guardan bajo la piel.",
+   "muestra": "LUGAR: dentro de un vaso sanguíneo turquesa, de lado, como un túnel que se curva hacia arriba. Seis Gotas naranjas montadas en glóbulos rojos redondos como si fueran patinetes, avanzando de izquierda a derecha; al final el túnel desemboca en una capa amarilla clara (la grasa bajo la piel) con una hilera de camitas donde las Gotas se acuestan y se tapan con mantitas. PALABRAS: en «sangre» el flujo acelera; en «guardan» las Gotas se acuestan en las camitas con un bostezo. Transición: la capa de arriba se ilumina y la cámara sube.",
+   "inicio": 12.719,
+   "fin": 14.977
+  },
+  {
+   "tipo": "paso",
+   "voz": "Con muchísima durante semanas, la piel se tiñe de naranja.",
+   "muestra": "LUGAR: corte de la piel desde el lado, mostrando tres capas: abajo la grasa amarilla con las Gotas, en medio la capa de vasos turquesa, arriba la superficie crema. Un calendario dibujado a la derecha con las hojas que pasan (semana 1, 2, 3, 4) y encima una pila de zanahorias que crece con cada hoja. PALABRAS: en «semanas» pasan las hojas del calendario y suben las Gotas capa a capa; en «naranja» la capa de arriba se tiñe de un naranja suave y las Gotas sonríen. Zana asoma por un lado con cara de «perdón». Transición: la capa teñida se estira hasta convertirse en una palma.",
+   "inicio": 14.977,
+   "fin": 18.009
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Dónde primero? En las palmas, donde la piel es más gruesa.",
+   "muestra": "LUGAR: dos manos enormes abiertas, palmas hacia la cámara, sobre fondo crema con trama de puntos. Una lupa dibujada se acerca a la palma izquierda y muestra dentro la capa gruesa de piel llena de Gotas; la espalda de la mano, fina, tiene pocas. Un letrero: «PALMAS Y PLANTAS» con una flecha, y los pies descalzos pequeños abajo a la derecha con las plantas también naranjas. PALABRAS: en «palmas» las dos palmas se pintan de naranja de golpe; en «gruesa» una regla marca el grosor de la capa. Transición: las manos se cruzan y dejan ver dos ojos.",
+   "inicio": 18.009,
+   "fin": 20.977
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Seguro que es la zanahoria? Pista: el blanco de los ojos sigue blanco.",
+   "muestra": "LUGAR: primer plano frontal de dos ojos grandes dibujados (estilo personaje, sin cara real), el blanco del ojo muy blanco, con la piel de alrededor de las mejillas y la nariz en naranja suave. Debajo, una palma naranja con una palomita verde. Etiqueta: «Si el blanco se ve amarillo: al médico». Zana hace de detective con una lupa mirando el ojo. PALABRAS: en «blanco» el blanco del ojo brilla y rebota; en «sigue blanco» aparece la palomita verde. Transición: la palma naranja se desvanece poco a poco a color piel.",
+   "inicio": 20.977,
+   "fin": 24.783
+  },
+  {
+   "tipo": "paso",
+   "voz": "Es inofensivo: al comer menos, el color se va.",
+   "muestra": "LUGAR: antes y después de una palma, dos manos lado a lado sobre una mesa de madera clara, vista desde arriba; a la izquierda la palma naranja, a la derecha la palma color piel, y entre ellas una flecha con calendario y un plato de zanahorias que se reduce a un solo palito. Las Gotas salen de la piel en una fila ordenada y se van por un lado, saludando con la mano. PALABRAS: en «inofensivo» aparece un sello verde «inofensivo»; en «se va» las Gotas se marchan y la palma derecha se aclara. Zana sonríe aliviada con una gota de sudor. Transición: fundido a una mesa de cocina.",
+   "inicio": 24.783,
+   "fin": 27.364
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien come zanahorias como un conejo.",
+   "muestra": "LUGAR: cocina de casa, plano medio, un amigo dibujado (personaje estilizado, sin cara realista, solo ojos y sonrisa simples) mordiendo una zanahoria enorme con orejas de conejo de juguete en la cabeza, bolsa de zanahorias en el mostrador, jugo de zanahoria al lado. Sus palmas, un poco naranjas, se ven al sostener la zanahoria. Un móvil enorme en primer plano con un mensaje que sale volando: «mira tus manos 😅». PALABRAS: en «conejo» las orejas se mueven y mastica más rápido; en «mándaselo» el mensaje sale volando hacia la derecha. Transición: el móvil se llena de pantalla y se aleja.",
+   "inicio": 27.364,
+   "fin": 29.686
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy, mezcla colores en el plato y ninguno se pasa.",
+   "muestra": "LUGAR: plato hondo visto desde arriba sobre una mesa de madera, repartido en cuatro zonas de color: naranja (zanahoria), verde (brócoli), rojo (tomate), morado (col lombarda), con Zana y sus amigos verdura con carita compartiendo el plato sonrientes. Alrededor, tenedor, servilleta a cuadros, vaso de agua. PALABRAS: en «mezcla» las verduras cambian de sitio con un giro; en «ninguno» una balanza invisible los iguala y cada zona queda del mismo tamaño. Transición: el plato se aleja y aparece una persona detrás.",
+   "inicio": 29.686,
+   "fin": 32.396
+  },
+  {
+   "tipo": "problema",
+   "voz": "Dices «como sano», pero a ojo nunca sabes cuánto es demasiado.",
+   "muestra": "LUGAR: cocina por la noche, luz fría del frigorífico abierto, plano medio. Una persona estilizada (personaje, sin cara realista, ojos y boca simples) de pie delante del frigorífico abierto con una bolsa grande de zanahorias en una mano y un bol de ensalada en la otra, cara de duda, ceja levantada, un «?» gigante sobre la cabeza y una bombilla apagada. Detrás: estantes con tuppers, un melón, una jarra de jugo naranja. PALABRAS: en «a ojo» la persona entrecierra los ojos y mide con el pulgar el aire; en «demasiado» los «?» se multiplican. Transición: la luz del frigorífico se apaga y se enciende la pantalla de un móvil.",
+   "inicio": 32.396,
+   "fin": 35.88
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru, recetas con cantidades exactas: comer bien deja de ser adivinar.",
+   "muestra": "LUGAR: la misma cocina, ahora cálida, luz ámbar, el frigorífico cerrado y la persona sentada a la mesa con el móvil enorme (un tercio del cuadro) en la mano mostrando una receta con la lista de cantidades en gramos (zanahoria, aceite, ensalada) y un botón verde. Cara de alivio, hombros relajados, sonrisa grande, plato listo delante con colores mezclados, Zana en el borde del plato dándole un pulgar. PALABRAS: en «cantidades exactas» las cifras de la receta se encienden una a una; en «adivinar» los «?» de la escena anterior se rompen y caen. Transición: el móvil sube a primer plano y el fondo se difumina.",
+   "inicio": 35.88,
+   "fin": 40.074
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "LUGAR: fondo liso crema cálido con el logo de Caluru (brote verde con cabeza redonda) en grande al centro y el móvil con la receta debajo. Zana y las Gotas a los lados saludando. Texto enorme: «Comenta APP». Debajo, un icono de iPhone y un globo de comentario que se llena con «APP». PALABRAS: en «comenta» aparece el globo de comentario escribiéndose «APP»; en «Caluru» el brote del logo se abre y brilla. Cierre limpio con un último rebote de Zana.",
+   "inicio": 40.074,
+   "fin": 43.74
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Tu",
+   "inicio": 0.0,
+   "fin": 0.097
+  },
+  {
+   "palabra": "piel",
+   "inicio": 0.129,
+   "fin": 0.29
+  },
+  {
+   "palabra": "puede",
+   "inicio": 0.323,
+   "fin": 0.5
+  },
+  {
+   "palabra": "volverse",
+   "inicio": 0.516,
+   "fin": 0.852
+  },
+  {
+   "palabra": "naranja",
+   "inicio": 0.903,
+   "fin": 1.226
+  },
+  {
+   "palabra": "por",
+   "inicio": 1.29,
+   "fin": 1.398
+  },
+  {
+   "palabra": "comer",
+   "inicio": 1.419,
+   "fin": 1.645
+  },
+  {
+   "palabra": "zanahorias?",
+   "inicio": 1.677,
+   "fin": 2.258
+  },
+  {
+   "palabra": "Verás",
+   "inicio": 2.581,
+   "fin": 2.839
+  },
+  {
+   "palabra": "adónde",
+   "inicio": 2.903,
+   "fin": 3.097
+  },
+  {
+   "palabra": "viaja",
+   "inicio": 3.161,
+   "fin": 3.419
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.484,
+   "fin": 3.548
+  },
+  {
+   "palabra": "color",
+   "inicio": 3.677,
+   "fin": 3.806
+  },
+  {
+   "palabra": "de",
+   "inicio": 3.839,
+   "fin": 3.871
+  },
+  {
+   "palabra": "tu",
+   "inicio": 3.903,
+   "fin": 3.935
+  },
+  {
+   "palabra": "zanahoria.",
+   "inicio": 4.0,
+   "fin": 4.645
+  },
+  {
+   "palabra": "La",
+   "inicio": 4.839,
+   "fin": 4.903
+  },
+  {
+   "palabra": "zanahoria",
+   "inicio": 4.968,
+   "fin": 5.355
+  },
+  {
+   "palabra": "trae",
+   "inicio": 5.419,
+   "fin": 5.613
+  },
+  {
+   "palabra": "betacaroteno,",
+   "inicio": 5.71,
+   "fin": 6.516
+  },
+  {
+   "palabra": "su",
+   "inicio": 6.548,
+   "fin": 6.581
+  },
+  {
+   "palabra": "pigmento",
+   "inicio": 6.645,
+   "fin": 7.032
+  },
+  {
+   "palabra": "naranja.",
+   "inicio": 7.065,
+   "fin": 7.548
+  },
+  {
+   "palabra": "Con",
+   "inicio": 7.677,
+   "fin": 7.806
+  },
+  {
+   "palabra": "un",
+   "inicio": 7.839,
+   "fin": 7.871
+  },
+  {
+   "palabra": "poco",
+   "inicio": 7.935,
+   "fin": 8.065
+  },
+  {
+   "palabra": "de",
+   "inicio": 8.129,
+   "fin": 8.194
+  },
+  {
+   "palabra": "grasa",
+   "inicio": 8.226,
+   "fin": 8.452
+  },
+  {
+   "palabra": "en",
+   "inicio": 8.484,
+   "fin": 8.516
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.548,
+   "fin": 8.581
+  },
+  {
+   "palabra": "plato,",
+   "inicio": 8.645,
+   "fin": 9.032
+  },
+  {
+   "palabra": "entra",
+   "inicio": 9.129,
+   "fin": 9.29
+  },
+  {
+   "palabra": "mucho",
+   "inicio": 9.419,
+   "fin": 9.613
+  },
+  {
+   "palabra": "mejor.",
+   "inicio": 9.677,
+   "fin": 10.065
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 10.194,
+   "fin": 10.387
+  },
+  {
+   "palabra": "¿adónde",
+   "inicio": 10.581,
+   "fin": 10.839
+  },
+  {
+   "palabra": "van",
+   "inicio": 10.903,
+   "fin": 11.032
+  },
+  {
+   "palabra": "después?",
+   "inicio": 11.129,
+   "fin": 11.677
+  },
+  {
+   "palabra": "Ahí",
+   "inicio": 11.742,
+   "fin": 11.935
+  },
+  {
+   "palabra": "viene",
+   "inicio": 12.0,
+   "fin": 12.194
+  },
+  {
+   "palabra": "lo",
+   "inicio": 12.226,
+   "fin": 12.258
+  },
+  {
+   "palabra": "raro.",
+   "inicio": 12.323,
+   "fin": 12.71
+  },
+  {
+   "palabra": "Viajan",
+   "inicio": 12.839,
+   "fin": 13.161
+  },
+  {
+   "palabra": "por",
+   "inicio": 13.194,
+   "fin": 13.226
+  },
+  {
+   "palabra": "la",
+   "inicio": 13.29,
+   "fin": 13.355
+  },
+  {
+   "palabra": "sangre",
+   "inicio": 13.419,
+   "fin": 13.742
+  },
+  {
+   "palabra": "y",
+   "inicio": 13.806,
+   "fin": 13.839
+  },
+  {
+   "palabra": "se",
+   "inicio": 13.871,
+   "fin": 14.0
+  },
+  {
+   "palabra": "guardan",
+   "inicio": 14.065,
+   "fin": 14.323
+  },
+  {
+   "palabra": "bajo",
+   "inicio": 14.355,
+   "fin": 14.516
+  },
+  {
+   "palabra": "la",
+   "inicio": 14.581,
+   "fin": 14.645
+  },
+  {
+   "palabra": "piel.",
+   "inicio": 14.71,
+   "fin": 15.0
+  },
+  {
+   "palabra": "Con",
+   "inicio": 15.097,
+   "fin": 15.226
+  },
+  {
+   "palabra": "muchísima",
+   "inicio": 15.29,
+   "fin": 15.742
+  },
+  {
+   "palabra": "durante",
+   "inicio": 15.806,
+   "fin": 16.0
+  },
+  {
+   "palabra": "semanas,",
+   "inicio": 16.065,
+   "fin": 16.581
+  },
+  {
+   "palabra": "la",
+   "inicio": 16.613,
+   "fin": 16.645
+  },
+  {
+   "palabra": "piel",
+   "inicio": 16.774,
+   "fin": 16.903
+  },
+  {
+   "palabra": "se",
+   "inicio": 16.968,
+   "fin": 17.032
+  },
+  {
+   "palabra": "tiñe",
+   "inicio": 17.097,
+   "fin": 17.355
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.387,
+   "fin": 17.419
+  },
+  {
+   "palabra": "naranja.",
+   "inicio": 17.452,
+   "fin": 17.968
+  },
+  {
+   "palabra": "¿Dónde",
+   "inicio": 18.129,
+   "fin": 18.323
+  },
+  {
+   "palabra": "primero?",
+   "inicio": 18.387,
+   "fin": 18.806
+  },
+  {
+   "palabra": "En",
+   "inicio": 18.903,
+   "fin": 18.968
+  },
+  {
+   "palabra": "las",
+   "inicio": 19.032,
+   "fin": 19.097
+  },
+  {
+   "palabra": "palmas,",
+   "inicio": 19.226,
+   "fin": 19.677
+  },
+  {
+   "palabra": "donde",
+   "inicio": 19.742,
+   "fin": 19.871
+  },
+  {
+   "palabra": "la",
+   "inicio": 19.903,
+   "fin": 19.935
+  },
+  {
+   "palabra": "piel",
+   "inicio": 20.0,
+   "fin": 20.129
+  },
+  {
+   "palabra": "es",
+   "inicio": 20.194,
+   "fin": 20.258
+  },
+  {
+   "palabra": "más",
+   "inicio": 20.323,
+   "fin": 20.452
+  },
+  {
+   "palabra": "gruesa.",
+   "inicio": 20.516,
+   "fin": 20.839
+  },
+  {
+   "palabra": "¿Seguro",
+   "inicio": 21.097,
+   "fin": 21.419
+  },
+  {
+   "palabra": "que",
+   "inicio": 21.484,
+   "fin": 21.548
+  },
+  {
+   "palabra": "es",
+   "inicio": 21.581,
+   "fin": 21.613
+  },
+  {
+   "palabra": "la",
+   "inicio": 21.677,
+   "fin": 21.742
+  },
+  {
+   "palabra": "zanahoria?",
+   "inicio": 21.806,
+   "fin": 22.194
+  },
+  {
+   "palabra": "Pista:",
+   "inicio": 22.452,
+   "fin": 22.968
+  },
+  {
+   "palabra": "el",
+   "inicio": 23.032,
+   "fin": 23.097
+  },
+  {
+   "palabra": "blanco",
+   "inicio": 23.161,
+   "fin": 23.355
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.419,
+   "fin": 23.484
+  },
+  {
+   "palabra": "los",
+   "inicio": 23.548,
+   "fin": 23.613
+  },
+  {
+   "palabra": "ojos",
+   "inicio": 23.677,
+   "fin": 23.935
+  },
+  {
+   "palabra": "sigue",
+   "inicio": 24.0,
+   "fin": 24.258
+  },
+  {
+   "palabra": "blanco.",
+   "inicio": 24.29,
+   "fin": 24.742
+  },
+  {
+   "palabra": "Es",
+   "inicio": 24.903,
+   "fin": 24.968
+  },
+  {
+   "palabra": "inofensivo:",
+   "inicio": 25.032,
+   "fin": 25.742
+  },
+  {
+   "palabra": "al",
+   "inicio": 25.806,
+   "fin": 25.871
+  },
+  {
+   "palabra": "comer",
+   "inicio": 25.935,
+   "fin": 26.129
+  },
+  {
+   "palabra": "menos,",
+   "inicio": 26.226,
+   "fin": 26.516
+  },
+  {
+   "palabra": "el",
+   "inicio": 26.548,
+   "fin": 26.581
+  },
+  {
+   "palabra": "color",
+   "inicio": 26.645,
+   "fin": 26.903
+  },
+  {
+   "palabra": "se",
+   "inicio": 26.968,
+   "fin": 27.032
+  },
+  {
+   "palabra": "va.",
+   "inicio": 27.097,
+   "fin": 27.323
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 27.484,
+   "fin": 27.871
+  },
+  {
+   "palabra": "a",
+   "inicio": 27.893,
+   "fin": 27.914
+  },
+  {
+   "palabra": "quien",
+   "inicio": 27.935,
+   "fin": 28.065
+  },
+  {
+   "palabra": "come",
+   "inicio": 28.129,
+   "fin": 28.258
+  },
+  {
+   "palabra": "zanahorias",
+   "inicio": 28.355,
+   "fin": 28.71
+  },
+  {
+   "palabra": "como",
+   "inicio": 28.774,
+   "fin": 28.903
+  },
+  {
+   "palabra": "un",
+   "inicio": 28.968,
+   "fin": 29.032
+  },
+  {
+   "palabra": "conejo.",
+   "inicio": 29.097,
+   "fin": 29.484
+  },
+  {
+   "palabra": "Hoy,",
+   "inicio": 29.806,
+   "fin": 30.129
+  },
+  {
+   "palabra": "mezcla",
+   "inicio": 30.226,
+   "fin": 30.452
+  },
+  {
+   "palabra": "colores",
+   "inicio": 30.516,
+   "fin": 30.774
+  },
+  {
+   "palabra": "en",
+   "inicio": 30.806,
+   "fin": 30.839
+  },
+  {
+   "palabra": "el",
+   "inicio": 30.871,
+   "fin": 30.903
+  },
+  {
+   "palabra": "plato",
+   "inicio": 30.968,
+   "fin": 31.226
+  },
+  {
+   "palabra": "y",
+   "inicio": 31.29,
+   "fin": 31.355
+  },
+  {
+   "palabra": "ninguno",
+   "inicio": 31.419,
+   "fin": 31.806
+  },
+  {
+   "palabra": "se",
+   "inicio": 31.871,
+   "fin": 31.935
+  },
+  {
+   "palabra": "pasa.",
+   "inicio": 32.0,
+   "fin": 32.258
+  },
+  {
+   "palabra": "Dices",
+   "inicio": 32.516,
+   "fin": 32.839
+  },
+  {
+   "palabra": "«como",
+   "inicio": 32.968,
+   "fin": 33.161
+  },
+  {
+   "palabra": "sano»,",
+   "inicio": 33.194,
+   "fin": 33.613
+  },
+  {
+   "palabra": "pero",
+   "inicio": 33.677,
+   "fin": 33.806
+  },
+  {
+   "palabra": "a",
+   "inicio": 33.839,
+   "fin": 33.871
+  },
+  {
+   "palabra": "ojo",
+   "inicio": 33.935,
+   "fin": 34.129
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 34.258,
+   "fin": 34.452
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 34.516,
+   "fin": 34.774
+  },
+  {
+   "palabra": "cuánto",
+   "inicio": 34.839,
+   "fin": 35.097
+  },
+  {
+   "palabra": "es",
+   "inicio": 35.161,
+   "fin": 35.226
+  },
+  {
+   "palabra": "demasiado.",
+   "inicio": 35.29,
+   "fin": 35.742
+  },
+  {
+   "palabra": "Con",
+   "inicio": 36.0,
+   "fin": 36.129
+  },
+  {
+   "palabra": "Caluru,",
+   "inicio": 36.226,
+   "fin": 36.645
+  },
+  {
+   "palabra": "recetas",
+   "inicio": 36.742,
+   "fin": 37.032
+  },
+  {
+   "palabra": "con",
+   "inicio": 37.097,
+   "fin": 37.161
+  },
+  {
+   "palabra": "cantidades",
+   "inicio": 37.258,
+   "fin": 37.677
+  },
+  {
+   "palabra": "exactas:",
+   "inicio": 37.839,
+   "fin": 38.323
+  },
+  {
+   "palabra": "comer",
+   "inicio": 38.387,
+   "fin": 38.581
+  },
+  {
+   "palabra": "bien",
+   "inicio": 38.645,
+   "fin": 38.839
+  },
+  {
+   "palabra": "deja",
+   "inicio": 38.968,
+   "fin": 39.226
+  },
+  {
+   "palabra": "de",
+   "inicio": 39.258,
+   "fin": 39.29
+  },
+  {
+   "palabra": "ser",
+   "inicio": 39.355,
+   "fin": 39.484
+  },
+  {
+   "palabra": "adivinar.",
+   "inicio": 39.548,
+   "fin": 40.065
+  },
+  {
+   "palabra": "Si",
+   "inicio": 40.194,
+   "fin": 40.258
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 40.323,
+   "fin": 40.581
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 40.645,
+   "fin": 40.968
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 41.032,
+   "fin": 41.355
+  },
+  {
+   "palabra": "APP",
+   "inicio": 41.419,
+   "fin": 41.613
+  },
+  {
+   "palabra": "y",
+   "inicio": 41.742,
+   "fin": 41.774
+  },
+  {
+   "palabra": "te",
+   "inicio": 41.806,
+   "fin": 41.871
+  },
+  {
+   "palabra": "envío",
+   "inicio": 41.935,
+   "fin": 42.194
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 42.258,
+   "fin": 42.839
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
