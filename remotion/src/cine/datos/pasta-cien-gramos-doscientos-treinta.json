@@ -1,0 +1,847 @@
+{
+ "id": "pasta-cien-gramos-doscientos-treinta",
+ "fondo": "crema",
+ "audio": "audio/pasta-cien-gramos-doscientos-treinta.mp3",
+ "duracion": 42.58,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "Cien gramos de pasta se convierten en doscientos treinta. ¿Cuáles cuentas?",
+   "muestra": "Lugar: borde de la olla-spa, corte lateral frontal, con azulejos azules, vapor turquesa y una toalla rosa colgada. A la izquierda, un montón de espaguetis secos con bata blanca flotando en el agua; a la derecha, un plato hondo mucho más grande y lleno de pasta cocida con vapor. Encima de cada uno, una cifra grande: 100 a la izquierda, 230 a la derecha. Calu (cuerpo entero, delantal) se asoma por el borde de la olla con una báscula de bolsillo y mira de uno a otro con cara de duda; se rasca la cabeza. Acciones: con «cien gramos» la cifra 100 pulsa y el montón seco se ilumina; con «doscientos treinta» el plato hondo crece y suelta vapor y aparece la cifra 230; con «¿cuáles cuentas?» Calu levanta la báscula con una mano en cada lado como una balanza dudando, y los dos platos se sacuden. Pasa al siguiente plano con un chapuzón de gotas turquesa que cubre la pantalla.",
+   "inicio": 0.0,
+   "fin": 3.622
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Verás qué se cuela en el espagueti y cambia tu cuenta.",
+   "muestra": "Encuadre: primer plano muy cercano al agua termal desde un lado, mitad dentro y mitad fuera. Espagui (espagueti seco, carita seria, bata blanca) está de pie en el borde del baño, rígido como un palo, con una lupa gigante delante que lo agranda. Alrededor: burbujas turquesa que suben, tres Gotas azules con ojitos que lo miran con curiosidad desde el agua, vapor, azulejos al fondo, la etiqueta «SECA» colgada de su cuello. Acciones: con «verás» la lupa se acerca a Espagui; con «se cuela» una Gota guiña un ojo y se mete saltando por un poro de su costado; con «tu cuenta» una cifra de cuaderno de Calu con un signo de interrogación aparece arriba a la derecha y tiembla. Transición: la lupa llena la pantalla y entramos por el poro.",
+   "inicio": 3.622,
+   "fin": 6.332
+  },
+  {
+   "tipo": "paso",
+   "voz": "Seca, la pasta es dura y casi sin agua.",
+   "muestra": "Lugar: DENTRO de un espagueti seco, corte transversal gigante como una cueva circular de color ámbar. Seis Granos (granitos de almidón crema con ojitos, del tamaño de canicas) apretados unos contra otros, cada uno con cara de apretado e incómodo; unos pocos puntitos azules (el 10 por ciento de agua, solo un par de gotitas diminutas) atrapados entre ellos, sin poder moverse. Paredes de proteína doradas como muro de ladrillos alrededor. Un cartel pequeño en la pared dice «SECA». Acciones: con «dura» los Granos hacen fuerza y se oye un crujido; con «casi no tiene agua» una gotita solitaria sale rodando y se encoge de hombros. Un Grano estornuda polvo. Transición: sale un chorro de agua caliente por la pared y la cámara se aleja a la olla.",
+   "inicio": 6.332,
+   "fin": 8.783
+  },
+  {
+   "tipo": "paso",
+   "voz": "En la olla, sus granitos de almidón empiezan a beber.",
+   "muestra": "Lugar: corte del baño termal en plena ebullición, vista lateral, agua turquesa con burbujas grandes que suben y vapor arriba. Espagui flota con medio cuerpo en el agua; a su lado, el corte de su interior sigue enseñándose como ventana en forma de lupa: los Granos crema. Cinco Gotas azules con ojitos entran por los poros de Espagui; los Granos las reciben con la boca abierta y las beben con pajitas de espagueti. Elementos: Espagui al centro grande, la ventana de la lupa a la derecha, burbujas, el reloj de pared pequeño del spa marcando el tiempo, la toalla rosa. Acciones: con «olla» una gran burbuja sube y estalla; con «granitos» la lupa se enfoca en los Granos; con «beber» los Granos sorben y se hinchan un poco, sacando la barriga. Transición: un Grano hinchado hace un hipo y la imagen salta al plano de la pregunta.",
+   "inicio": 8.783,
+   "fin": 11.299
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Cuánto puede beber un solo espagueti?",
+   "muestra": "Encuadre: plano medio, a ras del agua termal, con una gran burbuja-pregunta turquesa flotando. Espagui, ya blandito y un poco más grueso, con la bata medio mojada, mira a cámara de reojo con una pajita en la boca, con carita de «¿yo?». Alrededor, a ritmo de pregunta: una jarra medidora transparente de cocina en primer plano a la izquierda, una cuchara de madera que revuelve al fondo, tres Gotas que hacen cola con una toalla en la mano, vapor, azulejos. Acciones: con «cuánto» la jarra medidora aparece y se llena de rayitas; con «puede beber» Espagui sorbe más fuerte y la barriga se hincha otro poco; con «un solo espagueti» una lupa señala a Espagui con un gran signo de interrogación encima. Corte seco a la báscula.",
+   "inicio": 11.299,
+   "fin": 13.106
+  },
+  {
+   "tipo": "dato",
+   "voz": "¡Más que su peso! Cien gramos acaban en unos doscientos treinta.",
+   "muestra": "Lugar: la báscula de cocina vista desde arriba, plana y grande en el centro, sobre una encimera de madera clara con una toalla rosa al lado. Primero, sobre la báscula, un montoncito de espaguetis secos con bata; la pantalla digital marca 100. Después los espaguetis, ya cocidos y gordos, caen en un plato hondo grande sobre la báscula, que marca 230. Elementos: la báscula con pantalla grande, el plato hondo, Espagui mojado y feliz con la barriga hinchada, Calu (cuerpo entero) en el borde con los ojos muy abiertos y las manos en la cara, una columna azul que representa el agua añadida (más alta que el montón seco). Acciones: con «más que su peso» las Gotas llueven sobre el plato y la columna azul sube más alto que la seca; con «cien gramos secos» la cifra 100 parpadea; con «doscientos treinta» los números de la pantalla corren como un contador y se paran en 230 con un ding; Calu salta del susto. Transición: un chorro de vapor sale del plato y lo cubre todo.",
+   "inicio": 13.106,
+   "fin": 16.59
+  },
+  {
+   "tipo": "dato",
+   "voz": "Solo entra agua. Las calorías no cambian.",
+   "muestra": "Encuadre: el corte del baño termal otra vez, dividido en dos mitades iguales como un antes y después, separadas por una cinta de azulejo. A la izquierda, un espagueti seco con una pequeña llama naranja encima y la cifra «370»; a la derecha, el mismo espagueti cocido, mucho más gordo, con una llama del mismo tamaño y la misma cifra «370». Calu, de cuerpo entero, con un cuaderno, apunta el mismo número en las dos columnas y asiente con la cabeza. Elementos: las dos mitades, las Gotas azules que solo rodean al de la derecha (aparte de la llama), la etiqueta «SECA» y la etiqueta «COCIDA» colgadas arriba como letreros de vestuario, burbujas. Acciones: con «solo entra agua» las Gotas se meten en el de la derecha y se ve cómo se hincha, sin tocar la llama; con «las calorías no cambian» las dos llamas se comparan con una regla y miden igual, y Calu hace un gesto de ok con la mano. Transición: la regla se convierte en la cinta del cuaderno de Calu.",
+   "inicio": 16.59,
+   "fin": 18.848
+  },
+  {
+   "tipo": "giro",
+   "voz": "Y aquí se rompe tu cuenta.",
+   "muestra": "Lugar: la encimera de la cocina, vista desde arriba en diagonal, con una luz cálida de noche. Calu (cuerpo entero) sentado en un taburete delante del cuaderno de cuentas y la báscula; las dos etiquetas, «SECA» y «COCIDA», cuelgan una a cada lado de la pantalla como carteles de peligro. De pronto, un espagueti de bata sale corriendo del plato con el cuaderno de Calu en la mano; el cuaderno tiene números tachados y un rotulador que chilla. Elementos: Calu, la báscula, el plato hondo, las dos etiquetas, el cuaderno con garabatos, un rotulador rojo, vapor suave. Acciones: con «aquí» una flecha roja cae sobre el cuaderno y lo marca; con «se rompe» el cuaderno se parte por la mitad con un crujido y Calu da un salto atrás; con «tu cuenta» salen las cifras volando por el aire y aparece un gran signo de pregunta. Transición: una página arrancada vuela a la derecha y deja la báscula.",
+   "inicio": 18.848,
+   "fin": 20.525
+  },
+  {
+   "tipo": "giro",
+   "voz": "¿Y si pesas el plato cocido pero miras la etiqueta de la seca?",
+   "muestra": "Lugar: encimera de cocina, plano de tres cuartos, foco en la báscula. A la izquierda, Calu con un plato hondo de pasta cocida sobre la báscula y cara de «todo bien»; a la derecha, un paquete de pasta seca grande con la etiqueta «SECA» y el número 370 por cada 100 g. En medio, una flecha que une el plato cocido con el paquete seco, con un signo de «≠» en rojo. Elementos: el plato hondo con 230 en la pantalla de la báscula, el paquete con etiqueta enorme, Calu con el dedo en la etiqueta de la seca, un cuaderno abierto, y un Espagui mojado y gordo que niega con la cabeza y levanta una pancarta pequeña con «COCIDA». Acciones: con «pesas» la báscula marca 230 con un ding; con «el plato cocido» el plato humea; con «miras la etiqueta» Calu desliza el dedo hasta la etiqueta de la seca y Espagui sacude la cabeza; con «de la seca» el signo ≠ parpadea en rojo. Transición: la flecha roja se alarga y entra en el cuaderno.",
+   "inicio": 20.525,
+   "fin": 23.299
+  },
+  {
+   "tipo": "dato",
+   "voz": "Tu cuenta sale más del doble: calorías que nunca comiste.",
+   "muestra": "Encuadre: primer plano del cuaderno de Calu, abierto, con dos columnas dibujadas a mano: «lo que apuntas» y «lo que comiste». En la primera, una cifra enorme en rojo; en la segunda, una cifra menos de la mitad de grande, en verde. Elementos: el cuaderno, Calu a un lado con las manos en la cabeza, un plato de pasta cocida con la mitad de las calorías fantasma flotando encima como globos transparentes (calorías que nunca comió), un lápiz, el vapor del plato. Acciones: con «sale más del doble» la barra roja se alarga hasta medir más del doble que la verde; con «calorías» unos globos-fantasma con llamitas suben del plato y cuelgan sobre la cuenta; con «que nunca comiste» los globos se desinflan con un pfff y Calu mira el cuaderno con cara de «¿me estás tomando el pelo?». Transición: los globos desinflados caen y forman la silueta de un remitente de mensaje.",
+   "inicio": 23.299,
+   "fin": 26.525
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien apunta todo y no entiende por qué.",
+   "muestra": "Lugar: una cocina de noche con luz de lámpara amarilla, vista frontal. Calu, de cuerpo entero con delantal, sostiene un móvil grande con un mensaje de «enviar» y una flecha que sale volando hacia la derecha hacia otro personaje: una amiga (siluetas dibujadas, sin cara real) con un cuaderno lleno de números tachados y un lápiz mordido, sentada en la mesa. Elementos: el móvil de Calu con el icono de enviar, el cuaderno de la amiga, una taza, una báscula en la encimera, una luna en la ventana, la etiqueta «SECA» en la mano de Calu. Acciones: con «mándaselo» el móvil lanza una pasta voladora con una flecha hacia la amiga; con «apunta todo» el lápiz de la amiga escribe a toda velocidad; con «no entiende por qué» ella levanta las manos y sale un signo de pregunta de su cabeza. Transición: el signo de pregunta se desinfla sobre la mesa.",
+   "inicio": 26.525,
+   "fin": 28.977
+  },
+  {
+   "tipo": "regla",
+   "voz": "Pesa en seco, usa la etiqueta seca. Nunca las mezcles.",
+   "muestra": "Lugar: encimera de madera clara en plano cenital limpio, con luz de mañana. Elementos: la báscula en el centro con un puñado de espaguetis secos con bata encima y la pantalla marcando 100; a la izquierda, el paquete de pasta con la etiqueta «SECA» y un tic verde enorme; a la derecha, la etiqueta «COCIDA» con una cruz roja encima y una cuerda que la une con una tijera. Calu, de cuerpo entero, a un lado, cuelga la etiqueta «SECA» en la báscula con una pinza y levanta el pulgar. Acciones: con «pesa siempre en seco» los espaguetis secos bajan a la báscula y marcan 100; con «etiqueta seca» el tic verde parpadea junto al paquete; con «nunca las mezcles» Calu corta con la tijera la cuerda que unía las dos etiquetas y la cruz roja las separa. Transición: la tijera se cierra con un chasquido y la cámara sube.",
+   "inicio": 28.977,
+   "fin": 32.138
+  },
+  {
+   "tipo": "problema",
+   "voz": "Pesas, apuntas, pasas hambre y no sabes qué número falló.",
+   "muestra": "Lugar: una cocina de noche, luz azulada de ventana y una lámpara tenue, vista frontal baja. Calu, de cuerpo entero y delantal, sentado en el suelo con la espalda contra la nevera, con la barriga que ruge (onomatopeya), un cuaderno lleno de números tachados en el regazo y una báscula a su lado. Elementos: la nevera cerrada con imanes, la báscula, el cuaderno, un plato hondo de pasta ya fría, los números del cuaderno que flotan en el aire como moscas, un reloj de pared que marca las diez, la luna en la ventana. Acciones: con «pesas» la báscula chilla y la aguja baila; con «apuntas» el lápiz de Calu escribe y tacha; con «pasas hambre» su barriga hace un gran rugido y se agarra el estómago; con «no sabes cuál de tus números falló» los números flotan alrededor y Calu los mira con cara de cansancio; la cámara se acerca a su cara. Transición: la luz azul se cambia a cálida, con un ding.",
+   "inicio": 32.138,
+   "fin": 35.557
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru calorías y proteína ya vienen contadas, y dejas de adivinar.",
+   "muestra": "Lugar: la misma cocina, ahora con luz cálida de lámpara y el reloj marcando las diez y diez. Calu de cuerpo entero, de pie y sonriendo aliviado, sostiene un móvil grande con la pantalla de Caluru: se ve una comida con una tarjeta clara de calorías y proteína ya contadas, con dos cifras limpias. El cuaderno de números tachados cierra y se archiva en un cajón; la báscula descansa a un lado con una gorra de dormir. Elementos: Calu y el móvil grande en primer plano, el plato hondo de pasta humeante ya en la mesa, la nevera con imanes de fondo, el reloj, una taza de té, una luna tranquila. Acciones: con «Caluru» el móvil brilla con un destello y la tarjeta aparece; con «calorías y proteína ya vienen contadas» dos burbujas limpias con las cifras flotan y se posan en el plato; con «dejas de adivinar» Calu cierra el cuaderno de golpe y suelta un suspiro de alivio con una sonrisa. Transición: la cámara se acerca a la pantalla del móvil.",
+   "inicio": 35.557,
+   "fin": 39.074
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Lugar: la cocina cálida de la escena anterior, vista frontal. Calu de cuerpo entero, con el delantal, sostiene el móvil grande con una pantalla de Caluru y un globo de comentario con la palabra APP que sale de la pantalla y flota hacia el espectador; al otro lado, Espagui con bata y gordito saluda con una mano y sostiene un cartel pequeño «APP». Elementos: Calu y el móvil grande, el cartel APP, Espagui, el plato de pasta humeante en la mesa, la báscula dormida en el fondo, el icono de Caluru. Acciones: con «Si tienes iPhone» Calu levanta el móvil y se ilumina; con «comenta APP» el globo con APP crece y rebota; con «y te envío Caluru» el icono de Caluru sale volando del móvil hacia el espectador con un destello. Cierra con Calu guiñando un ojo y un último vapor del plato.",
+   "inicio": 39.074,
+   "fin": 42.58
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "Cien",
+   "inicio": 0.0,
+   "fin": 0.107
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 0.129,
+   "fin": 0.452
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.484,
+   "fin": 0.516
+  },
+  {
+   "palabra": "pasta",
+   "inicio": 0.645,
+   "fin": 0.903
+  },
+  {
+   "palabra": "se",
+   "inicio": 0.968,
+   "fin": 1.032
+  },
+  {
+   "palabra": "convierten",
+   "inicio": 1.097,
+   "fin": 1.419
+  },
+  {
+   "palabra": "en",
+   "inicio": 1.484,
+   "fin": 1.548
+  },
+  {
+   "palabra": "doscientos",
+   "inicio": 1.645,
+   "fin": 2.129
+  },
+  {
+   "palabra": "treinta.",
+   "inicio": 2.161,
+   "fin": 2.774
+  },
+  {
+   "palabra": "¿Cuáles",
+   "inicio": 2.796,
+   "fin": 2.968
+  },
+  {
+   "palabra": "cuentas?",
+   "inicio": 3.032,
+   "fin": 3.581
+  },
+  {
+   "palabra": "Verás",
+   "inicio": 3.742,
+   "fin": 3.935
+  },
+  {
+   "palabra": "qué",
+   "inicio": 4.065,
+   "fin": 4.129
+  },
+  {
+   "palabra": "se",
+   "inicio": 4.194,
+   "fin": 4.323
+  },
+  {
+   "palabra": "cuela",
+   "inicio": 4.355,
+   "fin": 4.516
+  },
+  {
+   "palabra": "en",
+   "inicio": 4.548,
+   "fin": 4.581
+  },
+  {
+   "palabra": "el",
+   "inicio": 4.613,
+   "fin": 4.645
+  },
+  {
+   "palabra": "espagueti",
+   "inicio": 4.71,
+   "fin": 5.161
+  },
+  {
+   "palabra": "y",
+   "inicio": 5.226,
+   "fin": 5.355
+  },
+  {
+   "palabra": "cambia",
+   "inicio": 5.441,
+   "fin": 5.613
+  },
+  {
+   "palabra": "tu",
+   "inicio": 5.645,
+   "fin": 5.677
+  },
+  {
+   "palabra": "cuenta.",
+   "inicio": 5.742,
+   "fin": 6.065
+  },
+  {
+   "palabra": "Seca,",
+   "inicio": 6.452,
+   "fin": 6.903
+  },
+  {
+   "palabra": "la",
+   "inicio": 6.968,
+   "fin": 7.032
+  },
+  {
+   "palabra": "pasta",
+   "inicio": 7.097,
+   "fin": 7.29
+  },
+  {
+   "palabra": "es",
+   "inicio": 7.355,
+   "fin": 7.419
+  },
+  {
+   "palabra": "dura",
+   "inicio": 7.484,
+   "fin": 7.677
+  },
+  {
+   "palabra": "y",
+   "inicio": 7.806,
+   "fin": 7.871
+  },
+  {
+   "palabra": "casi",
+   "inicio": 7.935,
+   "fin": 8.194
+  },
+  {
+   "palabra": "sin",
+   "inicio": 8.258,
+   "fin": 8.387
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 8.452,
+   "fin": 8.774
+  },
+  {
+   "palabra": "En",
+   "inicio": 8.903,
+   "fin": 8.968
+  },
+  {
+   "palabra": "la",
+   "inicio": 9.032,
+   "fin": 9.097
+  },
+  {
+   "palabra": "olla,",
+   "inicio": 9.161,
+   "fin": 9.484
+  },
+  {
+   "palabra": "sus",
+   "inicio": 9.548,
+   "fin": 9.613
+  },
+  {
+   "palabra": "granitos",
+   "inicio": 9.677,
+   "fin": 9.935
+  },
+  {
+   "palabra": "de",
+   "inicio": 9.968,
+   "fin": 10.0
+  },
+  {
+   "palabra": "almidón",
+   "inicio": 10.065,
+   "fin": 10.323
+  },
+  {
+   "palabra": "empiezan",
+   "inicio": 10.387,
+   "fin": 10.774
+  },
+  {
+   "palabra": "a",
+   "inicio": 10.806,
+   "fin": 10.839
+  },
+  {
+   "palabra": "beber.",
+   "inicio": 10.871,
+   "fin": 11.161
+  },
+  {
+   "palabra": "¿Cuánto",
+   "inicio": 11.419,
+   "fin": 11.677
+  },
+  {
+   "palabra": "puede",
+   "inicio": 11.742,
+   "fin": 11.871
+  },
+  {
+   "palabra": "beber",
+   "inicio": 11.935,
+   "fin": 12.129
+  },
+  {
+   "palabra": "un",
+   "inicio": 12.194,
+   "fin": 12.258
+  },
+  {
+   "palabra": "solo",
+   "inicio": 12.323,
+   "fin": 12.452
+  },
+  {
+   "palabra": "espagueti?",
+   "inicio": 12.516,
+   "fin": 12.968
+  },
+  {
+   "palabra": "¡Más",
+   "inicio": 13.226,
+   "fin": 13.484
+  },
+  {
+   "palabra": "que",
+   "inicio": 13.516,
+   "fin": 13.548
+  },
+  {
+   "palabra": "su",
+   "inicio": 13.613,
+   "fin": 13.742
+  },
+  {
+   "palabra": "peso!",
+   "inicio": 13.806,
+   "fin": 14.129
+  },
+  {
+   "palabra": "Cien",
+   "inicio": 14.387,
+   "fin": 14.516
+  },
+  {
+   "palabra": "gramos",
+   "inicio": 14.581,
+   "fin": 14.839
+  },
+  {
+   "palabra": "acaban",
+   "inicio": 14.903,
+   "fin": 15.161
+  },
+  {
+   "palabra": "en",
+   "inicio": 15.226,
+   "fin": 15.29
+  },
+  {
+   "palabra": "unos",
+   "inicio": 15.387,
+   "fin": 15.484
+  },
+  {
+   "palabra": "doscientos",
+   "inicio": 15.548,
+   "fin": 15.935
+  },
+  {
+   "palabra": "treinta.",
+   "inicio": 16.065,
+   "fin": 16.645
+  },
+  {
+   "palabra": "Solo",
+   "inicio": 16.71,
+   "fin": 16.903
+  },
+  {
+   "palabra": "entra",
+   "inicio": 16.968,
+   "fin": 17.161
+  },
+  {
+   "palabra": "agua.",
+   "inicio": 17.226,
+   "fin": 17.484
+  },
+  {
+   "palabra": "Las",
+   "inicio": 17.677,
+   "fin": 17.806
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 17.871,
+   "fin": 18.258
+  },
+  {
+   "palabra": "no",
+   "inicio": 18.323,
+   "fin": 18.387
+  },
+  {
+   "palabra": "cambian.",
+   "inicio": 18.452,
+   "fin": 18.871
+  },
+  {
+   "palabra": "Y",
+   "inicio": 18.968,
+   "fin": 19.032
+  },
+  {
+   "palabra": "aquí",
+   "inicio": 19.097,
+   "fin": 19.355
+  },
+  {
+   "palabra": "se",
+   "inicio": 19.484,
+   "fin": 19.548
+  },
+  {
+   "palabra": "rompe",
+   "inicio": 19.677,
+   "fin": 19.871
+  },
+  {
+   "palabra": "tu",
+   "inicio": 19.935,
+   "fin": 20.0
+  },
+  {
+   "palabra": "cuenta.",
+   "inicio": 20.065,
+   "fin": 20.484
+  },
+  {
+   "palabra": "¿Y",
+   "inicio": 20.645,
+   "fin": 20.71
+  },
+  {
+   "palabra": "si",
+   "inicio": 20.774,
+   "fin": 20.839
+  },
+  {
+   "palabra": "pesas",
+   "inicio": 20.903,
+   "fin": 21.097
+  },
+  {
+   "palabra": "el",
+   "inicio": 21.129,
+   "fin": 21.161
+  },
+  {
+   "palabra": "plato",
+   "inicio": 21.226,
+   "fin": 21.419
+  },
+  {
+   "palabra": "cocido",
+   "inicio": 21.484,
+   "fin": 21.742
+  },
+  {
+   "palabra": "pero",
+   "inicio": 21.871,
+   "fin": 22.0
+  },
+  {
+   "palabra": "miras",
+   "inicio": 22.065,
+   "fin": 22.258
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.29,
+   "fin": 22.323
+  },
+  {
+   "palabra": "etiqueta",
+   "inicio": 22.387,
+   "fin": 22.71
+  },
+  {
+   "palabra": "de",
+   "inicio": 22.742,
+   "fin": 22.774
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.806,
+   "fin": 22.839
+  },
+  {
+   "palabra": "seca?",
+   "inicio": 22.903,
+   "fin": 23.161
+  },
+  {
+   "palabra": "Tu",
+   "inicio": 23.419,
+   "fin": 23.484
+  },
+  {
+   "palabra": "cuenta",
+   "inicio": 23.548,
+   "fin": 23.806
+  },
+  {
+   "palabra": "sale",
+   "inicio": 23.871,
+   "fin": 24.065
+  },
+  {
+   "palabra": "más",
+   "inicio": 24.194,
+   "fin": 24.323
+  },
+  {
+   "palabra": "del",
+   "inicio": 24.387,
+   "fin": 24.516
+  },
+  {
+   "palabra": "doble:",
+   "inicio": 24.581,
+   "fin": 25.032
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 25.097,
+   "fin": 25.419
+  },
+  {
+   "palabra": "que",
+   "inicio": 25.484,
+   "fin": 25.548
+  },
+  {
+   "palabra": "nunca",
+   "inicio": 25.677,
+   "fin": 25.935
+  },
+  {
+   "palabra": "comiste.",
+   "inicio": 26.0,
+   "fin": 26.516
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 26.645,
+   "fin": 27.032
+  },
+  {
+   "palabra": "a",
+   "inicio": 27.054,
+   "fin": 27.075
+  },
+  {
+   "palabra": "quien",
+   "inicio": 27.097,
+   "fin": 27.226
+  },
+  {
+   "palabra": "apunta",
+   "inicio": 27.29,
+   "fin": 27.548
+  },
+  {
+   "palabra": "todo",
+   "inicio": 27.613,
+   "fin": 27.806
+  },
+  {
+   "palabra": "y",
+   "inicio": 27.871,
+   "fin": 27.935
+  },
+  {
+   "palabra": "no",
+   "inicio": 28.0,
+   "fin": 28.065
+  },
+  {
+   "palabra": "entiende",
+   "inicio": 28.129,
+   "fin": 28.452
+  },
+  {
+   "palabra": "por",
+   "inicio": 28.516,
+   "fin": 28.645
+  },
+  {
+   "palabra": "qué.",
+   "inicio": 28.71,
+   "fin": 28.839
+  },
+  {
+   "palabra": "Pesa",
+   "inicio": 29.097,
+   "fin": 29.355
+  },
+  {
+   "palabra": "en",
+   "inicio": 29.387,
+   "fin": 29.419
+  },
+  {
+   "palabra": "seco,",
+   "inicio": 29.484,
+   "fin": 29.935
+  },
+  {
+   "palabra": "usa",
+   "inicio": 30.032,
+   "fin": 30.129
+  },
+  {
+   "palabra": "la",
+   "inicio": 30.161,
+   "fin": 30.194
+  },
+  {
+   "palabra": "etiqueta",
+   "inicio": 30.258,
+   "fin": 30.581
+  },
+  {
+   "palabra": "seca.",
+   "inicio": 30.645,
+   "fin": 30.903
+  },
+  {
+   "palabra": "Nunca",
+   "inicio": 31.161,
+   "fin": 31.419
+  },
+  {
+   "palabra": "las",
+   "inicio": 31.484,
+   "fin": 31.548
+  },
+  {
+   "palabra": "mezcles.",
+   "inicio": 31.613,
+   "fin": 32.129
+  },
+  {
+   "palabra": "Pesas,",
+   "inicio": 32.258,
+   "fin": 32.774
+  },
+  {
+   "palabra": "apuntas,",
+   "inicio": 32.871,
+   "fin": 33.419
+  },
+  {
+   "palabra": "pasas",
+   "inicio": 33.516,
+   "fin": 33.742
+  },
+  {
+   "palabra": "hambre",
+   "inicio": 33.774,
+   "fin": 34.0
+  },
+  {
+   "palabra": "y",
+   "inicio": 34.065,
+   "fin": 34.129
+  },
+  {
+   "palabra": "no",
+   "inicio": 34.194,
+   "fin": 34.258
+  },
+  {
+   "palabra": "sabes",
+   "inicio": 34.387,
+   "fin": 34.645
+  },
+  {
+   "palabra": "qué",
+   "inicio": 34.71,
+   "fin": 34.774
+  },
+  {
+   "palabra": "número",
+   "inicio": 34.839,
+   "fin": 35.097
+  },
+  {
+   "palabra": "falló.",
+   "inicio": 35.194,
+   "fin": 35.613
+  },
+  {
+   "palabra": "Con",
+   "inicio": 35.677,
+   "fin": 35.742
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 35.806,
+   "fin": 36.065
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 36.129,
+   "fin": 36.452
+  },
+  {
+   "palabra": "y",
+   "inicio": 36.473,
+   "fin": 36.494
+  },
+  {
+   "palabra": "proteína",
+   "inicio": 36.516,
+   "fin": 36.903
+  },
+  {
+   "palabra": "ya",
+   "inicio": 37.032,
+   "fin": 37.161
+  },
+  {
+   "palabra": "vienen",
+   "inicio": 37.226,
+   "fin": 37.484
+  },
+  {
+   "palabra": "contadas,",
+   "inicio": 37.581,
+   "fin": 38.065
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.097,
+   "fin": 38.129
+  },
+  {
+   "palabra": "dejas",
+   "inicio": 38.194,
+   "fin": 38.452
+  },
+  {
+   "palabra": "de",
+   "inicio": 38.484,
+   "fin": 38.516
+  },
+  {
+   "palabra": "adivinar.",
+   "inicio": 38.548,
+   "fin": 39.161
+  },
+  {
+   "palabra": "Si",
+   "inicio": 39.194,
+   "fin": 39.226
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 39.29,
+   "fin": 39.484
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 39.548,
+   "fin": 39.935
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 40.0,
+   "fin": 40.258
+  },
+  {
+   "palabra": "APP",
+   "inicio": 40.323,
+   "fin": 40.581
+  },
+  {
+   "palabra": "y",
+   "inicio": 40.645,
+   "fin": 40.677
+  },
+  {
+   "palabra": "te",
+   "inicio": 40.71,
+   "fin": 40.774
+  },
+  {
+   "palabra": "envío",
+   "inicio": 40.839,
+   "fin": 41.032
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 41.097,
+   "fin": 41.677
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
