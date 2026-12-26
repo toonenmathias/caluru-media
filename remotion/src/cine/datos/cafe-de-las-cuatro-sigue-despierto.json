@@ -1,0 +1,827 @@
+{
+ "id": "cafe-de-las-cuatro-sigue-despierto",
+ "fondo": "crema",
+ "audio": "audio/cafe-de-las-cuatro-sigue-despierto.mp3",
+ "duracion": 40.51,
+ "escenas": [
+  {
+   "tipo": "hook",
+   "voz": "¿Tu café de las cuatro sigue despierto a medianoche?",
+   "muestra": "Lugar: cocina vista de frente con una ventana grande; luz naranja de tarde. Elementos: reloj de pared enorme en 4:00 (arriba a la derecha), Cafetín la taza (centro, grande, con carita nerviosa y vapor), un plato con galleta al lado (pequeño), tres Chispas amarillas con ojitos en el borde de la taza, cielo de ventana. Acciones: al decir «cuatro» la aguja marca las 4 y el reloj suena (tic); al decir «medianoche» el cielo de la ventana vira de golpe a azul índigo con luna y las Chispas abren los ojos de par en par; Cafetín traga saliva. Transición: la cámara se mete por el vapor hacia dentro de la taza.",
+   "inicio": 0.0,
+   "fin": 2.267
+  },
+  {
+   "tipo": "golpe",
+   "voz": "Mira tu taza por dentro: el final sorprende.",
+   "muestra": "Lugar: corte transversal de la taza, como un acuario de café marrón visto de lado, con la superficie crema arriba. Elementos: Cafetín (carita grande en la pared de la taza), seis Chispas amarillas nadando con ojitos, granos de café flotando, una lupa dibujada que entra por la derecha, un signo de interrogación brillando al fondo y sobre él una lunita pequeña. Acciones: al decir «taza» aparece la lupa que agranda a una Chispa; al decir «final» la lunita parpadea y las Chispas guiñan. Transición: la lupa se vuelve círculo y se abre hacia el reloj.",
+   "inicio": 2.267,
+   "fin": 5.041
+  },
+  {
+   "tipo": "dato",
+   "voz": "Las cuatro: llega el bajón, hayas comido o no.",
+   "muestra": "Lugar: oficina doméstica vista a ras de mesa, un escritorio con ventana naranja al fondo. Elementos: una persona caricaturizada (centro, grande) con la cabeza apoyada en la mano, ojeras y ojos medio cerrados, reloj de pared en 4:00 arriba, portátil abierto, una taza vacía a su lado (Cafetín con carita triste), una barra de energía sobre su cabeza, una curva de valle dibujada en el reloj, un plato tachado. Acciones: al decir «bajón» la barra de energía cae, la curva baja y la cabeza se inclina; al decir «hayas comido o no» aparece un plato vacío tachado y la curva baja igual; Cafetín levanta la mano pidiendo turno. Transición: el valle de la curva se abre como una puerta hacia la platea del cerebro.",
+   "inicio": 5.041,
+   "fin": 7.88
+  },
+  {
+   "tipo": "giro",
+   "voz": "Y el café no da energía: tapa tu señal de sueño.",
+   "muestra": "Lugar: dentro del cerebro dibujado como una platea de teatro con una fila de sillitas moradas pegadas a una pared de neuronas. Elementos: cuatro Sueñitos (nubecitas lilas con Z y bostezo) en fila a la izquierda, seis Chispas amarillas, cuatro sillitas, un cartel luminoso arriba que dice «SUEÑO», una neurona grande al fondo con carita. Acciones: al decir «no da energía» un letrero «energía» aparece tachado; al decir «tapa» las Chispas corren y se sientan en las sillas antes que los Sueñitos, que se quedan de pie confundidos; el cartel «SUEÑO» se apaga. Transición: un Sueñito se asoma por la cortina del teatro y la cortina se abre a la noche.",
+   "inicio": 7.88,
+   "fin": 10.719
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero ¿sigue ahí cuando te acuestas?",
+   "muestra": "Lugar: dormitorio a las doce visto desde los pies de la cama, ventana azul índigo con luna. Elementos: persona acostada con ojos abiertos mirando al techo (centro), reloj de mesilla en 24:00, tres Chispas amarillas despiertas flotando sobre la almohada, un Sueñito pequeño intentando entrar por la puerta y rebotando, la taza Cafetín en la mesilla vacía con un último hilo de vapor. Acciones: al decir «sigue ahí» las Chispas se giran hacia cámara y encienden sus ojitos; al decir «acuestas» la persona se tapa con la manta y suena un tic del reloj. Transición: un signo de interrogación gigante se llena de luz y se convierte en el cuaderno de un estudio.",
+   "inicio": 10.719,
+   "fin": 12.654
+  },
+  {
+   "tipo": "paso",
+   "voz": "Un estudio pequeño dio cafeína fuerte seis horas antes de acostarse.",
+   "muestra": "Lugar: sala de ensayo con una mesa y un tablero de reloj grande, vista un poco desde arriba. Elementos: doce figuritas sentadas alrededor de una mesa redonda (pequeñas, con carita), una pastilla grande amarilla con una Chispa dibujada sobre ella (centro), un reloj enorme con un arco marcado que retrocede seis horas desde la cama, una cama dibujada al final, una libreta con un portapapeles. Acciones: al decir «pequeño» las doce figuritas se alzan; al decir «seis horas» el arco del reloj se pinta del tramo de las 6 horas con una flecha; al decir «acostarse» la pastilla vuela y cae en la mano de una de las figuras. Transición: la cama se desliza hacia dentro de la pantalla y se oscurece.",
+   "inicio": 12.654,
+   "fin": 15.88
+  },
+  {
+   "tipo": "dato",
+   "voz": "Resultado: más de una hora menos de sueño.",
+   "muestra": "Lugar: gráfica dibujada a modo de dos camas largas vistas de lado, una encima de otra, bajo un cielo nocturno. Elementos: cama superior con una barra azul larga de sueño (sin cafeína), cama inferior con barra más corta y un hueco vacío al final marcado con reloj de arena, un cartel de «1 h» entre ambas, una Chispa sentada en el hueco con cara de culpable, dos Sueñitos tristes mirando el hueco. Acciones: al decir «más de una hora» la barra inferior se acorta con un tijeretazo y el hueco aparece con el cartel «1 h»; al decir «menos de sueño» los Sueñitos suspiran y la Chispa se encoge. Transición: la Chispa salta de la barra a un estante de cocina.",
+   "inicio": 15.88,
+   "fin": 18.332
+  },
+  {
+   "tipo": "giro",
+   "voz": "Pero falta lo escondido: no solo está en el café.",
+   "muestra": "Lugar: estante de cocina de madera visto de frente, con una linterna dibujada iluminando. Elementos: bote de té con carita, lata de cola con carita sonriente, tableta de chocolate con carita, Cafetín en la esquina mirando sorprendido, una Chispa escondida detrás de cada objeto con solo los ojos visibles, un cartel de «¿quién más?» arriba. Acciones: al decir «escondido» la luz de la linterna recorre el estante y se apagan las luces; al decir «no solo» cada Chispa asoma con un guiño; Cafetín da un respingo. Transición: las Chispas se meten en una bolsa de merienda.",
+   "inicio": 18.332,
+   "fin": 20.848
+  },
+  {
+   "tipo": "dato",
+   "voz": "Té, cola y chocolate también la traen.",
+   "muestra": "Lugar: mesa de merienda vista desde arriba con luz naranja de ventana. Elementos: taza de té humeante (izquierda), vaso de cola con hielo y burbujas (centro), cuadrados de chocolate (derecha), una galleta, un plato de fruta pequeño, una Chispa sentada en cada alimento con ojitos y su etiqueta «cafeína», una manita que coge la merienda, un reloj pequeño en las 5. Acciones: al decir «té» sale una Chispa con la taza; al decir «cola» otra con burbujas; al decir «chocolate» otra con un cuadrito; al decir «merienda cuenta» las tres se alinean y suena una campanita. Transición: las tres Chispas suben a la luna de la ventana.",
+   "inicio": 20.848,
+   "fin": 23.17
+  },
+  {
+   "tipo": "paso",
+   "voz": "El café de las cuatro puede ser el desvelo de las doce.",
+   "muestra": "Lugar: partición de pantalla dividida en diagonal, a la izquierda la ventana naranja de las 4, a la derecha la ventana índigo de las 12. Elementos: Cafetín a la izquierda (grande, sonriente), a la derecha la persona despierta en la cama con la Chispa guiñando sobre su nariz, reloj a las 4 y reloj a las 12, un hilo de vapor que cruza la diagonal uniendo ambos lados, una luna grande con ojeras, un signo de «=» luminoso. Acciones: al decir «cuatro» el lado izquierdo brilla; al decir «doce» el lado derecho brilla; el hilo de vapor se tensa y la Chispa guiña a cámara al decir «desvelo». Transición: un golpe de claridad que abre la mañana.",
+   "inicio": 23.17,
+   "fin": 25.59
+  },
+  {
+   "tipo": "envia",
+   "voz": "Mándaselo a quien toma café a las seis y no duerme.",
+   "muestra": "Lugar: salón de casa visto a ras de sofá, luz tenue de lámpara y móvil. Elementos: un amigo caricaturizado en pijama (centro) sentado con una taza enorme de café a las 6 en el reloj, una manta, ojeras grandes, la mano de quien mira que le acerca un móvil con flecha, una burbuja de chat con el icono de enviar, Cafetín sonriente en la taza. Acciones: al decir «mándaselo» la flecha del móvil vuela hacia el amigo; al decir «seis» el reloj de pared marca las 6 y el amigo levanta la taza orgulloso; al decir «no duerme» le salen ojeras y una Z tachada. Transición: la burbuja de chat se hace un recuadro de lista.",
+   "inicio": 25.59,
+   "fin": 28.009
+  },
+  {
+   "tipo": "regla",
+   "voz": "Hoy, último café con horas de margen.",
+   "muestra": "Lugar: cocina a media tarde, vista frontal, cafetera con carita. Elementos: un calendario de pared con el día de hoy marcado, la persona (centro) poniendo una taza en el estante superior con una etiqueta «último café», un reloj grande con un arco largo entre el café y la cama dibujada pequeñita a la derecha, tres Chispas despidiéndose con la mano, una cafetera enchufada que se apaga. Acciones: al decir «prueba hoy» el día se marca con un círculo; al decir «último café» la taza se coloca en el estante y se apaga la luz de la cafetera; al decir «bastantes horas» el arco del reloj se rellena de color. Transición: la cafetera apagada se vuelve el botón de un móvil.",
+   "inicio": 28.009,
+   "fin": 30.203
+  },
+  {
+   "tipo": "problema",
+   "voz": "Son las cuatro, estás fundido y ni recuerdas qué comiste.",
+   "muestra": "Lugar: escritorio a las 4:00 con luz naranja, visto de frente cercano. Elementos: persona con cara de agotada con la frente en la mano (centro), reloj en 4:00, una nube de pensamiento llena de signos de interrogación sobre su cabeza con un plato borroso dentro, libreta con apuntes tachados, una taza de café vacía, un móvil bocabajo. Acciones: al decir «fundido» la persona se desploma sobre la mesa; al decir «ni recuerdas» el plato en la nube se desdibuja y aparecen más interrogantes; la libreta se llena de tachones. Transición: una mano coge el móvil y la pantalla se enciende.",
+   "inicio": 30.203,
+   "fin": 33.235
+  },
+  {
+   "tipo": "caluru",
+   "voz": "Con Caluru fotografías el plato, ves calorías y proteína, y dejas de adivinar.",
+   "muestra": "Lugar: la misma mesa de la escena anterior, ahora con luz cálida y limpia. Elementos: la persona con cara de alivio y sonrisa (a la izquierda), un móvil grande (centro-derecha) con la pantalla mostrando una foto de un plato (arroz, pollo y ensalada) con un marco de enfoque, y debajo dos cifras con el icono de calorías y el de proteína, un check verde, la taza de café sonriente al fondo, el reloj en 4:00 con luz tranquila. Acciones: al decir «fotografías» sonido de clic y el marco se cierra sobre el plato; al decir «calorías y proteína» las dos cifras aparecen con un ding; al decir «dejas de adivinar» desaparecen los interrogantes y la persona respira aliviada. Transición: el móvil crece hasta llenar la pantalla para el cierre.",
+   "inicio": 33.235,
+   "fin": 37.009
+  },
+  {
+   "tipo": "cta",
+   "voz": "Si tienes iPhone, comenta APP y te envío Caluru.",
+   "muestra": "Lugar: fondo crema liso con un cielo suave de tarde que baja a lila, con sol y luna pequeñas. Elementos: iPhone grande al centro con el icono de Caluru brillando, la burbuja de comentario con la palabra APP escrita (a la derecha), una manita que escribe, Cafetín y una Chispa saludando a los lados, el texto de la llamada a la acción abajo. Acciones: al decir «iPhone» el móvil entra con un rebote; al decir «comenta APP» la burbuja con APP aparece con un plop; al decir «te envío» una flecha lleva el icono desde el móvil hacia fuera de la pantalla. Cierre: Cafetín y la Chispa se despiden y las luces se atenúan.",
+   "inicio": 37.009,
+   "fin": 40.51
+  }
+ ],
+ "palabras": [
+  {
+   "palabra": "¿Tu",
+   "inicio": 0.0,
+   "fin": 0.129
+  },
+  {
+   "palabra": "café",
+   "inicio": 0.194,
+   "fin": 0.323
+  },
+  {
+   "palabra": "de",
+   "inicio": 0.355,
+   "fin": 0.387
+  },
+  {
+   "palabra": "las",
+   "inicio": 0.452,
+   "fin": 0.516
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 0.581,
+   "fin": 0.839
+  },
+  {
+   "palabra": "sigue",
+   "inicio": 0.903,
+   "fin": 1.097
+  },
+  {
+   "palabra": "despierto",
+   "inicio": 1.161,
+   "fin": 1.484
+  },
+  {
+   "palabra": "a",
+   "inicio": 1.548,
+   "fin": 1.581
+  },
+  {
+   "palabra": "medianoche?",
+   "inicio": 1.613,
+   "fin": 2.129
+  },
+  {
+   "palabra": "Mira",
+   "inicio": 2.387,
+   "fin": 2.581
+  },
+  {
+   "palabra": "tu",
+   "inicio": 2.645,
+   "fin": 2.71
+  },
+  {
+   "palabra": "taza",
+   "inicio": 2.774,
+   "fin": 2.968
+  },
+  {
+   "palabra": "por",
+   "inicio": 3.032,
+   "fin": 3.097
+  },
+  {
+   "palabra": "dentro:",
+   "inicio": 3.161,
+   "fin": 3.677
+  },
+  {
+   "palabra": "el",
+   "inicio": 3.742,
+   "fin": 3.806
+  },
+  {
+   "palabra": "final",
+   "inicio": 3.871,
+   "fin": 4.129
+  },
+  {
+   "palabra": "sorprende.",
+   "inicio": 4.194,
+   "fin": 4.774
+  },
+  {
+   "palabra": "Las",
+   "inicio": 5.161,
+   "fin": 5.29
+  },
+  {
+   "palabra": "cuatro:",
+   "inicio": 5.355,
+   "fin": 5.871
+  },
+  {
+   "palabra": "llega",
+   "inicio": 5.935,
+   "fin": 6.129
+  },
+  {
+   "palabra": "el",
+   "inicio": 6.161,
+   "fin": 6.194
+  },
+  {
+   "palabra": "bajón,",
+   "inicio": 6.258,
+   "fin": 6.71
+  },
+  {
+   "palabra": "hayas",
+   "inicio": 6.806,
+   "fin": 7.032
+  },
+  {
+   "palabra": "comido",
+   "inicio": 7.097,
+   "fin": 7.355
+  },
+  {
+   "palabra": "o",
+   "inicio": 7.419,
+   "fin": 7.484
+  },
+  {
+   "palabra": "no.",
+   "inicio": 7.548,
+   "fin": 7.742
+  },
+  {
+   "palabra": "Y",
+   "inicio": 8.0,
+   "fin": 8.032
+  },
+  {
+   "palabra": "el",
+   "inicio": 8.065,
+   "fin": 8.129
+  },
+  {
+   "palabra": "café",
+   "inicio": 8.194,
+   "fin": 8.452
+  },
+  {
+   "palabra": "no",
+   "inicio": 8.581,
+   "fin": 8.645
+  },
+  {
+   "palabra": "da",
+   "inicio": 8.71,
+   "fin": 8.774
+  },
+  {
+   "palabra": "energía:",
+   "inicio": 8.839,
+   "fin": 9.419
+  },
+  {
+   "palabra": "tapa",
+   "inicio": 9.452,
+   "fin": 9.613
+  },
+  {
+   "palabra": "tu",
+   "inicio": 9.677,
+   "fin": 9.806
+  },
+  {
+   "palabra": "señal",
+   "inicio": 9.903,
+   "fin": 10.129
+  },
+  {
+   "palabra": "de",
+   "inicio": 10.194,
+   "fin": 10.258
+  },
+  {
+   "palabra": "sueño.",
+   "inicio": 10.323,
+   "fin": 10.71
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 10.839,
+   "fin": 11.097
+  },
+  {
+   "palabra": "¿sigue",
+   "inicio": 11.29,
+   "fin": 11.548
+  },
+  {
+   "palabra": "ahí",
+   "inicio": 11.613,
+   "fin": 11.742
+  },
+  {
+   "palabra": "cuando",
+   "inicio": 11.806,
+   "fin": 11.935
+  },
+  {
+   "palabra": "te",
+   "inicio": 12.0,
+   "fin": 12.032
+  },
+  {
+   "palabra": "acuestas?",
+   "inicio": 12.065,
+   "fin": 12.516
+  },
+  {
+   "palabra": "Un",
+   "inicio": 12.774,
+   "fin": 12.839
+  },
+  {
+   "palabra": "estudio",
+   "inicio": 12.903,
+   "fin": 13.097
+  },
+  {
+   "palabra": "pequeño",
+   "inicio": 13.161,
+   "fin": 13.484
+  },
+  {
+   "palabra": "dio",
+   "inicio": 13.548,
+   "fin": 13.613
+  },
+  {
+   "palabra": "cafeína",
+   "inicio": 13.677,
+   "fin": 14.0
+  },
+  {
+   "palabra": "fuerte",
+   "inicio": 14.065,
+   "fin": 14.387
+  },
+  {
+   "palabra": "seis",
+   "inicio": 14.452,
+   "fin": 14.645
+  },
+  {
+   "palabra": "horas",
+   "inicio": 14.71,
+   "fin": 14.903
+  },
+  {
+   "palabra": "antes",
+   "inicio": 15.032,
+   "fin": 15.161
+  },
+  {
+   "palabra": "de",
+   "inicio": 15.194,
+   "fin": 15.226
+  },
+  {
+   "palabra": "acostarse.",
+   "inicio": 15.29,
+   "fin": 15.871
+  },
+  {
+   "palabra": "Resultado:",
+   "inicio": 16.0,
+   "fin": 16.645
+  },
+  {
+   "palabra": "más",
+   "inicio": 16.71,
+   "fin": 16.839
+  },
+  {
+   "palabra": "de",
+   "inicio": 16.903,
+   "fin": 16.968
+  },
+  {
+   "palabra": "una",
+   "inicio": 17.032,
+   "fin": 17.161
+  },
+  {
+   "palabra": "hora",
+   "inicio": 17.226,
+   "fin": 17.355
+  },
+  {
+   "palabra": "menos",
+   "inicio": 17.484,
+   "fin": 17.677
+  },
+  {
+   "palabra": "de",
+   "inicio": 17.742,
+   "fin": 17.806
+  },
+  {
+   "palabra": "sueño.",
+   "inicio": 17.871,
+   "fin": 18.194
+  },
+  {
+   "palabra": "Pero",
+   "inicio": 18.452,
+   "fin": 18.581
+  },
+  {
+   "palabra": "falta",
+   "inicio": 18.645,
+   "fin": 18.839
+  },
+  {
+   "palabra": "lo",
+   "inicio": 18.871,
+   "fin": 18.903
+  },
+  {
+   "palabra": "escondido:",
+   "inicio": 18.968,
+   "fin": 19.613
+  },
+  {
+   "palabra": "no",
+   "inicio": 19.677,
+   "fin": 19.742
+  },
+  {
+   "palabra": "solo",
+   "inicio": 19.871,
+   "fin": 20.065
+  },
+  {
+   "palabra": "está",
+   "inicio": 20.129,
+   "fin": 20.258
+  },
+  {
+   "palabra": "en",
+   "inicio": 20.29,
+   "fin": 20.323
+  },
+  {
+   "palabra": "el",
+   "inicio": 20.355,
+   "fin": 20.387
+  },
+  {
+   "palabra": "café.",
+   "inicio": 20.452,
+   "fin": 20.839
+  },
+  {
+   "palabra": "Té,",
+   "inicio": 20.968,
+   "fin": 21.29
+  },
+  {
+   "palabra": "cola",
+   "inicio": 21.355,
+   "fin": 21.613
+  },
+  {
+   "palabra": "y",
+   "inicio": 21.635,
+   "fin": 21.656
+  },
+  {
+   "palabra": "chocolate",
+   "inicio": 21.677,
+   "fin": 22.129
+  },
+  {
+   "palabra": "también",
+   "inicio": 22.258,
+   "fin": 22.581
+  },
+  {
+   "palabra": "la",
+   "inicio": 22.645,
+   "fin": 22.71
+  },
+  {
+   "palabra": "traen.",
+   "inicio": 22.774,
+   "fin": 23.161
+  },
+  {
+   "palabra": "El",
+   "inicio": 23.29,
+   "fin": 23.355
+  },
+  {
+   "palabra": "café",
+   "inicio": 23.419,
+   "fin": 23.548
+  },
+  {
+   "palabra": "de",
+   "inicio": 23.613,
+   "fin": 23.645
+  },
+  {
+   "palabra": "las",
+   "inicio": 23.677,
+   "fin": 23.742
+  },
+  {
+   "palabra": "cuatro",
+   "inicio": 23.806,
+   "fin": 24.065
+  },
+  {
+   "palabra": "puede",
+   "inicio": 24.129,
+   "fin": 24.323
+  },
+  {
+   "palabra": "ser",
+   "inicio": 24.387,
+   "fin": 24.452
+  },
+  {
+   "palabra": "el",
+   "inicio": 24.484,
+   "fin": 24.516
+  },
+  {
+   "palabra": "desvelo",
+   "inicio": 24.581,
+   "fin": 24.968
+  },
+  {
+   "palabra": "de",
+   "inicio": 25.0,
+   "fin": 25.032
+  },
+  {
+   "palabra": "las",
+   "inicio": 25.097,
+   "fin": 25.161
+  },
+  {
+   "palabra": "doce.",
+   "inicio": 25.226,
+   "fin": 25.677
+  },
+  {
+   "palabra": "Mándaselo",
+   "inicio": 25.71,
+   "fin": 26.065
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.097,
+   "fin": 26.129
+  },
+  {
+   "palabra": "quien",
+   "inicio": 26.161,
+   "fin": 26.258
+  },
+  {
+   "palabra": "toma",
+   "inicio": 26.323,
+   "fin": 26.452
+  },
+  {
+   "palabra": "café",
+   "inicio": 26.516,
+   "fin": 26.71
+  },
+  {
+   "palabra": "a",
+   "inicio": 26.742,
+   "fin": 26.774
+  },
+  {
+   "palabra": "las",
+   "inicio": 26.839,
+   "fin": 26.903
+  },
+  {
+   "palabra": "seis",
+   "inicio": 26.968,
+   "fin": 27.161
+  },
+  {
+   "palabra": "y",
+   "inicio": 27.226,
+   "fin": 27.29
+  },
+  {
+   "palabra": "no",
+   "inicio": 27.355,
+   "fin": 27.419
+  },
+  {
+   "palabra": "duerme.",
+   "inicio": 27.484,
+   "fin": 27.968
+  },
+  {
+   "palabra": "Hoy,",
+   "inicio": 28.129,
+   "fin": 28.516
+  },
+  {
+   "palabra": "último",
+   "inicio": 28.581,
+   "fin": 28.839
+  },
+  {
+   "palabra": "café",
+   "inicio": 28.903,
+   "fin": 29.097
+  },
+  {
+   "palabra": "con",
+   "inicio": 29.226,
+   "fin": 29.355
+  },
+  {
+   "palabra": "horas",
+   "inicio": 29.419,
+   "fin": 29.613
+  },
+  {
+   "palabra": "de",
+   "inicio": 29.645,
+   "fin": 29.677
+  },
+  {
+   "palabra": "margen.",
+   "inicio": 29.742,
+   "fin": 30.065
+  },
+  {
+   "palabra": "Son",
+   "inicio": 30.323,
+   "fin": 30.452
+  },
+  {
+   "palabra": "las",
+   "inicio": 30.516,
+   "fin": 30.581
+  },
+  {
+   "palabra": "cuatro,",
+   "inicio": 30.645,
+   "fin": 31.032
+  },
+  {
+   "palabra": "estás",
+   "inicio": 31.097,
+   "fin": 31.355
+  },
+  {
+   "palabra": "fundido",
+   "inicio": 31.452,
+   "fin": 31.742
+  },
+  {
+   "palabra": "y",
+   "inicio": 31.806,
+   "fin": 31.871
+  },
+  {
+   "palabra": "ni",
+   "inicio": 31.935,
+   "fin": 32.0
+  },
+  {
+   "palabra": "recuerdas",
+   "inicio": 32.065,
+   "fin": 32.516
+  },
+  {
+   "palabra": "qué",
+   "inicio": 32.581,
+   "fin": 32.645
+  },
+  {
+   "palabra": "comiste.",
+   "inicio": 32.71,
+   "fin": 33.29
+  },
+  {
+   "palabra": "Con",
+   "inicio": 33.355,
+   "fin": 33.419
+  },
+  {
+   "palabra": "Caluru",
+   "inicio": 33.484,
+   "fin": 33.742
+  },
+  {
+   "palabra": "fotografías",
+   "inicio": 33.774,
+   "fin": 34.258
+  },
+  {
+   "palabra": "el",
+   "inicio": 34.29,
+   "fin": 34.323
+  },
+  {
+   "palabra": "plato,",
+   "inicio": 34.387,
+   "fin": 34.774
+  },
+  {
+   "palabra": "ves",
+   "inicio": 34.871,
+   "fin": 34.968
+  },
+  {
+   "palabra": "calorías",
+   "inicio": 35.032,
+   "fin": 35.355
+  },
+  {
+   "palabra": "y",
+   "inicio": 35.387,
+   "fin": 35.419
+  },
+  {
+   "palabra": "proteína,",
+   "inicio": 35.484,
+   "fin": 35.935
+  },
+  {
+   "palabra": "y",
+   "inicio": 36.0,
+   "fin": 36.065
+  },
+  {
+   "palabra": "dejas",
+   "inicio": 36.129,
+   "fin": 36.387
+  },
+  {
+   "palabra": "de",
+   "inicio": 36.419,
+   "fin": 36.452
+  },
+  {
+   "palabra": "adivinar.",
+   "inicio": 36.484,
+   "fin": 37.097
+  },
+  {
+   "palabra": "Si",
+   "inicio": 37.129,
+   "fin": 37.161
+  },
+  {
+   "palabra": "tienes",
+   "inicio": 37.226,
+   "fin": 37.419
+  },
+  {
+   "palabra": "iPhone,",
+   "inicio": 37.484,
+   "fin": 37.806
+  },
+  {
+   "palabra": "comenta",
+   "inicio": 37.871,
+   "fin": 38.194
+  },
+  {
+   "palabra": "APP",
+   "inicio": 38.258,
+   "fin": 38.452
+  },
+  {
+   "palabra": "y",
+   "inicio": 38.516,
+   "fin": 38.581
+  },
+  {
+   "palabra": "te",
+   "inicio": 38.645,
+   "fin": 38.71
+  },
+  {
+   "palabra": "envío",
+   "inicio": 38.806,
+   "fin": 38.968
+  },
+  {
+   "palabra": "Caluru.",
+   "inicio": 39.032,
+   "fin": 39.613
+  }
+ ],
+ "arte": {
+  "subs": "mathias",
+  "fuente": "poppins",
+  "acabado": "limpio",
+  "acento": "#F2B544",
+  "transicion": "ninguna"
+ }
+}
